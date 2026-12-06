@@ -1,56 +1,46 @@
 {
-  "base_sha": "733804c73d5fd477f60b241f05505203070e9b67",
+  "base_sha": "07d911a8aa2efd258cc127a9bb68f4631b95e0e7",
   "footprints": 119,
   "pads": 424,
   "nets": 108,
-  "tracks": 2933,
-  "vias": 200,
+  "tracks": 1176,
+  "vias": 210,
   "ground_smd_fanouts": 68,
   "unrouted_pads": [
     {
       "net": "GND",
-      "ref": "R2",
-      "pin": "2"
-    },
-    {
-      "net": "OUT595_SER_IN",
-      "ref": "J1",
-      "pin": "26"
-    },
-    {
-      "net": "PATCH_GATE0",
-      "ref": "Q1",
-      "pin": "1"
-    },
-    {
-      "net": "PATCH_GATE0",
-      "ref": "R40",
-      "pin": "1"
-    },
-    {
-      "net": "PATCH_GATE3",
-      "ref": "R52",
-      "pin": "1"
-    },
-    {
-      "net": "PATCH_GATE3",
-      "ref": "Q4",
-      "pin": "1"
-    },
-    {
-      "net": "IO_SHIFT_CLK",
       "ref": "U5",
-      "pin": "11"
+      "pin": "8"
     },
     {
-      "net": "IO_SHIFT_CLK",
-      "ref": "U6",
-      "pin": "2"
+      "net": "+3V3_DIGI",
+      "ref": "U5",
+      "pin": "16"
     },
     {
-      "net": "IO_SHIFT_CLK",
-      "ref": "U4",
-      "pin": "11"
+      "net": "LEDQ0",
+      "ref": "R29",
+      "pin": "1"
+    },
+    {
+      "net": "LEDQ7",
+      "ref": "R36",
+      "pin": "1"
+    },
+    {
+      "net": "PATCH595_IN",
+      "ref": "U5",
+      "pin": "14"
+    },
+    {
+      "net": "PATCH_OE_N",
+      "ref": "U5",
+      "pin": "13"
+    },
+    {
+      "net": "SHIFT_LATCH",
+      "ref": "U5",
+      "pin": "12"
     }
   ],
   "clearance_violations": [],
