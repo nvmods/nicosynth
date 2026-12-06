@@ -1,0 +1,15 @@
+panel_vca fanout failures []
+panel_vca CTRL_RAW0 2 / 2
+panel_vca CTRL_RAW1 2 / 2
+panel_vca CTRL_RAW2 2 / 2
+panel_vca DST22_TIP 2 / 2
+panel_vca DST23_TIP 2 / 2
+panel_vca DST24_TIP 2 / 2
+panel_vca LED0 2 / 2
+panel_vca SRC07_TIP 2 / 2
+panel_vca SW0 2 / 2
+panel_vca SW1 2 / 2
+panel_vca SW2 2 / 2
+panel_vca +3V3_PATCH 5 / 5
+panel_vca GND 19 / 19
+{"board": "panel_vca", "size_mm": [60.96, 175], "footprints": 15, "pads": 75, "nets": 13, "segments_grid": 144, "vias": 2, "unrouted_pads": [], "fanout_failed": [], "clearance_violations": 0, "min_near_clearance_mm": null, "copper_layers": 2, "ground_layer_reserved": false, "native_kicad_drc": "NOT RUN", "release": false}

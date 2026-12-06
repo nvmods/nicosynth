@@ -1,0 +1,20 @@
+{
+  "board": "looper_rp2350",
+  "size_mm": [
+    120,
+    85
+  ],
+  "footprints": 62,
+  "pads": 194,
+  "nets": 56,
+  "segments_grid": 793,
+  "vias": 154,
+  "unrouted_pads": [],
+  "fanout_failed": [],
+  "clearance_violations": [],
+  "min_near_clearance_mm": null,
+  "copper_layers": 4,
+  "ground_layer_reserved": false,
+  "native_kicad_drc": "NOT RUN",
+  "release": false
+}

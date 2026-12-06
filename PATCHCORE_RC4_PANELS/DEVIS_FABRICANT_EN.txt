@@ -1,0 +1,6 @@
+Please quote two customer-panelized bare FR4 PCB panels, supplied intact (not depanelized), with tab routing and non-plated mouse bites:
+Panel A: 2 layers, 231 x 327 mm, 7 individual boards, 6 distinct circuit designs.
+Panel B: 4 layers, 412 x 280 mm, 8 individual boards, 7 distinct circuit designs.
+Please quote quantities of 1 and 5 complete panels of each type, including electrical testing and any multi-design charges. FR4 1.6 mm, standard copper (1 oz outer layers, please specify the inner layer copper), green solder mask, white legend, lead-free HASL. No V-score.
+The design has 2.5 mm routed gaps, 6 mm breakaway tabs, 0.6 mm NPTH mouse bites on 1.0 mm pitch, 8 mm minimum outer rails. Please confirm router diameter/corner radii, tab strength, finished dimensions and panel manufacturing feasibility, and advise if a change would reduce cost. Please do not alter the individual circuits or separate the boards without approval.
+This request is for an indicative quotation; manufacturing files will follow after electrical/mechanical review and DRC approval.

@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116.840mm" height="175.000mm" viewBox="0 0 116.840 175.000">
+<rect width="116.840" height="175.000" fill="#1c2026"/>
+<rect x="0.2" y="0.2" width="116.440" height="174.600" fill="none" stroke="#39414b" stroke-width="0.4"/>
+<text x="58.420" y="9.000" font-family="DejaVu Sans" font-size="3.60" fill="#e8e6e1" text-anchor="middle" font-weight="bold" letter-spacing="0.40">DRUM</text>
+<text x="58.420" y="13.200" font-family="DejaVu Sans" font-size="2.10" fill="#8a929c" text-anchor="middle" font-weight="normal" letter-spacing="0.20">Percussions</text>
+<line x1="4.000" y1="15.600" x2="112.840" y2="15.600" stroke="#39414b" stroke-width="0.40"/>
+<circle cx="16.484" cy="31.000" r="7.000" fill="#2a3038" stroke="#cfd4da" stroke-width="0.35"/>
+<circle cx="16.484" cy="31.000" r="3.500" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<line x1="16.484" y1="24.000" x2="16.484" y2="25.800" stroke="#cfd4da" stroke-width="0.50"/>
+<line x1="10.756" y1="36.728" x2="10.049" y2="37.435" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="8.384" y1="31.000" x2="7.384" y2="31.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="10.756" y1="25.272" x2="10.049" y2="24.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="16.484" y1="22.900" x2="16.484" y2="21.900" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="22.212" y1="25.272" x2="22.919" y2="24.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="24.584" y1="31.000" x2="25.584" y2="31.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="22.212" y1="36.728" x2="22.919" y2="37.435" stroke="#8a929c" stroke-width="0.25"/>
+<text x="16.484" y="20.600" font-family="DejaVu Sans" font-size="2.20" fill="#cfd4da" text-anchor="middle" font-weight="bold" letter-spacing="0.15">KICK TUNE</text>
+<circle cx="37.452" cy="31.000" r="7.000" fill="#2a3038" stroke="#cfd4da" stroke-width="0.35"/>
+<circle cx="37.452" cy="31.000" r="3.500" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<line x1="37.452" y1="24.000" x2="37.452" y2="25.800" stroke="#cfd4da" stroke-width="0.50"/>
+<line x1="31.724" y1="36.728" x2="31.017" y2="37.435" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="29.352" y1="31.000" x2="28.352" y2="31.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="31.724" y1="25.272" x2="31.017" y2="24.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="37.452" y1="22.900" x2="37.452" y2="21.900" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="43.180" y1="25.272" x2="43.887" y2="24.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="45.552" y1="31.000" x2="46.552" y2="31.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="43.180" y1="36.728" x2="43.887" y2="37.435" stroke="#8a929c" stroke-width="0.25"/>
+<text x="37.452" y="20.600" font-family="DejaVu Sans" font-size="2.20" fill="#cfd4da" text-anchor="middle" font-weight="bold" letter-spacing="0.15">KICK DEC</text>
+<circle cx="58.420" cy="31.000" r="7.000" fill="#2a3038" stroke="#cfd4da" stroke-width="0.35"/>
+<circle cx="58.420" cy="31.000" r="3.500" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<line x1="58.420" y1="24.000" x2="58.420" y2="25.800" stroke="#cfd4da" stroke-width="0.50"/>
+<line x1="52.692" y1="36.728" x2="51.985" y2="37.435" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="50.320" y1="31.000" x2="49.320" y2="31.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="52.692" y1="25.272" x2="51.985" y2="24.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="58.420" y1="22.900" x2="58.420" y2="21.900" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="64.148" y1="25.272" x2="64.855" y2="24.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="66.520" y1="31.000" x2="67.520" y2="31.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="64.148" y1="36.728" x2="64.855" y2="37.435" stroke="#8a929c" stroke-width="0.25"/>
+<text x="58.420" y="20.600" font-family="DejaVu Sans" font-size="2.20" fill="#cfd4da" text-anchor="middle" font-weight="bold" letter-spacing="0.15">KICK DRIVE</text>
+<circle cx="79.388" cy="31.000" r="7.000" fill="#2a3038" stroke="#cfd4da" stroke-width="0.35"/>
+<circle cx="79.388" cy="31.000" r="3.500" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<line x1="79.388" y1="24.000" x2="79.388" y2="25.800" stroke="#cfd4da" stroke-width="0.50"/>
+<line x1="73.660" y1="36.728" x2="72.953" y2="37.435" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="71.288" y1="31.000" x2="70.288" y2="31.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="73.660" y1="25.272" x2="72.953" y2="24.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="79.388" y1="22.900" x2="79.388" y2="21.900" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="85.116" y1="25.272" x2="85.823" y2="24.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="87.488" y1="31.000" x2="88.488" y2="31.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="85.116" y1="36.728" x2="85.823" y2="37.435" stroke="#8a929c" stroke-width="0.25"/>
+<text x="79.388" y="20.600" font-family="DejaVu Sans" font-size="2.20" fill="#cfd4da" text-anchor="middle" font-weight="bold" letter-spacing="0.15">SNR TUNE</text>
+<circle cx="100.356" cy="31.000" r="7.000" fill="#2a3038" stroke="#cfd4da" stroke-width="0.35"/>
+<circle cx="100.356" cy="31.000" r="3.500" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<line x1="100.356" y1="24.000" x2="100.356" y2="25.800" stroke="#cfd4da" stroke-width="0.50"/>
+<line x1="94.628" y1="36.728" x2="93.921" y2="37.435" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="92.256" y1="31.000" x2="91.256" y2="31.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="94.628" y1="25.272" x2="93.921" y2="24.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="100.356" y1="22.900" x2="100.356" y2="21.900" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="106.084" y1="25.272" x2="106.791" y2="24.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="108.456" y1="31.000" x2="109.456" y2="31.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="106.084" y1="36.728" x2="106.791" y2="37.435" stroke="#8a929c" stroke-width="0.25"/>
+<text x="100.356" y="20.600" font-family="DejaVu Sans" font-size="2.20" fill="#cfd4da" text-anchor="middle" font-weight="bold" letter-spacing="0.15">SNR SNAP</text>
+<circle cx="16.484" cy="53.000" r="7.000" fill="#2a3038" stroke="#cfd4da" stroke-width="0.35"/>
+<circle cx="16.484" cy="53.000" r="3.500" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<line x1="16.484" y1="46.000" x2="16.484" y2="47.800" stroke="#cfd4da" stroke-width="0.50"/>
+<line x1="10.756" y1="58.728" x2="10.049" y2="59.435" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="8.384" y1="53.000" x2="7.384" y2="53.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="10.756" y1="47.272" x2="10.049" y2="46.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="16.484" y1="44.900" x2="16.484" y2="43.900" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="22.212" y1="47.272" x2="22.919" y2="46.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="24.584" y1="53.000" x2="25.584" y2="53.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="22.212" y1="58.728" x2="22.919" y2="59.435" stroke="#8a929c" stroke-width="0.25"/>
+<text x="16.484" y="42.600" font-family="DejaVu Sans" font-size="2.20" fill="#cfd4da" text-anchor="middle" font-weight="bold" letter-spacing="0.15">SNR DEC</text>
+<circle cx="37.452" cy="53.000" r="7.000" fill="#2a3038" stroke="#cfd4da" stroke-width="0.35"/>
+<circle cx="37.452" cy="53.000" r="3.500" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<line x1="37.452" y1="46.000" x2="37.452" y2="47.800" stroke="#cfd4da" stroke-width="0.50"/>
+<line x1="31.724" y1="58.728" x2="31.017" y2="59.435" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="29.352" y1="53.000" x2="28.352" y2="53.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="31.724" y1="47.272" x2="31.017" y2="46.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="37.452" y1="44.900" x2="37.452" y2="43.900" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="43.180" y1="47.272" x2="43.887" y2="46.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="45.552" y1="53.000" x2="46.552" y2="53.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="43.180" y1="58.728" x2="43.887" y2="59.435" stroke="#8a929c" stroke-width="0.25"/>
+<text x="37.452" y="42.600" font-family="DejaVu Sans" font-size="2.20" fill="#cfd4da" text-anchor="middle" font-weight="bold" letter-spacing="0.15">HAT TONE</text>
+<circle cx="58.420" cy="53.000" r="7.000" fill="#2a3038" stroke="#cfd4da" stroke-width="0.35"/>
+<circle cx="58.420" cy="53.000" r="3.500" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<line x1="58.420" y1="46.000" x2="58.420" y2="47.800" stroke="#cfd4da" stroke-width="0.50"/>
+<line x1="52.692" y1="58.728" x2="51.985" y2="59.435" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="50.320" y1="53.000" x2="49.320" y2="53.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="52.692" y1="47.272" x2="51.985" y2="46.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="58.420" y1="44.900" x2="58.420" y2="43.900" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="64.148" y1="47.272" x2="64.855" y2="46.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="66.520" y1="53.000" x2="67.520" y2="53.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="64.148" y1="58.728" x2="64.855" y2="59.435" stroke="#8a929c" stroke-width="0.25"/>
+<text x="58.420" y="42.600" font-family="DejaVu Sans" font-size="2.20" fill="#cfd4da" text-anchor="middle" font-weight="bold" letter-spacing="0.15">HAT CL</text>
+<circle cx="79.388" cy="53.000" r="7.000" fill="#2a3038" stroke="#cfd4da" stroke-width="0.35"/>
+<circle cx="79.388" cy="53.000" r="3.500" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<line x1="79.388" y1="46.000" x2="79.388" y2="47.800" stroke="#cfd4da" stroke-width="0.50"/>
+<line x1="73.660" y1="58.728" x2="72.953" y2="59.435" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="71.288" y1="53.000" x2="70.288" y2="53.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="73.660" y1="47.272" x2="72.953" y2="46.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="79.388" y1="44.900" x2="79.388" y2="43.900" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="85.116" y1="47.272" x2="85.823" y2="46.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="87.488" y1="53.000" x2="88.488" y2="53.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="85.116" y1="58.728" x2="85.823" y2="59.435" stroke="#8a929c" stroke-width="0.25"/>
+<text x="79.388" y="42.600" font-family="DejaVu Sans" font-size="2.20" fill="#cfd4da" text-anchor="middle" font-weight="bold" letter-spacing="0.15">HAT OP</text>
+<circle cx="100.356" cy="53.000" r="7.000" fill="#2a3038" stroke="#cfd4da" stroke-width="0.35"/>
+<circle cx="100.356" cy="53.000" r="3.500" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<line x1="100.356" y1="46.000" x2="100.356" y2="47.800" stroke="#cfd4da" stroke-width="0.50"/>
+<line x1="94.628" y1="58.728" x2="93.921" y2="59.435" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="92.256" y1="53.000" x2="91.256" y2="53.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="94.628" y1="47.272" x2="93.921" y2="46.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="100.356" y1="44.900" x2="100.356" y2="43.900" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="106.084" y1="47.272" x2="106.791" y2="46.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="108.456" y1="53.000" x2="109.456" y2="53.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="106.084" y1="58.728" x2="106.791" y2="59.435" stroke="#8a929c" stroke-width="0.25"/>
+<text x="100.356" y="42.600" font-family="DejaVu Sans" font-size="2.20" fill="#cfd4da" text-anchor="middle" font-weight="bold" letter-spacing="0.15">PERC TONE</text>
+<circle cx="16.484" cy="75.000" r="7.000" fill="#2a3038" stroke="#cfd4da" stroke-width="0.35"/>
+<circle cx="16.484" cy="75.000" r="3.500" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<line x1="16.484" y1="68.000" x2="16.484" y2="69.800" stroke="#cfd4da" stroke-width="0.50"/>
+<line x1="10.756" y1="80.728" x2="10.049" y2="81.435" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="8.384" y1="75.000" x2="7.384" y2="75.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="10.756" y1="69.272" x2="10.049" y2="68.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="16.484" y1="66.900" x2="16.484" y2="65.900" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="22.212" y1="69.272" x2="22.919" y2="68.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="24.584" y1="75.000" x2="25.584" y2="75.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="22.212" y1="80.728" x2="22.919" y2="81.435" stroke="#8a929c" stroke-width="0.25"/>
+<text x="16.484" y="64.600" font-family="DejaVu Sans" font-size="2.20" fill="#cfd4da" text-anchor="middle" font-weight="bold" letter-spacing="0.15">PERC DEC</text>
+<circle cx="37.452" cy="75.000" r="7.000" fill="#2a3038" stroke="#cfd4da" stroke-width="0.35"/>
+<circle cx="37.452" cy="75.000" r="3.500" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<line x1="37.452" y1="68.000" x2="37.452" y2="69.800" stroke="#cfd4da" stroke-width="0.50"/>
+<line x1="31.724" y1="80.728" x2="31.017" y2="81.435" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="29.352" y1="75.000" x2="28.352" y2="75.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="31.724" y1="69.272" x2="31.017" y2="68.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="37.452" y1="66.900" x2="37.452" y2="65.900" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="43.180" y1="69.272" x2="43.887" y2="68.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="45.552" y1="75.000" x2="46.552" y2="75.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="43.180" y1="80.728" x2="43.887" y2="81.435" stroke="#8a929c" stroke-width="0.25"/>
+<text x="37.452" y="64.600" font-family="DejaVu Sans" font-size="2.20" fill="#cfd4da" text-anchor="middle" font-weight="bold" letter-spacing="0.15">PERC TYPE</text>
+<line x1="5.000" y1="88.000" x2="111.840" y2="88.000" stroke="#39414b" stroke-width="0.30"/>
+<circle cx="13.489" cy="97.000" r="3.900" fill="#2a3038" stroke="#9aa4b0" stroke-width="0.35"/>
+<circle cx="13.489" cy="97.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="13.489" y="91.600" font-family="DejaVu Sans" font-size="1.95" fill="#9aa4b0" text-anchor="middle" font-weight="bold" letter-spacing="0.10">KICK 909</text>
+<circle cx="28.466" cy="97.000" r="3.900" fill="#2a3038" stroke="#9aa4b0" stroke-width="0.35"/>
+<circle cx="28.466" cy="97.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="28.466" y="91.600" font-family="DejaVu Sans" font-size="1.95" fill="#9aa4b0" text-anchor="middle" font-weight="bold" letter-spacing="0.10">SNR NOISE</text>
+<circle cx="43.443" cy="97.000" r="3.900" fill="#2a3038" stroke="#9aa4b0" stroke-width="0.35"/>
+<circle cx="43.443" cy="97.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="43.443" y="91.600" font-family="DejaVu Sans" font-size="1.95" fill="#9aa4b0" text-anchor="middle" font-weight="bold" letter-spacing="0.10">HAT CHOKE</text>
+<circle cx="58.420" cy="97.000" r="3.900" fill="#2a3038" stroke="#9aa4b0" stroke-width="0.35"/>
+<circle cx="58.420" cy="97.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="58.420" y="91.600" font-family="DejaVu Sans" font-size="1.95" fill="#9aa4b0" text-anchor="middle" font-weight="bold" letter-spacing="0.10">PERC ALT</text>
+<circle cx="73.397" cy="97.000" r="3.900" fill="#2a3038" stroke="#9aa4b0" stroke-width="0.35"/>
+<circle cx="73.397" cy="97.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="73.397" y="91.600" font-family="DejaVu Sans" font-size="1.95" fill="#9aa4b0" text-anchor="middle" font-weight="bold" letter-spacing="0.10">ACCENT</text>
+<circle cx="88.374" cy="97.000" r="3.900" fill="#2a3038" stroke="#9aa4b0" stroke-width="0.35"/>
+<circle cx="88.374" cy="97.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="88.374" y="91.600" font-family="DejaVu Sans" font-size="1.95" fill="#9aa4b0" text-anchor="middle" font-weight="bold" letter-spacing="0.10">MUTE K</text>
+<circle cx="103.351" cy="97.000" r="3.900" fill="#2a3038" stroke="#9aa4b0" stroke-width="0.35"/>
+<circle cx="103.351" cy="97.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="103.351" y="91.600" font-family="DejaVu Sans" font-size="1.95" fill="#9aa4b0" text-anchor="middle" font-weight="bold" letter-spacing="0.10">MUTE S</text>
+<circle cx="13.489" cy="110.000" r="3.900" fill="#2a3038" stroke="#9aa4b0" stroke-width="0.35"/>
+<circle cx="13.489" cy="110.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="13.489" y="104.600" font-family="DejaVu Sans" font-size="1.95" fill="#9aa4b0" text-anchor="middle" font-weight="bold" letter-spacing="0.10">MUTE H</text>
+<text x="6.000" y="132.000" font-family="DejaVu Sans" font-size="2.40" fill="#4aa3c7" text-anchor="start" font-weight="bold" letter-spacing="0.30">IN</text>
+<line x1="13.000" y1="131.200" x2="111.840" y2="131.200" stroke="#4aa3c7" stroke-width="0.25"/>
+<circle cx="19.105" cy="139.000" r="4.700" fill="#15191e" stroke="#4aa3c7" stroke-width="0.45"/>
+<circle cx="19.105" cy="139.000" r="3.000" fill="#05070a" stroke="none" stroke-width="0.25"/>
+<circle cx="19.105" cy="139.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="19.105" y="146.600" font-family="DejaVu Sans" font-size="1.95" fill="#4aa3c7" text-anchor="middle" font-weight="bold" letter-spacing="0.10">KICK</text>
+<circle cx="45.315" cy="139.000" r="4.700" fill="#15191e" stroke="#4aa3c7" stroke-width="0.45"/>
+<circle cx="45.315" cy="139.000" r="3.000" fill="#05070a" stroke="none" stroke-width="0.25"/>
+<circle cx="45.315" cy="139.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="45.315" y="146.600" font-family="DejaVu Sans" font-size="1.95" fill="#4aa3c7" text-anchor="middle" font-weight="bold" letter-spacing="0.10">SNARE</text>
+<circle cx="71.525" cy="139.000" r="4.700" fill="#15191e" stroke="#4aa3c7" stroke-width="0.45"/>
+<circle cx="71.525" cy="139.000" r="3.000" fill="#05070a" stroke="none" stroke-width="0.25"/>
+<circle cx="71.525" cy="139.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="71.525" y="146.600" font-family="DejaVu Sans" font-size="1.95" fill="#4aa3c7" text-anchor="middle" font-weight="bold" letter-spacing="0.10">HATS</text>
+<circle cx="97.735" cy="139.000" r="4.700" fill="#15191e" stroke="#4aa3c7" stroke-width="0.45"/>
+<circle cx="97.735" cy="139.000" r="3.000" fill="#05070a" stroke="none" stroke-width="0.25"/>
+<circle cx="97.735" cy="139.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="97.735" y="146.600" font-family="DejaVu Sans" font-size="1.95" fill="#4aa3c7" text-anchor="middle" font-weight="bold" letter-spacing="0.10">PERC</text>
+<text x="6.000" y="152.000" font-family="DejaVu Sans" font-size="2.40" fill="#e0a33c" text-anchor="start" font-weight="bold" letter-spacing="0.30">OUT</text>
+<line x1="16.000" y1="151.200" x2="111.840" y2="151.200" stroke="#e0a33c" stroke-width="0.25"/>
+<circle cx="19.105" cy="159.000" r="4.700" fill="#15191e" stroke="#e0a33c" stroke-width="0.45"/>
+<circle cx="19.105" cy="159.000" r="3.000" fill="#05070a" stroke="none" stroke-width="0.25"/>
+<circle cx="19.105" cy="159.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="19.105" y="166.600" font-family="DejaVu Sans" font-size="1.95" fill="#e0a33c" text-anchor="middle" font-weight="bold" letter-spacing="0.10">KICK</text>
+<circle cx="25.005" cy="155.000" r="2.300" fill="#e0a33c" stroke="none" stroke-width="0.25"/>
+<text x="25.005" y="155.800" font-family="DejaVu Sans" font-size="2.30" fill="#15191e" text-anchor="middle" font-weight="bold" letter-spacing="0.00">29</text>
+<circle cx="13.005" cy="155.000" r="1.600" fill="#3a4450" stroke="#8a929c" stroke-width="0.20"/>
+<circle cx="45.315" cy="159.000" r="4.700" fill="#15191e" stroke="#e0a33c" stroke-width="0.45"/>
+<circle cx="45.315" cy="159.000" r="3.000" fill="#05070a" stroke="none" stroke-width="0.25"/>
+<circle cx="45.315" cy="159.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="45.315" y="166.600" font-family="DejaVu Sans" font-size="1.95" fill="#e0a33c" text-anchor="middle" font-weight="bold" letter-spacing="0.10">SNARE</text>
+<circle cx="51.215" cy="155.000" r="2.300" fill="#e0a33c" stroke="none" stroke-width="0.25"/>
+<text x="51.215" y="155.800" font-family="DejaVu Sans" font-size="2.30" fill="#15191e" text-anchor="middle" font-weight="bold" letter-spacing="0.00">30</text>
+<circle cx="39.215" cy="155.000" r="1.600" fill="#3a4450" stroke="#8a929c" stroke-width="0.20"/>
+<circle cx="71.525" cy="159.000" r="4.700" fill="#15191e" stroke="#e0a33c" stroke-width="0.45"/>
+<circle cx="71.525" cy="159.000" r="3.000" fill="#05070a" stroke="none" stroke-width="0.25"/>
+<circle cx="71.525" cy="159.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="71.525" y="166.600" font-family="DejaVu Sans" font-size="1.95" fill="#e0a33c" text-anchor="middle" font-weight="bold" letter-spacing="0.10">HATS</text>
+<circle cx="77.425" cy="155.000" r="2.300" fill="#e0a33c" stroke="none" stroke-width="0.25"/>
+<text x="77.425" y="155.800" font-family="DejaVu Sans" font-size="2.30" fill="#15191e" text-anchor="middle" font-weight="bold" letter-spacing="0.00">31</text>
+<circle cx="65.425" cy="155.000" r="1.600" fill="#3a4450" stroke="#8a929c" stroke-width="0.20"/>
+<circle cx="97.735" cy="159.000" r="4.700" fill="#15191e" stroke="#e0a33c" stroke-width="0.45"/>
+<circle cx="97.735" cy="159.000" r="3.000" fill="#05070a" stroke="none" stroke-width="0.25"/>
+<circle cx="97.735" cy="159.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="97.735" y="166.600" font-family="DejaVu Sans" font-size="1.95" fill="#e0a33c" text-anchor="middle" font-weight="bold" letter-spacing="0.10">PERC</text>
+<circle cx="103.635" cy="155.000" r="2.300" fill="#e0a33c" stroke="none" stroke-width="0.25"/>
+<text x="103.635" y="155.800" font-family="DejaVu Sans" font-size="2.30" fill="#15191e" text-anchor="middle" font-weight="bold" letter-spacing="0.00">32</text>
+<circle cx="91.635" cy="155.000" r="1.600" fill="#3a4450" stroke="#8a929c" stroke-width="0.20"/>
+<text x="58.420" y="172.400" font-family="DejaVu Sans" font-size="1.80" fill="#5d6670" text-anchor="middle" font-weight="normal" letter-spacing="0.00">23 HP  ·  116.8 x 175.0 mm</text>
+<rect x="4.750" y="2.400" width="5.5" height="3.2" rx="1.6" fill="none" stroke="#8a929c" stroke-width="0.25"/>
+<rect x="106.590" y="2.400" width="5.5" height="3.2" rx="1.6" fill="none" stroke="#8a929c" stroke-width="0.25"/>
+<rect x="4.750" y="169.400" width="5.5" height="3.2" rx="1.6" fill="none" stroke="#8a929c" stroke-width="0.25"/>
+<rect x="106.590" y="169.400" width="5.5" height="3.2" rx="1.6" fill="none" stroke="#8a929c" stroke-width="0.25"/>
+</svg>

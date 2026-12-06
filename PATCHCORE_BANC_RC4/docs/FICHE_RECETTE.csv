@@ -1,0 +1,19 @@
+﻿ID;Phase;Vérification;Preuve attendue;Valeur mesurée;Résultat;Date;Observations
+P0;Avant commande;ERC/DRC + empreintes + plans + puissance + approbation;rapports natifs et hash;;NON TESTÉ;;
+P1;Alim;Polarité, rails à vide/charge, courant, ripple, température;V/A/mV/°C;;NON TESTÉ;;
+P2;Chaîne courte;Pontage, 7 OUT / 5 IN, OC, CS, /OE;oscillogrammes et capture SPI;;NON TESTÉ;;
+P3;Commandes;12 voies par façade, 8 switches, LED et tests complémentaires;codes ADC et état logique;;NON TESTÉ;;
+P4;Patch;A→B / B→A, conflit, retrait, fanout;niveaux et latence;;NON TESTÉ;;
+P5;Audio;Sorties L/R, casque, volume, bruit;V RMS, offset, FFT;;NON TESTÉ;;
+F01;VCO1/MIX;oscillateur, mélange, niveaux, patch;résultats;;NON TESTÉ;;
+F02;LFO/VCF;modulation et filtre numérique;résultats;;NON TESTÉ;;
+F03;ENV/VCA;ADSR, gain, faders, gate;résultats;;NON TESTÉ;;
+F04;SEQA/SEQB;16 pas, afficheur, extension testée sur A et B;résultats;;NON TESTÉ;;
+F05;DRUM/RHYTHM;percussions, patterns euclidiens;résultats;;NON TESTÉ;;
+F06;CVIO/UTIL;quatre IN/OUT, calibration, extension CV;mesures par voie;;NON TESTÉ;;
+F07;LOOP/FX;PIO/DMA, I2S, 4 pistes, dry/wet;mesures audio et mémoire;;NON TESTÉ;;
+F08;VCO2/RND;oscillateur, sample&hold, random;résultats;;NON TESTÉ;;
+A01;SSI2164 autonome;bypass, LP/BP/HP, cutoff, Q, stabilité;courbes et mesures;;NON TESTÉ;;
+U01;USB;limiteur, OC, énumération Launchpad, LED;captures, courant;;NON TESTÉ;;
+D01;Endurance;1h proposée, température, erreurs, pertes audio;journal;;NON TESTÉ;;
+D02;Machine complète (hors banc);4 puis 16 tranches, 4 distributions, charge et latence max;mesures ultérieures;;NON TESTÉ;;

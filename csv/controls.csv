@@ -1,0 +1,125 @@
+﻿Index tranche;Clé;Tranche;Canal logique;Commande;Paramètre
+0;VCO1;VCO 1;0;Tune;Vco1Tune
+0;VCO1;VCO 1;1;Fine;Vco1Fine
+0;VCO1;VCO 1;2;Wave;Vco1Wave
+0;VCO1;VCO 1;3;PWM;Vco1Pwm
+0;VCO1;VCO 1;4;FM;Vco1Fm
+0;VCO1;VCO 1;5;Sync;Vco1Sync
+0;VCO1;VCO 1;6;Glide;Vco1Glide
+1;VCO2;VCO 2;0;Tune;Vco2Tune
+1;VCO2;VCO 2;1;Fine;Vco2Fine
+1;VCO2;VCO 2;2;Wave;Vco2Wave
+1;VCO2;VCO 2;3;PWM;Vco2Pwm
+1;VCO2;VCO 2;4;FM;Vco2Fm
+1;VCO2;VCO 2;5;Ring;Vco2Ring
+1;VCO2;VCO 2;6;Detune;Vco2Detune
+2;VCF;VCF;0;Cutoff;Cutoff
+2;VCF;VCF;1;Reso;Resonance
+2;VCF;VCF;2;Env Amt;FilterEnvAmount
+2;VCF;VCF;3;Drive;Drive
+2;VCF;VCF;4;Keytrack;Keytrack
+2;VCF;VCF;5;Morph;FilterMorph
+3;ENV;ENV;0;VCF A;VcfA
+3;ENV;ENV;1;VCF D;VcfD
+3;ENV;ENV;2;VCF S;VcfS
+3;ENV;ENV;3;VCF R;VcfR
+3;ENV;ENV;4;VCA A;VcaA
+3;ENV;ENV;5;VCA D;VcaD
+3;ENV;ENV;6;VCA S;VcaS
+3;ENV;ENV;7;VCA R;VcaR
+3;ENV;ENV;8;Vel VCF;VelToVcf
+3;ENV;ENV;9;Vel VCA;VelToVca
+4;LFO;LFO;0;L1 Rate;Lfo1Rate
+4;LFO;LFO;1;L1 Pitch;Lfo1ToPitch
+4;LFO;LFO;2;L1 Filter;Lfo1ToFilter
+4;LFO;LFO;3;L2 Rate;Lfo2Rate
+4;LFO;LFO;4;L2 Pitch;Lfo2ToPitch
+4;LFO;LFO;5;L2 Filter;Lfo2ToFilter
+5;MIX;MIX;0;VCO 1;MixVco1Level
+5;MIX;MIX;1;VCO 2;MixVco2Level
+5;MIX;MIX;2;Noise;NoiseLevel
+5;MIX;MIX;3;Ext;ExtLevel
+5;MIX;MIX;4;Master;Master
+5;MIX;MIX;5;Chorus;ChorusAmount
+5;MIX;MIX;6;Delay;DelayMix
+6;VCA;VCA;0;Gain;VcaGain
+6;VCA;VCA;1;CV Amt;VcaCvAmount
+6;VCA;VCA;2;Offset;VcaOffset
+7;SEQA;SEQ A;0;1;SeqStep1
+7;SEQA;SEQ A;1;2;SeqStep2
+7;SEQA;SEQ A;2;3;SeqStep3
+7;SEQA;SEQ A;3;4;SeqStep4
+7;SEQA;SEQ A;4;5;SeqStep5
+7;SEQA;SEQ A;5;6;SeqStep6
+7;SEQA;SEQ A;6;7;SeqStep7
+7;SEQA;SEQ A;7;8;SeqStep8
+7;SEQA;SEQ A;8;Tempo;Tempo
+7;SEQA;SEQ A;9;Swing;Swing
+7;SEQA;SEQ A;10;Gate Len;GateLength
+8;SEQB;SEQ B;0;9;SeqStep9
+8;SEQB;SEQ B;1;10;SeqStep10
+8;SEQB;SEQ B;2;11;SeqStep11
+8;SEQB;SEQ B;3;12;SeqStep12
+8;SEQB;SEQ B;4;13;SeqStep13
+8;SEQB;SEQ B;5;14;SeqStep14
+8;SEQB;SEQ B;6;15;SeqStep15
+8;SEQB;SEQ B;7;16;SeqStep16
+8;SEQB;SEQ B;8;Length;SeqLength
+8;SEQB;SEQ B;9;Dir;SeqDirection
+8;SEQB;SEQ B;10;Slide;SeqSlide
+9;FX;FX;0;Time;DelayTime
+9;FX;FX;1;Feedback;DelayFeedback
+9;FX;FX;2;Ch Rate;ChorusRate
+9;FX;FX;3;Ch Depth;ChorusDepth
+10;RND;RANDOM;0;Rate;RndRate
+10;RND;RANDOM;1;Range;RndRange
+10;RND;RANDOM;2;Slew;RndSlew
+10;RND;RANDOM;3;Prob;RndProbability
+11;DRUM;DRUM;0;Kick Tune;DrumKickTune
+11;DRUM;DRUM;1;Kick Dec;DrumKickDecay
+11;DRUM;DRUM;2;Kick Drive;DrumKickDrive
+11;DRUM;DRUM;3;Snr Tune;DrumSnareTune
+11;DRUM;DRUM;4;Snr Snap;DrumSnareSnap
+11;DRUM;DRUM;5;Snr Dec;DrumSnareDecay
+11;DRUM;DRUM;6;Hat Tone;DrumHatTone
+11;DRUM;DRUM;7;Hat Cl;DrumHatClosed
+11;DRUM;DRUM;8;Hat Op;DrumHatOpen
+11;DRUM;DRUM;9;Perc Tone;DrumPercTone
+11;DRUM;DRUM;10;Perc Dec;DrumPercDecay
+11;DRUM;DRUM;11;Perc Type;DrumPercType
+12;RHYTHM;RHYTHM;0;K Len;EucKickLength
+12;RHYTHM;RHYTHM;1;K Fill;EucKickFill
+12;RHYTHM;RHYTHM;2;K Rot;EucKickRotate
+12;RHYTHM;RHYTHM;3;S Len;EucSnareLength
+12;RHYTHM;RHYTHM;4;S Fill;EucSnareFill
+12;RHYTHM;RHYTHM;5;S Rot;EucSnareRotate
+12;RHYTHM;RHYTHM;6;H Len;EucHatLength
+12;RHYTHM;RHYTHM;7;H Fill;EucHatFill
+12;RHYTHM;RHYTHM;8;H Rot;EucHatRotate
+12;RHYTHM;RHYTHM;9;P Len;EucPercLength
+12;RHYTHM;RHYTHM;10;P Fill;EucPercFill
+12;RHYTHM;RHYTHM;11;P Rot;EucPercRotate
+13;LOOP;LOOPER;0;Piste 1;LoopLevel1
+13;LOOP;LOOPER;1;Piste 2;LoopLevel2
+13;LOOP;LOOPER;2;Piste 3;LoopLevel3
+13;LOOP;LOOPER;3;Piste 4;LoopLevel4
+13;LOOP;LOOPER;4;Longueur;LoopLength
+13;LOOP;LOOPER;5;Entree;LoopInput
+13;LOOP;LOOPER;6;Fondu;LoopFade
+13;LOOP;LOOPER;7;Vitesse;LoopSpeed
+14;CVIO;CV I/O;0;Out A;CvOutOffsetA
+14;CVIO;CV I/O;1;Out B;CvOutOffsetB
+14;CVIO;CV I/O;2;Out C;CvOutOffsetC
+14;CVIO;CV I/O;3;Out D;CvOutOffsetD
+14;CVIO;CV I/O;4;In A;CvInGainA
+14;CVIO;CV I/O;5;In B;CvInGainB
+14;CVIO;CV I/O;6;In C;CvInGainC
+14;CVIO;CV I/O;7;In D;CvInGainD
+14;CVIO;CV I/O;8;CV In A;CvInRawA
+14;CVIO;CV I/O;9;CV In B;CvInRawB
+14;CVIO;CV I/O;10;CV In C;CvInRawC
+14;CVIO;CV I/O;11;CV In D;CvInRawD
+15;UTIL;UTIL;0;Att A;UtilAttenA
+15;UTIL;UTIL;1;Att B;UtilAttenB
+15;UTIL;UTIL;2;Offset;UtilOffset
+15;UTIL;UTIL;3;CV Mix;UtilCvMix

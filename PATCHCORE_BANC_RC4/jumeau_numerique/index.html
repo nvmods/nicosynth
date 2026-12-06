@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0d1117">
+  <title>Synthé V4.4.2 — Jumeau numérique</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <div><strong>SYNTHÉ V4.4.2</strong><small>Jumeau numérique</small></div>
+    </div>
+    <div class="transport compact">
+      <button id="audioStart" class="power primary">DÉMARRER L’AUDIO</button>
+      <button data-transport="run">▶ RUN</button>
+      <button data-transport="stop">■ STOP</button>
+      <button data-transport="reset">↺ RESET</button>
+      <button id="paraButton" data-transport="para">F1 PARA</button>
+    </div>
+    <div class="status-strip">
+      <span><b id="bpmValue">110.0</b> BPM</span>
+      <span>PAS <b id="stepValue">1</b>/16</span>
+      <span id="audioState" class="status-off">AUDIO ARRÊTÉ</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="toolbar panelish">
+      <label>Patch de démonstration
+        <select id="presetSelect"></select>
+      </label>
+      <button id="loadPreset" class="primary">CHARGER</button>
+      <button id="randomizePreset">VARIATION</button>
+      <button id="clearPatch">DÉBRANCHER LES CÂBLES</button>
+      <label>Modèle DSP
+        <select id="modelSelect">
+          <option value="intended">Fonctions de façade corrigées</option>
+          <option value="strict">Firmware V4.4.2 strict</option>
+        </select>
+      </label>
+      <button id="saveState">EXPORTER LE PATCH</button>
+      <label class="file-button">IMPORTER<input id="loadState" type="file" accept="application/json"></label>
+      <button id="recordButton">● ENREGISTRER WAV</button>
+    </section>
+
+    <section class="lab-grid">
+      <article class="scope-card panelish">
+        <div class="card-title"><span>ANALYSEUR MASTER</span><span id="peakText">−∞ dBFS</span></div>
+        <canvas id="scope" width="920" height="210"></canvas>
+        <div class="tap-meters" id="tapMeters"></div>
+      </article>
+      <article class="patch-card panelish">
+        <div class="card-title"><span>PATCH VIRTUEL</span><button id="cancelCable">ANNULER</button></div>
+        <p id="patchHint">Cliquez une sortie jaune, puis une entrée bleue.</p>
+        <div id="routeList" class="route-list"></div>
+      </article>
+      <article class="test-card panelish">
+        <div class="card-title"><span>BANC D’ESSAI</span><span>facultatif</span></div>
+        <div class="test-row">
+          <label>Note
+            <select id="testNote">
+              <option value="55">A1 — 55 Hz</option><option value="65.406">C2</option>
+              <option value="110" selected>A2 — 110 Hz</option><option value="130.813">C3</option>
+              <option value="220">A3 — 220 Hz</option><option value="440">A4 — 440 Hz</option>
+            </select>
+          </label>
+          <button id="testGate">MAINTENIR LA NOTE</button>
+        </div>
+        <p>Ce bouton n’existe pas sur la machine physique. Il sert uniquement à isoler le chemin VCO → VCF → VCA → FX.</p>
+      </article>
+    </section>
+
+    <section class="rack-shell">
+      <div class="rack-titlebar">
+        <span>RACK V4.4.2 — deux rangées</span>
+        <span class="legend"><i class="jack-dot in"></i> entrée <i class="jack-dot out"></i> sortie</span>
+      </div>
+      <div id="rackViewport" class="rack-viewport">
+        <div id="rack" class="rack">
+          <svg id="cableLayer" class="cable-layer" aria-hidden="true"></svg>
+          <div id="rowTop" class="rack-row top-row"></div>
+          <div id="rowBottom" class="rack-row bottom-row"></div>
+        </div>
+      </div>
+    </section>
+
+    <details class="notes panelish">
+      <summary>Écarts détectés entre la façade et le firmware fourni</summary>
+      <div class="notes-body">
+        <p>Le mode « Fonctions de façade corrigées » rend actifs les éléments présents sur la façade mais encore inertes dans <code>audio.cpp</code> : filtre 24 dB, ping-pong, synchronisation du délai, couleur de bruit, gain EXT et horloge interne de RANDOM via son potentiomètre Rate.</p>
+        <p>Le mode « Firmware V4.4.2 strict » conserve le comportement actuel du code ESP32. Il est utile pour comparer ce que produirait le firmware tel quel avec l’intention ergonomique de la façade.</p>
+        <p>Le contact VCO 1 bit 2 est nommé « Ring » dans le CSV et sur la face avant, mais traité comme une activation de hard-sync dans le moteur. Le jumeau le signale sans masquer cette incohérence.</p>
+        <p>DRUM et RHYTHM sont simulés en V4.4.2 : x2, /2, Swing, Accent, hats Open/Closed/Choke et remplacement strict du rythme interne par un trigger externe.</p>
+      <p>LOOPER et CV I/O sont représentés avec leur câblage et leurs commandes. Le CV I/O est exploitable comme modulation ; le tampon audio du LOOPER RP2350 reste hors simulation navigateur.</p></div>
+    </details>
+  </main>
+
+  <template id="knobTemplate">
+    <div class="control knob-control">
+      <label></label>
+      <div class="knob" tabindex="0" role="slider"><span class="knob-pointer"></span></div>
+      <input type="range" min="0" max="1" step="0.001">
+      <output></output>
+    </div>
+  </template>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

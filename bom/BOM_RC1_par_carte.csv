@@ -1,0 +1,333 @@
+﻿Carte;Symbole;Valeur / désignation;Empreinte indicative;Qté / carte;Nb cartes;Qté machine;Repères;Statut
+backplane;74HC165;74HC165 (UI);Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U5;PROTOTYPE / à qualifier
+backplane;74HC595;74HC595 (AUX);Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U4;PROTOTYPE / à qualifier
+backplane;74HC595;74HC595 (CS_H);Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U3;PROTOTYPE / à qualifier
+backplane;74HC595;74HC595 (CS_L);Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U2;PROTOTYPE / à qualifier
+backplane;C;100nF;Capacitor_SMD:C_0805_2012Metric;15;1;15;C1, C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20;PROTOTYPE / à qualifier
+backplane;C;1uF;Capacitor_SMD:C_0805_2012Metric;1;1;1;C3;PROTOTYPE / à qualifier
+backplane;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8;2;1;2;C5, C6;PROTOTYPE / à qualifier
+backplane;CP;220uF;Capacitor_SMD:CP_Elec_5x5.8;1;1;1;C4;PROTOTYPE / à qualifier
+backplane;CP;22uF;Capacitor_SMD:CP_Elec_5x5.8;1;1;1;C2;PROTOTYPE / à qualifier
+backplane;Conn_01x02;Entree 12V protegee depuis face maitre;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical;1;1;1;J2;PROTOTYPE / à qualifier
+backplane;Conn_01x03;Module buck 5V -> 3V3 digital 2A;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;1;1;J4;PROTOTYPE / à qualifier
+backplane;Conn_01x03;Module regulateur 3V3 analogique 300mA faible bruit;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;1;1;J5;PROTOTYPE / à qualifier
+backplane;Conn_01x04;LOOPER commande / puissance;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;1;J7;PROTOTYPE / à qualifier
+backplane;Conn_01x04;RESERVE futur filtre analogique (non monte);Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;1;J14;PROTOTYPE / à qualifier
+backplane;Conn_01x04;UART0 programmation 3V3 (TX/RX croises);Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;1;J1;PROTOTYPE / à qualifier
+backplane;Conn_01x04;Vers face maître;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;1;J10;PROTOTYPE / à qualifier
+backplane;Conn_01x05;Vers carte séquenceur;Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical;1;1;1;J12;PROTOTYPE / à qualifier
+backplane;Conn_01x06;Vers carte USB Launchpad;Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical;1;1;1;J13;PROTOTYPE / à qualifier
+backplane;Conn_01x08;CVIO puissance + SPI;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;1;J6;PROTOTYPE / à qualifier
+backplane;Conn_01x12;Vers carte façade patch matricielle;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;1;1;J31;PROTOTYPE / à qualifier
+backplane;Conn_01x12;Vers face maitre : encodeur et transport;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;1;1;J8;PROTOTYPE / à qualifier
+backplane;Conn_2x17_IDC;Tranche 0 - VCO 1;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;1;1;J15;PROTOTYPE / à qualifier
+backplane;Conn_2x17_IDC;Tranche 1 - VCO 2;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;1;1;J16;PROTOTYPE / à qualifier
+backplane;Conn_2x17_IDC;Tranche 10 - RANDOM;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;1;1;J25;PROTOTYPE / à qualifier
+backplane;Conn_2x17_IDC;Tranche 11 - DRUM;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;1;1;J26;PROTOTYPE / à qualifier
+backplane;Conn_2x17_IDC;Tranche 12 - RHYTHM;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;1;1;J27;PROTOTYPE / à qualifier
+backplane;Conn_2x17_IDC;Tranche 13 - LOOPER;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;1;1;J28;PROTOTYPE / à qualifier
+backplane;Conn_2x17_IDC;Tranche 14 - CV I/O;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;1;1;J29;PROTOTYPE / à qualifier
+backplane;Conn_2x17_IDC;Tranche 15 - UTIL;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;1;1;J30;PROTOTYPE / à qualifier
+backplane;Conn_2x17_IDC;Tranche 2 - VCF;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;1;1;J17;PROTOTYPE / à qualifier
+backplane;Conn_2x17_IDC;Tranche 3 - ENV;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;1;1;J18;PROTOTYPE / à qualifier
+backplane;Conn_2x17_IDC;Tranche 4 - LFO;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;1;1;J19;PROTOTYPE / à qualifier
+backplane;Conn_2x17_IDC;Tranche 5 - MIX;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;1;1;J20;PROTOTYPE / à qualifier
+backplane;Conn_2x17_IDC;Tranche 6 - VCA;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;1;1;J21;PROTOTYPE / à qualifier
+backplane;Conn_2x17_IDC;Tranche 7 - SEQ A;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;1;1;J22;PROTOTYPE / à qualifier
+backplane;Conn_2x17_IDC;Tranche 8 - SEQ B;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;1;1;J23;PROTOTYPE / à qualifier
+backplane;Conn_2x17_IDC;Tranche 9 - FX;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;1;1;J24;PROTOTYPE / à qualifier
+backplane;Conn_Buck;Module externe buck 12V -> 5V 5A (valider reference);;1;1;1;J3;Référence mécanique / câblage à choisir
+backplane;Conn_PCM5102A;Module PCM5102A;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;1;1;J9;PROTOTYPE / à qualifier
+backplane;Conn_UART_Sunton;Vers analyseur Sunton;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;1;J11;PROTOTYPE / à qualifier
+backplane;ESP32-S3-WROOM-1;ESP32-S3-WROOM-1-N16R8;RF_Module:ESP32-S3-WROOM-1;1;1;1;U1;PROTOTYPE / à qualifier
+backplane;L_Ferrite;600R;Inductor_SMD:L_0805_2012Metric;2;1;2;FB1, FB2;PROTOTYPE / à qualifier
+backplane;R;100R;Resistor_SMD:R_0805_2012Metric;2;1;2;R40, R41;PROTOTYPE / à qualifier
+backplane;R;100k;Resistor_SMD:R_0805_2012Metric;4;1;4;R21, R22, R23, R24;PROTOTYPE / à qualifier
+backplane;R;10k;Resistor_SMD:R_0805_2012Metric;34;1;34;R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20, R25, R26, R27, R28, R29, R30, R31, R32, R33, R34, R35, R36, R39, R44;PROTOTYPE / à qualifier
+backplane;R;22R 1%;Resistor_SMD:R_0805_2012Metric;2;1;2;R42, R43;PROTOTYPE / à qualifier
+backplane;R;33R;Resistor_SMD:R_0805_2012Metric;2;1;2;R37, R38;PROTOTYPE / à qualifier
+backplane;SW_Push;BOOT;;1;1;1;SW1;Référence mécanique / câblage à choisir
+backplane;SW_Push;RESET;;1;1;1;SW2;Référence mécanique / câblage à choisir
+carte_analogique;Conn_01x04;Entree audio;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;0;0;J1;BYPASS - aucun PCB
+carte_analogique;Conn_01x04;Sortie audio;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;0;0;J2;BYPASS - aucun PCB
+cvio;BAT54S;BAT54S;Package_TO_SOT_SMD:SOT-23;4;1;4;D1, D2, D3, D4;PROTOTYPE / à qualifier
+cvio;C;100nF;Capacitor_SMD:C_0805_2012Metric;4;1;4;C5, C6, C7, C20;PROTOTYPE / à qualifier
+cvio;C;100nF 50V;Capacitor_SMD:C_0805_2012Metric;2;1;2;C1, C3;PROTOTYPE / à qualifier
+cvio;C;1nF;Capacitor_SMD:C_0805_2012Metric;4;1;4;C9, C12, C15, C18;PROTOTYPE / à qualifier
+cvio;C;1nF C0G;Capacitor_SMD:C_0805_2012Metric;4;1;4;C8, C11, C14, C17;PROTOTYPE / à qualifier
+cvio;C;47pF C0G (a qualifier);Capacitor_SMD:C_0805_2012Metric;4;1;4;C10, C13, C16, C19;PROTOTYPE / à qualifier
+cvio;CP;22uF 25V;Capacitor_SMD:CP_Elec_5x5.8;2;1;2;C2, C4;PROTOTYPE / à qualifier
+cvio;Conn_01x02;Alimentation entree module symetrique;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical;1;1;1;J3;PROTOTYPE / à qualifier
+cvio;Conn_01x03;Module externe +/-12V 3W minimum (a qualifier);Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;1;1;J2;PROTOTYPE / à qualifier
+cvio;Conn_01x03;Module reference 1.250V precision (REF3312 candidat);Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;1;1;J5;PROTOTYPE / à qualifier
+cvio;Conn_01x06;Vers ADC direct CH1-4;Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical;1;1;1;J4;PROTOTYPE / à qualifier
+cvio;Conn_01x08;Backplane CVIO;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;1;J1;PROTOTYPE / à qualifier
+cvio;Jack_Mono_Switch;CV IN A;;1;1;1;J6;Référence mécanique / câblage à choisir
+cvio;Jack_Mono_Switch;CV IN B;;1;1;1;J8;Référence mécanique / câblage à choisir
+cvio;Jack_Mono_Switch;CV IN C;;1;1;1;J10;Référence mécanique / câblage à choisir
+cvio;Jack_Mono_Switch;CV IN D;;1;1;1;J12;Référence mécanique / câblage à choisir
+cvio;Jack_Mono_Switch;CV OUT A;;1;1;1;J7;Référence mécanique / câblage à choisir
+cvio;Jack_Mono_Switch;CV OUT B;;1;1;1;J9;Référence mécanique / câblage à choisir
+cvio;Jack_Mono_Switch;CV OUT C;;1;1;1;J11;Référence mécanique / câblage à choisir
+cvio;Jack_Mono_Switch;CV OUT D;;1;1;1;J13;Référence mécanique / câblage à choisir
+cvio;MCP4822;MCP4822-E/SN gain x1;Package_SO:SOIC-8_3.9x4.9mm_P1.27mm;2;1;2;U1, U2;PROTOTYPE / à qualifier
+cvio;OPA4197IDR;OPA4197IDR;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm;1;1;1;U4;PROTOTYPE / à qualifier
+cvio;R;10.0k 0.1%;Resistor_SMD:R_0805_2012Metric;4;1;4;R9, R16, R23, R30;PROTOTYPE / à qualifier
+cvio;R;100R;Resistor_SMD:R_0805_2012Metric;4;1;4;R7, R14, R21, R28;PROTOTYPE / à qualifier
+cvio;R;100k 0.1%;Resistor_SMD:R_0805_2012Metric;4;1;4;R4, R11, R18, R25;PROTOTYPE / à qualifier
+cvio;R;10k;Resistor_SMD:R_0805_2012Metric;2;1;2;R2, R3;PROTOTYPE / à qualifier
+cvio;R;150k 0.1%;Resistor_SMD:R_0805_2012Metric;4;1;4;R6, R13, R20, R27;PROTOTYPE / à qualifier
+cvio;R;1k;Resistor_SMD:R_0805_2012Metric;5;1;5;R1, R10, R17, R24, R31;PROTOTYPE / à qualifier
+cvio;R;40.0k 0.1%;Resistor_SMD:R_0805_2012Metric;4;1;4;R8, R15, R22, R29;PROTOTYPE / à qualifier
+cvio;R;60.0k 0.1%;Resistor_SMD:R_0805_2012Metric;4;1;4;R5, R12, R19, R26;PROTOTYPE / à qualifier
+cvio;TLV9004IDR;TLV9004IDR;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm;1;1;1;U3;PROTOTYPE / à qualifier
+facade_patch;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;36;1;36;Q1, Q2, Q3, Q4, Q5, Q6, Q7, Q8, Q9, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18, Q19, Q20, Q21, Q22, Q23, Q24, Q25, Q26, Q27, Q28, Q29, Q30, Q31, Q32, Q33, Q34, Q35, Q36;PROTOTYPE / à qualifier
+facade_patch;74HC595;74HC595 SRC0;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U1;PROTOTYPE / à qualifier
+facade_patch;74HC595;74HC595 SRC1;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U2;PROTOTYPE / à qualifier
+facade_patch;74HC595;74HC595 SRC2;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U3;PROTOTYPE / à qualifier
+facade_patch;74HC595;74HC595 SRC3;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U4;PROTOTYPE / à qualifier
+facade_patch;74HC595;74HC595 SRC4;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U5;PROTOTYPE / à qualifier
+facade_patch;74HCS165;74HCS165 DST0;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U6;PROTOTYPE / à qualifier
+facade_patch;74HCS165;74HCS165 DST1;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U7;PROTOTYPE / à qualifier
+facade_patch;74HCS165;74HCS165 DST2;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U8;PROTOTYPE / à qualifier
+facade_patch;74HCS165;74HCS165 DST3;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U9;PROTOTYPE / à qualifier
+facade_patch;74HCS165;74HCS165 DST4;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U10;PROTOTYPE / à qualifier
+facade_patch;74HCS165;74HCS165 DST5;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U11;PROTOTYPE / à qualifier
+facade_patch;74HCS165;74HCS165 DST6;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U12;PROTOTYPE / à qualifier
+facade_patch;74HCS165;74HCS165 DST7;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U13;PROTOTYPE / à qualifier
+facade_patch;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;57;1;57;D37, D38, D39, D40, D41, D42, D43, D44, D45, D46, D47, D48, D49, D50, D51, D52, D53, D54, D55, D56, D57, D58, D59, D60, D61, D62, D63, D64, D65, D66, D67, D68, D69, D70, D71, D72, D73, D74, D75, D76, D77, D78, D79, D80, D81, D82, D83, D84, D85, D86, D87, D88, D89, D90, D91, D92, D93;PROTOTYPE / à qualifier
+facade_patch;C;100nF;Capacitor_SMD:C_0805_2012Metric;14;1;14;C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C12, C13, C14, C15;PROTOTYPE / à qualifier
+facade_patch;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;57;1;57;C16, C17, C18, C19, C20, C21, C22, C23, C24, C25, C26, C27, C28, C29, C30, C31, C32, C33, C34, C35, C36, C37, C38, C39, C40, C41, C42, C43, C44, C45, C46, C47, C48, C49, C50, C51, C52, C53, C54, C55, C56, C57, C58, C59, C60, C61, C62, C63, C64, C65, C66, C67, C68, C69, C70, C71, C72;PROTOTYPE / à qualifier
+facade_patch;CP;22uF;Capacitor_SMD:CP_Elec_5x5.8;1;1;1;C1;PROTOTYPE / à qualifier
+facade_patch;Conn_01x10;LED CV I/O (depuis sa tranche);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J50;PROTOTYPE / à qualifier
+facade_patch;Conn_01x10;LED DRUM (depuis sa tranche);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J49;PROTOTYPE / à qualifier
+facade_patch;Conn_01x10;LED ENV (depuis sa tranche);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J41;PROTOTYPE / à qualifier
+facade_patch;Conn_01x10;LED FX (depuis sa tranche);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J47;PROTOTYPE / à qualifier
+facade_patch;Conn_01x10;LED LFO (depuis sa tranche);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J42;PROTOTYPE / à qualifier
+facade_patch;Conn_01x10;LED MIX (depuis sa tranche);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J43;PROTOTYPE / à qualifier
+facade_patch;Conn_01x10;LED RANDOM (depuis sa tranche);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J48;PROTOTYPE / à qualifier
+facade_patch;Conn_01x10;LED SEQ A (depuis sa tranche);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J45;PROTOTYPE / à qualifier
+facade_patch;Conn_01x10;LED SEQ B (depuis sa tranche);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J46;PROTOTYPE / à qualifier
+facade_patch;Conn_01x10;LED UTIL (depuis sa tranche);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J51;PROTOTYPE / à qualifier
+facade_patch;Conn_01x10;LED VCA (depuis sa tranche);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J44;PROTOTYPE / à qualifier
+facade_patch;Conn_01x10;LED VCF (depuis sa tranche);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J40;PROTOTYPE / à qualifier
+facade_patch;Conn_01x10;LED VCO 1 (depuis sa tranche);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J38;PROTOTYPE / à qualifier
+facade_patch;Conn_01x10;LED VCO 2 (depuis sa tranche);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J39;PROTOTYPE / à qualifier
+facade_patch;Conn_01x12;Depuis fond de panier;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;1;1;J1;PROTOTYPE / à qualifier
+facade_patch;Jack_Mono_Switch;CV I/O / CV In A;;1;1;1;J34;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;CV I/O / CV In B;;1;1;1;J35;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;CV I/O / CV In C;;1;1;1;J36;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;CV I/O / CV In D;;1;1;1;J37;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;CV I/O / Vers Out A;;1;1;1;J101;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;CV I/O / Vers Out B;;1;1;1;J102;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;CV I/O / Vers Out C;;1;1;1;J103;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;CV I/O / Vers Out D;;1;1;1;J104;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;DRUM / Hats;;2;1;2;J32, J92;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;DRUM / Kick;;2;1;2;J30, J90;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;DRUM / Perc;;2;1;2;J33, J93;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;DRUM / Snare;;2;1;2;J31, J91;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;ENV / Env VCA;;1;1;1;J12;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;ENV / Env VCF;;1;1;1;J11;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;ENV / Gate;;1;1;1;J64;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;ENV / Retrig;;1;1;1;J65;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;ENV / Velocity;;2;1;2;J17, J66;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;FX / Audio;;1;1;1;J83;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;FX / Depth;;1;1;1;J86;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;FX / FX;;1;1;1;J10;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;FX / Fdbk;;1;1;1;J85;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;FX / Time;;1;1;1;J84;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;LFO / Clock;;1;1;1;J70;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;LFO / L1 Rate;;1;1;1;J67;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;LFO / L2 Rate;;1;1;1;J68;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;LFO / LFO 1;;1;1;1;J13;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;LFO / LFO 2;;1;1;1;J14;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;LFO / Reset;;1;1;1;J69;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;LOOPER / Clear;;1;1;1;J100;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;LOOPER / Overdub;;1;1;1;J99;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;LOOPER / Play;;1;1;1;J98;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;LOOPER / Rec;;1;1;1;J97;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;MIX / Mix;;1;1;1;J19;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;MIX / Mix A;;1;1;1;J71;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;MIX / Mix B;;1;1;1;J72;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;MIX / Mix C;;1;1;1;J73;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;MIX / Noise;;1;1;1;J6;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;RANDOM / Random;;1;1;1;J21;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;RANDOM / S&H;;1;1;1;J20;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;RANDOM / S&H In;;1;1;1;J88;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;RANDOM / Slew;;1;1;1;J22;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;RANDOM / Slew In;;1;1;1;J89;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;RANDOM / Trig;;1;1;1;J87;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;RHYTHM / Clock;;1;1;1;J94;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;RHYTHM / Fill CV;;1;1;1;J96;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;RHYTHM / Reset;;1;1;1;J95;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;SEQ A / Clock;;2;1;2;J29, J77;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;SEQ A / Reset;;1;1;1;J78;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;SEQ A / Seq CV;;1;1;1;J15;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;SEQ A / Seq Gate;;1;1;1;J16;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;SEQ A / Transp.;;1;1;1;J79;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;SEQ B / Accent;;1;1;1;J28;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;SEQ B / CV 2;;1;1;1;J26;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;SEQ B / Gate 2;;1;1;1;J27;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;SEQ B / Len CV;;1;1;1;J80;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;SEQ B / Slide;;1;1;1;J81;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;SEQ B / Transp. 2;;1;1;1;J82;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;UTIL / Att A;;2;1;2;J23, J105;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;UTIL / Att B;;2;1;2;J24, J106;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;UTIL / CV Mix;;1;1;1;J25;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;UTIL / Mix A;;1;1;1;J107;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;UTIL / Mix B;;1;1;1;J108;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;VCA / Audio;;1;1;1;J74;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;VCA / CV;;1;1;1;J75;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;VCA / Gain CV;;1;1;1;J76;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;VCA / VCA;;1;1;1;J8;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;VCF / Audio;;1;1;1;J60;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;VCF / Cutoff;;1;1;1;J61;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;VCF / Drive;;2;1;2;J9, J63;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;VCF / Reso;;1;1;1;J62;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;VCF / VCF;;1;1;1;J7;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;VCO 1 / FM;;1;1;1;J54;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;VCO 1 / PWM;;1;1;1;J53;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;VCO 1 / Pitch;;1;1;1;J52;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;VCO 1 / Pulse;;1;1;1;J3;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;VCO 1 / Saw;;1;1;1;J2;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;VCO 1 / Sub;;1;1;1;J18;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;VCO 1 / Sync;;1;1;1;J55;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;VCO 2 / FM;;1;1;1;J58;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;VCO 2 / PWM;;1;1;1;J57;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;VCO 2 / Pitch;;1;1;1;J56;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;VCO 2 / Pulse;;1;1;1;J5;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;VCO 2 / Saw;;1;1;1;J4;Référence mécanique / câblage à choisir
+facade_patch;Jack_Mono_Switch;VCO 2 / Sync;;1;1;1;J59;Référence mécanique / câblage à choisir
+facade_patch;LED;LED Accent;LED_SMD:LED_0805_2012Metric;1;1;1;D27;PROTOTYPE / à qualifier
+facade_patch;LED;LED Att A;LED_SMD:LED_0805_2012Metric;1;1;1;D22;PROTOTYPE / à qualifier
+facade_patch;LED;LED Att B;LED_SMD:LED_0805_2012Metric;1;1;1;D23;PROTOTYPE / à qualifier
+facade_patch;LED;LED CV 2;LED_SMD:LED_0805_2012Metric;1;1;1;D25;PROTOTYPE / à qualifier
+facade_patch;LED;LED CV In A;LED_SMD:LED_0805_2012Metric;1;1;1;D33;PROTOTYPE / à qualifier
+facade_patch;LED;LED CV In B;LED_SMD:LED_0805_2012Metric;1;1;1;D34;PROTOTYPE / à qualifier
+facade_patch;LED;LED CV In C;LED_SMD:LED_0805_2012Metric;1;1;1;D35;PROTOTYPE / à qualifier
+facade_patch;LED;LED CV In D;LED_SMD:LED_0805_2012Metric;1;1;1;D36;PROTOTYPE / à qualifier
+facade_patch;LED;LED CV Mix;LED_SMD:LED_0805_2012Metric;1;1;1;D24;PROTOTYPE / à qualifier
+facade_patch;LED;LED Clock;LED_SMD:LED_0805_2012Metric;1;1;1;D28;PROTOTYPE / à qualifier
+facade_patch;LED;LED Drive;LED_SMD:LED_0805_2012Metric;1;1;1;D8;PROTOTYPE / à qualifier
+facade_patch;LED;LED Env VCA;LED_SMD:LED_0805_2012Metric;1;1;1;D11;PROTOTYPE / à qualifier
+facade_patch;LED;LED Env VCF;LED_SMD:LED_0805_2012Metric;1;1;1;D10;PROTOTYPE / à qualifier
+facade_patch;LED;LED FX;LED_SMD:LED_0805_2012Metric;1;1;1;D9;PROTOTYPE / à qualifier
+facade_patch;LED;LED Gate 2;LED_SMD:LED_0805_2012Metric;1;1;1;D26;PROTOTYPE / à qualifier
+facade_patch;LED;LED Hats;LED_SMD:LED_0805_2012Metric;1;1;1;D31;PROTOTYPE / à qualifier
+facade_patch;LED;LED Kick;LED_SMD:LED_0805_2012Metric;1;1;1;D29;PROTOTYPE / à qualifier
+facade_patch;LED;LED LFO 1;LED_SMD:LED_0805_2012Metric;1;1;1;D12;PROTOTYPE / à qualifier
+facade_patch;LED;LED LFO 2;LED_SMD:LED_0805_2012Metric;1;1;1;D13;PROTOTYPE / à qualifier
+facade_patch;LED;LED Mix;LED_SMD:LED_0805_2012Metric;1;1;1;D18;PROTOTYPE / à qualifier
+facade_patch;LED;LED Noise;LED_SMD:LED_0805_2012Metric;1;1;1;D5;PROTOTYPE / à qualifier
+facade_patch;LED;LED Perc;LED_SMD:LED_0805_2012Metric;1;1;1;D32;PROTOTYPE / à qualifier
+facade_patch;LED;LED Pulse;LED_SMD:LED_0805_2012Metric;2;1;2;D2, D4;PROTOTYPE / à qualifier
+facade_patch;LED;LED Random;LED_SMD:LED_0805_2012Metric;1;1;1;D20;PROTOTYPE / à qualifier
+facade_patch;LED;LED S&H;LED_SMD:LED_0805_2012Metric;1;1;1;D19;PROTOTYPE / à qualifier
+facade_patch;LED;LED Saw;LED_SMD:LED_0805_2012Metric;2;1;2;D1, D3;PROTOTYPE / à qualifier
+facade_patch;LED;LED Seq CV;LED_SMD:LED_0805_2012Metric;1;1;1;D14;PROTOTYPE / à qualifier
+facade_patch;LED;LED Seq Gate;LED_SMD:LED_0805_2012Metric;1;1;1;D15;PROTOTYPE / à qualifier
+facade_patch;LED;LED Slew;LED_SMD:LED_0805_2012Metric;1;1;1;D21;PROTOTYPE / à qualifier
+facade_patch;LED;LED Snare;LED_SMD:LED_0805_2012Metric;1;1;1;D30;PROTOTYPE / à qualifier
+facade_patch;LED;LED Sub;LED_SMD:LED_0805_2012Metric;1;1;1;D17;PROTOTYPE / à qualifier
+facade_patch;LED;LED VCA;LED_SMD:LED_0805_2012Metric;1;1;1;D7;PROTOTYPE / à qualifier
+facade_patch;LED;LED VCF;LED_SMD:LED_0805_2012Metric;1;1;1;D6;PROTOTYPE / à qualifier
+facade_patch;LED;LED Velocity;LED_SMD:LED_0805_2012Metric;1;1;1;D16;PROTOTYPE / à qualifier
+facade_patch;R;0R;Resistor_SMD:R_0805_2012Metric;1;1;1;R1;PROTOTYPE / à qualifier
+facade_patch;R;100k;Resistor_SMD:R_0805_2012Metric;37;1;37;R2, R4, R6, R8, R10, R12, R14, R16, R18, R20, R22, R24, R26, R28, R30, R32, R34, R36, R38, R40, R42, R44, R46, R48, R50, R52, R54, R56, R58, R60, R62, R64, R66, R68, R70, R72, R74;PROTOTYPE / à qualifier
+facade_patch;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;57;1;57;R75, R77, R79, R81, R83, R85, R87, R89, R91, R93, R95, R97, R99, R101, R103, R105, R107, R109, R111, R113, R115, R117, R119, R121, R123, R125, R127, R129, R131, R133, R135, R137, R139, R141, R143, R145, R147, R149, R151, R153, R155, R157, R159, R161, R163, R165, R167, R169, R171, R173, R175, R177, R179, R181, R183, R185, R187;PROTOTYPE / à qualifier
+facade_patch;R;82k 1%;Resistor_SMD:R_0805_2012Metric;57;1;57;R76, R78, R80, R82, R84, R86, R88, R90, R92, R94, R96, R98, R100, R102, R104, R106, R108, R110, R112, R114, R116, R118, R120, R122, R124, R126, R128, R130, R132, R134, R136, R138, R140, R142, R144, R146, R148, R150, R152, R154, R156, R158, R160, R162, R164, R166, R168, R170, R172, R174, R176, R178, R180, R182, R184, R186, R188;PROTOTYPE / à qualifier
+facade_patch;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;36;1;36;R3, R5, R7, R9, R11, R13, R15, R17, R19, R21, R23, R25, R27, R29, R31, R33, R35, R37, R39, R41, R43, R45, R47, R49, R51, R53, R55, R57, R59, R61, R63, R65, R67, R69, R71, R73;PROTOTYPE / à qualifier
+face_maitre;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;1;C3;PROTOTYPE / à qualifier
+face_maitre;C;2.2uF film;Capacitor_SMD:C_0805_2012Metric;4;1;4;C1, C2, C5, C6;PROTOTYPE / à qualifier
+face_maitre;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8;1;1;1;C4;PROTOTYPE / à qualifier
+face_maitre;Conn_01x02;Entree bloc externe 12V SELV, fuse et anti-inversion externes;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical;1;1;1;J9;PROTOTYPE / à qualifier
+face_maitre;Conn_01x02;Vers buck du fond de panier;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical;1;1;1;J10;PROTOTYPE / à qualifier
+face_maitre;Conn_01x04;Audio depuis le fond de panier;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;1;J1;PROTOTYPE / à qualifier
+face_maitre;Conn_01x08;Module ampli casque 5V masse commune, entree AC 10k min (a qualifier);Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;1;J2;PROTOTYPE / à qualifier
+face_maitre;Conn_01x12;Afficheur 4 digits vers carte sequenceur;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;1;1;J7;PROTOTYPE / à qualifier
+face_maitre;Conn_01x12;Encodeur et transport vers fond de panier;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;1;1;J6;PROTOTYPE / à qualifier
+face_maitre;Conn_UART_Sunton;Ecran Sunton 7 pouces;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;1;J8;PROTOTYPE / à qualifier
+face_maitre;Jack_635_Stereo;Sortie casque;;1;1;1;J3;Référence mécanique / câblage à choisir
+face_maitre;Jack_635_Stereo;Sortie ligne L TS (ring non cable);;1;1;1;J4;Référence mécanique / câblage à choisir
+face_maitre;Jack_635_Stereo;Sortie ligne R TS (ring non cable);;1;1;1;J5;Référence mécanique / câblage à choisir
+face_maitre;LED;LED sous tension;LED_SMD:LED_0805_2012Metric;1;1;1;D1;PROTOTYPE / à qualifier
+face_maitre;Potentiometer;A10K piste A (volume G);;1;1;1;RV1;Référence mécanique / câblage à choisir
+face_maitre;Potentiometer;A10K piste B (volume D);;1;1;1;RV2;Référence mécanique / câblage à choisir
+face_maitre;R;100R;Resistor_SMD:R_0805_2012Metric;2;1;2;R1, R3;PROTOTYPE / à qualifier
+face_maitre;R;100k;Resistor_SMD:R_0805_2012Metric;2;1;2;R2, R4;PROTOTYPE / à qualifier
+face_maitre;R;2.2k;Resistor_SMD:R_0805_2012Metric;1;1;1;R5;PROTOTYPE / à qualifier
+face_maitre;RotaryEncoder_EC11;EC11 (Nav);;1;1;1;SW1;Référence mécanique / câblage à choisir
+face_maitre;SW_Power;Interrupteur general;;1;1;1;SW9;Référence mécanique / câblage à choisir
+face_maitre;SW_Push;F1;;1;1;1;SW7;Référence mécanique / câblage à choisir
+face_maitre;SW_Push;F2;;1;1;1;SW8;Référence mécanique / câblage à choisir
+face_maitre;SW_Push;Page;;1;1;1;SW5;Référence mécanique / câblage à choisir
+face_maitre;SW_Push;Rec;;1;1;1;SW4;Référence mécanique / câblage à choisir
+face_maitre;SW_Push;Run;;1;1;1;SW2;Référence mécanique / câblage à choisir
+face_maitre;SW_Push;Shift;;1;1;1;SW6;Référence mécanique / câblage à choisir
+face_maitre;SW_Push;Stop;;1;1;1;SW3;Référence mécanique / câblage à choisir
+looper_rp2350;C;100nF;Capacitor_SMD:C_0805_2012Metric;6;1;6;C1, C2, C4, C7, C12, C13;PROTOTYPE / à qualifier
+looper_rp2350;C;2.2uF film;Capacitor_SMD:C_0805_2012Metric;2;1;2;C9, C11;PROTOTYPE / à qualifier
+looper_rp2350;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;2;1;2;C8, C10;PROTOTYPE / à qualifier
+looper_rp2350;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8;3;1;3;C3, C5, C6;PROTOTYPE / à qualifier
+looper_rp2350;Conn_01x03;Alim analogique externe +/-12V;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;1;1;J4;PROTOTYPE / à qualifier
+looper_rp2350;Conn_01x03;Regulateur local 5V -> 3V3 (module);Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;1;1;J5;PROTOTYPE / à qualifier
+looper_rp2350;Conn_01x04;Depuis DAC principal (dry);Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;1;J2;PROTOTYPE / à qualifier
+looper_rp2350;Conn_01x04;Depuis backplane commande;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;1;J1;PROTOTYPE / à qualifier
+looper_rp2350;Conn_01x04;Oscillateur CMOS 12.288 MHz 3V3 (module);Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;1;J6;PROTOTYPE / à qualifier
+looper_rp2350;Conn_01x04;Vers face maitre (mix);Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;1;J3;PROTOTYPE / à qualifier
+looper_rp2350;Conn_01x08;PGA2350 TFT: GP24,25,26,27,28,29 + 5V/GND (module);Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;1;J9;PROTOTYPE / à qualifier
+looper_rp2350;Conn_01x08;PGA2350 harness: 5V, GND, GP5, GP16, GP17, GP18, GP19, GND;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;1;J8;PROTOTYPE / à qualifier
+looper_rp2350;Conn_01x08;TFT module ST7796S harness;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;1;J10;PROTOTYPE / à qualifier
+looper_rp2350;Conn_01x10;PGA2350 LEDs GP6/7/10/11/12/13/14/15;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J11;PROTOTYPE / à qualifier
+looper_rp2350;Conn_PCM5102A;PCM5102A module wet (VIN exact a qualifier);Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;1;1;J7;PROTOTYPE / à qualifier
+looper_rp2350;LED;LED piste 1 PLAY;LED_SMD:LED_0805_2012Metric;1;1;1;D1;PROTOTYPE / à qualifier
+looper_rp2350;LED;LED piste 1 REC;LED_SMD:LED_0805_2012Metric;1;1;1;D2;PROTOTYPE / à qualifier
+looper_rp2350;LED;LED piste 2 PLAY;LED_SMD:LED_0805_2012Metric;1;1;1;D3;PROTOTYPE / à qualifier
+looper_rp2350;LED;LED piste 2 REC;LED_SMD:LED_0805_2012Metric;1;1;1;D4;PROTOTYPE / à qualifier
+looper_rp2350;LED;LED piste 3 PLAY;LED_SMD:LED_0805_2012Metric;1;1;1;D5;PROTOTYPE / à qualifier
+looper_rp2350;LED;LED piste 3 REC;LED_SMD:LED_0805_2012Metric;1;1;1;D6;PROTOTYPE / à qualifier
+looper_rp2350;LED;LED piste 4 PLAY;LED_SMD:LED_0805_2012Metric;1;1;1;D7;PROTOTYPE / à qualifier
+looper_rp2350;LED;LED piste 4 REC;LED_SMD:LED_0805_2012Metric;1;1;1;D8;PROTOTYPE / à qualifier
+looper_rp2350;OPA4197IDR;OPA4197IDR;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm;1;1;1;U2;PROTOTYPE / à qualifier
+looper_rp2350;PCM1808PW;PCM1808PW;Package_SO:TSSOP-14_4.4x5mm_P0.65mm;1;1;1;U1;PROTOTYPE / à qualifier
+looper_rp2350;R;100R;Resistor_SMD:R_0805_2012Metric;2;1;2;R22, R28;PROTOTYPE / à qualifier
+looper_rp2350;R;10k;Resistor_SMD:R_0805_2012Metric;4;1;4;R1, R2, R3, R8;PROTOTYPE / à qualifier
+looper_rp2350;R;11k 1%;Resistor_SMD:R_0805_2012Metric;2;1;2;R19, R25;PROTOTYPE / à qualifier
+looper_rp2350;R;18k 1%;Resistor_SMD:R_0805_2012Metric;2;1;2;R5, R7;PROTOTYPE / à qualifier
+looper_rp2350;R;1k;Resistor_SMD:R_0805_2012Metric;8;1;8;R9, R10, R11, R12, R13, R14, R15, R16;PROTOTYPE / à qualifier
+looper_rp2350;R;22k 1%;Resistor_SMD:R_0805_2012Metric;10;1;10;R4, R6, R17, R18, R20, R21, R23, R24, R26, R27;PROTOTYPE / à qualifier
+sequenceur;74AHCT125;74AHCT125;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm;1;1;1;U1;PROTOTYPE / à qualifier
+sequenceur;C;100nF;Capacitor_SMD:C_0805_2012Metric;2;1;2;C1, C2;PROTOTYPE / à qualifier
+sequenceur;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8;1;1;1;C3;PROTOTYPE / à qualifier
+sequenceur;Conn_01x05;Depuis fond de panier;Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical;1;1;1;J1;PROTOTYPE / à qualifier
+sequenceur;Conn_01x10;LED de pas 1-8 (vers SEQ A);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J2;PROTOTYPE / à qualifier
+sequenceur;Conn_01x10;LED de pas 9-16 (vers SEQ B);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J3;PROTOTYPE / à qualifier
+sequenceur;Conn_Display_7Seg;Afficheur 4 digits cathode commune;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;1;1;J4;PROTOTYPE / à qualifier
+sequenceur;MAX7219;MAX7219;Package_DIP:DIP-24_W7.62mm;1;1;1;U2;PROTOTYPE / à qualifier
+sequenceur;R;28.0k 1%;Resistor_SMD:R_0805_2012Metric;1;1;1;RSET;PROTOTYPE / à qualifier
+tranche;74HC165;74HC165;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;16;16;U3;PROTOTYPE / à qualifier
+tranche;74HC595;74HC595;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;16;16;U4;PROTOTYPE / à qualifier
+tranche;C;100nF;Capacitor_SMD:C_0805_2012Metric;14;16;224;C2, C4, C5, C6, C24, C25, C26, C27, C28, C29, C30, C31, C32, C33;PROTOTYPE / à qualifier
+tranche;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;16;256;C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20, C21, C22, C23;PROTOTYPE / à qualifier
+tranche;CD74HC4067;CD74HC4067;Package_SO:SOIC-24W_7.5x15.4mm_P1.27mm;1;16;16;U1;PROTOTYPE / à qualifier
+tranche;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8;3;16;48;C1, C3, C7;PROTOTYPE / à qualifier
+tranche;Conn_01x06;CV directs CH1-4 (CVIO seulement);Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical;1;16;16;J2;PROTOTYPE / à qualifier
+tranche;Conn_01x10;Vers LED façade;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;16;16;J5;PROTOTYPE / à qualifier
+tranche;Conn_01x10;Vers interrupteurs façade;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;16;16;J4;PROTOTYPE / à qualifier
+tranche;Conn_01x20;Vers 16 potentiomètres / faders;Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical;1;16;16;J3;PROTOTYPE / à qualifier
+tranche;Conn_2x17_IDC;IDC 2x17 vers fond de panier;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;16;16;J1;PROTOTYPE / à qualifier
+tranche;L_Ferrite;600R@100MHz;Inductor_SMD:L_0805_2012Metric;2;16;32;FB1, FB2;PROTOTYPE / à qualifier
+tranche;MCP3208;MCP3208;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;16;16;U2;PROTOTYPE / à qualifier
+tranche;R;10k;Resistor_SMD:R_0805_2012Metric;8;16;128;R21, R22, R23, R24, R25, R26, R27, R28;PROTOTYPE / à qualifier
+tranche;R;1M;Resistor_SMD:R_0805_2012Metric;4;16;64;R1, R2, R3, R4;PROTOTYPE / à qualifier
+tranche;R;1k;Resistor_SMD:R_0805_2012Metric;8;16;128;R29, R30, R31, R32, R33, R34, R35, R36;PROTOTYPE / à qualifier
+tranche;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;16;256;R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20;PROTOTYPE / à qualifier
+usb_launchpad;C;100nF;Capacitor_SMD:C_0805_2012Metric;2;1;2;C1, C2;PROTOTYPE / à qualifier
+usb_launchpad;C;1nF;Capacitor_SMD:C_0805_2012Metric;1;1;1;C4;PROTOTYPE / à qualifier
+usb_launchpad;CP;120uF 10V low-ESR;Capacitor_SMD:CP_Elec_5x5.8;1;1;1;C3;PROTOTYPE / à qualifier
+usb_launchpad;Conn_01x06;Depuis fond de panier;Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical;1;1;1;J1;PROTOTYPE / à qualifier
+usb_launchpad;R;100k;Resistor_SMD:R_0805_2012Metric;1;1;1;R1;PROTOTYPE / à qualifier
+usb_launchpad;R;1M;Resistor_SMD:R_0805_2012Metric;1;1;1;R2;PROTOTYPE / à qualifier
+usb_launchpad;TPS2051B;TPS2051B;Package_TO_SOT_SMD:SOT-23-5;1;1;1;U1;PROTOTYPE / à qualifier
+usb_launchpad;USBLC6-2SC6;USBLC6-2SC6;Package_TO_SOT_SMD:SOT-23-6;1;1;1;U2;PROTOTYPE / à qualifier
+usb_launchpad;USB_A_Host;USB-A HOST LAUNCHPAD;;1;1;1;J2;Référence mécanique / câblage à choisir

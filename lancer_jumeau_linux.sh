@@ -1,3 +1,3 @@
 #!/usr/bin/env sh
-cd "$(dirname "$0")" || exit 1
-python3 -m http.server 8765
+cd "$(dirname "$0")/jumeau_numerique" || exit 1
+exec python3 lancer_local.py

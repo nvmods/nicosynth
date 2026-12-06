@@ -1,0 +1,22 @@
+﻿Panneau;Repere;Type;X_mm;Y_mm;Percage_mm
+MIX;POT1;pot;16.70;31.00;7.0
+MIX;POT2;pot;38.10;31.00;7.0
+MIX;POT3;pot;59.50;31.00;7.0
+MIX;POT4;pot;16.70;53.00;7.0
+MIX;POT5;pot;38.10;53.00;7.0
+MIX;POT6;pot;59.50;53.00;7.0
+MIX;POT7;pot;16.70;75.00;7.0
+MIX;SWI1;switch;14.03;97.00;6.0
+MIX;SWI2;switch;30.08;97.00;6.0
+MIX;SWI3;switch;46.12;97.00;6.0
+MIX;JAC1;jack_in;22.05;125.00;6.0
+MIX;JAC2;jack_in;54.15;125.00;6.0
+MIX;JAC3;jack_in;22.05;139.00;6.0
+MIX;JAC1;jack_out;22.05;159.00;6.0
+MIX;LED1;led;15.95;155.00;3.2
+MIX;JAC2;jack_out;54.15;159.00;6.0
+MIX;LED2;led;48.05;155.00;3.2
+MIX;MOU1;mount;7.50;4.00;oblong 5.5x3.2
+MIX;MOU2;mount;68.70;4.00;oblong 5.5x3.2
+MIX;MOU3;mount;7.50;171.00;oblong 5.5x3.2
+MIX;MOU4;mount;68.70;171.00;oblong 5.5x3.2

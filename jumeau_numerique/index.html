@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0d1117">
+  <title>Synthé RC4 — Jumeau numérique</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <div><strong>SYNTHÉ RC4</strong><small>Jumeau numérique RC4.2 · MIDI</small></div>
+    </div>
+    <div class="transport compact">
+      <button id="audioStart" class="power primary">DÉMARRER L’AUDIO</button>
+      <button data-transport="run">▶ RUN</button>
+      <button data-transport="stop">■ STOP</button>
+      <button data-transport="reset">↺ RESET</button>
+      <button id="paraButton" data-transport="para">F1 PARA</button>
+    </div>
+    <div class="status-strip">
+      <span><b id="bpmValue">110.0</b> BPM</span>
+      <span>PAS <b id="stepValue">1</b>/16</span>
+      <span id="audioState" class="status-off">AUDIO ARRÊTÉ</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="toolbar panelish">
+      <label>Patch de démonstration
+        <select id="presetSelect"></select>
+      </label>
+      <button id="loadPreset" class="primary">CHARGER</button>
+      <button id="randomizePreset">VARIATION</button>
+      <button id="clearPatch">DÉBRANCHER LES CÂBLES</button>
+      <label>Modèle DSP
+        <select id="modelSelect">
+          <option value="strict" selected>RC4 physique — DSP actuel</option>
+          <option value="intended">Expérimental — non disponible sur RC4</option>
+        </select>
+      </label>
+      <button id="saveState">EXPORTER LE PATCH</button>
+      <label class="file-button">IMPORTER<input id="loadState" type="file" accept="application/json"></label>
+      <button id="recordButton">● ENREGISTRER WAV</button>
+    </section>
+
+    <section class="midi-panel panelish" aria-label="Clavier MIDI">
+      <div class="card-title"><span>JEU AU CLAVIER · MIDI USB</span><span id="midiStatus" role="status">Non connecté</span></div>
+      <div class="midi-controls">
+        <button id="midiConnect" class="primary">CONNECTER MIDI</button>
+        <label>Entrée MIDI<select id="midiInput"><option value="">— Choisir un clavier —</option></select></label>
+        <label>Canal<select id="midiChannel"><option value="-1">Tous (Omni)</option></select></label>
+        <label>Source de notes<select id="keyboardSource"><option value="seq">Séquenceur RC4</option><option value="keys">Clavier (VCO 1 + 2)</option></select></label>
+        <label>Expression<select id="keyboardProfile"><option value="rc4">RC4 · hauteur / gate</option><option value="expressive">Prototype · expressif</option></select></label>
+        <button id="midiPanic" class="danger">PANIC · RELÂCHER</button>
+      </div>
+      <div id="midiReadout" aria-live="off">Aucune note · — Hz</div>
+      <p id="midiHint">Connectez votre clavier USB-MIDI puis choisissez Clavier. RUN permet de relancer le séquenceur en parallèle ; PARA affecte le VCO 2 au séquenceur. Le mode expressif est une extension à porter sur le firmware.</p>
+      <details class="virtual-piano" open><summary>Clavier virtuel · souris, tactile ou clavier PC</summary>
+        <div class="midi-controls"><label>Octave clavier PC<select id="pcOctave"><option value="36">Do2</option><option value="48">Do3</option><option value="60" selected>Do4</option><option value="72">Do5</option></select></label><label class="pc-enable"><input type="checkbox" id="pcKeys"> Activer touches PC (rangée A–J sur AZERTY)</label></div>
+        <div class="piano-scroll"><div id="virtualKeys" class="piano-keys"></div></div>
+      </details>
+    </section>
+    <section class="lab-grid">
+      <article class="scope-card panelish">
+        <div class="card-title"><span>ANALYSEUR MASTER</span><span id="peakText">−∞ dBFS</span></div>
+        <canvas id="scope" width="920" height="210"></canvas>
+        <div class="tap-meters" id="tapMeters"></div>
+      </article>
+      <article class="patch-card panelish">
+        <div class="card-title"><span>PATCH VIRTUEL</span><button id="cancelCable">ANNULER</button></div>
+        <p id="patchHint">Cliquez une sortie jaune, puis une entrée bleue.</p>
+        <div id="routeList" class="route-list"></div>
+      </article>
+      <article class="test-card panelish">
+        <div class="card-title"><span>BANC D’ESSAI</span><span>facultatif</span></div>
+        <div class="test-row">
+          <label>Note
+            <select id="testNote">
+              <option value="55">A1 — 55 Hz</option><option value="65.406">C2</option>
+              <option value="110" selected>A2 — 110 Hz</option><option value="130.813">C3</option>
+              <option value="220">A3 — 220 Hz</option><option value="440">A4 — 440 Hz</option>
+            </select>
+          </label>
+          <button id="testGate">MAINTENIR LA NOTE</button>
+        </div>
+        <p>Ce bouton n’existe pas sur la machine physique. Il sert uniquement à isoler le chemin VCO → VCF → VCA → FX.</p>
+      </article>
+    </section>
+
+    <section class="rack-shell">
+      <div class="rack-titlebar">
+        <span>RACK RC4 — deux rangées</span>
+        <span class="legend"><i class="jack-dot in"></i> entrée <i class="jack-dot out"></i> sortie</span>
+      </div>
+      <div id="rackViewport" class="rack-viewport">
+        <div id="rack" class="rack">
+          <svg id="cableLayer" class="cable-layer" aria-hidden="true"></svg>
+          <div id="rowTop" class="rack-row top-row"></div>
+          <div id="rowBottom" class="rack-row bottom-row"></div>
+        </div>
+      </div>
+    </section>
+
+    <details class="notes panelish">
+      <summary>Écarts détectés entre la façade et le firmware fourni</summary>
+      <div class="notes-body"><p>Le mode RC4 est le mode par défaut : 48 kHz, PCM 16 bits, double mono, filtre numérique 12 dB/octave. Le SSI2164 séparé n'est pas inséré dans le DSP. Le mode expérimental n'est pas une prédiction du matériel.</p><p>Non actifs sur RC4 : VCF 3 poles / Analog, FX Sync/Ping, MIX Noise Col/Ext Gain, RANDOM Rate/Loop, ENV Retrig (contact), VCO1 Sync (potar), SeqLenCv/SeqSlideCv. Le contact Ring du VCO1 active en réalité le hard sync. Les commandes estompées sont sans effet. Les CV virtuelles correspondent aux entrées externes, non à des potentiomètres supplémentaires. Les presets sont des réglages de démonstration à reproduire physiquement, pas des mémoires de la machine. CV : valeurs nominales, pas calibration. LOOPER : commandes simulées, audio et état RP2350 non émulés. Les retards de scan et le bruit analogique ne sont pas reproduits.</p></div></details>
+  </main>
+
+  <template id="knobTemplate">
+    <div class="control knob-control">
+      <label></label>
+      <div class="knob" tabindex="0" role="slider"><span class="knob-pointer"></span></div>
+      <input type="range" min="0" max="1" step="0.001">
+      <output></output>
+    </div>
+  </template>
+
+  <script src="midi-core.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

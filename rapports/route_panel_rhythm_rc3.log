@@ -1,0 +1,27 @@
+panel_rhythm fanout failures []
+panel_rhythm CTRL_RAW0 2 / 2
+panel_rhythm CTRL_RAW1 2 / 2
+panel_rhythm CTRL_RAW10 2 / 2
+panel_rhythm CTRL_RAW11 2 / 2
+panel_rhythm CTRL_RAW2 2 / 2
+panel_rhythm CTRL_RAW3 2 / 2
+panel_rhythm CTRL_RAW4 2 / 2
+panel_rhythm CTRL_RAW5 2 / 2
+panel_rhythm CTRL_RAW6 2 / 2
+panel_rhythm CTRL_RAW7 2 / 2
+panel_rhythm CTRL_RAW8 2 / 2
+panel_rhythm CTRL_RAW9 2 / 2
+panel_rhythm DST42_TIP 2 / 2
+panel_rhythm DST43_TIP 2 / 2
+panel_rhythm DST44_TIP 2 / 2
+panel_rhythm SW0 2 / 2
+panel_rhythm SW1 2 / 2
+panel_rhythm SW2 2 / 2
+panel_rhythm SW3 2 / 2
+panel_rhythm SW4 2 / 2
+panel_rhythm SW5 2 / 2
+panel_rhythm SW6 2 / 2
+panel_rhythm SW7 2 / 2
+panel_rhythm +3V3_PATCH 14 / 14
+panel_rhythm GND 29 / 29
+{"board": "panel_rhythm", "size_mm": [86.36, 175], "footprints": 26, "pads": 96, "nets": 25, "segments_grid": 241, "vias": 22, "unrouted_pads": [], "fanout_failed": [], "clearance_violations": 0, "min_near_clearance_mm": null, "copper_layers": 2, "ground_layer_reserved": false, "native_kicad_drc": "NOT RUN", "release": false}

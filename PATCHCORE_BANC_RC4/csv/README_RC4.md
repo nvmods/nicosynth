@@ -1,0 +1,1 @@
+Les anciens CSV de routage matriciel compact et connecteurs (RC3) sont historiques. Le câblage distribué actif est dans `../docs/CABLAGE_RC4.csv`, la correspondance des bits dans `../docs/PATCH_MAPPING_RC4.csv`, la répartition des organes dans `../docs/PEUPLEMENT_RC4.csv`. Les identifiants logiques DSP ne changent pas.

@@ -1,0 +1,8 @@
+﻿Reference;Symbol;Value;Footprint
+J1;RC4_Group_IDC;Depuis carte maitre groupe 0 a 3 (IDC 40);Connector_IDC:IDC-Header_2x20_P2.54mm_Vertical
+J2;Conn_2x17_IDC;Tranche locale 0;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical
+J3;Conn_2x17_IDC;Tranche locale 1;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical
+J4;Conn_2x17_IDC;Tranche locale 2;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical
+J5;Conn_2x17_IDC;Tranche locale 3;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical
+C1;CP;22uF;Capacitor_SMD:CP_Elec_5x5.8
+C2;CP;22uF;Capacitor_SMD:CP_Elec_5x5.8

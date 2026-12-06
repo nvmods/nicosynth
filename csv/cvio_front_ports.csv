@@ -1,0 +1,17 @@
+﻿Canal;Ordre vertical;Libellé façade;Type de prise;Signal;Enum/paramètre
+A;1;CV IN A;cv_physical_in;tension -5..+5 V;CvInRawA
+A;2;IN A -> PATCH;source logique;ID 33 / Modulation;CvInA
+A;3;PATCH -> OUT A;destination logique;AnySignal;CvOutSrcA
+A;4;CV OUT A;cv_physical_out;-5..+5 V ou 0..+5 V;MCP4822/AOP
+B;1;CV IN B;cv_physical_in;tension -5..+5 V;CvInRawB
+B;2;IN B -> PATCH;source logique;ID 34 / Modulation;CvInB
+B;3;PATCH -> OUT B;destination logique;AnySignal;CvOutSrcB
+B;4;CV OUT B;cv_physical_out;-5..+5 V ou 0..+5 V;MCP4822/AOP
+C;1;CV IN C;cv_physical_in;tension -5..+5 V;CvInRawC
+C;2;IN C -> PATCH;source logique;ID 35 / Modulation;CvInC
+C;3;PATCH -> OUT C;destination logique;AnySignal;CvOutSrcC
+C;4;CV OUT C;cv_physical_out;-5..+5 V ou 0..+5 V;MCP4822/AOP
+D;1;CV IN D;cv_physical_in;tension -5..+5 V;CvInRawD
+D;2;IN D -> PATCH;source logique;ID 36 / Modulation;CvInD
+D;3;PATCH -> OUT D;destination logique;AnySignal;CvOutSrcD
+D;4;CV OUT D;cv_physical_out;-5..+5 V ou 0..+5 V;MCP4822/AOP

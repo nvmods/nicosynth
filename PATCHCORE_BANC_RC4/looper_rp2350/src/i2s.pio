@@ -1,0 +1,21 @@
+; PCM1808 master: 64 BCK/frame, Philips I2S. GP16 BCK, GP17 LRCK,
+; GP18 ADC DOUT, GP19 DAC DIN. Sync once, resync both on sticky FIFO stall.
+.program i2s_rx
+    wait 1 gpio 17
+    wait 0 gpio 17
+    wait 1 gpio 16 ; previous slot LSB after WS changes
+.wrap_target
+    wait 0 gpio 16
+    wait 1 gpio 16
+    in pins, 1
+.wrap
+
+.program i2s_tx
+    wait 1 gpio 17
+    wait 0 gpio 17
+    wait 1 gpio 16
+.wrap_target
+    wait 0 gpio 16
+    out pins, 1
+    wait 1 gpio 16
+.wrap

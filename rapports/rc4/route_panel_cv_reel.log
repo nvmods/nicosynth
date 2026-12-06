@@ -1,0 +1,11 @@
+panel_cv_reel fanout failures []
+panel_cv_reel CV0 2 / 2
+panel_cv_reel CV1 2 / 2
+panel_cv_reel CV2 2 / 2
+panel_cv_reel CV3 2 / 2
+panel_cv_reel CV4 2 / 2
+panel_cv_reel CV5 2 / 2
+panel_cv_reel CV6 2 / 2
+panel_cv_reel CV7 2 / 2
+panel_cv_reel GND 24 / 24
+{"board": "panel_cv_reel", "size_mm": [90, 72], "footprints": 16, "pads": 48, "nets": 9, "segments_grid": 54, "vias": 0, "unrouted_pads": [], "fanout_failed": [], "clearance_violations": 0, "min_near_clearance_mm": null, "copper_layers": 2, "ground_layer_reserved": false, "native_kicad_drc": "NOT RUN", "release": false}

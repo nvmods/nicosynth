@@ -1,0 +1,19 @@
+{
+  "board": "tranche",
+  "size_mm": [
+    91,
+    99
+  ],
+  "footprints": 80,
+  "pads": 294,
+  "nets": 82,
+  "segments_grid": 1030,
+  "vias": 218,
+  "unrouted_pads": [],
+  "fanout_failed": [],
+  "clearance_violations": [],
+  "min_near_clearance_mm": 0.20999999999999372,
+  "copper_layers": 4,
+  "native_kicad_drc": "NOT RUN",
+  "release": false
+}

@@ -1,0 +1,23 @@
+﻿Panneau;Repere;Type;X_mm;Y_mm;Percage_mm
+VCF;POT1;pot;16.70;31.00;7.0
+VCF;POT2;pot;38.10;31.00;7.0
+VCF;POT3;pot;59.50;31.00;7.0
+VCF;POT4;pot;16.70;53.00;7.0
+VCF;POT5;pot;38.10;53.00;7.0
+VCF;POT6;pot;59.50;53.00;7.0
+VCF;SWI1;switch;14.03;75.00;6.0
+VCF;SWI2;switch;30.08;75.00;6.0
+VCF;SWI3;switch;46.12;75.00;6.0
+VCF;SWI4;switch;62.18;75.00;6.0
+VCF;JAC1;jack_in;22.05;125.00;6.0
+VCF;JAC2;jack_in;54.15;125.00;6.0
+VCF;JAC3;jack_in;22.05;139.00;6.0
+VCF;JAC4;jack_in;54.15;139.00;6.0
+VCF;JAC1;jack_out;22.05;159.00;6.0
+VCF;LED1;led;15.95;155.00;3.2
+VCF;JAC2;jack_out;54.15;159.00;6.0
+VCF;LED2;led;48.05;155.00;3.2
+VCF;MOU1;mount;7.50;4.00;oblong 5.5x3.2
+VCF;MOU2;mount;68.70;4.00;oblong 5.5x3.2
+VCF;MOU3;mount;7.50;171.00;oblong 5.5x3.2
+VCF;MOU4;mount;68.70;171.00;oblong 5.5x3.2

@@ -1,0 +1,2 @@
+# Anciennes façades — référence graphique uniquement
+Les dessins historiques V4.4.2 / RC3 ne sont plus adaptés aux cartes universelles RC4. Ne pas usiner d'après les anciens CSV de perçage. Utiliser `../docs/PEUPLEMENT_RC4.csv` et `../docs/PLACEMENTS_FACADES_RC4.csv` pour refaire l'implantation mécanique, après contrôle des empreintes des organes réels. Le jumeau numérique conserve les mêmes fonctions logiques.

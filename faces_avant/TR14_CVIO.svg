@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="162.560mm" height="175.000mm" viewBox="0 0 162.560 175.000">
+<rect width="162.560" height="175.000" fill="#1c2026"/>
+<rect x="0.2" y="0.2" width="162.160" height="174.600" fill="none" stroke="#39414b" stroke-width="0.4"/>
+<text x="81.280" y="9.000" font-family="DejaVu Sans" font-size="3.60" fill="#e8e6e1" text-anchor="middle" font-weight="bold" letter-spacing="0.40">CV I/O</text>
+<text x="81.280" y="13.200" font-family="DejaVu Sans" font-size="1.95" fill="#8a929c" text-anchor="middle" font-weight="normal" letter-spacing="0.14">4 CV réels +/-5 V · patch logique séparé</text>
+<line x1="4.000" y1="15.600" x2="158.560" y2="15.600" stroke="#39414b" stroke-width="0.40"/>
+<circle cx="27.820" cy="31.000" r="7.000" fill="#2a3038" stroke="#cfd4da" stroke-width="0.35"/>
+<circle cx="27.820" cy="31.000" r="3.500" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<line x1="27.820" y1="24.000" x2="27.820" y2="25.800" stroke="#cfd4da" stroke-width="0.50"/>
+<line x1="22.092" y1="36.728" x2="21.385" y2="37.435" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="19.720" y1="31.000" x2="18.720" y2="31.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="22.092" y1="25.272" x2="21.385" y2="24.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="27.820" y1="22.900" x2="27.820" y2="21.900" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="33.548" y1="25.272" x2="34.255" y2="24.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="35.920" y1="31.000" x2="36.920" y2="31.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="33.548" y1="36.728" x2="34.255" y2="37.435" stroke="#8a929c" stroke-width="0.25"/>
+<text x="27.820" y="20.600" font-family="DejaVu Sans" font-size="2.20" fill="#cfd4da" text-anchor="middle" font-weight="bold" letter-spacing="0.15">OUT A</text>
+<circle cx="27.820" cy="51.000" r="3.900" fill="#2a3038" stroke="#9aa4b0" stroke-width="0.35"/>
+<circle cx="27.820" cy="51.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="27.820" y="45.600" font-family="DejaVu Sans" font-size="1.95" fill="#9aa4b0" text-anchor="middle" font-weight="bold" letter-spacing="0.10">A UNI/BI</text>
+<circle cx="27.820" cy="70.000" r="7.000" fill="#2a3038" stroke="#cfd4da" stroke-width="0.35"/>
+<circle cx="27.820" cy="70.000" r="3.500" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<line x1="27.820" y1="63.000" x2="27.820" y2="64.800" stroke="#cfd4da" stroke-width="0.50"/>
+<line x1="22.092" y1="75.728" x2="21.385" y2="76.435" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="19.720" y1="70.000" x2="18.720" y2="70.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="22.092" y1="64.272" x2="21.385" y2="63.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="27.820" y1="61.900" x2="27.820" y2="60.900" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="33.548" y1="64.272" x2="34.255" y2="63.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="35.920" y1="70.000" x2="36.920" y2="70.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="33.548" y1="75.728" x2="34.255" y2="76.435" stroke="#8a929c" stroke-width="0.25"/>
+<text x="27.820" y="59.600" font-family="DejaVu Sans" font-size="2.20" fill="#cfd4da" text-anchor="middle" font-weight="bold" letter-spacing="0.15">IN A</text>
+<circle cx="27.820" cy="90.000" r="3.900" fill="#2a3038" stroke="#9aa4b0" stroke-width="0.35"/>
+<circle cx="27.820" cy="90.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="27.820" y="84.600" font-family="DejaVu Sans" font-size="1.95" fill="#9aa4b0" text-anchor="middle" font-weight="bold" letter-spacing="0.10">IN A ATT</text>
+<circle cx="63.460" cy="31.000" r="7.000" fill="#2a3038" stroke="#cfd4da" stroke-width="0.35"/>
+<circle cx="63.460" cy="31.000" r="3.500" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<line x1="63.460" y1="24.000" x2="63.460" y2="25.800" stroke="#cfd4da" stroke-width="0.50"/>
+<line x1="57.732" y1="36.728" x2="57.025" y2="37.435" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="55.360" y1="31.000" x2="54.360" y2="31.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="57.732" y1="25.272" x2="57.025" y2="24.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="63.460" y1="22.900" x2="63.460" y2="21.900" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="69.188" y1="25.272" x2="69.895" y2="24.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="71.560" y1="31.000" x2="72.560" y2="31.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="69.188" y1="36.728" x2="69.895" y2="37.435" stroke="#8a929c" stroke-width="0.25"/>
+<text x="63.460" y="20.600" font-family="DejaVu Sans" font-size="2.20" fill="#cfd4da" text-anchor="middle" font-weight="bold" letter-spacing="0.15">OUT B</text>
+<circle cx="63.460" cy="51.000" r="3.900" fill="#2a3038" stroke="#9aa4b0" stroke-width="0.35"/>
+<circle cx="63.460" cy="51.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="63.460" y="45.600" font-family="DejaVu Sans" font-size="1.95" fill="#9aa4b0" text-anchor="middle" font-weight="bold" letter-spacing="0.10">B UNI/BI</text>
+<circle cx="63.460" cy="70.000" r="7.000" fill="#2a3038" stroke="#cfd4da" stroke-width="0.35"/>
+<circle cx="63.460" cy="70.000" r="3.500" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<line x1="63.460" y1="63.000" x2="63.460" y2="64.800" stroke="#cfd4da" stroke-width="0.50"/>
+<line x1="57.732" y1="75.728" x2="57.025" y2="76.435" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="55.360" y1="70.000" x2="54.360" y2="70.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="57.732" y1="64.272" x2="57.025" y2="63.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="63.460" y1="61.900" x2="63.460" y2="60.900" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="69.188" y1="64.272" x2="69.895" y2="63.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="71.560" y1="70.000" x2="72.560" y2="70.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="69.188" y1="75.728" x2="69.895" y2="76.435" stroke="#8a929c" stroke-width="0.25"/>
+<text x="63.460" y="59.600" font-family="DejaVu Sans" font-size="2.20" fill="#cfd4da" text-anchor="middle" font-weight="bold" letter-spacing="0.15">IN B</text>
+<circle cx="63.460" cy="90.000" r="3.900" fill="#2a3038" stroke="#9aa4b0" stroke-width="0.35"/>
+<circle cx="63.460" cy="90.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="63.460" y="84.600" font-family="DejaVu Sans" font-size="1.95" fill="#9aa4b0" text-anchor="middle" font-weight="bold" letter-spacing="0.10">IN B ATT</text>
+<circle cx="99.100" cy="31.000" r="7.000" fill="#2a3038" stroke="#cfd4da" stroke-width="0.35"/>
+<circle cx="99.100" cy="31.000" r="3.500" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<line x1="99.100" y1="24.000" x2="99.100" y2="25.800" stroke="#cfd4da" stroke-width="0.50"/>
+<line x1="93.372" y1="36.728" x2="92.665" y2="37.435" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="91.000" y1="31.000" x2="90.000" y2="31.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="93.372" y1="25.272" x2="92.665" y2="24.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="99.100" y1="22.900" x2="99.100" y2="21.900" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="104.828" y1="25.272" x2="105.535" y2="24.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="107.200" y1="31.000" x2="108.200" y2="31.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="104.828" y1="36.728" x2="105.535" y2="37.435" stroke="#8a929c" stroke-width="0.25"/>
+<text x="99.100" y="20.600" font-family="DejaVu Sans" font-size="2.20" fill="#cfd4da" text-anchor="middle" font-weight="bold" letter-spacing="0.15">OUT C</text>
+<circle cx="99.100" cy="51.000" r="3.900" fill="#2a3038" stroke="#9aa4b0" stroke-width="0.35"/>
+<circle cx="99.100" cy="51.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="99.100" y="45.600" font-family="DejaVu Sans" font-size="1.95" fill="#9aa4b0" text-anchor="middle" font-weight="bold" letter-spacing="0.10">C UNI/BI</text>
+<circle cx="99.100" cy="70.000" r="7.000" fill="#2a3038" stroke="#cfd4da" stroke-width="0.35"/>
+<circle cx="99.100" cy="70.000" r="3.500" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<line x1="99.100" y1="63.000" x2="99.100" y2="64.800" stroke="#cfd4da" stroke-width="0.50"/>
+<line x1="93.372" y1="75.728" x2="92.665" y2="76.435" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="91.000" y1="70.000" x2="90.000" y2="70.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="93.372" y1="64.272" x2="92.665" y2="63.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="99.100" y1="61.900" x2="99.100" y2="60.900" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="104.828" y1="64.272" x2="105.535" y2="63.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="107.200" y1="70.000" x2="108.200" y2="70.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="104.828" y1="75.728" x2="105.535" y2="76.435" stroke="#8a929c" stroke-width="0.25"/>
+<text x="99.100" y="59.600" font-family="DejaVu Sans" font-size="2.20" fill="#cfd4da" text-anchor="middle" font-weight="bold" letter-spacing="0.15">IN C</text>
+<circle cx="99.100" cy="90.000" r="3.900" fill="#2a3038" stroke="#9aa4b0" stroke-width="0.35"/>
+<circle cx="99.100" cy="90.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="99.100" y="84.600" font-family="DejaVu Sans" font-size="1.95" fill="#9aa4b0" text-anchor="middle" font-weight="bold" letter-spacing="0.10">IN C ATT</text>
+<circle cx="134.740" cy="31.000" r="7.000" fill="#2a3038" stroke="#cfd4da" stroke-width="0.35"/>
+<circle cx="134.740" cy="31.000" r="3.500" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<line x1="134.740" y1="24.000" x2="134.740" y2="25.800" stroke="#cfd4da" stroke-width="0.50"/>
+<line x1="129.012" y1="36.728" x2="128.305" y2="37.435" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="126.640" y1="31.000" x2="125.640" y2="31.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="129.012" y1="25.272" x2="128.305" y2="24.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="134.740" y1="22.900" x2="134.740" y2="21.900" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="140.468" y1="25.272" x2="141.175" y2="24.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="142.840" y1="31.000" x2="143.840" y2="31.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="140.468" y1="36.728" x2="141.175" y2="37.435" stroke="#8a929c" stroke-width="0.25"/>
+<text x="134.740" y="20.600" font-family="DejaVu Sans" font-size="2.20" fill="#cfd4da" text-anchor="middle" font-weight="bold" letter-spacing="0.15">OUT D</text>
+<circle cx="134.740" cy="51.000" r="3.900" fill="#2a3038" stroke="#9aa4b0" stroke-width="0.35"/>
+<circle cx="134.740" cy="51.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="134.740" y="45.600" font-family="DejaVu Sans" font-size="1.95" fill="#9aa4b0" text-anchor="middle" font-weight="bold" letter-spacing="0.10">D UNI/BI</text>
+<circle cx="134.740" cy="70.000" r="7.000" fill="#2a3038" stroke="#cfd4da" stroke-width="0.35"/>
+<circle cx="134.740" cy="70.000" r="3.500" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<line x1="134.740" y1="63.000" x2="134.740" y2="64.800" stroke="#cfd4da" stroke-width="0.50"/>
+<line x1="129.012" y1="75.728" x2="128.305" y2="76.435" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="126.640" y1="70.000" x2="125.640" y2="70.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="129.012" y1="64.272" x2="128.305" y2="63.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="134.740" y1="61.900" x2="134.740" y2="60.900" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="140.468" y1="64.272" x2="141.175" y2="63.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="142.840" y1="70.000" x2="143.840" y2="70.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="140.468" y1="75.728" x2="141.175" y2="76.435" stroke="#8a929c" stroke-width="0.25"/>
+<text x="134.740" y="59.600" font-family="DejaVu Sans" font-size="2.20" fill="#cfd4da" text-anchor="middle" font-weight="bold" letter-spacing="0.15">IN D</text>
+<circle cx="134.740" cy="90.000" r="3.900" fill="#2a3038" stroke="#9aa4b0" stroke-width="0.35"/>
+<circle cx="134.740" cy="90.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="134.740" y="84.600" font-family="DejaVu Sans" font-size="1.95" fill="#9aa4b0" text-anchor="middle" font-weight="bold" letter-spacing="0.10">QUANTIZE</text>
+<text x="5.000" y="101.500" font-family="DejaVu Sans" font-size="2.10" fill="#55c58b" text-anchor="start" font-weight="bold" letter-spacing="0.20">CV RÉELS</text>
+<text x="157.560" y="101.500" font-family="DejaVu Sans" font-size="2.10" fill="#8a929c" text-anchor="end" font-weight="bold" letter-spacing="0.20">PATCH LOGIQUE</text>
+<line x1="5.000" y1="103.200" x2="157.560" y2="103.200" stroke="#39414b" stroke-width="0.30"/>
+<circle cx="27.820" cy="111.000" r="4.900" fill="#101a16" stroke="#55c58b" stroke-width="0.55"/>
+<circle cx="27.820" cy="111.000" r="3.000" fill="#030705" stroke="none" stroke-width="0.25"/>
+<circle cx="27.820" cy="111.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="27.820" y="104.900" font-family="DejaVu Sans" font-size="2.70" fill="#55c58b" text-anchor="middle" font-weight="bold" letter-spacing="0.00">↓</text>
+<text x="27.820" y="118.400" font-family="DejaVu Sans" font-size="1.75" fill="#55c58b" text-anchor="middle" font-weight="bold" letter-spacing="0.08">CV IN A</text>
+<circle cx="27.820" cy="128.000" r="4.700" fill="#15191e" stroke="#e0a33c" stroke-width="0.45"/>
+<circle cx="27.820" cy="128.000" r="3.000" fill="#05070a" stroke="none" stroke-width="0.25"/>
+<circle cx="27.820" cy="128.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="27.820" y="135.600" font-family="DejaVu Sans" font-size="1.95" fill="#e0a33c" text-anchor="middle" font-weight="bold" letter-spacing="0.10">IN A → PATCH</text>
+<circle cx="33.720" cy="124.000" r="2.300" fill="#e0a33c" stroke="none" stroke-width="0.25"/>
+<text x="33.720" y="124.800" font-family="DejaVu Sans" font-size="2.30" fill="#15191e" text-anchor="middle" font-weight="bold" letter-spacing="0.00">33</text>
+<circle cx="21.720" cy="124.000" r="1.600" fill="#3a4450" stroke="#8a929c" stroke-width="0.20"/>
+<circle cx="27.820" cy="145.000" r="4.700" fill="#15191e" stroke="#4aa3c7" stroke-width="0.45"/>
+<circle cx="27.820" cy="145.000" r="3.000" fill="#05070a" stroke="none" stroke-width="0.25"/>
+<circle cx="27.820" cy="145.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="27.820" y="152.600" font-family="DejaVu Sans" font-size="1.95" fill="#4aa3c7" text-anchor="middle" font-weight="bold" letter-spacing="0.10">PATCH → OUT A</text>
+<circle cx="27.820" cy="162.000" r="4.900" fill="#101a16" stroke="#55c58b" stroke-width="0.55"/>
+<circle cx="27.820" cy="162.000" r="3.000" fill="#030705" stroke="none" stroke-width="0.25"/>
+<circle cx="27.820" cy="162.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="27.820" y="155.900" font-family="DejaVu Sans" font-size="2.70" fill="#55c58b" text-anchor="middle" font-weight="bold" letter-spacing="0.00">↑</text>
+<text x="27.820" y="169.400" font-family="DejaVu Sans" font-size="1.75" fill="#55c58b" text-anchor="middle" font-weight="bold" letter-spacing="0.08">CV OUT A</text>
+<circle cx="63.460" cy="111.000" r="4.900" fill="#101a16" stroke="#55c58b" stroke-width="0.55"/>
+<circle cx="63.460" cy="111.000" r="3.000" fill="#030705" stroke="none" stroke-width="0.25"/>
+<circle cx="63.460" cy="111.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="63.460" y="104.900" font-family="DejaVu Sans" font-size="2.70" fill="#55c58b" text-anchor="middle" font-weight="bold" letter-spacing="0.00">↓</text>
+<text x="63.460" y="118.400" font-family="DejaVu Sans" font-size="1.75" fill="#55c58b" text-anchor="middle" font-weight="bold" letter-spacing="0.08">CV IN B</text>
+<circle cx="63.460" cy="128.000" r="4.700" fill="#15191e" stroke="#e0a33c" stroke-width="0.45"/>
+<circle cx="63.460" cy="128.000" r="3.000" fill="#05070a" stroke="none" stroke-width="0.25"/>
+<circle cx="63.460" cy="128.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="63.460" y="135.600" font-family="DejaVu Sans" font-size="1.95" fill="#e0a33c" text-anchor="middle" font-weight="bold" letter-spacing="0.10">IN B → PATCH</text>
+<circle cx="69.360" cy="124.000" r="2.300" fill="#e0a33c" stroke="none" stroke-width="0.25"/>
+<text x="69.360" y="124.800" font-family="DejaVu Sans" font-size="2.30" fill="#15191e" text-anchor="middle" font-weight="bold" letter-spacing="0.00">34</text>
+<circle cx="57.360" cy="124.000" r="1.600" fill="#3a4450" stroke="#8a929c" stroke-width="0.20"/>
+<circle cx="63.460" cy="145.000" r="4.700" fill="#15191e" stroke="#4aa3c7" stroke-width="0.45"/>
+<circle cx="63.460" cy="145.000" r="3.000" fill="#05070a" stroke="none" stroke-width="0.25"/>
+<circle cx="63.460" cy="145.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="63.460" y="152.600" font-family="DejaVu Sans" font-size="1.95" fill="#4aa3c7" text-anchor="middle" font-weight="bold" letter-spacing="0.10">PATCH → OUT B</text>
+<circle cx="63.460" cy="162.000" r="4.900" fill="#101a16" stroke="#55c58b" stroke-width="0.55"/>
+<circle cx="63.460" cy="162.000" r="3.000" fill="#030705" stroke="none" stroke-width="0.25"/>
+<circle cx="63.460" cy="162.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="63.460" y="155.900" font-family="DejaVu Sans" font-size="2.70" fill="#55c58b" text-anchor="middle" font-weight="bold" letter-spacing="0.00">↑</text>
+<text x="63.460" y="169.400" font-family="DejaVu Sans" font-size="1.75" fill="#55c58b" text-anchor="middle" font-weight="bold" letter-spacing="0.08">CV OUT B</text>
+<circle cx="99.100" cy="111.000" r="4.900" fill="#101a16" stroke="#55c58b" stroke-width="0.55"/>
+<circle cx="99.100" cy="111.000" r="3.000" fill="#030705" stroke="none" stroke-width="0.25"/>
+<circle cx="99.100" cy="111.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="99.100" y="104.900" font-family="DejaVu Sans" font-size="2.70" fill="#55c58b" text-anchor="middle" font-weight="bold" letter-spacing="0.00">↓</text>
+<text x="99.100" y="118.400" font-family="DejaVu Sans" font-size="1.75" fill="#55c58b" text-anchor="middle" font-weight="bold" letter-spacing="0.08">CV IN C</text>
+<circle cx="99.100" cy="128.000" r="4.700" fill="#15191e" stroke="#e0a33c" stroke-width="0.45"/>
+<circle cx="99.100" cy="128.000" r="3.000" fill="#05070a" stroke="none" stroke-width="0.25"/>
+<circle cx="99.100" cy="128.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="99.100" y="135.600" font-family="DejaVu Sans" font-size="1.95" fill="#e0a33c" text-anchor="middle" font-weight="bold" letter-spacing="0.10">IN C → PATCH</text>
+<circle cx="105.000" cy="124.000" r="2.300" fill="#e0a33c" stroke="none" stroke-width="0.25"/>
+<text x="105.000" y="124.800" font-family="DejaVu Sans" font-size="2.30" fill="#15191e" text-anchor="middle" font-weight="bold" letter-spacing="0.00">35</text>
+<circle cx="93.000" cy="124.000" r="1.600" fill="#3a4450" stroke="#8a929c" stroke-width="0.20"/>
+<circle cx="99.100" cy="145.000" r="4.700" fill="#15191e" stroke="#4aa3c7" stroke-width="0.45"/>
+<circle cx="99.100" cy="145.000" r="3.000" fill="#05070a" stroke="none" stroke-width="0.25"/>
+<circle cx="99.100" cy="145.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="99.100" y="152.600" font-family="DejaVu Sans" font-size="1.95" fill="#4aa3c7" text-anchor="middle" font-weight="bold" letter-spacing="0.10">PATCH → OUT C</text>
+<circle cx="99.100" cy="162.000" r="4.900" fill="#101a16" stroke="#55c58b" stroke-width="0.55"/>
+<circle cx="99.100" cy="162.000" r="3.000" fill="#030705" stroke="none" stroke-width="0.25"/>
+<circle cx="99.100" cy="162.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="99.100" y="155.900" font-family="DejaVu Sans" font-size="2.70" fill="#55c58b" text-anchor="middle" font-weight="bold" letter-spacing="0.00">↑</text>
+<text x="99.100" y="169.400" font-family="DejaVu Sans" font-size="1.75" fill="#55c58b" text-anchor="middle" font-weight="bold" letter-spacing="0.08">CV OUT C</text>
+<circle cx="134.740" cy="111.000" r="4.900" fill="#101a16" stroke="#55c58b" stroke-width="0.55"/>
+<circle cx="134.740" cy="111.000" r="3.000" fill="#030705" stroke="none" stroke-width="0.25"/>
+<circle cx="134.740" cy="111.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="134.740" y="104.900" font-family="DejaVu Sans" font-size="2.70" fill="#55c58b" text-anchor="middle" font-weight="bold" letter-spacing="0.00">↓</text>
+<text x="134.740" y="118.400" font-family="DejaVu Sans" font-size="1.75" fill="#55c58b" text-anchor="middle" font-weight="bold" letter-spacing="0.08">CV IN D</text>
+<circle cx="134.740" cy="128.000" r="4.700" fill="#15191e" stroke="#e0a33c" stroke-width="0.45"/>
+<circle cx="134.740" cy="128.000" r="3.000" fill="#05070a" stroke="none" stroke-width="0.25"/>
+<circle cx="134.740" cy="128.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="134.740" y="135.600" font-family="DejaVu Sans" font-size="1.95" fill="#e0a33c" text-anchor="middle" font-weight="bold" letter-spacing="0.10">IN D → PATCH</text>
+<circle cx="140.640" cy="124.000" r="2.300" fill="#e0a33c" stroke="none" stroke-width="0.25"/>
+<text x="140.640" y="124.800" font-family="DejaVu Sans" font-size="2.30" fill="#15191e" text-anchor="middle" font-weight="bold" letter-spacing="0.00">36</text>
+<circle cx="128.640" cy="124.000" r="1.600" fill="#3a4450" stroke="#8a929c" stroke-width="0.20"/>
+<circle cx="134.740" cy="145.000" r="4.700" fill="#15191e" stroke="#4aa3c7" stroke-width="0.45"/>
+<circle cx="134.740" cy="145.000" r="3.000" fill="#05070a" stroke="none" stroke-width="0.25"/>
+<circle cx="134.740" cy="145.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="134.740" y="152.600" font-family="DejaVu Sans" font-size="1.95" fill="#4aa3c7" text-anchor="middle" font-weight="bold" letter-spacing="0.10">PATCH → OUT D</text>
+<circle cx="134.740" cy="162.000" r="4.900" fill="#101a16" stroke="#55c58b" stroke-width="0.55"/>
+<circle cx="134.740" cy="162.000" r="3.000" fill="#030705" stroke="none" stroke-width="0.25"/>
+<circle cx="134.740" cy="162.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="134.740" y="155.900" font-family="DejaVu Sans" font-size="2.70" fill="#55c58b" text-anchor="middle" font-weight="bold" letter-spacing="0.00">↑</text>
+<text x="134.740" y="169.400" font-family="DejaVu Sans" font-size="1.75" fill="#55c58b" text-anchor="middle" font-weight="bold" letter-spacing="0.08">CV OUT D</text>
+<text x="81.280" y="174.000" font-family="DejaVu Sans" font-size="1.60" fill="#5d6670" text-anchor="middle" font-weight="normal" letter-spacing="0.00">32 HP  ·  162.6 x 175.0 mm  ·  vert = tension réelle</text>
+<rect x="4.750" y="2.400" width="5.5" height="3.2" rx="1.6" fill="none" stroke="#8a929c" stroke-width="0.25"/>
+<rect x="152.310" y="2.400" width="5.5" height="3.2" rx="1.6" fill="none" stroke="#8a929c" stroke-width="0.25"/>
+<rect x="4.750" y="169.400" width="5.5" height="3.2" rx="1.6" fill="none" stroke="#8a929c" stroke-width="0.25"/>
+<rect x="152.310" y="169.400" width="5.5" height="3.2" rx="1.6" fill="none" stroke="#8a929c" stroke-width="0.25"/>
+</svg>

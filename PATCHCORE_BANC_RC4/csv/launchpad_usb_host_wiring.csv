@@ -1,0 +1,17 @@
+Fonction;Source;Destination;Composant / valeur;Remarque
+USB D- ESP;ESP32-S3 GPIO19;USB_DM_ESP;PHY USB natif;Fond de panier
+Série USB D-;USB_DM_ESP;USB_DM_HOST;22 Ω 1 %;Au plus près de l'ESP32-S3
+USB D+ ESP;ESP32-S3 GPIO20;USB_DP_ESP;PHY USB natif;Fond de panier
+Série USB D+;USB_DP_ESP;USB_DP_HOST;22 Ω 1 %;Au plus près de l'ESP32-S3
+Liaison données;Fond de panier;Carte USB Host;Paire USB interne courte;Paire appairée, éviter une nappe IDC longue
+ESD ligne D-;USB-A D-;USB_DM_HOST;USBLC6-2SC6 pins 1/6;Au plus près du connecteur
+ESD ligne D+;USB-A D+;USB_DP_HOST;USBLC6-2SC6 pins 3/4;Au plus près du connecteur
+VBUS entrée;+5 V principal;TPS2051B IN;100 nF;Plan court
+VBUS sortie;TPS2051B OUT;USB-A VBUS;120 µF + 100 nF;Condensateurs près du port
+Enable USB;74HC595 AUX3;TPS2051B EN;Pull-down 100 kΩ;VBUS coupé au boot
+Surintensité;TPS2051B /OC;74HCS165 patch bit 49;Pull-up 10 kΩ vers 3V3;Via pin 12 du connecteur patch, actif bas
+Masse;GND numérique;USB-A GND;Plan de masse;Retour court
+Blindage;Coque USB-A;Châssis / GND;1 MΩ // 1 nF;Choix CEM à valider au prototype
+Programmation;UART0 GPIO43/44;Connecteur USB-UART;3V3 TTL;USB-OTG occupé en mode Host
+Réserve MIDI;GPIO42;Point de test;NC;Future entrée MIDI UART
+Sécurité démarrage;GPIO8 PATCH_OE_N;74HC595 /CS + AUX + PATCH;Pull-up matériel et pull-down AUX;Image sûre chargée avant activation des sorties

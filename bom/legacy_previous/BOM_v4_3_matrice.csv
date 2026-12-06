@@ -1,0 +1,13 @@
+﻿Sous-système;Référence / valeur;Désignation;Quantité;Statut;Notes
+Patch matrice;74HC595;Registre de sélection de sources;4;AJOUT;Un bit par gate MOSFET
+Patch matrice;2N7002;Interrupteur open-drain de source;36;AJOUT;SOT-23
+Patch matrice;1 kΩ 1 %;Résistance série de source;36;AJOUT;Fan-out et limitation de courant
+Patch matrice;100 kΩ;Pull-down de gate;36;AJOUT;Source ouverte au boot
+Patch matrice;74HCS165;Registre d'entrée Schmitt;7;AJOUT;49 bits utilisés sur 56
+Patch matrice;4,7 kΩ 1 %;Résistance série d'entrée;57;AJOUT;Courant de clamp limité
+Patch matrice;82 kΩ 1 %;Pull-up d'entrée;57;AJOUT;Repos logique haut
+Patch matrice;220 pF C0G;Filtrage d'entrée;57;AJOUT;À valider avec câbles réels
+Patch matrice;BAT54S;Double diode de clamp;57;AJOUT;Pin 1 GND, pin 3 nœud, pin 2 3V3
+Backplane;74HC595;CS ADC + AUX;3;MODIFIÉ;Chaîne commune avec patch
+Tranches;CD74HC4067;MUX de commandes;16;MODIFIÉ;16 voies de commandes disponibles
+SUPPRIMÉ;R-ID / pull-down ADC;Identification résistive;36;SUPPRIMÉ;Archivé V4.2

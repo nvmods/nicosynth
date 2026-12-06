@@ -1,0 +1,14 @@
+Fonction;GPIO PGA2350;Bus;Remarque
+UART RX depuis ESP32;5;UART1;115200 8N1
+LED T1 verte/rouge;6/7;GPIO;Bicolore
+Touch SDA/SCL;8/9;I2C;Réservé V4.4.1
+LED T2 verte/rouge;10/11;GPIO;Bicolore
+LED T3 verte/rouge;12/13;GPIO;Bicolore
+LED T4 verte/rouge;14/15;GPIO;Bicolore
+TFT DC/CS;24/25;SPI1;ST7796S
+TFT SCK/MOSI;26/27;SPI1;40 MHz
+TFT RESET/BL;28/29;GPIO;Actif haut BL
+Audio BCLK;16;PIO slave;3.072 MHz depuis PCM1808
+Audio LRCK;17;PIO slave;48 kHz depuis PCM1808
+Audio ADC DOUT;18;PIO RX;24 bits dans slot 32 bits
+Audio DAC DIN;19;PIO TX;2 slots 32 bits

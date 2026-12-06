@@ -1,0 +1,24 @@
+﻿Reference;Symbol;Value;Footprint
+RV1;RC3_Term_3;Piste 1 B10K terminals;PATCHCORE:PATCHCORE_Terminal_3
+RV2;RC3_Term_3;Piste 2 B10K terminals;PATCHCORE:PATCHCORE_Terminal_3
+RV3;RC3_Term_3;Piste 3 B10K terminals;PATCHCORE:PATCHCORE_Terminal_3
+RV4;RC3_Term_3;Piste 4 B10K terminals;PATCHCORE:PATCHCORE_Terminal_3
+RV5;RC3_Term_3;Longueur B10K terminals;PATCHCORE:PATCHCORE_Terminal_3
+RV6;RC3_Term_3;Entree B10K terminals;PATCHCORE:PATCHCORE_Terminal_3
+RV7;RC3_Term_3;Fondu B10K terminals;PATCHCORE:PATCHCORE_Terminal_3
+RV8;RC3_Term_3;Vitesse B10K terminals;PATCHCORE:PATCHCORE_Terminal_3
+SW1;RC3_Term_2;Piste 1;PATCHCORE:PATCHCORE_Terminal_2
+SW2;RC3_Term_2;Piste 2;PATCHCORE:PATCHCORE_Terminal_2
+SW3;RC3_Term_2;Piste 3;PATCHCORE:PATCHCORE_Terminal_2
+SW4;RC3_Term_2;Piste 4;PATCHCORE:PATCHCORE_Terminal_2
+SW5;RC3_Term_2;Sync;PATCHCORE:PATCHCORE_Terminal_2
+SW6;RC3_Term_2;Inverse;PATCHCORE:PATCHCORE_Terminal_2
+SW7;RC3_Term_2;Demi-vitesse;PATCHCORE:PATCHCORE_Terminal_2
+SW8;RC3_Term_2;Sauver;PATCHCORE:PATCHCORE_Terminal_2
+J1;RC3_Conn_20;TR13 J3;Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical
+J2;RC3_Conn_10;TR13 J4;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical
+J3;RC3_Conn_6;MATRIX J213;Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+JI1;RC3_Jack;Rec;PATCHCORE:PATCHCORE_PJ301M12
+JI2;RC3_Jack;Play;PATCHCORE:PATCHCORE_PJ301M12
+JI3;RC3_Jack;Overdub;PATCHCORE:PATCHCORE_PJ301M12
+JI4;RC3_Jack;Clear;PATCHCORE:PATCHCORE_PJ301M12

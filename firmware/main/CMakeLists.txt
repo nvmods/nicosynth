@@ -1,0 +1,26 @@
+idf_component_register(
+  SRCS
+    "segment_display.cpp"
+    "telemetry.cpp"
+    "telemetry_protocol.cpp"
+    "app_main.cpp"
+    "audio.cpp"
+    "control_bus.cpp"
+    "sequencer.cpp"
+    "ui.cpp"
+    "digital_io.cpp"
+    "shift_bus.cpp"
+    "switches.cpp"
+    "analog.cpp"
+    "cvio.cpp"
+    "looper_link.cpp"
+    "patch_types.cpp"
+    "graph_router.cpp"
+    "patch_matrix.cpp"
+    "performance_control.cpp"
+    "launchpad_legacy.cpp"
+    "usb_midi_host.cpp"
+    "launchpad_surface.cpp"
+  INCLUDE_DIRS "."
+  REQUIRES esp_driver_i2s esp_driver_spi esp_driver_gpio esp_driver_uart esp_timer usb
+)

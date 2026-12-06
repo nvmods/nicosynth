@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Test Launchpad Mini Legacy — Synthé V4.3.2</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+  <h1>Test Launchpad Mini MK1/MK2</h1>
+  <p>Branche le Launchpad au PC, ouvre cette page depuis le serveur local, puis autorise l’accès MIDI.</p>
+  <div class="toolbar">
+    <button id="connect">Connecter</button>
+    <button id="colors" disabled>Test couleurs</button>
+    <button id="clear" disabled>Tout éteindre</button>
+  </div>
+  <p id="status">MIDI non connecté.</p>
+  <section class="device">
+    <div id="top" class="top"></div>
+    <div class="body">
+      <div id="grid" class="grid"></div>
+      <div id="side" class="side"></div>
+    </div>
+  </section>
+  <pre id="log"></pre>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

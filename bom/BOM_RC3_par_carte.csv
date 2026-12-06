@@ -1,0 +1,673 @@
+﻿Carte;Symbole;Valeur / désignation;Empreinte indicative;Qté / carte;Nb cartes;Qté machine;Repères;Statut
+backplane;74HC165;74HC165 (UI);Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U5;PCB candidat / à qualifier
+backplane;74HC595;74HC595 (AUX);Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U4;PCB candidat / à qualifier
+backplane;74HC595;74HC595 (CS_H);Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U3;PCB candidat / à qualifier
+backplane;74HC595;74HC595 (CS_L);Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U2;PCB candidat / à qualifier
+backplane;C;100nF;Capacitor_SMD:C_0805_2012Metric;15;1;15;C1, C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20;PCB candidat / à qualifier
+backplane;C;1uF;Capacitor_SMD:C_0805_2012Metric;1;1;1;C3;PCB candidat / à qualifier
+backplane;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8;2;1;2;C5, C6;PCB candidat / à qualifier
+backplane;CP;220uF;Capacitor_SMD:CP_Elec_5x5.8;1;1;1;C4;PCB candidat / à qualifier
+backplane;CP;22uF;Capacitor_SMD:CP_Elec_5x5.8;1;1;1;C2;PCB candidat / à qualifier
+backplane;Conn_01x02;Entree 12V protegee depuis face maitre;PATCHCORE:PATCHCORE_Power_2;1;1;1;J2;PCB candidat / à qualifier
+backplane;Conn_01x03;Module buck 5V -> 3V3 digital 2A;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;1;1;J4;PCB candidat / à qualifier
+backplane;Conn_01x03;Module regulateur 3V3 analogique 300mA faible bruit;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;1;1;J5;PCB candidat / à qualifier
+backplane;Conn_01x04;LOOPER commande / puissance;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;1;J7;PCB candidat / à qualifier
+backplane;Conn_01x04;RESERVE futur filtre analogique (non monte);Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;1;J14;PCB candidat / à qualifier
+backplane;Conn_01x04;UART0 programmation 3V3 (TX/RX croises);Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;1;J1;PCB candidat / à qualifier
+backplane;Conn_01x04;Vers face maître;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;1;J10;PCB candidat / à qualifier
+backplane;Conn_01x05;Vers carte séquenceur;Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical;1;1;1;J12;PCB candidat / à qualifier
+backplane;Conn_01x06;Vers carte USB Launchpad;Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical;1;1;1;J13;PCB candidat / à qualifier
+backplane;Conn_01x08;CVIO puissance + SPI;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;1;J6;PCB candidat / à qualifier
+backplane;Conn_01x12;Vers carte façade patch matricielle;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;1;1;J31;PCB candidat / à qualifier
+backplane;Conn_01x12;Vers face maitre : encodeur et transport;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;1;1;J8;PCB candidat / à qualifier
+backplane;Conn_2x17_IDC;Tranche 0 - VCO 1;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;1;1;J15;PCB candidat / à qualifier
+backplane;Conn_2x17_IDC;Tranche 1 - VCO 2;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;1;1;J16;PCB candidat / à qualifier
+backplane;Conn_2x17_IDC;Tranche 10 - RANDOM;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;1;1;J25;PCB candidat / à qualifier
+backplane;Conn_2x17_IDC;Tranche 11 - DRUM;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;1;1;J26;PCB candidat / à qualifier
+backplane;Conn_2x17_IDC;Tranche 12 - RHYTHM;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;1;1;J27;PCB candidat / à qualifier
+backplane;Conn_2x17_IDC;Tranche 13 - LOOPER;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;1;1;J28;PCB candidat / à qualifier
+backplane;Conn_2x17_IDC;Tranche 14 - CV I/O;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;1;1;J29;PCB candidat / à qualifier
+backplane;Conn_2x17_IDC;Tranche 15 - UTIL;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;1;1;J30;PCB candidat / à qualifier
+backplane;Conn_2x17_IDC;Tranche 2 - VCF;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;1;1;J17;PCB candidat / à qualifier
+backplane;Conn_2x17_IDC;Tranche 3 - ENV;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;1;1;J18;PCB candidat / à qualifier
+backplane;Conn_2x17_IDC;Tranche 4 - LFO;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;1;1;J19;PCB candidat / à qualifier
+backplane;Conn_2x17_IDC;Tranche 5 - MIX;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;1;1;J20;PCB candidat / à qualifier
+backplane;Conn_2x17_IDC;Tranche 6 - VCA;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;1;1;J21;PCB candidat / à qualifier
+backplane;Conn_2x17_IDC;Tranche 7 - SEQ A;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;1;1;J22;PCB candidat / à qualifier
+backplane;Conn_2x17_IDC;Tranche 8 - SEQ B;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;1;1;J23;PCB candidat / à qualifier
+backplane;Conn_2x17_IDC;Tranche 9 - FX;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;1;1;J24;PCB candidat / à qualifier
+backplane;Conn_Buck;Module externe buck 12V -> 5V 5A (valider reference);PATCHCORE:PATCHCORE_Power_4;1;1;1;J3;PCB candidat / à qualifier
+backplane;Conn_PCM5102A;Module PCM5102A;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;1;1;J9;PCB candidat / à qualifier
+backplane;Conn_UART_Sunton;Vers analyseur Sunton;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;1;J11;PCB candidat / à qualifier
+backplane;ESP32-S3-WROOM-1;ESP32-S3-WROOM-1-N16R8;RF_Module:ESP32-S3-WROOM-1;1;1;1;U1;PCB candidat / à qualifier
+backplane;L_Ferrite;600R;Inductor_SMD:L_0805_2012Metric;2;1;2;FB1, FB2;PCB candidat / à qualifier
+backplane;R;100R;Resistor_SMD:R_0805_2012Metric;2;1;2;R40, R41;PCB candidat / à qualifier
+backplane;R;100k;Resistor_SMD:R_0805_2012Metric;4;1;4;R21, R22, R23, R24;PCB candidat / à qualifier
+backplane;R;10k;Resistor_SMD:R_0805_2012Metric;34;1;34;R1, R2, R3, R4, R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20, R25, R26, R27, R28, R29, R30, R31, R32, R33, R34, R35, R36, R39, R44;PCB candidat / à qualifier
+backplane;R;22R 1%;Resistor_SMD:R_0805_2012Metric;2;1;2;R42, R43;PCB candidat / à qualifier
+backplane;R;33R;Resistor_SMD:R_0805_2012Metric;2;1;2;R37, R38;PCB candidat / à qualifier
+backplane;SW_Push;BOOT;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW1;PCB candidat / à qualifier
+backplane;SW_Push;RESET;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW2;PCB candidat / à qualifier
+carte_analogique;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;1;C22;PCB candidat / à qualifier
+carte_analogique;C;100nF 50V;Capacitor_SMD:C_0805_2012Metric;10;1;10;C12, C13, C14, C15, C16, C17, C18, C19, C20, C21;PCB candidat / à qualifier
+carte_analogique;C;10uF 10V;Capacitor_SMD:C_0805_2012Metric;1;1;1;C23;PCB candidat / à qualifier
+carte_analogique;C;1200pF C0G;Capacitor_SMD:C_0805_2012Metric;4;1;4;C2, C4, C6, C8;PCB candidat / à qualifier
+carte_analogique;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;3;1;3;C3, C5, C7;PCB candidat / à qualifier
+carte_analogique;C;220pF C0G (tune Cx);Capacitor_SMD:C_0805_2012Metric;1;1;1;C9;PCB candidat / à qualifier
+carte_analogique;C;470nF X7R;Capacitor_SMD:C_0805_2012Metric;2;1;2;C10, C11;PCB candidat / à qualifier
+carte_analogique;CP;22uF 25V;Capacitor_SMD:CP_Elec_5x5.8;2;1;2;C90, C91;PCB candidat / à qualifier
+carte_analogique;C_FILM;2.2uF film 50V P5 (check body);Capacitor_THT:C_Rect_L7.2mm_W3mm_P5.00mm;1;1;1;C1;PCB candidat / à qualifier
+carte_analogique;Conn_01x03;Power +/-12V;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;1;1;J1;PCB candidat / à qualifier
+carte_analogique;Conn_01x04;Mono send/return line;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;1;J3;PCB candidat / à qualifier
+carte_analogique;Conn_01x05;Test taps high impedance only;Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical;1;1;1;J4;PCB candidat / à qualifier
+carte_analogique;Conn_01x08;SPI + mode 00 DRY 01 LP 10 BP 11 HP;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;1;J2;PCB candidat / à qualifier
+carte_analogique;DG409DY-E3;DG409DY-E3;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U6;PCB candidat / à qualifier
+carte_analogique;D_1N4148W;1N4148W;Diode_SMD:D_SOD-123;2;1;2;D3, D4;PCB candidat / à qualifier
+carte_analogique;MCP4822;MCP4822-E/SN;Package_SO:SOIC-8_3.9x4.9mm_P1.27mm;1;1;1;U5;PCB candidat / à qualifier
+carte_analogique;R;100R;Resistor_SMD:R_0805_2012Metric;1;1;1;R29;PCB candidat / à qualifier
+carte_analogique;R;100k;Resistor_SMD:R_0805_2012Metric;4;1;4;R1, R28, R33, R34;PCB candidat / à qualifier
+carte_analogique;R;100k 1%;Resistor_SMD:R_0805_2012Metric;2;1;2;R24, R25;PCB candidat / à qualifier
+carte_analogique;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;1;R32;PCB candidat / à qualifier
+carte_analogique;R;1k;Resistor_SMD:R_0805_2012Metric;2;1;2;R30, R31;PCB candidat / à qualifier
+carte_analogique;R;220R;Resistor_SMD:R_0805_2012Metric;4;1;4;R6, R8, R10, R20;PCB candidat / à qualifier
+carte_analogique;R;22k 1%;Resistor_SMD:R_0805_2012Metric;1;1;1;R19;PCB candidat / à qualifier
+carte_analogique;R;3.3k;Resistor_SMD:R_0805_2012Metric;1;1;1;R11;PCB candidat / à qualifier
+carte_analogique;R;30k 1%;Resistor_SMD:R_0805_2012Metric;1;1;1;R13;PCB candidat / à qualifier
+carte_analogique;R;330k;Resistor_SMD:R_0805_2012Metric;1;1;1;R21;PCB candidat / à qualifier
+carte_analogique;R;33k 1%;Resistor_SMD:R_0805_2012Metric;15;1;15;R2, R3, R4, R5, R7, R9, R12, R15, R16, R17, R18, R22, R23, R26, R27;PCB candidat / à qualifier
+carte_analogique;R;36.3k 0.1%;Resistor_SMD:R_0805_2012Metric;1;1;1;R14;PCB candidat / à qualifier
+carte_analogique;SSI2164;SSI2164;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U1;PCB candidat / à qualifier
+carte_analogique;TL074;TL074IDR;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm;3;1;3;U2, U3, U4;PCB candidat / à qualifier
+carte_analogique;Zener;BZT52C2V7;Diode_SMD:D_SOD-123;2;1;2;D1, D2;PCB candidat / à qualifier
+cvio;BAT54S;BAT54S;Package_TO_SOT_SMD:SOT-23;4;1;4;D1, D2, D3, D4;PCB candidat / à qualifier
+cvio;C;100nF;Capacitor_SMD:C_0805_2012Metric;4;1;4;C5, C6, C7, C20;PCB candidat / à qualifier
+cvio;C;100nF 50V;Capacitor_SMD:C_0805_2012Metric;2;1;2;C1, C3;PCB candidat / à qualifier
+cvio;C;1nF;Capacitor_SMD:C_0805_2012Metric;4;1;4;C9, C12, C15, C18;PCB candidat / à qualifier
+cvio;C;1nF C0G;Capacitor_SMD:C_0805_2012Metric;4;1;4;C8, C11, C14, C17;PCB candidat / à qualifier
+cvio;C;47pF C0G (a qualifier);Capacitor_SMD:C_0805_2012Metric;4;1;4;C10, C13, C16, C19;PCB candidat / à qualifier
+cvio;CP;22uF 25V;Capacitor_SMD:CP_Elec_5x5.8;2;1;2;C2, C4;PCB candidat / à qualifier
+cvio;Conn_01x02;Alimentation entree module symetrique;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical;1;1;1;J3;PCB candidat / à qualifier
+cvio;Conn_01x03;Module externe +/-12V 3W minimum (a qualifier);Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;1;1;J2;PCB candidat / à qualifier
+cvio;Conn_01x03;Module reference 1.250V precision (REF3312 candidat);Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;1;1;J5;PCB candidat / à qualifier
+cvio;Conn_01x06;Vers ADC direct CH1-4;Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical;1;1;1;J4;PCB candidat / à qualifier
+cvio;Conn_01x08;Backplane CVIO;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;1;J1;PCB candidat / à qualifier
+cvio;Jack_Mono_Switch;CV IN A;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;J6;PCB candidat / à qualifier
+cvio;Jack_Mono_Switch;CV IN B;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;J8;PCB candidat / à qualifier
+cvio;Jack_Mono_Switch;CV IN C;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;J10;PCB candidat / à qualifier
+cvio;Jack_Mono_Switch;CV IN D;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;J12;PCB candidat / à qualifier
+cvio;Jack_Mono_Switch;CV OUT A;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;J7;PCB candidat / à qualifier
+cvio;Jack_Mono_Switch;CV OUT B;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;J9;PCB candidat / à qualifier
+cvio;Jack_Mono_Switch;CV OUT C;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;J11;PCB candidat / à qualifier
+cvio;Jack_Mono_Switch;CV OUT D;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;J13;PCB candidat / à qualifier
+cvio;MCP4822;MCP4822-E/SN gain x1;Package_SO:SOIC-8_3.9x4.9mm_P1.27mm;2;1;2;U1, U2;PCB candidat / à qualifier
+cvio;OPA4197IDR;OPA4197IDR;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm;1;1;1;U4;PCB candidat / à qualifier
+cvio;R;10.0k 0.1%;Resistor_SMD:R_0805_2012Metric;4;1;4;R9, R16, R23, R30;PCB candidat / à qualifier
+cvio;R;100R;Resistor_SMD:R_0805_2012Metric;4;1;4;R7, R14, R21, R28;PCB candidat / à qualifier
+cvio;R;100k 0.1%;Resistor_SMD:R_0805_2012Metric;4;1;4;R4, R11, R18, R25;PCB candidat / à qualifier
+cvio;R;10k;Resistor_SMD:R_0805_2012Metric;2;1;2;R2, R3;PCB candidat / à qualifier
+cvio;R;150k 0.1%;Resistor_SMD:R_0805_2012Metric;4;1;4;R6, R13, R20, R27;PCB candidat / à qualifier
+cvio;R;1k;Resistor_SMD:R_0805_2012Metric;5;1;5;R1, R10, R17, R24, R31;PCB candidat / à qualifier
+cvio;R;40.0k 0.1%;Resistor_SMD:R_0805_2012Metric;4;1;4;R8, R15, R22, R29;PCB candidat / à qualifier
+cvio;R;60.0k 0.1%;Resistor_SMD:R_0805_2012Metric;4;1;4;R5, R12, R19, R26;PCB candidat / à qualifier
+cvio;TLV9004IDR;TLV9004IDR;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm;1;1;1;U3;PCB candidat / à qualifier
+facade_patch;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;36;1;36;Q1, Q2, Q3, Q4, Q5, Q6, Q7, Q8, Q9, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18, Q19, Q20, Q21, Q22, Q23, Q24, Q25, Q26, Q27, Q28, Q29, Q30, Q31, Q32, Q33, Q34, Q35, Q36;PCB candidat / à qualifier
+facade_patch;74HC595;74HC595 SRC0;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U1;PCB candidat / à qualifier
+facade_patch;74HC595;74HC595 SRC1;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U2;PCB candidat / à qualifier
+facade_patch;74HC595;74HC595 SRC2;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U3;PCB candidat / à qualifier
+facade_patch;74HC595;74HC595 SRC3;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U4;PCB candidat / à qualifier
+facade_patch;74HC595;74HC595 SRC4;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U5;PCB candidat / à qualifier
+facade_patch;74HCS165;74HCS165 DST0;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U6;PCB candidat / à qualifier
+facade_patch;74HCS165;74HCS165 DST1;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U7;PCB candidat / à qualifier
+facade_patch;74HCS165;74HCS165 DST2;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U8;PCB candidat / à qualifier
+facade_patch;74HCS165;74HCS165 DST3;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U9;PCB candidat / à qualifier
+facade_patch;74HCS165;74HCS165 DST4;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U10;PCB candidat / à qualifier
+facade_patch;74HCS165;74HCS165 DST5;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U11;PCB candidat / à qualifier
+facade_patch;74HCS165;74HCS165 DST6;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U12;PCB candidat / à qualifier
+facade_patch;74HCS165;74HCS165 DST7;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;1;U13;PCB candidat / à qualifier
+facade_patch;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;57;1;57;D37, D38, D39, D40, D41, D42, D43, D44, D45, D46, D47, D48, D49, D50, D51, D52, D53, D54, D55, D56, D57, D58, D59, D60, D61, D62, D63, D64, D65, D66, D67, D68, D69, D70, D71, D72, D73, D74, D75, D76, D77, D78, D79, D80, D81, D82, D83, D84, D85, D86, D87, D88, D89, D90, D91, D92, D93;PCB candidat / à qualifier
+facade_patch;C;100nF;Capacitor_SMD:C_0805_2012Metric;14;1;14;C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C12, C13, C14, C15;PCB candidat / à qualifier
+facade_patch;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;57;1;57;C16, C17, C18, C19, C20, C21, C22, C23, C24, C25, C26, C27, C28, C29, C30, C31, C32, C33, C34, C35, C36, C37, C38, C39, C40, C41, C42, C43, C44, C45, C46, C47, C48, C49, C50, C51, C52, C53, C54, C55, C56, C57, C58, C59, C60, C61, C62, C63, C64, C65, C66, C67, C68, C69, C70, C71, C72;PCB candidat / à qualifier
+facade_patch;CP;22uF;Capacitor_SMD:CP_Elec_5x5.8;1;1;1;C1;PCB candidat / à qualifier
+facade_patch;Conn_01x12;Depuis fond de panier;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;1;1;J1;PCB candidat / à qualifier
+facade_patch;R;0R;Resistor_SMD:R_0805_2012Metric;1;1;1;R1;PCB candidat / à qualifier
+facade_patch;R;100k;Resistor_SMD:R_0805_2012Metric;37;1;37;R2, R4, R6, R8, R10, R12, R14, R16, R18, R20, R22, R24, R26, R28, R30, R32, R34, R36, R38, R40, R42, R44, R46, R48, R50, R52, R54, R56, R58, R60, R62, R64, R66, R68, R70, R72, R74;PCB candidat / à qualifier
+facade_patch;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;57;1;57;R75, R77, R79, R81, R83, R85, R87, R89, R91, R93, R95, R97, R99, R101, R103, R105, R107, R109, R111, R113, R115, R117, R119, R121, R123, R125, R127, R129, R131, R133, R135, R137, R139, R141, R143, R145, R147, R149, R151, R153, R155, R157, R159, R161, R163, R165, R167, R169, R171, R173, R175, R177, R179, R181, R183, R185, R187;PCB candidat / à qualifier
+facade_patch;R;82k 1%;Resistor_SMD:R_0805_2012Metric;57;1;57;R76, R78, R80, R82, R84, R86, R88, R90, R92, R94, R96, R98, R100, R102, R104, R106, R108, R110, R112, R114, R116, R118, R120, R122, R124, R126, R128, R130, R132, R134, R136, R138, R140, R142, R144, R146, R148, R150, R152, R154, R156, R158, R160, R162, R164, R166, R168, R170, R172, R174, R176, R178, R180, R182, R184, R186, R188;PCB candidat / à qualifier
+facade_patch;RC3_Conn_10;Panel 11 DRUM patch;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J211;PCB candidat / à qualifier
+facade_patch;RC3_Conn_10;Panel 14 CV I/O patch;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J214;PCB candidat / à qualifier
+facade_patch;RC3_Conn_5;Panel 12 RHYTHM patch;Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical;1;1;1;J212;PCB candidat / à qualifier
+facade_patch;RC3_Conn_6;Panel 06 VCA patch;Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical;1;1;1;J206;PCB candidat / à qualifier
+facade_patch;RC3_Conn_6;Panel 13 LOOPER patch;Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical;1;1;1;J213;PCB candidat / à qualifier
+facade_patch;RC3_Conn_7;Panel 05 MIX patch;Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical;1;1;1;J205;PCB candidat / à qualifier
+facade_patch;RC3_Conn_7;Panel 09 FX patch;Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical;1;1;1;J209;PCB candidat / à qualifier
+facade_patch;RC3_Conn_8;Panel 01 VCO 2 patch;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;1;J201;PCB candidat / à qualifier
+facade_patch;RC3_Conn_8;Panel 02 VCF patch;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;1;J202;PCB candidat / à qualifier
+facade_patch;RC3_Conn_8;Panel 03 ENV patch;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;1;J203;PCB candidat / à qualifier
+facade_patch;RC3_Conn_8;Panel 04 LFO patch;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;1;J204;PCB candidat / à qualifier
+facade_patch;RC3_Conn_8;Panel 07 SEQ A patch;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;1;J207;PCB candidat / à qualifier
+facade_patch;RC3_Conn_8;Panel 08 SEQ B patch;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;1;J208;PCB candidat / à qualifier
+facade_patch;RC3_Conn_8;Panel 10 RANDOM patch;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;1;J210;PCB candidat / à qualifier
+facade_patch;RC3_Conn_9;Panel 00 VCO 1 patch;Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical;1;1;1;J200;PCB candidat / à qualifier
+facade_patch;RC3_Conn_9;Panel 15 UTIL patch;Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical;1;1;1;J215;PCB candidat / à qualifier
+facade_patch;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;36;1;36;R3, R5, R7, R9, R11, R13, R15, R17, R19, R21, R23, R25, R27, R29, R31, R33, R35, R37, R39, R41, R43, R45, R47, R49, R51, R53, R55, R57, R59, R61, R63, R65, R67, R69, R71, R73;PCB candidat / à qualifier
+face_maitre;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;1;C3;PCB candidat / à qualifier
+face_maitre;C;2.2uF film;Capacitor_SMD:C_0805_2012Metric;4;1;4;C1, C2, C5, C6;PCB candidat / à qualifier
+face_maitre;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8;1;1;1;C4;PCB candidat / à qualifier
+face_maitre;Conn_01x02;Entree bloc externe 12V SELV, fuse et anti-inversion externes;PATCHCORE:PATCHCORE_Power_2;1;1;1;J9;PCB candidat / à qualifier
+face_maitre;Conn_01x02;Vers buck du fond de panier;PATCHCORE:PATCHCORE_Power_2;1;1;1;J10;PCB candidat / à qualifier
+face_maitre;Conn_01x04;Audio depuis le fond de panier;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;1;J1;PCB candidat / à qualifier
+face_maitre;Conn_01x08;Module ampli casque 5V masse commune, entree AC 10k min (a qualifier);Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;1;J2;PCB candidat / à qualifier
+face_maitre;Conn_01x12;Afficheur 4 digits vers carte sequenceur;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;1;1;J7;PCB candidat / à qualifier
+face_maitre;Conn_01x12;Encodeur et transport vers fond de panier;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;1;1;J6;PCB candidat / à qualifier
+face_maitre;Conn_UART_Sunton;Ecran Sunton 7 pouces;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;1;J8;PCB candidat / à qualifier
+face_maitre;Jack_635_Stereo;Sortie casque;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;J3;PCB candidat / à qualifier
+face_maitre;Jack_635_Stereo;Sortie ligne L TS (ring non cable);PATCHCORE:PATCHCORE_Terminal_3;1;1;1;J4;PCB candidat / à qualifier
+face_maitre;Jack_635_Stereo;Sortie ligne R TS (ring non cable);PATCHCORE:PATCHCORE_Terminal_3;1;1;1;J5;PCB candidat / à qualifier
+face_maitre;LED;LED sous tension;LED_SMD:LED_0805_2012Metric;1;1;1;D1;PCB candidat / à qualifier
+face_maitre;Potentiometer;A10K piste A (volume G);PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV1;PCB candidat / à qualifier
+face_maitre;Potentiometer;A10K piste B (volume D);PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV2;PCB candidat / à qualifier
+face_maitre;R;100R;Resistor_SMD:R_0805_2012Metric;2;1;2;R1, R3;PCB candidat / à qualifier
+face_maitre;R;100k;Resistor_SMD:R_0805_2012Metric;2;1;2;R2, R4;PCB candidat / à qualifier
+face_maitre;R;2.2k;Resistor_SMD:R_0805_2012Metric;1;1;1;R5;PCB candidat / à qualifier
+face_maitre;RotaryEncoder_EC11;EC11 (Nav);PATCHCORE:PATCHCORE_Terminal_5;1;1;1;SW1;PCB candidat / à qualifier
+face_maitre;SW_Power;Interrupteur general;PATCHCORE:PATCHCORE_Power_4;1;1;1;SW9;PCB candidat / à qualifier
+face_maitre;SW_Push;F1;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW7;PCB candidat / à qualifier
+face_maitre;SW_Push;F2;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW8;PCB candidat / à qualifier
+face_maitre;SW_Push;Page;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW5;PCB candidat / à qualifier
+face_maitre;SW_Push;Rec;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW4;PCB candidat / à qualifier
+face_maitre;SW_Push;Run;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW2;PCB candidat / à qualifier
+face_maitre;SW_Push;Shift;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW6;PCB candidat / à qualifier
+face_maitre;SW_Push;Stop;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW3;PCB candidat / à qualifier
+looper_rp2350;C;100nF;Capacitor_SMD:C_0805_2012Metric;6;1;6;C1, C2, C4, C7, C12, C13;PCB candidat / à qualifier
+looper_rp2350;C;2.2uF film;Capacitor_SMD:C_0805_2012Metric;2;1;2;C9, C11;PCB candidat / à qualifier
+looper_rp2350;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;2;1;2;C8, C10;PCB candidat / à qualifier
+looper_rp2350;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8;3;1;3;C3, C5, C6;PCB candidat / à qualifier
+looper_rp2350;Conn_01x03;Alim analogique externe +/-12V;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;1;1;J4;PCB candidat / à qualifier
+looper_rp2350;Conn_01x03;Regulateur local 5V -> 3V3 (module);Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;1;1;J5;PCB candidat / à qualifier
+looper_rp2350;Conn_01x04;Depuis DAC principal (dry);Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;1;J2;PCB candidat / à qualifier
+looper_rp2350;Conn_01x04;Depuis backplane commande;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;1;J1;PCB candidat / à qualifier
+looper_rp2350;Conn_01x04;Oscillateur CMOS 12.288 MHz 3V3 (module);Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;1;J6;PCB candidat / à qualifier
+looper_rp2350;Conn_01x04;Vers face maitre (mix);Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;1;J3;PCB candidat / à qualifier
+looper_rp2350;Conn_01x08;PGA2350 TFT: GP24,25,26,27,28,29 + 5V/GND (module);Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;1;J9;PCB candidat / à qualifier
+looper_rp2350;Conn_01x08;PGA2350 harness: 5V, GND, GP5, GP16, GP17, GP18, GP19, GND;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;1;J8;PCB candidat / à qualifier
+looper_rp2350;Conn_01x08;TFT module ST7796S harness;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;1;J10;PCB candidat / à qualifier
+looper_rp2350;Conn_01x10;PGA2350 LEDs GP6/7/10/11/12/13/14/15;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J11;PCB candidat / à qualifier
+looper_rp2350;Conn_PCM5102A;PCM5102A module wet (VIN exact a qualifier);Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;1;1;J7;PCB candidat / à qualifier
+looper_rp2350;LED;LED piste 1 PLAY;LED_SMD:LED_0805_2012Metric;1;1;1;D1;PCB candidat / à qualifier
+looper_rp2350;LED;LED piste 1 REC;LED_SMD:LED_0805_2012Metric;1;1;1;D2;PCB candidat / à qualifier
+looper_rp2350;LED;LED piste 2 PLAY;LED_SMD:LED_0805_2012Metric;1;1;1;D3;PCB candidat / à qualifier
+looper_rp2350;LED;LED piste 2 REC;LED_SMD:LED_0805_2012Metric;1;1;1;D4;PCB candidat / à qualifier
+looper_rp2350;LED;LED piste 3 PLAY;LED_SMD:LED_0805_2012Metric;1;1;1;D5;PCB candidat / à qualifier
+looper_rp2350;LED;LED piste 3 REC;LED_SMD:LED_0805_2012Metric;1;1;1;D6;PCB candidat / à qualifier
+looper_rp2350;LED;LED piste 4 PLAY;LED_SMD:LED_0805_2012Metric;1;1;1;D7;PCB candidat / à qualifier
+looper_rp2350;LED;LED piste 4 REC;LED_SMD:LED_0805_2012Metric;1;1;1;D8;PCB candidat / à qualifier
+looper_rp2350;OPA4197IDR;OPA4197IDR;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm;1;1;1;U2;PCB candidat / à qualifier
+looper_rp2350;PCM1808PW;PCM1808PW;Package_SO:TSSOP-14_4.4x5mm_P0.65mm;1;1;1;U1;PCB candidat / à qualifier
+looper_rp2350;R;100R;Resistor_SMD:R_0805_2012Metric;2;1;2;R22, R28;PCB candidat / à qualifier
+looper_rp2350;R;10k;Resistor_SMD:R_0805_2012Metric;4;1;4;R1, R2, R3, R8;PCB candidat / à qualifier
+looper_rp2350;R;11k 1%;Resistor_SMD:R_0805_2012Metric;2;1;2;R19, R25;PCB candidat / à qualifier
+looper_rp2350;R;18k 1%;Resistor_SMD:R_0805_2012Metric;2;1;2;R5, R7;PCB candidat / à qualifier
+looper_rp2350;R;1k;Resistor_SMD:R_0805_2012Metric;8;1;8;R9, R10, R11, R12, R13, R14, R15, R16;PCB candidat / à qualifier
+looper_rp2350;R;22k 1%;Resistor_SMD:R_0805_2012Metric;10;1;10;R4, R6, R17, R18, R20, R21, R23, R24, R26, R27;PCB candidat / à qualifier
+panel_cvio;RC3_Conn_10;MATRIX J214;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J3;PCB candidat / à qualifier
+panel_cvio;RC3_Conn_10;TR14 J4;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J2;PCB candidat / à qualifier
+panel_cvio;RC3_Conn_10;TR14 J5;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J4;PCB candidat / à qualifier
+panel_cvio;RC3_Conn_20;TR14 J3;Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical;1;1;1;J1;PCB candidat / à qualifier
+panel_cvio;RC3_Conn_3;CVIO J10;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;1;1;JCV10;PCB candidat / à qualifier
+panel_cvio;RC3_Conn_3;CVIO J11;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;1;1;JCV11;PCB candidat / à qualifier
+panel_cvio;RC3_Conn_3;CVIO J12;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;1;1;JCV12;PCB candidat / à qualifier
+panel_cvio;RC3_Conn_3;CVIO J13;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;1;1;JCV13;PCB candidat / à qualifier
+panel_cvio;RC3_Conn_3;CVIO J6;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;1;1;JCV6;PCB candidat / à qualifier
+panel_cvio;RC3_Conn_3;CVIO J7;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;1;1;JCV7;PCB candidat / à qualifier
+panel_cvio;RC3_Conn_3;CVIO J8;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;1;1;JCV8;PCB candidat / à qualifier
+panel_cvio;RC3_Conn_3;CVIO J9;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;1;1;JCV9;PCB candidat / à qualifier
+panel_cvio;RC3_Jack;IN 1 actual CV;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;CVIN1;PCB candidat / à qualifier
+panel_cvio;RC3_Jack;IN 2 actual CV;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;CVIN2;PCB candidat / à qualifier
+panel_cvio;RC3_Jack;IN 3 actual CV;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;CVIN3;PCB candidat / à qualifier
+panel_cvio;RC3_Jack;IN 4 actual CV;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;CVIN4;PCB candidat / à qualifier
+panel_cvio;RC3_Jack;OUT 1 actual CV;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;CVOUT1;PCB candidat / à qualifier
+panel_cvio;RC3_Jack;OUT 2 actual CV;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;CVOUT2;PCB candidat / à qualifier
+panel_cvio;RC3_Jack;OUT 3 actual CV;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;CVOUT3;PCB candidat / à qualifier
+panel_cvio;RC3_Jack;OUT 4 actual CV;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;CVOUT4;PCB candidat / à qualifier
+panel_cvio;RC3_Jack;SRC33_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO1;PCB candidat / à qualifier
+panel_cvio;RC3_Jack;SRC34_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO2;PCB candidat / à qualifier
+panel_cvio;RC3_Jack;SRC35_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO3;PCB candidat / à qualifier
+panel_cvio;RC3_Jack;SRC36_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO4;PCB candidat / à qualifier
+panel_cvio;RC3_Jack;Vers Out A;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI1;PCB candidat / à qualifier
+panel_cvio;RC3_Jack;Vers Out B;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI2;PCB candidat / à qualifier
+panel_cvio;RC3_Jack;Vers Out C;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI3;PCB candidat / à qualifier
+panel_cvio;RC3_Jack;Vers Out D;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI4;PCB candidat / à qualifier
+panel_cvio;RC3_LED;Source LED 1;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT1;PCB candidat / à qualifier
+panel_cvio;RC3_LED;Source LED 2;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT2;PCB candidat / à qualifier
+panel_cvio;RC3_LED;Source LED 3;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT3;PCB candidat / à qualifier
+panel_cvio;RC3_LED;Source LED 4;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT4;PCB candidat / à qualifier
+panel_cvio;RC3_Term_2;A uni/bi;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW1;PCB candidat / à qualifier
+panel_cvio;RC3_Term_2;B uni/bi;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW2;PCB candidat / à qualifier
+panel_cvio;RC3_Term_2;C uni/bi;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW3;PCB candidat / à qualifier
+panel_cvio;RC3_Term_2;D uni/bi;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW4;PCB candidat / à qualifier
+panel_cvio;RC3_Term_2;In A att;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW5;PCB candidat / à qualifier
+panel_cvio;RC3_Term_2;In B att;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW6;PCB candidat / à qualifier
+panel_cvio;RC3_Term_2;In C att;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW7;PCB candidat / à qualifier
+panel_cvio;RC3_Term_2;Quantize;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW8;PCB candidat / à qualifier
+panel_cvio;RC3_Term_3;In A B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV5;PCB candidat / à qualifier
+panel_cvio;RC3_Term_3;In B B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV6;PCB candidat / à qualifier
+panel_cvio;RC3_Term_3;In C B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV7;PCB candidat / à qualifier
+panel_cvio;RC3_Term_3;In D B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV8;PCB candidat / à qualifier
+panel_cvio;RC3_Term_3;Out A B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV1;PCB candidat / à qualifier
+panel_cvio;RC3_Term_3;Out B B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV2;PCB candidat / à qualifier
+panel_cvio;RC3_Term_3;Out C B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV3;PCB candidat / à qualifier
+panel_cvio;RC3_Term_3;Out D B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV4;PCB candidat / à qualifier
+panel_drum;RC3_Conn_10;MATRIX J211;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J3;PCB candidat / à qualifier
+panel_drum;RC3_Conn_10;TR11 J4;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J2;PCB candidat / à qualifier
+panel_drum;RC3_Conn_10;TR11 J5;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J4;PCB candidat / à qualifier
+panel_drum;RC3_Conn_20;TR11 J3;Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical;1;1;1;J1;PCB candidat / à qualifier
+panel_drum;RC3_Jack;Hats;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI3;PCB candidat / à qualifier
+panel_drum;RC3_Jack;Kick;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI1;PCB candidat / à qualifier
+panel_drum;RC3_Jack;Perc;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI4;PCB candidat / à qualifier
+panel_drum;RC3_Jack;SRC29_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO1;PCB candidat / à qualifier
+panel_drum;RC3_Jack;SRC30_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO2;PCB candidat / à qualifier
+panel_drum;RC3_Jack;SRC31_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO3;PCB candidat / à qualifier
+panel_drum;RC3_Jack;SRC32_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO4;PCB candidat / à qualifier
+panel_drum;RC3_Jack;Snare;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI2;PCB candidat / à qualifier
+panel_drum;RC3_LED;Source LED 1;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT1;PCB candidat / à qualifier
+panel_drum;RC3_LED;Source LED 2;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT2;PCB candidat / à qualifier
+panel_drum;RC3_LED;Source LED 3;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT3;PCB candidat / à qualifier
+panel_drum;RC3_LED;Source LED 4;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT4;PCB candidat / à qualifier
+panel_drum;RC3_Term_2;Accent;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW5;PCB candidat / à qualifier
+panel_drum;RC3_Term_2;Hat Choke;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW3;PCB candidat / à qualifier
+panel_drum;RC3_Term_2;Kick 909;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW1;PCB candidat / à qualifier
+panel_drum;RC3_Term_2;Mute H;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW8;PCB candidat / à qualifier
+panel_drum;RC3_Term_2;Mute K;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW6;PCB candidat / à qualifier
+panel_drum;RC3_Term_2;Mute S;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW7;PCB candidat / à qualifier
+panel_drum;RC3_Term_2;Perc Alt;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW4;PCB candidat / à qualifier
+panel_drum;RC3_Term_2;Snr Noise;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW2;PCB candidat / à qualifier
+panel_drum;RC3_Term_3;Hat Cl B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV8;PCB candidat / à qualifier
+panel_drum;RC3_Term_3;Hat Op B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV9;PCB candidat / à qualifier
+panel_drum;RC3_Term_3;Hat Tone B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV7;PCB candidat / à qualifier
+panel_drum;RC3_Term_3;Kick Dec B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV2;PCB candidat / à qualifier
+panel_drum;RC3_Term_3;Kick Drive B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV3;PCB candidat / à qualifier
+panel_drum;RC3_Term_3;Kick Tune B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV1;PCB candidat / à qualifier
+panel_drum;RC3_Term_3;Perc Dec B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV11;PCB candidat / à qualifier
+panel_drum;RC3_Term_3;Perc Tone B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV10;PCB candidat / à qualifier
+panel_drum;RC3_Term_3;Perc Type B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV12;PCB candidat / à qualifier
+panel_drum;RC3_Term_3;Snr Dec B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV6;PCB candidat / à qualifier
+panel_drum;RC3_Term_3;Snr Snap B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV5;PCB candidat / à qualifier
+panel_drum;RC3_Term_3;Snr Tune B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV4;PCB candidat / à qualifier
+panel_env;RC3_Conn_10;TR3 J4;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J2;PCB candidat / à qualifier
+panel_env;RC3_Conn_10;TR3 J5;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J4;PCB candidat / à qualifier
+panel_env;RC3_Conn_20;TR3 J3;Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical;1;1;1;J1;PCB candidat / à qualifier
+panel_env;RC3_Conn_8;MATRIX J203;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;1;J3;PCB candidat / à qualifier
+panel_env;RC3_Jack;Gate;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI1;PCB candidat / à qualifier
+panel_env;RC3_Jack;Retrig;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI2;PCB candidat / à qualifier
+panel_env;RC3_Jack;SRC10_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO1;PCB candidat / à qualifier
+panel_env;RC3_Jack;SRC11_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO2;PCB candidat / à qualifier
+panel_env;RC3_Jack;SRC16_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO3;PCB candidat / à qualifier
+panel_env;RC3_Jack;Velocity;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI3;PCB candidat / à qualifier
+panel_env;RC3_LED;Source LED 1;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT1;PCB candidat / à qualifier
+panel_env;RC3_LED;Source LED 2;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT2;PCB candidat / à qualifier
+panel_env;RC3_LED;Source LED 3;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT3;PCB candidat / à qualifier
+panel_env;RC3_Term_2;Expo;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW3;PCB candidat / à qualifier
+panel_env;RC3_Term_2;Loop;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW1;PCB candidat / à qualifier
+panel_env;RC3_Term_2;Retrig;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW2;PCB candidat / à qualifier
+panel_env;RC3_Term_3;VCA A B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV5;PCB candidat / à qualifier
+panel_env;RC3_Term_3;VCA D B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV6;PCB candidat / à qualifier
+panel_env;RC3_Term_3;VCA R B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV8;PCB candidat / à qualifier
+panel_env;RC3_Term_3;VCA S B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV7;PCB candidat / à qualifier
+panel_env;RC3_Term_3;VCF A B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV1;PCB candidat / à qualifier
+panel_env;RC3_Term_3;VCF D B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV2;PCB candidat / à qualifier
+panel_env;RC3_Term_3;VCF R B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV4;PCB candidat / à qualifier
+panel_env;RC3_Term_3;VCF S B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV3;PCB candidat / à qualifier
+panel_env;RC3_Term_3;Vel VCA B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV10;PCB candidat / à qualifier
+panel_env;RC3_Term_3;Vel VCF B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV9;PCB candidat / à qualifier
+panel_fx;RC3_Conn_10;TR9 J4;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J2;PCB candidat / à qualifier
+panel_fx;RC3_Conn_10;TR9 J5;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J4;PCB candidat / à qualifier
+panel_fx;RC3_Conn_20;TR9 J3;Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical;1;1;1;J1;PCB candidat / à qualifier
+panel_fx;RC3_Conn_7;MATRIX J209;Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical;1;1;1;J3;PCB candidat / à qualifier
+panel_fx;RC3_Jack;Audio;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI1;PCB candidat / à qualifier
+panel_fx;RC3_Jack;Depth;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI4;PCB candidat / à qualifier
+panel_fx;RC3_Jack;Fdbk;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI3;PCB candidat / à qualifier
+panel_fx;RC3_Jack;SRC09_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO1;PCB candidat / à qualifier
+panel_fx;RC3_Jack;Time;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI2;PCB candidat / à qualifier
+panel_fx;RC3_LED;Source LED 1;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT1;PCB candidat / à qualifier
+panel_fx;RC3_Term_2;Bypass;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW3;PCB candidat / à qualifier
+panel_fx;RC3_Term_2;Ping;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW2;PCB candidat / à qualifier
+panel_fx;RC3_Term_2;Sync;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW1;PCB candidat / à qualifier
+panel_fx;RC3_Term_3;Ch Depth B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV4;PCB candidat / à qualifier
+panel_fx;RC3_Term_3;Ch Rate B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV3;PCB candidat / à qualifier
+panel_fx;RC3_Term_3;Feedback B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV2;PCB candidat / à qualifier
+panel_fx;RC3_Term_3;Time B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV1;PCB candidat / à qualifier
+panel_lfo;RC3_Conn_10;TR4 J4;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J2;PCB candidat / à qualifier
+panel_lfo;RC3_Conn_10;TR4 J5;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J4;PCB candidat / à qualifier
+panel_lfo;RC3_Conn_20;TR4 J3;Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical;1;1;1;J1;PCB candidat / à qualifier
+panel_lfo;RC3_Conn_8;MATRIX J204;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;1;J3;PCB candidat / à qualifier
+panel_lfo;RC3_Jack;Clock;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI4;PCB candidat / à qualifier
+panel_lfo;RC3_Jack;L1 Rate;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI1;PCB candidat / à qualifier
+panel_lfo;RC3_Jack;L2 Rate;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI2;PCB candidat / à qualifier
+panel_lfo;RC3_Jack;Reset;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI3;PCB candidat / à qualifier
+panel_lfo;RC3_Jack;SRC12_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO1;PCB candidat / à qualifier
+panel_lfo;RC3_Jack;SRC13_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO2;PCB candidat / à qualifier
+panel_lfo;RC3_LED;Source LED 1;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT1;PCB candidat / à qualifier
+panel_lfo;RC3_LED;Source LED 2;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT2;PCB candidat / à qualifier
+panel_lfo;RC3_Term_2;L1 Sync;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW2;PCB candidat / à qualifier
+panel_lfo;RC3_Term_2;L1 Wave;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW1;PCB candidat / à qualifier
+panel_lfo;RC3_Term_2;L2 Sync;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW4;PCB candidat / à qualifier
+panel_lfo;RC3_Term_2;L2 Wave;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW3;PCB candidat / à qualifier
+panel_lfo;RC3_Term_3;L1 Filter B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV3;PCB candidat / à qualifier
+panel_lfo;RC3_Term_3;L1 Pitch B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV2;PCB candidat / à qualifier
+panel_lfo;RC3_Term_3;L1 Rate B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV1;PCB candidat / à qualifier
+panel_lfo;RC3_Term_3;L2 Filter B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV6;PCB candidat / à qualifier
+panel_lfo;RC3_Term_3;L2 Pitch B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV5;PCB candidat / à qualifier
+panel_lfo;RC3_Term_3;L2 Rate B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV4;PCB candidat / à qualifier
+panel_loop;RC3_Conn_10;TR13 J4;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J2;PCB candidat / à qualifier
+panel_loop;RC3_Conn_20;TR13 J3;Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical;1;1;1;J1;PCB candidat / à qualifier
+panel_loop;RC3_Conn_6;MATRIX J213;Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical;1;1;1;J3;PCB candidat / à qualifier
+panel_loop;RC3_Jack;Clear;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI4;PCB candidat / à qualifier
+panel_loop;RC3_Jack;Overdub;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI3;PCB candidat / à qualifier
+panel_loop;RC3_Jack;Play;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI2;PCB candidat / à qualifier
+panel_loop;RC3_Jack;Rec;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI1;PCB candidat / à qualifier
+panel_loop;RC3_Term_2;Demi-vitesse;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW7;PCB candidat / à qualifier
+panel_loop;RC3_Term_2;Inverse;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW6;PCB candidat / à qualifier
+panel_loop;RC3_Term_2;Piste 1;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW1;PCB candidat / à qualifier
+panel_loop;RC3_Term_2;Piste 2;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW2;PCB candidat / à qualifier
+panel_loop;RC3_Term_2;Piste 3;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW3;PCB candidat / à qualifier
+panel_loop;RC3_Term_2;Piste 4;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW4;PCB candidat / à qualifier
+panel_loop;RC3_Term_2;Sauver;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW8;PCB candidat / à qualifier
+panel_loop;RC3_Term_2;Sync;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW5;PCB candidat / à qualifier
+panel_loop;RC3_Term_3;Entree B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV6;PCB candidat / à qualifier
+panel_loop;RC3_Term_3;Fondu B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV7;PCB candidat / à qualifier
+panel_loop;RC3_Term_3;Longueur B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV5;PCB candidat / à qualifier
+panel_loop;RC3_Term_3;Piste 1 B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV1;PCB candidat / à qualifier
+panel_loop;RC3_Term_3;Piste 2 B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV2;PCB candidat / à qualifier
+panel_loop;RC3_Term_3;Piste 3 B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV3;PCB candidat / à qualifier
+panel_loop;RC3_Term_3;Piste 4 B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV4;PCB candidat / à qualifier
+panel_loop;RC3_Term_3;Vitesse B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV8;PCB candidat / à qualifier
+panel_mix;RC3_Conn_10;TR5 J4;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J2;PCB candidat / à qualifier
+panel_mix;RC3_Conn_10;TR5 J5;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J4;PCB candidat / à qualifier
+panel_mix;RC3_Conn_20;TR5 J3;Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical;1;1;1;J1;PCB candidat / à qualifier
+panel_mix;RC3_Conn_7;MATRIX J205;Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical;1;1;1;J3;PCB candidat / à qualifier
+panel_mix;RC3_Jack;Mix A;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI1;PCB candidat / à qualifier
+panel_mix;RC3_Jack;Mix B;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI2;PCB candidat / à qualifier
+panel_mix;RC3_Jack;Mix C;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI3;PCB candidat / à qualifier
+panel_mix;RC3_Jack;SRC05_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO1;PCB candidat / à qualifier
+panel_mix;RC3_Jack;SRC18_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO2;PCB candidat / à qualifier
+panel_mix;RC3_LED;Source LED 1;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT1;PCB candidat / à qualifier
+panel_mix;RC3_LED;Source LED 2;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT2;PCB candidat / à qualifier
+panel_mix;RC3_Term_2;Ext Gain;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW2;PCB candidat / à qualifier
+panel_mix;RC3_Term_2;Mono;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW3;PCB candidat / à qualifier
+panel_mix;RC3_Term_2;Noise Col;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW1;PCB candidat / à qualifier
+panel_mix;RC3_Term_3;Chorus B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV6;PCB candidat / à qualifier
+panel_mix;RC3_Term_3;Delay B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV7;PCB candidat / à qualifier
+panel_mix;RC3_Term_3;Ext B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV4;PCB candidat / à qualifier
+panel_mix;RC3_Term_3;Master B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV5;PCB candidat / à qualifier
+panel_mix;RC3_Term_3;Noise B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV3;PCB candidat / à qualifier
+panel_mix;RC3_Term_3;VCO 1 B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV1;PCB candidat / à qualifier
+panel_mix;RC3_Term_3;VCO 2 B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV2;PCB candidat / à qualifier
+panel_rhythm;RC3_Conn_10;TR12 J4;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J2;PCB candidat / à qualifier
+panel_rhythm;RC3_Conn_20;TR12 J3;Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical;1;1;1;J1;PCB candidat / à qualifier
+panel_rhythm;RC3_Conn_5;MATRIX J212;Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical;1;1;1;J3;PCB candidat / à qualifier
+panel_rhythm;RC3_Jack;Clock;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI1;PCB candidat / à qualifier
+panel_rhythm;RC3_Jack;Fill CV;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI3;PCB candidat / à qualifier
+panel_rhythm;RC3_Jack;Reset;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI2;PCB candidat / à qualifier
+panel_rhythm;RC3_Term_2;/2;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW3;PCB candidat / à qualifier
+panel_rhythm;RC3_Term_2;Mute H;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW7;PCB candidat / à qualifier
+panel_rhythm;RC3_Term_2;Mute K;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW5;PCB candidat / à qualifier
+panel_rhythm;RC3_Term_2;Mute P;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW8;PCB candidat / à qualifier
+panel_rhythm;RC3_Term_2;Mute S;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW6;PCB candidat / à qualifier
+panel_rhythm;RC3_Term_2;Run;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW1;PCB candidat / à qualifier
+panel_rhythm;RC3_Term_2;Swing;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW4;PCB candidat / à qualifier
+panel_rhythm;RC3_Term_2;x2;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW2;PCB candidat / à qualifier
+panel_rhythm;RC3_Term_3;H Fill B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV8;PCB candidat / à qualifier
+panel_rhythm;RC3_Term_3;H Len B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV7;PCB candidat / à qualifier
+panel_rhythm;RC3_Term_3;H Rot B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV9;PCB candidat / à qualifier
+panel_rhythm;RC3_Term_3;K Fill B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV2;PCB candidat / à qualifier
+panel_rhythm;RC3_Term_3;K Len B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV1;PCB candidat / à qualifier
+panel_rhythm;RC3_Term_3;K Rot B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV3;PCB candidat / à qualifier
+panel_rhythm;RC3_Term_3;P Fill B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV11;PCB candidat / à qualifier
+panel_rhythm;RC3_Term_3;P Len B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV10;PCB candidat / à qualifier
+panel_rhythm;RC3_Term_3;P Rot B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV12;PCB candidat / à qualifier
+panel_rhythm;RC3_Term_3;S Fill B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV5;PCB candidat / à qualifier
+panel_rhythm;RC3_Term_3;S Len B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV4;PCB candidat / à qualifier
+panel_rhythm;RC3_Term_3;S Rot B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV6;PCB candidat / à qualifier
+panel_rnd;RC3_Conn_10;TR10 J4;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J2;PCB candidat / à qualifier
+panel_rnd;RC3_Conn_10;TR10 J5;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J4;PCB candidat / à qualifier
+panel_rnd;RC3_Conn_20;TR10 J3;Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical;1;1;1;J1;PCB candidat / à qualifier
+panel_rnd;RC3_Conn_8;MATRIX J210;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;1;J3;PCB candidat / à qualifier
+panel_rnd;RC3_Jack;S&H In;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI2;PCB candidat / à qualifier
+panel_rnd;RC3_Jack;SRC19_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO1;PCB candidat / à qualifier
+panel_rnd;RC3_Jack;SRC20_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO2;PCB candidat / à qualifier
+panel_rnd;RC3_Jack;SRC21_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO3;PCB candidat / à qualifier
+panel_rnd;RC3_Jack;Slew In;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI3;PCB candidat / à qualifier
+panel_rnd;RC3_Jack;Trig;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI1;PCB candidat / à qualifier
+panel_rnd;RC3_LED;Source LED 1;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT1;PCB candidat / à qualifier
+panel_rnd;RC3_LED;Source LED 2;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT2;PCB candidat / à qualifier
+panel_rnd;RC3_LED;Source LED 3;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT3;PCB candidat / à qualifier
+panel_rnd;RC3_Term_2;Loop;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW3;PCB candidat / à qualifier
+panel_rnd;RC3_Term_2;Quantize;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW2;PCB candidat / à qualifier
+panel_rnd;RC3_Term_2;Source;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW1;PCB candidat / à qualifier
+panel_rnd;RC3_Term_3;Prob B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV4;PCB candidat / à qualifier
+panel_rnd;RC3_Term_3;Range B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV2;PCB candidat / à qualifier
+panel_rnd;RC3_Term_3;Rate B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV1;PCB candidat / à qualifier
+panel_rnd;RC3_Term_3;Slew B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV3;PCB candidat / à qualifier
+panel_seqa;RC3_Conn_10;SEQUENCEUR J2;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J5;PCB candidat / à qualifier
+panel_seqa;RC3_Conn_10;TR7 J4;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J2;PCB candidat / à qualifier
+panel_seqa;RC3_Conn_10;TR7 J5;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J4;PCB candidat / à qualifier
+panel_seqa;RC3_Conn_20;TR7 J3;Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical;1;1;1;J1;PCB candidat / à qualifier
+panel_seqa;RC3_Conn_8;MATRIX J207;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;1;J3;PCB candidat / à qualifier
+panel_seqa;RC3_Jack;Clock;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI1;PCB candidat / à qualifier
+panel_seqa;RC3_Jack;Reset;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI2;PCB candidat / à qualifier
+panel_seqa;RC3_Jack;SRC14_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO1;PCB candidat / à qualifier
+panel_seqa;RC3_Jack;SRC15_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO2;PCB candidat / à qualifier
+panel_seqa;RC3_Jack;SRC28_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO3;PCB candidat / à qualifier
+panel_seqa;RC3_Jack;Transp.;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI3;PCB candidat / à qualifier
+panel_seqa;RC3_LED;Source LED 1;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT1;PCB candidat / à qualifier
+panel_seqa;RC3_LED;Source LED 2;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT2;PCB candidat / à qualifier
+panel_seqa;RC3_LED;Source LED 3;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT3;PCB candidat / à qualifier
+panel_seqa;RC3_LED;Step 1;PATCHCORE:PATCHCORE_LED3;1;1;1;DSTEP1;PCB candidat / à qualifier
+panel_seqa;RC3_LED;Step 2;PATCHCORE:PATCHCORE_LED3;1;1;1;DSTEP2;PCB candidat / à qualifier
+panel_seqa;RC3_LED;Step 3;PATCHCORE:PATCHCORE_LED3;1;1;1;DSTEP3;PCB candidat / à qualifier
+panel_seqa;RC3_LED;Step 4;PATCHCORE:PATCHCORE_LED3;1;1;1;DSTEP4;PCB candidat / à qualifier
+panel_seqa;RC3_LED;Step 5;PATCHCORE:PATCHCORE_LED3;1;1;1;DSTEP5;PCB candidat / à qualifier
+panel_seqa;RC3_LED;Step 6;PATCHCORE:PATCHCORE_LED3;1;1;1;DSTEP6;PCB candidat / à qualifier
+panel_seqa;RC3_LED;Step 7;PATCHCORE:PATCHCORE_LED3;1;1;1;DSTEP7;PCB candidat / à qualifier
+panel_seqa;RC3_LED;Step 8;PATCHCORE:PATCHCORE_LED3;1;1;1;DSTEP8;PCB candidat / à qualifier
+panel_seqa;RC3_Term_2;1;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW1;PCB candidat / à qualifier
+panel_seqa;RC3_Term_2;2;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW2;PCB candidat / à qualifier
+panel_seqa;RC3_Term_2;3;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW3;PCB candidat / à qualifier
+panel_seqa;RC3_Term_2;4;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW4;PCB candidat / à qualifier
+panel_seqa;RC3_Term_2;5;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW5;PCB candidat / à qualifier
+panel_seqa;RC3_Term_2;6;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW6;PCB candidat / à qualifier
+panel_seqa;RC3_Term_2;7;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW7;PCB candidat / à qualifier
+panel_seqa;RC3_Term_2;8;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW8;PCB candidat / à qualifier
+panel_seqa;RC3_Term_3;1 B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV1;PCB candidat / à qualifier
+panel_seqa;RC3_Term_3;2 B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV2;PCB candidat / à qualifier
+panel_seqa;RC3_Term_3;3 B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV3;PCB candidat / à qualifier
+panel_seqa;RC3_Term_3;4 B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV4;PCB candidat / à qualifier
+panel_seqa;RC3_Term_3;5 B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV5;PCB candidat / à qualifier
+panel_seqa;RC3_Term_3;6 B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV6;PCB candidat / à qualifier
+panel_seqa;RC3_Term_3;7 B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV7;PCB candidat / à qualifier
+panel_seqa;RC3_Term_3;8 B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV8;PCB candidat / à qualifier
+panel_seqa;RC3_Term_3;Gate Len B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV11;PCB candidat / à qualifier
+panel_seqa;RC3_Term_3;Swing B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV10;PCB candidat / à qualifier
+panel_seqa;RC3_Term_3;Tempo B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV9;PCB candidat / à qualifier
+panel_seqb;RC3_Conn_10;SEQUENCEUR J3;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J5;PCB candidat / à qualifier
+panel_seqb;RC3_Conn_10;TR8 J4;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J2;PCB candidat / à qualifier
+panel_seqb;RC3_Conn_10;TR8 J5;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J4;PCB candidat / à qualifier
+panel_seqb;RC3_Conn_20;TR8 J3;Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical;1;1;1;J1;PCB candidat / à qualifier
+panel_seqb;RC3_Conn_8;MATRIX J208;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;1;J3;PCB candidat / à qualifier
+panel_seqb;RC3_Jack;Len CV;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI1;PCB candidat / à qualifier
+panel_seqb;RC3_Jack;SRC25_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO1;PCB candidat / à qualifier
+panel_seqb;RC3_Jack;SRC26_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO2;PCB candidat / à qualifier
+panel_seqb;RC3_Jack;SRC27_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO3;PCB candidat / à qualifier
+panel_seqb;RC3_Jack;Slide;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI2;PCB candidat / à qualifier
+panel_seqb;RC3_Jack;Transp. 2;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI3;PCB candidat / à qualifier
+panel_seqb;RC3_LED;Source LED 1;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT1;PCB candidat / à qualifier
+panel_seqb;RC3_LED;Source LED 2;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT2;PCB candidat / à qualifier
+panel_seqb;RC3_LED;Source LED 3;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT3;PCB candidat / à qualifier
+panel_seqb;RC3_LED;Step 1;PATCHCORE:PATCHCORE_LED3;1;1;1;DSTEP1;PCB candidat / à qualifier
+panel_seqb;RC3_LED;Step 2;PATCHCORE:PATCHCORE_LED3;1;1;1;DSTEP2;PCB candidat / à qualifier
+panel_seqb;RC3_LED;Step 3;PATCHCORE:PATCHCORE_LED3;1;1;1;DSTEP3;PCB candidat / à qualifier
+panel_seqb;RC3_LED;Step 4;PATCHCORE:PATCHCORE_LED3;1;1;1;DSTEP4;PCB candidat / à qualifier
+panel_seqb;RC3_LED;Step 5;PATCHCORE:PATCHCORE_LED3;1;1;1;DSTEP5;PCB candidat / à qualifier
+panel_seqb;RC3_LED;Step 6;PATCHCORE:PATCHCORE_LED3;1;1;1;DSTEP6;PCB candidat / à qualifier
+panel_seqb;RC3_LED;Step 7;PATCHCORE:PATCHCORE_LED3;1;1;1;DSTEP7;PCB candidat / à qualifier
+panel_seqb;RC3_LED;Step 8;PATCHCORE:PATCHCORE_LED3;1;1;1;DSTEP8;PCB candidat / à qualifier
+panel_seqb;RC3_Term_2;10;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW2;PCB candidat / à qualifier
+panel_seqb;RC3_Term_2;11;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW3;PCB candidat / à qualifier
+panel_seqb;RC3_Term_2;12;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW4;PCB candidat / à qualifier
+panel_seqb;RC3_Term_2;13;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW5;PCB candidat / à qualifier
+panel_seqb;RC3_Term_2;14;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW6;PCB candidat / à qualifier
+panel_seqb;RC3_Term_2;15;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW7;PCB candidat / à qualifier
+panel_seqb;RC3_Term_2;16;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW8;PCB candidat / à qualifier
+panel_seqb;RC3_Term_2;9;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW1;PCB candidat / à qualifier
+panel_seqb;RC3_Term_3;10 B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV2;PCB candidat / à qualifier
+panel_seqb;RC3_Term_3;11 B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV3;PCB candidat / à qualifier
+panel_seqb;RC3_Term_3;12 B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV4;PCB candidat / à qualifier
+panel_seqb;RC3_Term_3;13 B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV5;PCB candidat / à qualifier
+panel_seqb;RC3_Term_3;14 B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV6;PCB candidat / à qualifier
+panel_seqb;RC3_Term_3;15 B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV7;PCB candidat / à qualifier
+panel_seqb;RC3_Term_3;16 B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV8;PCB candidat / à qualifier
+panel_seqb;RC3_Term_3;9 B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV1;PCB candidat / à qualifier
+panel_seqb;RC3_Term_3;Dir B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV10;PCB candidat / à qualifier
+panel_seqb;RC3_Term_3;Length B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV9;PCB candidat / à qualifier
+panel_seqb;RC3_Term_3;Slide B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV11;PCB candidat / à qualifier
+panel_util;RC3_Conn_10;TR15 J4;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J2;PCB candidat / à qualifier
+panel_util;RC3_Conn_10;TR15 J5;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J4;PCB candidat / à qualifier
+panel_util;RC3_Conn_20;TR15 J3;Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical;1;1;1;J1;PCB candidat / à qualifier
+panel_util;RC3_Conn_9;MATRIX J215;Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical;1;1;1;J3;PCB candidat / à qualifier
+panel_util;RC3_Jack;Att A;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI1;PCB candidat / à qualifier
+panel_util;RC3_Jack;Att B;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI2;PCB candidat / à qualifier
+panel_util;RC3_Jack;Mix A;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI3;PCB candidat / à qualifier
+panel_util;RC3_Jack;Mix B;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI4;PCB candidat / à qualifier
+panel_util;RC3_Jack;SRC22_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO1;PCB candidat / à qualifier
+panel_util;RC3_Jack;SRC23_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO2;PCB candidat / à qualifier
+panel_util;RC3_Jack;SRC24_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO3;PCB candidat / à qualifier
+panel_util;RC3_LED;Source LED 1;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT1;PCB candidat / à qualifier
+panel_util;RC3_LED;Source LED 2;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT2;PCB candidat / à qualifier
+panel_util;RC3_LED;Source LED 3;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT3;PCB candidat / à qualifier
+panel_util;RC3_Term_2;DC;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW3;PCB candidat / à qualifier
+panel_util;RC3_Term_2;Inv A;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW1;PCB candidat / à qualifier
+panel_util;RC3_Term_2;Inv B;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW2;PCB candidat / à qualifier
+panel_util;RC3_Term_3;Att A B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV1;PCB candidat / à qualifier
+panel_util;RC3_Term_3;Att B B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV2;PCB candidat / à qualifier
+panel_util;RC3_Term_3;CV Mix B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV4;PCB candidat / à qualifier
+panel_util;RC3_Term_3;Offset B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV3;PCB candidat / à qualifier
+panel_vca;RC3_Conn_10;TR6 J4;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J2;PCB candidat / à qualifier
+panel_vca;RC3_Conn_10;TR6 J5;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J4;PCB candidat / à qualifier
+panel_vca;RC3_Conn_20;TR6 J3;Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical;1;1;1;J1;PCB candidat / à qualifier
+panel_vca;RC3_Conn_6;MATRIX J206;Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical;1;1;1;J3;PCB candidat / à qualifier
+panel_vca;RC3_Jack;Audio;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI1;PCB candidat / à qualifier
+panel_vca;RC3_Jack;CV;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI2;PCB candidat / à qualifier
+panel_vca;RC3_Jack;Gain CV;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI3;PCB candidat / à qualifier
+panel_vca;RC3_Jack;SRC07_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO1;PCB candidat / à qualifier
+panel_vca;RC3_LED;Source LED 1;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT1;PCB candidat / à qualifier
+panel_vca;RC3_Term_2;Bypass;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW3;PCB candidat / à qualifier
+panel_vca;RC3_Term_2;Drive;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW2;PCB candidat / à qualifier
+panel_vca;RC3_Term_2;Lin / Exp;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW1;PCB candidat / à qualifier
+panel_vca;RC3_Term_3;CV Amt B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV2;PCB candidat / à qualifier
+panel_vca;RC3_Term_3;Gain B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV1;PCB candidat / à qualifier
+panel_vca;RC3_Term_3;Offset B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV3;PCB candidat / à qualifier
+panel_vcf;RC3_Conn_10;TR2 J4;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J2;PCB candidat / à qualifier
+panel_vcf;RC3_Conn_10;TR2 J5;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J4;PCB candidat / à qualifier
+panel_vcf;RC3_Conn_20;TR2 J3;Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical;1;1;1;J1;PCB candidat / à qualifier
+panel_vcf;RC3_Conn_8;MATRIX J202;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;1;J3;PCB candidat / à qualifier
+panel_vcf;RC3_Jack;Audio;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI1;PCB candidat / à qualifier
+panel_vcf;RC3_Jack;Cutoff;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI2;PCB candidat / à qualifier
+panel_vcf;RC3_Jack;Drive;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI4;PCB candidat / à qualifier
+panel_vcf;RC3_Jack;Reso;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI3;PCB candidat / à qualifier
+panel_vcf;RC3_Jack;SRC06_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO1;PCB candidat / à qualifier
+panel_vcf;RC3_Jack;SRC08_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO2;PCB candidat / à qualifier
+panel_vcf;RC3_LED;Source LED 1;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT1;PCB candidat / à qualifier
+panel_vcf;RC3_LED;Source LED 2;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT2;PCB candidat / à qualifier
+panel_vcf;RC3_Term_2;3 poles;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW3;PCB candidat / à qualifier
+panel_vcf;RC3_Term_2;Analog;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW4;PCB candidat / à qualifier
+panel_vcf;RC3_Term_2;HP;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW2;PCB candidat / à qualifier
+panel_vcf;RC3_Term_2;LP / BP;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW1;PCB candidat / à qualifier
+panel_vcf;RC3_Term_3;Cutoff B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV1;PCB candidat / à qualifier
+panel_vcf;RC3_Term_3;Drive B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV4;PCB candidat / à qualifier
+panel_vcf;RC3_Term_3;Env Amt B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV3;PCB candidat / à qualifier
+panel_vcf;RC3_Term_3;Keytrack B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV5;PCB candidat / à qualifier
+panel_vcf;RC3_Term_3;Morph B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV6;PCB candidat / à qualifier
+panel_vcf;RC3_Term_3;Reso B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV2;PCB candidat / à qualifier
+panel_vco1;RC3_Conn_10;TR0 J4;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J2;PCB candidat / à qualifier
+panel_vco1;RC3_Conn_10;TR0 J5;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J4;PCB candidat / à qualifier
+panel_vco1;RC3_Conn_20;TR0 J3;Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical;1;1;1;J1;PCB candidat / à qualifier
+panel_vco1;RC3_Conn_9;MATRIX J200;Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical;1;1;1;J3;PCB candidat / à qualifier
+panel_vco1;RC3_Jack;FM;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI3;PCB candidat / à qualifier
+panel_vco1;RC3_Jack;PWM;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI2;PCB candidat / à qualifier
+panel_vco1;RC3_Jack;Pitch;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI1;PCB candidat / à qualifier
+panel_vco1;RC3_Jack;SRC01_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO1;PCB candidat / à qualifier
+panel_vco1;RC3_Jack;SRC02_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO2;PCB candidat / à qualifier
+panel_vco1;RC3_Jack;SRC17_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO3;PCB candidat / à qualifier
+panel_vco1;RC3_Jack;Sync;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI4;PCB candidat / à qualifier
+panel_vco1;RC3_LED;Source LED 1;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT1;PCB candidat / à qualifier
+panel_vco1;RC3_LED;Source LED 2;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT2;PCB candidat / à qualifier
+panel_vco1;RC3_LED;Source LED 3;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT3;PCB candidat / à qualifier
+panel_vco1;RC3_Term_2;Oct +;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW2;PCB candidat / à qualifier
+panel_vco1;RC3_Term_2;Oct -;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW1;PCB candidat / à qualifier
+panel_vco1;RC3_Term_2;Ring;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW3;PCB candidat / à qualifier
+panel_vco1;RC3_Term_2;Sub;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW4;PCB candidat / à qualifier
+panel_vco1;RC3_Term_3;FM B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV5;PCB candidat / à qualifier
+panel_vco1;RC3_Term_3;Fine B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV2;PCB candidat / à qualifier
+panel_vco1;RC3_Term_3;Glide B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV7;PCB candidat / à qualifier
+panel_vco1;RC3_Term_3;PWM B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV4;PCB candidat / à qualifier
+panel_vco1;RC3_Term_3;Sync B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV6;PCB candidat / à qualifier
+panel_vco1;RC3_Term_3;Tune B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV1;PCB candidat / à qualifier
+panel_vco1;RC3_Term_3;Wave B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV3;PCB candidat / à qualifier
+panel_vco2;RC3_Conn_10;TR1 J4;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J2;PCB candidat / à qualifier
+panel_vco2;RC3_Conn_10;TR1 J5;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J4;PCB candidat / à qualifier
+panel_vco2;RC3_Conn_20;TR1 J3;Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical;1;1;1;J1;PCB candidat / à qualifier
+panel_vco2;RC3_Conn_8;MATRIX J201;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;1;J3;PCB candidat / à qualifier
+panel_vco2;RC3_Jack;FM;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI3;PCB candidat / à qualifier
+panel_vco2;RC3_Jack;PWM;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI2;PCB candidat / à qualifier
+panel_vco2;RC3_Jack;Pitch;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI1;PCB candidat / à qualifier
+panel_vco2;RC3_Jack;SRC03_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO1;PCB candidat / à qualifier
+panel_vco2;RC3_Jack;SRC04_TIP;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JO2;PCB candidat / à qualifier
+panel_vco2;RC3_Jack;Sync;PATCHCORE:PATCHCORE_PJ301M12;1;1;1;JI4;PCB candidat / à qualifier
+panel_vco2;RC3_LED;Source LED 1;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT1;PCB candidat / à qualifier
+panel_vco2;RC3_LED;Source LED 2;PATCHCORE:PATCHCORE_LED3;1;1;1;DOUT2;PCB candidat / à qualifier
+panel_vco2;RC3_Term_2;Oct +;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW2;PCB candidat / à qualifier
+panel_vco2;RC3_Term_2;Oct -;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW1;PCB candidat / à qualifier
+panel_vco2;RC3_Term_2;Ring;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW3;PCB candidat / à qualifier
+panel_vco2;RC3_Term_2;Sync;PATCHCORE:PATCHCORE_Terminal_2;1;1;1;SW4;PCB candidat / à qualifier
+panel_vco2;RC3_Term_3;Detune B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV7;PCB candidat / à qualifier
+panel_vco2;RC3_Term_3;FM B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV5;PCB candidat / à qualifier
+panel_vco2;RC3_Term_3;Fine B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV2;PCB candidat / à qualifier
+panel_vco2;RC3_Term_3;PWM B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV4;PCB candidat / à qualifier
+panel_vco2;RC3_Term_3;Ring B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV6;PCB candidat / à qualifier
+panel_vco2;RC3_Term_3;Tune B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV1;PCB candidat / à qualifier
+panel_vco2;RC3_Term_3;Wave B10K terminals;PATCHCORE:PATCHCORE_Terminal_3;1;1;1;RV3;PCB candidat / à qualifier
+sequenceur;74AHCT125;74AHCT125;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm;1;1;1;U1;PCB candidat / à qualifier
+sequenceur;C;100nF;Capacitor_SMD:C_0805_2012Metric;2;1;2;C1, C2;PCB candidat / à qualifier
+sequenceur;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8;1;1;1;C3;PCB candidat / à qualifier
+sequenceur;Conn_01x05;Depuis fond de panier;Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical;1;1;1;J1;PCB candidat / à qualifier
+sequenceur;Conn_01x10;LED de pas 1-8 (vers SEQ A);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J2;PCB candidat / à qualifier
+sequenceur;Conn_01x10;LED de pas 9-16 (vers SEQ B);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;1;J3;PCB candidat / à qualifier
+sequenceur;Conn_Display_7Seg;Afficheur 4 digits cathode commune;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;1;1;J4;PCB candidat / à qualifier
+sequenceur;MAX7219;MAX7219;Package_DIP:DIP-24_W7.62mm;1;1;1;U2;PCB candidat / à qualifier
+sequenceur;R;28.0k 1%;Resistor_SMD:R_0805_2012Metric;1;1;1;RSET;PCB candidat / à qualifier
+tranche;74HC165;74HC165;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;16;16;U3;PCB candidat / à qualifier
+tranche;74HC595;74HC595;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;16;16;U4;PCB candidat / à qualifier
+tranche;C;100nF;Capacitor_SMD:C_0805_2012Metric;14;16;224;C2, C4, C5, C6, C24, C25, C26, C27, C28, C29, C30, C31, C32, C33;PCB candidat / à qualifier
+tranche;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;16;256;C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20, C21, C22, C23;PCB candidat / à qualifier
+tranche;CD74HC4067;CD74HC4067;Package_SO:SOIC-24W_7.5x15.4mm_P1.27mm;1;16;16;U1;PCB candidat / à qualifier
+tranche;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8;3;16;48;C1, C3, C7;PCB candidat / à qualifier
+tranche;Conn_01x06;CV directs CH1-4 (CVIO seulement);Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical;1;16;16;J2;PCB candidat / à qualifier
+tranche;Conn_01x10;Vers LED façade;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;16;16;J5;PCB candidat / à qualifier
+tranche;Conn_01x10;Vers interrupteurs façade;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;16;16;J4;PCB candidat / à qualifier
+tranche;Conn_01x20;Vers 16 potentiomètres / faders;Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical;1;16;16;J3;PCB candidat / à qualifier
+tranche;Conn_2x17_IDC;IDC 2x17 vers fond de panier;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;16;16;J1;PCB candidat / à qualifier
+tranche;L_Ferrite;600R@100MHz;Inductor_SMD:L_0805_2012Metric;2;16;32;FB1, FB2;PCB candidat / à qualifier
+tranche;MCP3208;MCP3208;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;16;16;U2;PCB candidat / à qualifier
+tranche;R;10k;Resistor_SMD:R_0805_2012Metric;8;16;128;R21, R22, R23, R24, R25, R26, R27, R28;PCB candidat / à qualifier
+tranche;R;1M;Resistor_SMD:R_0805_2012Metric;4;16;64;R1, R2, R3, R4;PCB candidat / à qualifier
+tranche;R;1k;Resistor_SMD:R_0805_2012Metric;8;16;128;R29, R30, R31, R32, R33, R34, R35, R36;PCB candidat / à qualifier
+tranche;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;16;256;R5, R6, R7, R8, R9, R10, R11, R12, R13, R14, R15, R16, R17, R18, R19, R20;PCB candidat / à qualifier
+usb_launchpad;C;100nF;Capacitor_SMD:C_0805_2012Metric;2;1;2;C1, C2;PCB candidat / à qualifier
+usb_launchpad;C;1nF;Capacitor_SMD:C_0805_2012Metric;1;1;1;C4;PCB candidat / à qualifier
+usb_launchpad;CP;120uF 10V low-ESR;Capacitor_SMD:CP_Elec_5x5.8;1;1;1;C3;PCB candidat / à qualifier
+usb_launchpad;Conn_01x06;Depuis fond de panier;Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical;1;1;1;J1;PCB candidat / à qualifier
+usb_launchpad;R;100k;Resistor_SMD:R_0805_2012Metric;1;1;1;R1;PCB candidat / à qualifier
+usb_launchpad;R;1M;Resistor_SMD:R_0805_2012Metric;1;1;1;R2;PCB candidat / à qualifier
+usb_launchpad;TPS2051B;TPS2051B;Package_TO_SOT_SMD:SOT-23-5;1;1;1;U1;PCB candidat / à qualifier
+usb_launchpad;USBLC6-2SC6;USBLC6-2SC6;Package_TO_SOT_SMD:SOT-23-6;1;1;1;U2;PCB candidat / à qualifier
+usb_launchpad;USB_A_Host;USB-A HOST LAUNCHPAD;PATCHCORE:PATCHCORE_USB_A;1;1;1;J2;PCB candidat / à qualifier

@@ -1,0 +1,22 @@
+panel_lfo fanout failures []
+panel_lfo CTRL_RAW0 2 / 2
+panel_lfo CTRL_RAW1 2 / 2
+panel_lfo CTRL_RAW2 2 / 2
+panel_lfo CTRL_RAW3 2 / 2
+panel_lfo CTRL_RAW4 2 / 2
+panel_lfo CTRL_RAW5 2 / 2
+panel_lfo DST15_TIP 2 / 2
+panel_lfo DST16_TIP 2 / 2
+panel_lfo DST17_TIP 2 / 2
+panel_lfo DST18_TIP 2 / 2
+panel_lfo LED0 2 / 2
+panel_lfo LED1 2 / 2
+panel_lfo SRC12_TIP 2 / 2
+panel_lfo SRC13_TIP 2 / 2
+panel_lfo SW0 2 / 2
+panel_lfo SW1 2 / 2
+panel_lfo SW2 2 / 2
+panel_lfo SW3 2 / 2
+panel_lfo +3V3_PATCH 8 / 8
+panel_lfo GND 26 / 26
+{"board": "panel_lfo", "size_mm": [76.2, 175], "footprints": 22, "pads": 96, "nets": 20, "segments_grid": 222, "vias": 6, "unrouted_pads": [], "fanout_failed": [], "clearance_violations": 0, "min_near_clearance_mm": null, "copper_layers": 2, "ground_layer_reserved": false, "native_kicad_drc": "NOT RUN", "release": false}

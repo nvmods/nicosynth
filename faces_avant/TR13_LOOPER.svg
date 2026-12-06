@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="182.880mm" height="175.000mm" viewBox="0 0 182.880 175.000">
+<rect width="182.880" height="175.000" fill="#1c2026"/>
+<rect x="0.2" y="0.2" width="182.480" height="174.600" fill="none" stroke="#39414b" stroke-width="0.4"/>
+<text x="91.440" y="9.000" font-family="DejaVu Sans" font-size="3.60" fill="#e8e6e1" text-anchor="middle" font-weight="bold" letter-spacing="0.40">LOOPER</text>
+<text x="91.440" y="13.200" font-family="DejaVu Sans" font-size="2.10" fill="#8a929c" text-anchor="middle" font-weight="normal" letter-spacing="0.20">4 pistes · RP2350B · TFT 3,5 pouces</text>
+<line x1="4.000" y1="15.600" x2="178.880" y2="15.600" stroke="#39414b" stroke-width="0.40"/>
+<rect x="7.000" y="20.000" width="92.440" height="61.000" rx="1.50" fill="none" stroke="#8a929c" stroke-width="0.25"/>
+<rect x="15.970" y="25.500" width="74.500" height="50.000" rx="1.00" fill="#070a0e" stroke="#e0a33c" stroke-width="0.50"/>
+<text x="53.220" y="48.500" font-family="DejaVu Sans" font-size="3.00" fill="#39414b" text-anchor="middle" font-weight="bold" letter-spacing="0.00">TFT 3,5″</text>
+<text x="53.220" y="53.500" font-family="DejaVu Sans" font-size="2.00" fill="#39414b" text-anchor="middle" font-weight="normal" letter-spacing="0.00">480 x 320 · SPI</text>
+<text x="7.000" y="84.200" font-family="DejaVu Sans" font-size="1.45" fill="#8a929c" text-anchor="start" font-weight="normal" letter-spacing="0.00">Contour module 92,44 x 61 mm · fixation à valider sur le module acheté</text>
+<rect x="116.485" y="21.500" width="2.500" height="60.000" rx="1.25" fill="#12161b" stroke="#8a929c" stroke-width="0.30"/>
+<rect x="113.235" y="59.500" width="9.000" height="9.000" rx="1.20" fill="#2a3038" stroke="#cfd4da" stroke-width="0.35"/>
+<line x1="121.735" y1="21.500" x2="123.735" y2="21.500" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="121.735" y1="36.500" x2="123.735" y2="36.500" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="121.735" y1="51.500" x2="123.735" y2="51.500" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="121.735" y1="66.500" x2="123.735" y2="66.500" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="121.735" y1="81.500" x2="123.735" y2="81.500" stroke="#8a929c" stroke-width="0.25"/>
+<text x="117.735" y="18.300" font-family="DejaVu Sans" font-size="2.00" fill="#cfd4da" text-anchor="middle" font-weight="bold" letter-spacing="0.15">PISTE 1</text>
+<rect x="133.955" y="21.500" width="2.500" height="60.000" rx="1.25" fill="#12161b" stroke="#8a929c" stroke-width="0.30"/>
+<rect x="130.705" y="59.500" width="9.000" height="9.000" rx="1.20" fill="#2a3038" stroke="#cfd4da" stroke-width="0.35"/>
+<line x1="139.205" y1="21.500" x2="141.205" y2="21.500" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="139.205" y1="36.500" x2="141.205" y2="36.500" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="139.205" y1="51.500" x2="141.205" y2="51.500" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="139.205" y1="66.500" x2="141.205" y2="66.500" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="139.205" y1="81.500" x2="141.205" y2="81.500" stroke="#8a929c" stroke-width="0.25"/>
+<text x="135.205" y="18.300" font-family="DejaVu Sans" font-size="2.00" fill="#cfd4da" text-anchor="middle" font-weight="bold" letter-spacing="0.15">PISTE 2</text>
+<rect x="151.425" y="21.500" width="2.500" height="60.000" rx="1.25" fill="#12161b" stroke="#8a929c" stroke-width="0.30"/>
+<rect x="148.175" y="59.500" width="9.000" height="9.000" rx="1.20" fill="#2a3038" stroke="#cfd4da" stroke-width="0.35"/>
+<line x1="156.675" y1="21.500" x2="158.675" y2="21.500" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="156.675" y1="36.500" x2="158.675" y2="36.500" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="156.675" y1="51.500" x2="158.675" y2="51.500" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="156.675" y1="66.500" x2="158.675" y2="66.500" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="156.675" y1="81.500" x2="158.675" y2="81.500" stroke="#8a929c" stroke-width="0.25"/>
+<text x="152.675" y="18.300" font-family="DejaVu Sans" font-size="2.00" fill="#cfd4da" text-anchor="middle" font-weight="bold" letter-spacing="0.15">PISTE 3</text>
+<rect x="168.895" y="21.500" width="2.500" height="60.000" rx="1.25" fill="#12161b" stroke="#8a929c" stroke-width="0.30"/>
+<rect x="165.645" y="59.500" width="9.000" height="9.000" rx="1.20" fill="#2a3038" stroke="#cfd4da" stroke-width="0.35"/>
+<line x1="174.145" y1="21.500" x2="176.145" y2="21.500" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="174.145" y1="36.500" x2="176.145" y2="36.500" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="174.145" y1="51.500" x2="176.145" y2="51.500" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="174.145" y1="66.500" x2="176.145" y2="66.500" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="174.145" y1="81.500" x2="176.145" y2="81.500" stroke="#8a929c" stroke-width="0.25"/>
+<text x="170.145" y="18.300" font-family="DejaVu Sans" font-size="2.00" fill="#cfd4da" text-anchor="middle" font-weight="bold" letter-spacing="0.15">PISTE 4</text>
+<circle cx="25.000" cy="101.000" r="7.000" fill="#2a3038" stroke="#cfd4da" stroke-width="0.35"/>
+<circle cx="25.000" cy="101.000" r="3.500" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<line x1="25.000" y1="94.000" x2="25.000" y2="95.800" stroke="#cfd4da" stroke-width="0.50"/>
+<line x1="19.272" y1="106.728" x2="18.565" y2="107.435" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="16.900" y1="101.000" x2="15.900" y2="101.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="19.272" y1="95.272" x2="18.565" y2="94.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="25.000" y1="92.900" x2="25.000" y2="91.900" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="30.728" y1="95.272" x2="31.435" y2="94.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="33.100" y1="101.000" x2="34.100" y2="101.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="30.728" y1="106.728" x2="31.435" y2="107.435" stroke="#8a929c" stroke-width="0.25"/>
+<text x="25.000" y="90.600" font-family="DejaVu Sans" font-size="2.20" fill="#cfd4da" text-anchor="middle" font-weight="bold" letter-spacing="0.15">LONGUEUR</text>
+<circle cx="68.000" cy="101.000" r="7.000" fill="#2a3038" stroke="#cfd4da" stroke-width="0.35"/>
+<circle cx="68.000" cy="101.000" r="3.500" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<line x1="68.000" y1="94.000" x2="68.000" y2="95.800" stroke="#cfd4da" stroke-width="0.50"/>
+<line x1="62.272" y1="106.728" x2="61.565" y2="107.435" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="59.900" y1="101.000" x2="58.900" y2="101.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="62.272" y1="95.272" x2="61.565" y2="94.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="68.000" y1="92.900" x2="68.000" y2="91.900" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="73.728" y1="95.272" x2="74.435" y2="94.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="76.100" y1="101.000" x2="77.100" y2="101.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="73.728" y1="106.728" x2="74.435" y2="107.435" stroke="#8a929c" stroke-width="0.25"/>
+<text x="68.000" y="90.600" font-family="DejaVu Sans" font-size="2.20" fill="#cfd4da" text-anchor="middle" font-weight="bold" letter-spacing="0.15">ENTREE</text>
+<circle cx="111.000" cy="101.000" r="7.000" fill="#2a3038" stroke="#cfd4da" stroke-width="0.35"/>
+<circle cx="111.000" cy="101.000" r="3.500" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<line x1="111.000" y1="94.000" x2="111.000" y2="95.800" stroke="#cfd4da" stroke-width="0.50"/>
+<line x1="105.272" y1="106.728" x2="104.565" y2="107.435" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="102.900" y1="101.000" x2="101.900" y2="101.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="105.272" y1="95.272" x2="104.565" y2="94.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="111.000" y1="92.900" x2="111.000" y2="91.900" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="116.728" y1="95.272" x2="117.435" y2="94.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="119.100" y1="101.000" x2="120.100" y2="101.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="116.728" y1="106.728" x2="117.435" y2="107.435" stroke="#8a929c" stroke-width="0.25"/>
+<text x="111.000" y="90.600" font-family="DejaVu Sans" font-size="2.20" fill="#cfd4da" text-anchor="middle" font-weight="bold" letter-spacing="0.15">FONDU</text>
+<circle cx="154.000" cy="101.000" r="7.000" fill="#2a3038" stroke="#cfd4da" stroke-width="0.35"/>
+<circle cx="154.000" cy="101.000" r="3.500" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<line x1="154.000" y1="94.000" x2="154.000" y2="95.800" stroke="#cfd4da" stroke-width="0.50"/>
+<line x1="148.272" y1="106.728" x2="147.565" y2="107.435" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="145.900" y1="101.000" x2="144.900" y2="101.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="148.272" y1="95.272" x2="147.565" y2="94.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="154.000" y1="92.900" x2="154.000" y2="91.900" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="159.728" y1="95.272" x2="160.435" y2="94.565" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="162.100" y1="101.000" x2="163.100" y2="101.000" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="159.728" y1="106.728" x2="160.435" y2="107.435" stroke="#8a929c" stroke-width="0.25"/>
+<text x="154.000" y="90.600" font-family="DejaVu Sans" font-size="2.20" fill="#cfd4da" text-anchor="middle" font-weight="bold" letter-spacing="0.15">VITESSE</text>
+<circle cx="15.000" cy="124.000" r="3.900" fill="#2a3038" stroke="#9aa4b0" stroke-width="0.35"/>
+<circle cx="15.000" cy="124.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="15.000" y="118.600" font-family="DejaVu Sans" font-size="1.95" fill="#9aa4b0" text-anchor="middle" font-weight="bold" letter-spacing="0.10">PISTE 1</text>
+<circle cx="59.000" cy="124.000" r="3.900" fill="#2a3038" stroke="#9aa4b0" stroke-width="0.35"/>
+<circle cx="59.000" cy="124.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="59.000" y="118.600" font-family="DejaVu Sans" font-size="1.95" fill="#9aa4b0" text-anchor="middle" font-weight="bold" letter-spacing="0.10">PISTE 2</text>
+<circle cx="103.000" cy="124.000" r="3.900" fill="#2a3038" stroke="#9aa4b0" stroke-width="0.35"/>
+<circle cx="103.000" cy="124.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="103.000" y="118.600" font-family="DejaVu Sans" font-size="1.95" fill="#9aa4b0" text-anchor="middle" font-weight="bold" letter-spacing="0.10">PISTE 3</text>
+<circle cx="147.000" cy="124.000" r="3.900" fill="#2a3038" stroke="#9aa4b0" stroke-width="0.35"/>
+<circle cx="147.000" cy="124.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="147.000" y="118.600" font-family="DejaVu Sans" font-size="1.95" fill="#9aa4b0" text-anchor="middle" font-weight="bold" letter-spacing="0.10">PISTE 4</text>
+<circle cx="15.000" cy="139.000" r="3.900" fill="#2a3038" stroke="#9aa4b0" stroke-width="0.35"/>
+<circle cx="15.000" cy="139.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="15.000" y="133.600" font-family="DejaVu Sans" font-size="1.95" fill="#9aa4b0" text-anchor="middle" font-weight="bold" letter-spacing="0.10">SYNC</text>
+<circle cx="59.000" cy="139.000" r="3.900" fill="#2a3038" stroke="#9aa4b0" stroke-width="0.35"/>
+<circle cx="59.000" cy="139.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="59.000" y="133.600" font-family="DejaVu Sans" font-size="1.95" fill="#9aa4b0" text-anchor="middle" font-weight="bold" letter-spacing="0.10">INVERSE</text>
+<circle cx="103.000" cy="139.000" r="3.900" fill="#2a3038" stroke="#9aa4b0" stroke-width="0.35"/>
+<circle cx="103.000" cy="139.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="103.000" y="133.600" font-family="DejaVu Sans" font-size="1.95" fill="#9aa4b0" text-anchor="middle" font-weight="bold" letter-spacing="0.10">DEMI-VITESSE</text>
+<circle cx="147.000" cy="139.000" r="3.900" fill="#2a3038" stroke="#9aa4b0" stroke-width="0.35"/>
+<circle cx="147.000" cy="139.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="147.000" y="133.600" font-family="DejaVu Sans" font-size="1.95" fill="#9aa4b0" text-anchor="middle" font-weight="bold" letter-spacing="0.10">SAUVER</text>
+<text x="5.000" y="151.000" font-family="DejaVu Sans" font-size="2.30" fill="#4aa3c7" text-anchor="start" font-weight="bold" letter-spacing="0.20">TRIGGERS</text>
+<line x1="24.000" y1="150.200" x2="178.880" y2="150.200" stroke="#4aa3c7" stroke-width="0.25"/>
+<circle cx="24.000" cy="160.000" r="4.700" fill="#15191e" stroke="#4aa3c7" stroke-width="0.45"/>
+<circle cx="24.000" cy="160.000" r="3.000" fill="#05070a" stroke="none" stroke-width="0.25"/>
+<circle cx="24.000" cy="160.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="24.000" y="167.600" font-family="DejaVu Sans" font-size="1.95" fill="#4aa3c7" text-anchor="middle" font-weight="bold" letter-spacing="0.10">REC</text>
+<circle cx="68.500" cy="160.000" r="4.700" fill="#15191e" stroke="#4aa3c7" stroke-width="0.45"/>
+<circle cx="68.500" cy="160.000" r="3.000" fill="#05070a" stroke="none" stroke-width="0.25"/>
+<circle cx="68.500" cy="160.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="68.500" y="167.600" font-family="DejaVu Sans" font-size="1.95" fill="#4aa3c7" text-anchor="middle" font-weight="bold" letter-spacing="0.10">PLAY</text>
+<circle cx="113.000" cy="160.000" r="4.700" fill="#15191e" stroke="#4aa3c7" stroke-width="0.45"/>
+<circle cx="113.000" cy="160.000" r="3.000" fill="#05070a" stroke="none" stroke-width="0.25"/>
+<circle cx="113.000" cy="160.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="113.000" y="167.600" font-family="DejaVu Sans" font-size="1.95" fill="#4aa3c7" text-anchor="middle" font-weight="bold" letter-spacing="0.10">OVERDUB</text>
+<circle cx="157.500" cy="160.000" r="4.700" fill="#15191e" stroke="#4aa3c7" stroke-width="0.45"/>
+<circle cx="157.500" cy="160.000" r="3.000" fill="#05070a" stroke="none" stroke-width="0.25"/>
+<circle cx="157.500" cy="160.000" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="157.500" y="167.600" font-family="DejaVu Sans" font-size="1.95" fill="#4aa3c7" text-anchor="middle" font-weight="bold" letter-spacing="0.10">CLEAR</text>
+<text x="91.440" y="172.400" font-family="DejaVu Sans" font-size="1.80" fill="#5d6670" text-anchor="middle" font-weight="normal" letter-spacing="0.00">36 HP  ·  182.9 x 175.0 mm</text>
+<rect x="4.750" y="2.400" width="5.5" height="3.2" rx="1.6" fill="none" stroke="#8a929c" stroke-width="0.25"/>
+<rect x="172.630" y="2.400" width="5.5" height="3.2" rx="1.6" fill="none" stroke="#8a929c" stroke-width="0.25"/>
+<rect x="4.750" y="169.400" width="5.5" height="3.2" rx="1.6" fill="none" stroke="#8a929c" stroke-width="0.25"/>
+<rect x="172.630" y="169.400" width="5.5" height="3.2" rx="1.6" fill="none" stroke="#8a929c" stroke-width="0.25"/>
+</svg>

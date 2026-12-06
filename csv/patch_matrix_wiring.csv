@@ -1,0 +1,94 @@
+﻿Rôle;N°;Enum;Tranche;Jack;Type;Registre;Nœud;Connexion jack
+SOURCE;1;Vco1Saw;VCO 1;Saw;Audio;74HC595 SRC0 Q0;Gate 2N7002;TIP via 1 kΩ
+SOURCE;2;Vco1Pulse;VCO 1;Pulse;Audio;74HC595 SRC0 Q1;Gate 2N7002;TIP via 1 kΩ
+SOURCE;3;Vco2Saw;VCO 2;Saw;Audio;74HC595 SRC0 Q2;Gate 2N7002;TIP via 1 kΩ
+SOURCE;4;Vco2Pulse;VCO 2;Pulse;Audio;74HC595 SRC0 Q3;Gate 2N7002;TIP via 1 kΩ
+SOURCE;5;Noise;MIX;Noise;Audio;74HC595 SRC0 Q4;Gate 2N7002;TIP via 1 kΩ
+SOURCE;6;VcfOut;VCF;VCF;Audio;74HC595 SRC0 Q5;Gate 2N7002;TIP via 1 kΩ
+SOURCE;7;VcaOut;VCA;VCA;Audio;74HC595 SRC0 Q6;Gate 2N7002;TIP via 1 kΩ
+SOURCE;8;DriveOut;VCF;Drive;Audio;74HC595 SRC0 Q7;Gate 2N7002;TIP via 1 kΩ
+SOURCE;9;FxOut;FX;FX;Audio;74HC595 SRC1 Q0;Gate 2N7002;TIP via 1 kΩ
+SOURCE;10;EnvVcf;ENV;Env VCF;Modulation;74HC595 SRC1 Q1;Gate 2N7002;TIP via 1 kΩ
+SOURCE;11;EnvVca;ENV;Env VCA;Modulation;74HC595 SRC1 Q2;Gate 2N7002;TIP via 1 kΩ
+SOURCE;12;Lfo1;LFO;LFO 1;Modulation;74HC595 SRC1 Q3;Gate 2N7002;TIP via 1 kΩ
+SOURCE;13;Lfo2;LFO;LFO 2;Modulation;74HC595 SRC1 Q4;Gate 2N7002;TIP via 1 kΩ
+SOURCE;14;SeqCv;SEQ A;Seq CV;Modulation;74HC595 SRC1 Q5;Gate 2N7002;TIP via 1 kΩ
+SOURCE;15;SeqGate;SEQ A;Seq Gate;Gate;74HC595 SRC1 Q6;Gate 2N7002;TIP via 1 kΩ
+SOURCE;16;Velocity;ENV;Velocity;Modulation;74HC595 SRC1 Q7;Gate 2N7002;TIP via 1 kΩ
+SOURCE;17;Vco1Sub;VCO 1;Sub;Audio;74HC595 SRC2 Q0;Gate 2N7002;TIP via 1 kΩ
+SOURCE;18;MixOut;MIX;Mix;Audio;74HC595 SRC2 Q1;Gate 2N7002;TIP via 1 kΩ
+SOURCE;19;SampleHold;RANDOM;S&H;Modulation;74HC595 SRC2 Q2;Gate 2N7002;TIP via 1 kΩ
+SOURCE;20;RandomOut;RANDOM;Random;Modulation;74HC595 SRC2 Q3;Gate 2N7002;TIP via 1 kΩ
+SOURCE;21;SlewOut;RANDOM;Slew;Modulation;74HC595 SRC2 Q4;Gate 2N7002;TIP via 1 kΩ
+SOURCE;22;AttenAOut;UTIL;Att A;Modulation;74HC595 SRC2 Q5;Gate 2N7002;TIP via 1 kΩ
+SOURCE;23;AttenBOut;UTIL;Att B;Modulation;74HC595 SRC2 Q6;Gate 2N7002;TIP via 1 kΩ
+SOURCE;24;CvMixOut;UTIL;CV Mix;Modulation;74HC595 SRC2 Q7;Gate 2N7002;TIP via 1 kΩ
+SOURCE;25;SeqCv2;SEQ B;CV 2;Modulation;74HC595 SRC3 Q0;Gate 2N7002;TIP via 1 kΩ
+SOURCE;26;SeqGate2;SEQ B;Gate 2;Gate;74HC595 SRC3 Q1;Gate 2N7002;TIP via 1 kΩ
+SOURCE;27;SeqAccent;SEQ B;Accent;Gate;74HC595 SRC3 Q2;Gate 2N7002;TIP via 1 kΩ
+SOURCE;28;ClockOut;SEQ A;Clock;Gate;74HC595 SRC3 Q3;Gate 2N7002;TIP via 1 kΩ
+SOURCE;29;KickOut;DRUM;Kick;Audio;74HC595 SRC3 Q4;Gate 2N7002;TIP via 1 kΩ
+SOURCE;30;SnareOut;DRUM;Snare;Audio;74HC595 SRC3 Q5;Gate 2N7002;TIP via 1 kΩ
+SOURCE;31;HatsOut;DRUM;Hats;Audio;74HC595 SRC3 Q6;Gate 2N7002;TIP via 1 kΩ
+SOURCE;32;PercOut;DRUM;Perc;Audio;74HC595 SRC3 Q7;Gate 2N7002;TIP via 1 kΩ
+SOURCE;33;CvInA;CV I/O;CV In A;Modulation;74HC595 SRC4 Q0;Gate 2N7002;TIP via 1 kΩ
+SOURCE;34;CvInB;CV I/O;CV In B;Modulation;74HC595 SRC4 Q1;Gate 2N7002;TIP via 1 kΩ
+SOURCE;35;CvInC;CV I/O;CV In C;Modulation;74HC595 SRC4 Q2;Gate 2N7002;TIP via 1 kΩ
+SOURCE;36;CvInD;CV I/O;CV In D;Modulation;74HC595 SRC4 Q3;Gate 2N7002;TIP via 1 kΩ
+DESTINATION;1;Vco1PitchMod;VCO 1;Pitch;Modulation;DST0 D0;nœud logique;TIP via 4,7 kΩ
+DESTINATION;2;Vco1PwmMod;VCO 1;PWM;Modulation;DST0 D1;nœud logique;TIP via 4,7 kΩ
+DESTINATION;3;Vco1FmMod;VCO 1;FM;AnySignal;DST0 D2;nœud logique;TIP via 4,7 kΩ
+DESTINATION;4;Vco1SyncIn;VCO 1;Sync;GateOrAudio;DST0 D3;nœud logique;TIP via 4,7 kΩ
+DESTINATION;5;Vco2PitchMod;VCO 2;Pitch;Modulation;DST0 D4;nœud logique;TIP via 4,7 kΩ
+DESTINATION;6;Vco2PwmMod;VCO 2;PWM;Modulation;DST0 D5;nœud logique;TIP via 4,7 kΩ
+DESTINATION;7;Vco2FmMod;VCO 2;FM;AnySignal;DST0 D6;nœud logique;TIP via 4,7 kΩ
+DESTINATION;8;Vco2SyncIn;VCO 2;Sync;GateOrAudio;DST0 D7;nœud logique;TIP via 4,7 kΩ
+DESTINATION;9;VcfAudioIn;VCF;Audio;Audio;DST1 D0;nœud logique;TIP via 4,7 kΩ
+DESTINATION;10;VcfCutoffMod;VCF;Cutoff;Modulation;DST1 D1;nœud logique;TIP via 4,7 kΩ
+DESTINATION;11;VcfResonanceMod;VCF;Reso;Modulation;DST1 D2;nœud logique;TIP via 4,7 kΩ
+DESTINATION;12;VcfDriveMod;VCF;Drive;Modulation;DST1 D3;nœud logique;TIP via 4,7 kΩ
+DESTINATION;13;EnvGateIn;ENV;Gate;Gate;DST1 D4;nœud logique;TIP via 4,7 kΩ
+DESTINATION;14;EnvRetrigIn;ENV;Retrig;Gate;DST1 D5;nœud logique;TIP via 4,7 kΩ
+DESTINATION;15;EnvVelocityIn;ENV;Velocity;Modulation;DST1 D6;nœud logique;TIP via 4,7 kΩ
+DESTINATION;16;Lfo1RateMod;LFO;L1 Rate;Modulation;DST1 D7;nœud logique;TIP via 4,7 kΩ
+DESTINATION;17;Lfo2RateMod;LFO;L2 Rate;Modulation;DST2 D0;nœud logique;TIP via 4,7 kΩ
+DESTINATION;18;LfoResetIn;LFO;Reset;Gate;DST2 D1;nœud logique;TIP via 4,7 kΩ
+DESTINATION;19;LfoClockIn;LFO;Clock;Gate;DST2 D2;nœud logique;TIP via 4,7 kΩ
+DESTINATION;20;MixInputA;MIX;Mix A;Audio;DST2 D3;nœud logique;TIP via 4,7 kΩ
+DESTINATION;21;MixInputB;MIX;Mix B;Audio;DST2 D4;nœud logique;TIP via 4,7 kΩ
+DESTINATION;22;MixInputC;MIX;Mix C;Audio;DST2 D5;nœud logique;TIP via 4,7 kΩ
+DESTINATION;23;VcaAudioIn;VCA;Audio;Audio;DST2 D6;nœud logique;TIP via 4,7 kΩ
+DESTINATION;24;VcaCvIn;VCA;CV;Modulation;DST2 D7;nœud logique;TIP via 4,7 kΩ
+DESTINATION;25;VcaGainCv;VCA;Gain CV;Modulation;DST3 D0;nœud logique;TIP via 4,7 kΩ
+DESTINATION;26;SeqClockIn;SEQ A;Clock;Gate;DST3 D1;nœud logique;TIP via 4,7 kΩ
+DESTINATION;27;SeqResetIn;SEQ A;Reset;Gate;DST3 D2;nœud logique;TIP via 4,7 kΩ
+DESTINATION;28;SeqTransposeIn;SEQ A;Transp.;Modulation;DST3 D3;nœud logique;TIP via 4,7 kΩ
+DESTINATION;29;SeqLenCv;SEQ B;Len CV;Modulation;DST3 D4;nœud logique;TIP via 4,7 kΩ
+DESTINATION;30;SeqSlideCv;SEQ B;Slide;Modulation;DST3 D5;nœud logique;TIP via 4,7 kΩ
+DESTINATION;31;SeqTranspose2In;SEQ B;Transp. 2;Modulation;DST3 D6;nœud logique;TIP via 4,7 kΩ
+DESTINATION;32;FxAudioIn;FX;Audio;Audio;DST3 D7;nœud logique;TIP via 4,7 kΩ
+DESTINATION;33;DelayTimeMod;FX;Time;Modulation;DST4 D0;nœud logique;TIP via 4,7 kΩ
+DESTINATION;34;DelayFeedbackMod;FX;Fdbk;Modulation;DST4 D1;nœud logique;TIP via 4,7 kΩ
+DESTINATION;35;ChorusDepthMod;FX;Depth;Modulation;DST4 D2;nœud logique;TIP via 4,7 kΩ
+DESTINATION;36;RndTrigIn;RANDOM;Trig;Gate;DST4 D3;nœud logique;TIP via 4,7 kΩ
+DESTINATION;37;RndSampleIn;RANDOM;S&H In;AnySignal;DST4 D4;nœud logique;TIP via 4,7 kΩ
+DESTINATION;38;RndSlewIn;RANDOM;Slew In;Modulation;DST4 D5;nœud logique;TIP via 4,7 kΩ
+DESTINATION;39;DrumKickTrig;DRUM;Kick;Gate;DST4 D6;nœud logique;TIP via 4,7 kΩ
+DESTINATION;40;DrumSnareTrig;DRUM;Snare;Gate;DST4 D7;nœud logique;TIP via 4,7 kΩ
+DESTINATION;41;DrumHatTrig;DRUM;Hats;Gate;DST5 D0;nœud logique;TIP via 4,7 kΩ
+DESTINATION;42;DrumPercTrig;DRUM;Perc;Gate;DST5 D1;nœud logique;TIP via 4,7 kΩ
+DESTINATION;43;EucClockIn;RHYTHM;Clock;Gate;DST5 D2;nœud logique;TIP via 4,7 kΩ
+DESTINATION;44;EucResetIn;RHYTHM;Reset;Gate;DST5 D3;nœud logique;TIP via 4,7 kΩ
+DESTINATION;45;EucFillCv;RHYTHM;Fill CV;Modulation;DST5 D4;nœud logique;TIP via 4,7 kΩ
+DESTINATION;46;LoopRecTrig;LOOPER;Rec;Gate;DST5 D5;nœud logique;TIP via 4,7 kΩ
+DESTINATION;47;LoopPlayTrig;LOOPER;Play;Gate;DST5 D6;nœud logique;TIP via 4,7 kΩ
+DESTINATION;48;LoopOverdubTrig;LOOPER;Overdub;Gate;DST5 D7;nœud logique;TIP via 4,7 kΩ
+DESTINATION;49;LoopClearTrig;LOOPER;Clear;Gate;DST6 D0;nœud logique;TIP via 4,7 kΩ
+DESTINATION;50;CvOutSrcA;CV I/O;Vers Out A;AnySignal;DST6 D1;nœud logique;TIP via 4,7 kΩ
+DESTINATION;51;CvOutSrcB;CV I/O;Vers Out B;AnySignal;DST6 D2;nœud logique;TIP via 4,7 kΩ
+DESTINATION;52;CvOutSrcC;CV I/O;Vers Out C;AnySignal;DST6 D3;nœud logique;TIP via 4,7 kΩ
+DESTINATION;53;CvOutSrcD;CV I/O;Vers Out D;AnySignal;DST6 D4;nœud logique;TIP via 4,7 kΩ
+DESTINATION;54;UtilAttenAIn;UTIL;Att A;AnySignal;DST6 D5;nœud logique;TIP via 4,7 kΩ
+DESTINATION;55;UtilAttenBIn;UTIL;Att B;AnySignal;DST6 D6;nœud logique;TIP via 4,7 kΩ
+DESTINATION;56;UtilMixAIn;UTIL;Mix A;Modulation;DST6 D7;nœud logique;TIP via 4,7 kΩ
+DESTINATION;57;UtilMixBIn;UTIL;Mix B;Modulation;DST7 D0;nœud logique;TIP via 4,7 kΩ

@@ -1,0 +1,17 @@
+{
+  "board": "panel_rnd",
+  "components": 20,
+  "pads": 90,
+  "nets": 18,
+  "layers": [
+    "F.Cu",
+    "B.Cu"
+  ],
+  "netlist_mismatches": [],
+  "disconnected_nets": [],
+  "clearance_violations": [],
+  "edge_violations": [],
+  "min_observed_clearance_mm": 0.217,
+  "zone_filled_and_checked": false,
+  "native_drc": false
+}

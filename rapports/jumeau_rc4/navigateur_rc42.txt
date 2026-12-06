@@ -1,0 +1,1 @@
+Chromium : ERR_BLOCKED_BY_ADMINISTRATOR avant chargement localhost. Aucune validation WebAudio/Web MIDI sur navigateur ou périphérique réel.

@@ -1,0 +1,20 @@
+{
+  "board": "panel_cv_reel",
+  "size_mm": [
+    90,
+    72
+  ],
+  "footprints": 16,
+  "pads": 48,
+  "nets": 9,
+  "segments_grid": 54,
+  "vias": 0,
+  "unrouted_pads": [],
+  "fanout_failed": [],
+  "clearance_violations": [],
+  "min_near_clearance_mm": null,
+  "copper_layers": 2,
+  "ground_layer_reserved": false,
+  "native_kicad_drc": "NOT RUN",
+  "release": false
+}

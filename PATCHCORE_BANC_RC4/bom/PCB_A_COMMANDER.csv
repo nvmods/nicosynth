@@ -1,0 +1,14 @@
+﻿PCB;Dimensions mm;Couches;Quantité banc complet;Quantité banc électrique sans extensions passives;Lot hypothétique min 5;Quantité machine;Statut
+tranche;100.0 x 100.0;4;2;2;5;16;CANDIDAT NON LIBERE
+panel_universel;100.0 x 100.0;2;2;2;5;16;CANDIDAT NON LIBERE
+distribution;100.0 x 85.0;4;1;1;5;4;CANDIDAT NON LIBERE
+panel_faders;90.0 x 85.0;2;1;0;5;3;CANDIDAT NON LIBERE
+panel_steps;100.0 x 90.0;2;1;0;5;2;CANDIDAT NON LIBERE
+panel_cv_reel;90.0 x 72.0;2;1;0;5;1;CANDIDAT NON LIBERE
+backplane;185.0 x 165.0;4;1;1;5;1;CANDIDAT NON LIBERE
+carte_analogique;85.0 x 65.0;4;1;1;5;1;CANDIDAT NON LIBERE
+cvio;90.0 x 85.0;4;1;1;5;1;CANDIDAT NON LIBERE
+looper_rp2350;120.0 x 85.0;4;1;1;5;1;CANDIDAT NON LIBERE
+usb_launchpad;52.0 x 35.0;2;1;1;5;1;CANDIDAT NON LIBERE
+face_maitre;112.0 x 76.0;2;1;1;5;1;CANDIDAT NON LIBERE
+sequenceur;78.0 x 43.0;4;1;1;5;1;CANDIDAT NON LIBERE

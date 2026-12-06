@@ -1,0 +1,20 @@
+{
+  "board": "face_maitre",
+  "size_mm": [
+    112,
+    76
+  ],
+  "footprints": 33,
+  "pads": 106,
+  "nets": 42,
+  "segments_grid": 249,
+  "vias": 32,
+  "unrouted_pads": [],
+  "fanout_failed": [],
+  "clearance_violations": [],
+  "min_near_clearance_mm": null,
+  "copper_layers": 2,
+  "ground_layer_reserved": false,
+  "native_kicad_drc": "NOT RUN",
+  "release": false
+}

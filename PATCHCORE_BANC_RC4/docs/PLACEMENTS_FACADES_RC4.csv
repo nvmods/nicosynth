@@ -1,0 +1,102 @@
+﻿Carte;Reference;X mm;Y mm;Nature;Empreinte candidate
+panel_universel;J1;5;5;pastilles/connection, PAS axe organe;Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical
+panel_universel;J2;95;5;pastilles/connection, PAS axe organe;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical
+panel_universel;J3;95;42;pastilles/connection, PAS axe organe;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical
+panel_universel;J4;5;65;pastilles/connection, PAS axe organe;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical
+panel_universel;RV1;19;10;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_universel;RV2;38;10;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_universel;RV3;57;10;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_universel;RV4;76;10;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_universel;RV5;19;19;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_universel;RV6;38;19;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_universel;RV7;57;19;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_universel;RV8;76;19;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_universel;RV9;19;28;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_universel;RV10;38;28;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_universel;RV11;57;28;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_universel;RV12;76;28;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_universel;SW1;19;39;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_2
+panel_universel;SW2;38;39;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_2
+panel_universel;SW3;57;39;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_2
+panel_universel;SW4;76;39;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_2
+panel_universel;SW5;19;47;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_2
+panel_universel;SW6;38;47;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_2
+panel_universel;SW7;57;47;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_2
+panel_universel;SW8;76;47;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_2
+panel_universel;JI1;20;62;axe jack candidat;PATCHCORE:PATCHCORE_PJ301M12
+panel_universel;JO1;20;83;axe jack candidat;PATCHCORE:PATCHCORE_PJ301M12
+panel_universel;DOUT1;20;94;axe LED candidat;PATCHCORE:PATCHCORE_LED3
+panel_universel;JI2;39;62;axe jack candidat;PATCHCORE:PATCHCORE_PJ301M12
+panel_universel;JO2;39;83;axe jack candidat;PATCHCORE:PATCHCORE_PJ301M12
+panel_universel;DOUT2;39;94;axe LED candidat;PATCHCORE:PATCHCORE_LED3
+panel_universel;JI3;58;62;axe jack candidat;PATCHCORE:PATCHCORE_PJ301M12
+panel_universel;JO3;58;83;axe jack candidat;PATCHCORE:PATCHCORE_PJ301M12
+panel_universel;DOUT3;58;94;axe LED candidat;PATCHCORE:PATCHCORE_LED3
+panel_universel;JI4;77;62;axe jack candidat;PATCHCORE:PATCHCORE_PJ301M12
+panel_universel;JO4;77;83;axe jack candidat;PATCHCORE:PATCHCORE_PJ301M12
+panel_universel;DOUT4;77;94;axe LED candidat;PATCHCORE:PATCHCORE_LED3
+panel_faders;J1;12;10;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_faders;J2;34;10;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_faders;J3;56;10;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_faders;J4;78;10;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_faders;RV1;12;75;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_faders;RV2;34;75;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_faders;RV3;56;75;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_faders;RV4;78;75;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_steps;J20;95;10;pastilles/connection, PAS axe organe;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical
+panel_steps;RV1;13;8;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_steps;J1;13;16;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_steps;SW1;13;24;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_2
+panel_steps;J10;13;32;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_2
+panel_steps;D1;13;40;axe LED candidat;PATCHCORE:PATCHCORE_LED3
+panel_steps;RV2;35;8;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_steps;J2;35;16;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_steps;SW2;35;24;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_2
+panel_steps;J11;35;32;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_2
+panel_steps;D2;35;40;axe LED candidat;PATCHCORE:PATCHCORE_LED3
+panel_steps;RV3;57;8;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_steps;J3;57;16;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_steps;SW3;57;24;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_2
+panel_steps;J12;57;32;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_2
+panel_steps;D3;57;40;axe LED candidat;PATCHCORE:PATCHCORE_LED3
+panel_steps;RV4;79;8;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_steps;J4;79;16;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_steps;SW4;79;24;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_2
+panel_steps;J13;79;32;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_2
+panel_steps;D4;79;40;axe LED candidat;PATCHCORE:PATCHCORE_LED3
+panel_steps;RV5;13;51;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_steps;J5;13;59;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_steps;SW5;13;67;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_2
+panel_steps;J14;13;75;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_2
+panel_steps;D5;13;83;axe LED candidat;PATCHCORE:PATCHCORE_LED3
+panel_steps;RV6;35;51;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_steps;J6;35;59;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_steps;SW6;35;67;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_2
+panel_steps;J15;35;75;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_2
+panel_steps;D6;35;83;axe LED candidat;PATCHCORE:PATCHCORE_LED3
+panel_steps;RV7;57;51;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_steps;J7;57;59;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_steps;SW7;57;67;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_2
+panel_steps;J16;57;75;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_2
+panel_steps;D7;57;83;axe LED candidat;PATCHCORE:PATCHCORE_LED3
+panel_steps;RV8;79;51;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_steps;J8;79;59;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_steps;SW8;79;67;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_2
+panel_steps;J17;79;75;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_2
+panel_steps;D8;79;83;axe LED candidat;PATCHCORE:PATCHCORE_LED3
+panel_cv_reel;CV1;12;13;axe jack candidat;PATCHCORE:PATCHCORE_PJ301M12
+panel_cv_reel;J1;12;25;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_cv_reel;CV2;34;13;axe jack candidat;PATCHCORE:PATCHCORE_PJ301M12
+panel_cv_reel;J2;34;25;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_cv_reel;CV3;56;13;axe jack candidat;PATCHCORE:PATCHCORE_PJ301M12
+panel_cv_reel;J3;56;25;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_cv_reel;CV4;78;13;axe jack candidat;PATCHCORE:PATCHCORE_PJ301M12
+panel_cv_reel;J4;78;25;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_cv_reel;CV5;12;48;axe jack candidat;PATCHCORE:PATCHCORE_PJ301M12
+panel_cv_reel;J5;12;60;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_cv_reel;CV6;34;48;axe jack candidat;PATCHCORE:PATCHCORE_PJ301M12
+panel_cv_reel;J6;34;60;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_cv_reel;CV7;56;48;axe jack candidat;PATCHCORE:PATCHCORE_PJ301M12
+panel_cv_reel;J7;56;60;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3
+panel_cv_reel;CV8;78;48;axe jack candidat;PATCHCORE:PATCHCORE_PJ301M12
+panel_cv_reel;J8;78;60;pastilles/connection, PAS axe organe;PATCHCORE:PATCHCORE_Terminal_3

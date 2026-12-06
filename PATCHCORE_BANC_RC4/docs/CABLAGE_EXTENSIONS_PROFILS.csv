@@ -1,0 +1,143 @@
+﻿Profil;Séquence de raccordement;Type;Instance A;Connecteur A;Broche A;Net A;Instance B;Connecteur B;Broche B;Net B;Consigne
+03;FADER0 (un seul à la fois);extension faders;EXT_FADER;J1;1;GND;P0;RV1;1;GND;ne pas monter de potentiometre sur RV de la facade
+03;FADER0 (un seul à la fois);extension faders;EXT_FADER;J1;2;FADER0;P0;RV1;2;CTRL_RAW0;ne pas monter de potentiometre sur RV de la facade
+03;FADER0 (un seul à la fois);extension faders;EXT_FADER;J1;3;3V3A;P0;RV1;3;+3V3_PATCH;ne pas monter de potentiometre sur RV de la facade
+03;FADER0 (un seul à la fois);extension faders;EXT_FADER;J2;1;GND;P0;RV2;1;GND;ne pas monter de potentiometre sur RV de la facade
+03;FADER0 (un seul à la fois);extension faders;EXT_FADER;J2;2;FADER1;P0;RV2;2;CTRL_RAW1;ne pas monter de potentiometre sur RV de la facade
+03;FADER0 (un seul à la fois);extension faders;EXT_FADER;J2;3;3V3A;P0;RV2;3;+3V3_PATCH;ne pas monter de potentiometre sur RV de la facade
+03;FADER0 (un seul à la fois);extension faders;EXT_FADER;J3;1;GND;P0;RV3;1;GND;ne pas monter de potentiometre sur RV de la facade
+03;FADER0 (un seul à la fois);extension faders;EXT_FADER;J3;2;FADER2;P0;RV3;2;CTRL_RAW2;ne pas monter de potentiometre sur RV de la facade
+03;FADER0 (un seul à la fois);extension faders;EXT_FADER;J3;3;3V3A;P0;RV3;3;+3V3_PATCH;ne pas monter de potentiometre sur RV de la facade
+03;FADER0 (un seul à la fois);extension faders;EXT_FADER;J4;1;GND;P0;RV4;1;GND;ne pas monter de potentiometre sur RV de la facade
+03;FADER0 (un seul à la fois);extension faders;EXT_FADER;J4;2;FADER3;P0;RV4;2;CTRL_RAW3;ne pas monter de potentiometre sur RV de la facade
+03;FADER0 (un seul à la fois);extension faders;EXT_FADER;J4;3;3V3A;P0;RV4;3;+3V3_PATCH;ne pas monter de potentiometre sur RV de la facade
+03;FADER1 (un seul à la fois);extension faders;EXT_FADER;J1;1;GND;P0;RV5;1;GND;ne pas monter de potentiometre sur RV de la facade
+03;FADER1 (un seul à la fois);extension faders;EXT_FADER;J1;2;FADER0;P0;RV5;2;CTRL_RAW4;ne pas monter de potentiometre sur RV de la facade
+03;FADER1 (un seul à la fois);extension faders;EXT_FADER;J1;3;3V3A;P0;RV5;3;+3V3_PATCH;ne pas monter de potentiometre sur RV de la facade
+03;FADER1 (un seul à la fois);extension faders;EXT_FADER;J2;1;GND;P0;RV6;1;GND;ne pas monter de potentiometre sur RV de la facade
+03;FADER1 (un seul à la fois);extension faders;EXT_FADER;J2;2;FADER1;P0;RV6;2;CTRL_RAW5;ne pas monter de potentiometre sur RV de la facade
+03;FADER1 (un seul à la fois);extension faders;EXT_FADER;J2;3;3V3A;P0;RV6;3;+3V3_PATCH;ne pas monter de potentiometre sur RV de la facade
+03;FADER1 (un seul à la fois);extension faders;EXT_FADER;J3;1;GND;P0;RV7;1;GND;ne pas monter de potentiometre sur RV de la facade
+03;FADER1 (un seul à la fois);extension faders;EXT_FADER;J3;2;FADER2;P0;RV7;2;CTRL_RAW6;ne pas monter de potentiometre sur RV de la facade
+03;FADER1 (un seul à la fois);extension faders;EXT_FADER;J3;3;3V3A;P0;RV7;3;+3V3_PATCH;ne pas monter de potentiometre sur RV de la facade
+03;FADER1 (un seul à la fois);extension faders;EXT_FADER;J4;1;GND;P0;RV8;1;GND;ne pas monter de potentiometre sur RV de la facade
+03;FADER1 (un seul à la fois);extension faders;EXT_FADER;J4;2;FADER3;P0;RV8;2;CTRL_RAW7;ne pas monter de potentiometre sur RV de la facade
+03;FADER1 (un seul à la fois);extension faders;EXT_FADER;J4;3;3V3A;P0;RV8;3;+3V3_PATCH;ne pas monter de potentiometre sur RV de la facade
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J1;1;GND;P0;RV1;1;GND;ne pas monter de potentiometre en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J1;2;STEP0;P0;RV1;2;CTRL_RAW0;ne pas monter de potentiometre en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J1;3;3V3A;P0;RV1;3;+3V3_PATCH;ne pas monter de potentiometre en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J10;1;BTN0;P0;SW1;1;SW0;ne pas monter de poussoir en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J10;2;GND;P0;SW1;2;GND;ne pas monter de poussoir en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J2;1;GND;P0;RV2;1;GND;ne pas monter de potentiometre en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J2;2;STEP1;P0;RV2;2;CTRL_RAW1;ne pas monter de potentiometre en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J2;3;3V3A;P0;RV2;3;+3V3_PATCH;ne pas monter de potentiometre en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J11;1;BTN1;P0;SW2;1;SW1;ne pas monter de poussoir en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J11;2;GND;P0;SW2;2;GND;ne pas monter de poussoir en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J3;1;GND;P0;RV3;1;GND;ne pas monter de potentiometre en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J3;2;STEP2;P0;RV3;2;CTRL_RAW2;ne pas monter de potentiometre en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J3;3;3V3A;P0;RV3;3;+3V3_PATCH;ne pas monter de potentiometre en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J12;1;BTN2;P0;SW3;1;SW2;ne pas monter de poussoir en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J12;2;GND;P0;SW3;2;GND;ne pas monter de poussoir en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J4;1;GND;P0;RV4;1;GND;ne pas monter de potentiometre en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J4;2;STEP3;P0;RV4;2;CTRL_RAW3;ne pas monter de potentiometre en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J4;3;3V3A;P0;RV4;3;+3V3_PATCH;ne pas monter de potentiometre en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J13;1;BTN3;P0;SW4;1;SW3;ne pas monter de poussoir en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J13;2;GND;P0;SW4;2;GND;ne pas monter de poussoir en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J5;1;GND;P0;RV5;1;GND;ne pas monter de potentiometre en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J5;2;STEP4;P0;RV5;2;CTRL_RAW4;ne pas monter de potentiometre en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J5;3;3V3A;P0;RV5;3;+3V3_PATCH;ne pas monter de potentiometre en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J14;1;BTN4;P0;SW5;1;SW4;ne pas monter de poussoir en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J14;2;GND;P0;SW5;2;GND;ne pas monter de poussoir en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J6;1;GND;P0;RV6;1;GND;ne pas monter de potentiometre en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J6;2;STEP5;P0;RV6;2;CTRL_RAW5;ne pas monter de potentiometre en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J6;3;3V3A;P0;RV6;3;+3V3_PATCH;ne pas monter de potentiometre en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J15;1;BTN5;P0;SW6;1;SW5;ne pas monter de poussoir en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J15;2;GND;P0;SW6;2;GND;ne pas monter de poussoir en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J7;1;GND;P0;RV7;1;GND;ne pas monter de potentiometre en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J7;2;STEP6;P0;RV7;2;CTRL_RAW6;ne pas monter de potentiometre en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J7;3;3V3A;P0;RV7;3;+3V3_PATCH;ne pas monter de potentiometre en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J16;1;BTN6;P0;SW7;1;SW6;ne pas monter de poussoir en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J16;2;GND;P0;SW7;2;GND;ne pas monter de poussoir en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J8;1;GND;P0;RV8;1;GND;ne pas monter de potentiometre en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J8;2;STEP7;P0;RV8;2;CTRL_RAW7;ne pas monter de potentiometre en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J8;3;3V3A;P0;RV8;3;+3V3_PATCH;ne pas monter de potentiometre en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J17;1;BTN7;P0;SW8;1;SW7;ne pas monter de poussoir en parallele
+04;STEP0 (un seul à la fois);extension SEQ;EXT_PAS;J17;2;GND;P0;SW8;2;GND;ne pas monter de poussoir en parallele
+04;STEP0 (un seul à la fois);MAX7219;EXT_PAS;J20;1;SEG0;MAX;J2;1;SEG_A;DIG4 ou DIG5, jamais LED de tranche
+04;STEP0 (un seul à la fois);MAX7219;EXT_PAS;J20;2;SEG1;MAX;J2;2;SEG_B;DIG4 ou DIG5, jamais LED de tranche
+04;STEP0 (un seul à la fois);MAX7219;EXT_PAS;J20;3;SEG2;MAX;J2;3;SEG_C;DIG4 ou DIG5, jamais LED de tranche
+04;STEP0 (un seul à la fois);MAX7219;EXT_PAS;J20;4;SEG3;MAX;J2;4;SEG_D;DIG4 ou DIG5, jamais LED de tranche
+04;STEP0 (un seul à la fois);MAX7219;EXT_PAS;J20;5;SEG4;MAX;J2;5;SEG_E;DIG4 ou DIG5, jamais LED de tranche
+04;STEP0 (un seul à la fois);MAX7219;EXT_PAS;J20;6;SEG5;MAX;J2;6;SEG_F;DIG4 ou DIG5, jamais LED de tranche
+04;STEP0 (un seul à la fois);MAX7219;EXT_PAS;J20;7;SEG6;MAX;J2;7;SEG_G;DIG4 ou DIG5, jamais LED de tranche
+04;STEP0 (un seul à la fois);MAX7219;EXT_PAS;J20;8;SEG7;MAX;J2;8;SEG_DP;DIG4 ou DIG5, jamais LED de tranche
+04;STEP0 (un seul à la fois);MAX7219;EXT_PAS;J20;9;DIG;MAX;J2;9;DIG4;DIG4 ou DIG5, jamais LED de tranche
+04;STEP0 (un seul à la fois);MAX7219;EXT_PAS;J20;10;DIG;MAX;J2;10;DIG4;DIG4 ou DIG5, jamais LED de tranche
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J1;1;GND;P1;RV1;1;GND;ne pas monter de potentiometre en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J1;2;STEP0;P1;RV1;2;CTRL_RAW0;ne pas monter de potentiometre en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J1;3;3V3A;P1;RV1;3;+3V3_PATCH;ne pas monter de potentiometre en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J10;1;BTN0;P1;SW1;1;SW0;ne pas monter de poussoir en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J10;2;GND;P1;SW1;2;GND;ne pas monter de poussoir en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J2;1;GND;P1;RV2;1;GND;ne pas monter de potentiometre en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J2;2;STEP1;P1;RV2;2;CTRL_RAW1;ne pas monter de potentiometre en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J2;3;3V3A;P1;RV2;3;+3V3_PATCH;ne pas monter de potentiometre en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J11;1;BTN1;P1;SW2;1;SW1;ne pas monter de poussoir en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J11;2;GND;P1;SW2;2;GND;ne pas monter de poussoir en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J3;1;GND;P1;RV3;1;GND;ne pas monter de potentiometre en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J3;2;STEP2;P1;RV3;2;CTRL_RAW2;ne pas monter de potentiometre en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J3;3;3V3A;P1;RV3;3;+3V3_PATCH;ne pas monter de potentiometre en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J12;1;BTN2;P1;SW3;1;SW2;ne pas monter de poussoir en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J12;2;GND;P1;SW3;2;GND;ne pas monter de poussoir en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J4;1;GND;P1;RV4;1;GND;ne pas monter de potentiometre en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J4;2;STEP3;P1;RV4;2;CTRL_RAW3;ne pas monter de potentiometre en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J4;3;3V3A;P1;RV4;3;+3V3_PATCH;ne pas monter de potentiometre en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J13;1;BTN3;P1;SW4;1;SW3;ne pas monter de poussoir en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J13;2;GND;P1;SW4;2;GND;ne pas monter de poussoir en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J5;1;GND;P1;RV5;1;GND;ne pas monter de potentiometre en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J5;2;STEP4;P1;RV5;2;CTRL_RAW4;ne pas monter de potentiometre en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J5;3;3V3A;P1;RV5;3;+3V3_PATCH;ne pas monter de potentiometre en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J14;1;BTN4;P1;SW5;1;SW4;ne pas monter de poussoir en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J14;2;GND;P1;SW5;2;GND;ne pas monter de poussoir en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J6;1;GND;P1;RV6;1;GND;ne pas monter de potentiometre en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J6;2;STEP5;P1;RV6;2;CTRL_RAW5;ne pas monter de potentiometre en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J6;3;3V3A;P1;RV6;3;+3V3_PATCH;ne pas monter de potentiometre en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J15;1;BTN5;P1;SW6;1;SW5;ne pas monter de poussoir en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J15;2;GND;P1;SW6;2;GND;ne pas monter de poussoir en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J7;1;GND;P1;RV7;1;GND;ne pas monter de potentiometre en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J7;2;STEP6;P1;RV7;2;CTRL_RAW6;ne pas monter de potentiometre en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J7;3;3V3A;P1;RV7;3;+3V3_PATCH;ne pas monter de potentiometre en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J16;1;BTN6;P1;SW7;1;SW6;ne pas monter de poussoir en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J16;2;GND;P1;SW7;2;GND;ne pas monter de poussoir en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J8;1;GND;P1;RV8;1;GND;ne pas monter de potentiometre en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J8;2;STEP7;P1;RV8;2;CTRL_RAW7;ne pas monter de potentiometre en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J8;3;3V3A;P1;RV8;3;+3V3_PATCH;ne pas monter de potentiometre en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J17;1;BTN7;P1;SW8;1;SW7;ne pas monter de poussoir en parallele
+04;STEP1 (un seul à la fois);extension SEQ;EXT_PAS;J17;2;GND;P1;SW8;2;GND;ne pas monter de poussoir en parallele
+04;STEP1 (un seul à la fois);MAX7219;EXT_PAS;J20;1;SEG0;MAX;J3;1;SEG_A;DIG4 ou DIG5, jamais LED de tranche
+04;STEP1 (un seul à la fois);MAX7219;EXT_PAS;J20;2;SEG1;MAX;J3;2;SEG_B;DIG4 ou DIG5, jamais LED de tranche
+04;STEP1 (un seul à la fois);MAX7219;EXT_PAS;J20;3;SEG2;MAX;J3;3;SEG_C;DIG4 ou DIG5, jamais LED de tranche
+04;STEP1 (un seul à la fois);MAX7219;EXT_PAS;J20;4;SEG3;MAX;J3;4;SEG_D;DIG4 ou DIG5, jamais LED de tranche
+04;STEP1 (un seul à la fois);MAX7219;EXT_PAS;J20;5;SEG4;MAX;J3;5;SEG_E;DIG4 ou DIG5, jamais LED de tranche
+04;STEP1 (un seul à la fois);MAX7219;EXT_PAS;J20;6;SEG5;MAX;J3;6;SEG_F;DIG4 ou DIG5, jamais LED de tranche
+04;STEP1 (un seul à la fois);MAX7219;EXT_PAS;J20;7;SEG6;MAX;J3;7;SEG_G;DIG4 ou DIG5, jamais LED de tranche
+04;STEP1 (un seul à la fois);MAX7219;EXT_PAS;J20;8;SEG7;MAX;J3;8;SEG_DP;DIG4 ou DIG5, jamais LED de tranche
+04;STEP1 (un seul à la fois);MAX7219;EXT_PAS;J20;9;DIG;MAX;J3;9;DIG5;DIG4 ou DIG5, jamais LED de tranche
+04;STEP1 (un seul à la fois);MAX7219;EXT_PAS;J20;10;DIG;MAX;J3;10;DIG5;DIG4 ou DIG5, jamais LED de tranche
+06;CVIO;CV ADC;CVIO;J4;1;CV_ADC0;TR0;J2;1;ADC_CH1;1:1, analogique
+06;CVIO;CV ADC;CVIO;J4;2;CV_ADC1;TR0;J2;2;ADC_CH2;1:1, analogique
+06;CVIO;CV ADC;CVIO;J4;3;CV_ADC2;TR0;J2;3;ADC_CH3;1:1, analogique
+06;CVIO;CV ADC;CVIO;J4;4;CV_ADC3;TR0;J2;4;ADC_CH4;1:1, analogique
+06;CVIO;CV ADC;CVIO;J4;5;GND;TR0;J2;5;GND;1:1, analogique
+06;CVIO;CV ADC;CVIO;J4;6;+3V3_PATCH;TR0;J2;6;+3V3_PATCH;1:1, analogique
+07;FADER2 (un seul à la fois);extension faders;EXT_FADER;J1;1;GND;P0;RV1;1;GND;ne pas monter de potentiometre sur RV de la facade
+07;FADER2 (un seul à la fois);extension faders;EXT_FADER;J1;2;FADER0;P0;RV1;2;CTRL_RAW0;ne pas monter de potentiometre sur RV de la facade
+07;FADER2 (un seul à la fois);extension faders;EXT_FADER;J1;3;3V3A;P0;RV1;3;+3V3_PATCH;ne pas monter de potentiometre sur RV de la facade
+07;FADER2 (un seul à la fois);extension faders;EXT_FADER;J2;1;GND;P0;RV2;1;GND;ne pas monter de potentiometre sur RV de la facade
+07;FADER2 (un seul à la fois);extension faders;EXT_FADER;J2;2;FADER1;P0;RV2;2;CTRL_RAW1;ne pas monter de potentiometre sur RV de la facade
+07;FADER2 (un seul à la fois);extension faders;EXT_FADER;J2;3;3V3A;P0;RV2;3;+3V3_PATCH;ne pas monter de potentiometre sur RV de la facade
+07;FADER2 (un seul à la fois);extension faders;EXT_FADER;J3;1;GND;P0;RV3;1;GND;ne pas monter de potentiometre sur RV de la facade
+07;FADER2 (un seul à la fois);extension faders;EXT_FADER;J3;2;FADER2;P0;RV3;2;CTRL_RAW2;ne pas monter de potentiometre sur RV de la facade
+07;FADER2 (un seul à la fois);extension faders;EXT_FADER;J3;3;3V3A;P0;RV3;3;+3V3_PATCH;ne pas monter de potentiometre sur RV de la facade
+07;FADER2 (un seul à la fois);extension faders;EXT_FADER;J4;1;GND;P0;RV4;1;GND;ne pas monter de potentiometre sur RV de la facade
+07;FADER2 (un seul à la fois);extension faders;EXT_FADER;J4;2;FADER3;P0;RV4;2;CTRL_RAW3;ne pas monter de potentiometre sur RV de la facade
+07;FADER2 (un seul à la fois);extension faders;EXT_FADER;J4;3;3V3A;P0;RV4;3;+3V3_PATCH;ne pas monter de potentiometre sur RV de la facade

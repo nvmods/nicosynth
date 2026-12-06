@@ -1,0 +1,27 @@
+sequenceur fanout failures []
+sequenceur DIG6 1 / 1
+sequenceur DIG7 1 / 1
+sequenceur DIG0 2 / 2
+sequenceur DIG1 2 / 2
+sequenceur DIG2 2 / 2
+sequenceur DIG3 2 / 2
+sequenceur ISET 2 / 2
+sequenceur MAX_CLK_3V3 2 / 2
+sequenceur MAX_CLK_5V 2 / 2
+sequenceur MAX_DIN_3V3 2 / 2
+sequenceur MAX_DIN_5V 2 / 2
+sequenceur MAX_LOAD_3V3 2 / 2
+sequenceur MAX_LOAD_5V 2 / 2
+sequenceur DIG4 3 / 3
+sequenceur DIG5 2 / 3
+sequenceur SEG_A 4 / 4
+sequenceur SEG_B 4 / 4
+sequenceur SEG_C 4 / 4
+sequenceur SEG_D 4 / 4
+sequenceur SEG_DP 4 / 4
+sequenceur SEG_E 3 / 4
+sequenceur SEG_F 3 / 4
+sequenceur SEG_G 3 / 4
+sequenceur +5V 7 / 8
+sequenceur GND 9 / 11
+{"board": "sequenceur", "size_mm": [78, 43], "footprints": 10, "pads": 83, "nets": 25, "segments_grid": 314, "vias": 40, "unrouted_pads": [["DIG5", "U2", 10], ["SEG_E", "U2", 21], ["SEG_F", "U2", 15], ["SEG_G", "U2", 17], ["+5V", "U2", 20], ["GND", "U2", 4], ["GND", "U2", 9]], "fanout_failed": [], "clearance_violations": 0, "min_near_clearance_mm": null, "copper_layers": 2, "native_kicad_drc": "NOT RUN", "release": false}

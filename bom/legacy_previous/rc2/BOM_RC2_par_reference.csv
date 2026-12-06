@@ -1,0 +1,955 @@
+﻿Carte;Repère;Symbole;Valeur / désignation;Empreinte indicative;Multiplicité machine;Statut
+backplane;U1;ESP32-S3-WROOM-1;ESP32-S3-WROOM-1-N16R8;RF_Module:ESP32-S3-WROOM-1;1;Schéma seulement / à qualifier
+backplane;C1;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;C2;CP;22uF;Capacitor_SMD:CP_Elec_5x5.8;1;Schéma seulement / à qualifier
+backplane;R1;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;C3;C;1uF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R2;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R3;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R4;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;SW1;SW_Push;BOOT;;1;Référence mécanique / câblage à choisir
+backplane;SW2;SW_Push;RESET;;1;Référence mécanique / câblage à choisir
+backplane;J1;Conn_01x04;UART0 programmation 3V3 (TX/RX croises);Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+backplane;J2;Conn_01x02;Entree 12V protegee depuis face maitre;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+backplane;J3;Conn_Buck;Module externe buck 12V -> 5V 5A (valider reference);;1;Référence mécanique / câblage à choisir
+backplane;C4;CP;220uF;Capacitor_SMD:CP_Elec_5x5.8;1;Schéma seulement / à qualifier
+backplane;FB1;L_Ferrite;600R;Inductor_SMD:L_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;J4;Conn_01x03;Module buck 5V -> 3V3 digital 2A;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+backplane;C5;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8;1;Schéma seulement / à qualifier
+backplane;FB2;L_Ferrite;600R;Inductor_SMD:L_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;J5;Conn_01x03;Module regulateur 3V3 analogique 300mA faible bruit;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+backplane;C6;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8;1;Schéma seulement / à qualifier
+backplane;U2;74HC595;74HC595 (CS_L);Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;Schéma seulement / à qualifier
+backplane;C7;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;U3;74HC595;74HC595 (CS_H);Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;Schéma seulement / à qualifier
+backplane;C8;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;U4;74HC595;74HC595 (AUX);Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;Schéma seulement / à qualifier
+backplane;C9;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R5;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R6;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R7;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R8;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R9;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R10;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R11;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R12;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R13;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R14;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R15;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R16;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R17;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R18;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R19;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R20;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R21;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R22;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R23;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R24;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R25;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R26;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;J6;Conn_01x08;CVIO puissance + SPI;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+backplane;J7;Conn_01x04;LOOPER commande / puissance;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+backplane;U5;74HC165;74HC165 (UI);Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;Schéma seulement / à qualifier
+backplane;C10;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R27;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;C11;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R28;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;C12;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R29;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;C13;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R30;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;C14;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R31;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;C15;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R32;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;C16;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R33;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;C17;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R34;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;C18;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R35;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;C19;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R36;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;C20;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;J8;Conn_01x12;Vers face maitre : encodeur et transport;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+backplane;R37;R;33R;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R38;R;33R;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;J9;Conn_PCM5102A;Module PCM5102A;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+backplane;R39;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R40;R;100R;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R41;R;100R;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;J10;Conn_01x04;Vers face maître;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+backplane;J11;Conn_UART_Sunton;Vers analyseur Sunton;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+backplane;J12;Conn_01x05;Vers carte séquenceur;Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+backplane;R42;R;22R 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R43;R;22R 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;R44;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+backplane;J13;Conn_01x06;Vers carte USB Launchpad;Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+backplane;J14;Conn_01x04;RESERVE futur filtre analogique (non monte);Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+backplane;J15;Conn_2x17_IDC;Tranche 0 - VCO 1;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+backplane;J16;Conn_2x17_IDC;Tranche 1 - VCO 2;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+backplane;J17;Conn_2x17_IDC;Tranche 2 - VCF;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+backplane;J18;Conn_2x17_IDC;Tranche 3 - ENV;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+backplane;J19;Conn_2x17_IDC;Tranche 4 - LFO;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+backplane;J20;Conn_2x17_IDC;Tranche 5 - MIX;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+backplane;J21;Conn_2x17_IDC;Tranche 6 - VCA;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+backplane;J22;Conn_2x17_IDC;Tranche 7 - SEQ A;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+backplane;J23;Conn_2x17_IDC;Tranche 8 - SEQ B;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+backplane;J24;Conn_2x17_IDC;Tranche 9 - FX;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+backplane;J25;Conn_2x17_IDC;Tranche 10 - RANDOM;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+backplane;J26;Conn_2x17_IDC;Tranche 11 - DRUM;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+backplane;J27;Conn_2x17_IDC;Tranche 12 - RHYTHM;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+backplane;J28;Conn_2x17_IDC;Tranche 13 - LOOPER;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+backplane;J29;Conn_2x17_IDC;Tranche 14 - CV I/O;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+backplane;J30;Conn_2x17_IDC;Tranche 15 - UTIL;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+backplane;J31;Conn_01x12;Vers carte façade patch matricielle;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+carte_analogique;J1;Conn_01x03;Power +/-12V;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;PCB candidat / à qualifier
+carte_analogique;J2;Conn_01x08;SPI + mode 00 DRY 01 LP 10 BP 11 HP;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;PCB candidat / à qualifier
+carte_analogique;J3;Conn_01x04;Mono send/return line;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;PCB candidat / à qualifier
+carte_analogique;J4;Conn_01x05;Test taps high impedance only;Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical;1;PCB candidat / à qualifier
+carte_analogique;U1;SSI2164;SSI2164;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;PCB candidat / à qualifier
+carte_analogique;U2;TL074;TL074IDR;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm;1;PCB candidat / à qualifier
+carte_analogique;U3;TL074;TL074IDR;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm;1;PCB candidat / à qualifier
+carte_analogique;U4;TL074;TL074IDR;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm;1;PCB candidat / à qualifier
+carte_analogique;U5;MCP4822;MCP4822-E/SN;Package_SO:SOIC-8_3.9x4.9mm_P1.27mm;1;PCB candidat / à qualifier
+carte_analogique;U6;DG409DY-E3;DG409DY-E3;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;PCB candidat / à qualifier
+carte_analogique;C1;C_FILM;2.2uF film 50V P5 (check body);Capacitor_THT:C_Rect_L7.2mm_W3mm_P5.00mm;1;PCB candidat / à qualifier
+carte_analogique;R1;R;100k;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;R2;R;33k 1%;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;R3;R;33k 1%;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;R4;R;33k 1%;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;R5;R;33k 1%;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;R6;R;220R;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;C2;C;1200pF C0G;Capacitor_SMD:C_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;C3;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;R7;R;33k 1%;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;R8;R;220R;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;C4;C;1200pF C0G;Capacitor_SMD:C_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;C5;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;R9;R;33k 1%;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;R10;R;220R;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;C6;C;1200pF C0G;Capacitor_SMD:C_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;C7;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;R11;R;3.3k;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;R12;R;33k 1%;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;R13;R;30k 1%;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;D1;Zener;BZT52C2V7;Diode_SMD:D_SOD-123;1;PCB candidat / à qualifier
+carte_analogique;D2;Zener;BZT52C2V7;Diode_SMD:D_SOD-123;1;PCB candidat / à qualifier
+carte_analogique;R14;R;36.3k 0.1%;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;R15;R;33k 1%;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;R16;R;33k 1%;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;R17;R;33k 1%;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;R18;R;33k 1%;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;R19;R;22k 1%;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;R20;R;220R;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;C8;C;1200pF C0G;Capacitor_SMD:C_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;R21;R;330k;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;D3;D_1N4148W;1N4148W;Diode_SMD:D_SOD-123;1;PCB candidat / à qualifier
+carte_analogique;D4;D_1N4148W;1N4148W;Diode_SMD:D_SOD-123;1;PCB candidat / à qualifier
+carte_analogique;R22;R;33k 1%;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;R23;R;33k 1%;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;C9;C;220pF C0G (tune Cx);Capacitor_SMD:C_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;R24;R;100k 1%;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;R25;R;100k 1%;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;R26;R;33k 1%;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;R27;R;33k 1%;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;R28;R;100k;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;R29;R;100R;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;R30;R;1k;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;C10;C;470nF X7R;Capacitor_SMD:C_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;R31;R;1k;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;C11;C;470nF X7R;Capacitor_SMD:C_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;R32;R;10k;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;R33;R;100k;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;R34;R;100k;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;C12;C;100nF 50V;Capacitor_SMD:C_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;C13;C;100nF 50V;Capacitor_SMD:C_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;C14;C;100nF 50V;Capacitor_SMD:C_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;C15;C;100nF 50V;Capacitor_SMD:C_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;C16;C;100nF 50V;Capacitor_SMD:C_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;C17;C;100nF 50V;Capacitor_SMD:C_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;C18;C;100nF 50V;Capacitor_SMD:C_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;C19;C;100nF 50V;Capacitor_SMD:C_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;C20;C;100nF 50V;Capacitor_SMD:C_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;C21;C;100nF 50V;Capacitor_SMD:C_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;C22;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;C23;C;10uF 10V;Capacitor_SMD:C_0805_2012Metric;1;PCB candidat / à qualifier
+carte_analogique;C90;CP;22uF 25V;Capacitor_SMD:CP_Elec_5x5.8;1;PCB candidat / à qualifier
+carte_analogique;C91;CP;22uF 25V;Capacitor_SMD:CP_Elec_5x5.8;1;PCB candidat / à qualifier
+cvio;J1;Conn_01x08;Backplane CVIO;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+cvio;J2;Conn_01x03;Module externe +/-12V 3W minimum (a qualifier);Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+cvio;J3;Conn_01x02;Alimentation entree module symetrique;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+cvio;J4;Conn_01x06;Vers ADC direct CH1-4;Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+cvio;C1;C;100nF 50V;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;C2;CP;22uF 25V;Capacitor_SMD:CP_Elec_5x5.8;1;Schéma seulement / à qualifier
+cvio;C3;C;100nF 50V;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;C4;CP;22uF 25V;Capacitor_SMD:CP_Elec_5x5.8;1;Schéma seulement / à qualifier
+cvio;J5;Conn_01x03;Module reference 1.250V precision (REF3312 candidat);Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+cvio;C5;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;R1;R;1k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;U1;MCP4822;MCP4822-E/SN gain x1;Package_SO:SOIC-8_3.9x4.9mm_P1.27mm;1;Schéma seulement / à qualifier
+cvio;R2;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;C6;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;U2;MCP4822;MCP4822-E/SN gain x1;Package_SO:SOIC-8_3.9x4.9mm_P1.27mm;1;Schéma seulement / à qualifier
+cvio;R3;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;C7;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;J6;Jack_Mono_Switch;CV IN A;;1;Référence mécanique / câblage à choisir
+cvio;R4;R;100k 0.1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;R5;R;60.0k 0.1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;R6;R;150k 0.1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;D1;BAT54S;BAT54S;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+cvio;C8;C;1nF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;R7;R;100R;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;C9;C;1nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;R8;R;40.0k 0.1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;R9;R;10.0k 0.1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;C10;C;47pF C0G (a qualifier);Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;R10;R;1k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;J7;Jack_Mono_Switch;CV OUT A;;1;Référence mécanique / câblage à choisir
+cvio;J8;Jack_Mono_Switch;CV IN B;;1;Référence mécanique / câblage à choisir
+cvio;R11;R;100k 0.1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;R12;R;60.0k 0.1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;R13;R;150k 0.1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;D2;BAT54S;BAT54S;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+cvio;C11;C;1nF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;R14;R;100R;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;C12;C;1nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;R15;R;40.0k 0.1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;R16;R;10.0k 0.1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;C13;C;47pF C0G (a qualifier);Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;R17;R;1k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;J9;Jack_Mono_Switch;CV OUT B;;1;Référence mécanique / câblage à choisir
+cvio;J10;Jack_Mono_Switch;CV IN C;;1;Référence mécanique / câblage à choisir
+cvio;R18;R;100k 0.1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;R19;R;60.0k 0.1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;R20;R;150k 0.1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;D3;BAT54S;BAT54S;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+cvio;C14;C;1nF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;R21;R;100R;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;C15;C;1nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;R22;R;40.0k 0.1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;R23;R;10.0k 0.1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;C16;C;47pF C0G (a qualifier);Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;R24;R;1k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;J11;Jack_Mono_Switch;CV OUT C;;1;Référence mécanique / câblage à choisir
+cvio;J12;Jack_Mono_Switch;CV IN D;;1;Référence mécanique / câblage à choisir
+cvio;R25;R;100k 0.1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;R26;R;60.0k 0.1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;R27;R;150k 0.1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;D4;BAT54S;BAT54S;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+cvio;C17;C;1nF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;R28;R;100R;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;C18;C;1nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;R29;R;40.0k 0.1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;R30;R;10.0k 0.1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;C19;C;47pF C0G (a qualifier);Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;R31;R;1k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+cvio;J13;Jack_Mono_Switch;CV OUT D;;1;Référence mécanique / câblage à choisir
+cvio;U3;TLV9004IDR;TLV9004IDR;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm;1;Schéma seulement / à qualifier
+cvio;U4;OPA4197IDR;OPA4197IDR;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm;1;Schéma seulement / à qualifier
+cvio;C20;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J1;Conn_01x12;Depuis fond de panier;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+facade_patch;C1;CP;22uF;Capacitor_SMD:CP_Elec_5x5.8;1;Schéma seulement / à qualifier
+facade_patch;C2;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;U1;74HC595;74HC595 SRC0;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;Schéma seulement / à qualifier
+facade_patch;C3;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;U2;74HC595;74HC595 SRC1;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;Schéma seulement / à qualifier
+facade_patch;C4;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;U3;74HC595;74HC595 SRC2;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;Schéma seulement / à qualifier
+facade_patch;C5;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;U4;74HC595;74HC595 SRC3;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;Schéma seulement / à qualifier
+facade_patch;C6;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;U5;74HC595;74HC595 SRC4;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;Schéma seulement / à qualifier
+facade_patch;C7;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R1;R;0R;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R2;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J2;Jack_Mono_Switch;VCO 1 / Saw;;1;Référence mécanique / câblage à choisir
+facade_patch;R3;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q1;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R4;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D1;LED;LED Saw;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J3;Jack_Mono_Switch;VCO 1 / Pulse;;1;Référence mécanique / câblage à choisir
+facade_patch;R5;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q2;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R6;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D2;LED;LED Pulse;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J4;Jack_Mono_Switch;VCO 2 / Saw;;1;Référence mécanique / câblage à choisir
+facade_patch;R7;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q3;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R8;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D3;LED;LED Saw;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J5;Jack_Mono_Switch;VCO 2 / Pulse;;1;Référence mécanique / câblage à choisir
+facade_patch;R9;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q4;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R10;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D4;LED;LED Pulse;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J6;Jack_Mono_Switch;MIX / Noise;;1;Référence mécanique / câblage à choisir
+facade_patch;R11;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q5;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R12;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D5;LED;LED Noise;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J7;Jack_Mono_Switch;VCF / VCF;;1;Référence mécanique / câblage à choisir
+facade_patch;R13;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q6;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R14;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D6;LED;LED VCF;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J8;Jack_Mono_Switch;VCA / VCA;;1;Référence mécanique / câblage à choisir
+facade_patch;R15;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q7;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R16;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D7;LED;LED VCA;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J9;Jack_Mono_Switch;VCF / Drive;;1;Référence mécanique / câblage à choisir
+facade_patch;R17;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q8;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R18;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D8;LED;LED Drive;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J10;Jack_Mono_Switch;FX / FX;;1;Référence mécanique / câblage à choisir
+facade_patch;R19;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q9;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R20;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D9;LED;LED FX;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J11;Jack_Mono_Switch;ENV / Env VCF;;1;Référence mécanique / câblage à choisir
+facade_patch;R21;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q10;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R22;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D10;LED;LED Env VCF;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J12;Jack_Mono_Switch;ENV / Env VCA;;1;Référence mécanique / câblage à choisir
+facade_patch;R23;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q11;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R24;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D11;LED;LED Env VCA;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J13;Jack_Mono_Switch;LFO / LFO 1;;1;Référence mécanique / câblage à choisir
+facade_patch;R25;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q12;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R26;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D12;LED;LED LFO 1;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J14;Jack_Mono_Switch;LFO / LFO 2;;1;Référence mécanique / câblage à choisir
+facade_patch;R27;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q13;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R28;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D13;LED;LED LFO 2;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J15;Jack_Mono_Switch;SEQ A / Seq CV;;1;Référence mécanique / câblage à choisir
+facade_patch;R29;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q14;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R30;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D14;LED;LED Seq CV;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J16;Jack_Mono_Switch;SEQ A / Seq Gate;;1;Référence mécanique / câblage à choisir
+facade_patch;R31;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q15;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R32;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D15;LED;LED Seq Gate;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J17;Jack_Mono_Switch;ENV / Velocity;;1;Référence mécanique / câblage à choisir
+facade_patch;R33;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q16;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R34;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D16;LED;LED Velocity;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J18;Jack_Mono_Switch;VCO 1 / Sub;;1;Référence mécanique / câblage à choisir
+facade_patch;R35;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q17;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R36;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D17;LED;LED Sub;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J19;Jack_Mono_Switch;MIX / Mix;;1;Référence mécanique / câblage à choisir
+facade_patch;R37;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q18;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R38;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D18;LED;LED Mix;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J20;Jack_Mono_Switch;RANDOM / S&H;;1;Référence mécanique / câblage à choisir
+facade_patch;R39;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q19;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R40;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D19;LED;LED S&H;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J21;Jack_Mono_Switch;RANDOM / Random;;1;Référence mécanique / câblage à choisir
+facade_patch;R41;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q20;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R42;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D20;LED;LED Random;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J22;Jack_Mono_Switch;RANDOM / Slew;;1;Référence mécanique / câblage à choisir
+facade_patch;R43;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q21;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R44;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D21;LED;LED Slew;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J23;Jack_Mono_Switch;UTIL / Att A;;1;Référence mécanique / câblage à choisir
+facade_patch;R45;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q22;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R46;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D22;LED;LED Att A;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J24;Jack_Mono_Switch;UTIL / Att B;;1;Référence mécanique / câblage à choisir
+facade_patch;R47;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q23;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R48;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D23;LED;LED Att B;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J25;Jack_Mono_Switch;UTIL / CV Mix;;1;Référence mécanique / câblage à choisir
+facade_patch;R49;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q24;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R50;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D24;LED;LED CV Mix;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J26;Jack_Mono_Switch;SEQ B / CV 2;;1;Référence mécanique / câblage à choisir
+facade_patch;R51;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q25;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R52;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D25;LED;LED CV 2;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J27;Jack_Mono_Switch;SEQ B / Gate 2;;1;Référence mécanique / câblage à choisir
+facade_patch;R53;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q26;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R54;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D26;LED;LED Gate 2;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J28;Jack_Mono_Switch;SEQ B / Accent;;1;Référence mécanique / câblage à choisir
+facade_patch;R55;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q27;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R56;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D27;LED;LED Accent;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J29;Jack_Mono_Switch;SEQ A / Clock;;1;Référence mécanique / câblage à choisir
+facade_patch;R57;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q28;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R58;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D28;LED;LED Clock;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J30;Jack_Mono_Switch;DRUM / Kick;;1;Référence mécanique / câblage à choisir
+facade_patch;R59;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q29;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R60;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D29;LED;LED Kick;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J31;Jack_Mono_Switch;DRUM / Snare;;1;Référence mécanique / câblage à choisir
+facade_patch;R61;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q30;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R62;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D30;LED;LED Snare;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J32;Jack_Mono_Switch;DRUM / Hats;;1;Référence mécanique / câblage à choisir
+facade_patch;R63;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q31;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R64;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D31;LED;LED Hats;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J33;Jack_Mono_Switch;DRUM / Perc;;1;Référence mécanique / câblage à choisir
+facade_patch;R65;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q32;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R66;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D32;LED;LED Perc;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J34;Jack_Mono_Switch;CV I/O / CV In A;;1;Référence mécanique / câblage à choisir
+facade_patch;R67;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q33;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R68;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D33;LED;LED CV In A;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J35;Jack_Mono_Switch;CV I/O / CV In B;;1;Référence mécanique / câblage à choisir
+facade_patch;R69;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q34;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R70;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D34;LED;LED CV In B;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J36;Jack_Mono_Switch;CV I/O / CV In C;;1;Référence mécanique / câblage à choisir
+facade_patch;R71;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q35;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R72;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D35;LED;LED CV In C;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J37;Jack_Mono_Switch;CV I/O / CV In D;;1;Référence mécanique / câblage à choisir
+facade_patch;R73;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;1;Schéma seulement / à qualifier
+facade_patch;Q36;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;R74;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D36;LED;LED CV In D;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J38;Conn_01x10;LED VCO 1 (depuis sa tranche);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+facade_patch;J39;Conn_01x10;LED VCO 2 (depuis sa tranche);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+facade_patch;J40;Conn_01x10;LED VCF (depuis sa tranche);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+facade_patch;J41;Conn_01x10;LED ENV (depuis sa tranche);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+facade_patch;J42;Conn_01x10;LED LFO (depuis sa tranche);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+facade_patch;J43;Conn_01x10;LED MIX (depuis sa tranche);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+facade_patch;J44;Conn_01x10;LED VCA (depuis sa tranche);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+facade_patch;J45;Conn_01x10;LED SEQ A (depuis sa tranche);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+facade_patch;J46;Conn_01x10;LED SEQ B (depuis sa tranche);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+facade_patch;J47;Conn_01x10;LED FX (depuis sa tranche);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+facade_patch;J48;Conn_01x10;LED RANDOM (depuis sa tranche);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+facade_patch;J49;Conn_01x10;LED DRUM (depuis sa tranche);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+facade_patch;J50;Conn_01x10;LED CV I/O (depuis sa tranche);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+facade_patch;J51;Conn_01x10;LED UTIL (depuis sa tranche);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+facade_patch;U6;74HCS165;74HCS165 DST0;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;Schéma seulement / à qualifier
+facade_patch;C8;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;U7;74HCS165;74HCS165 DST1;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;Schéma seulement / à qualifier
+facade_patch;C9;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;U8;74HCS165;74HCS165 DST2;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;Schéma seulement / à qualifier
+facade_patch;C10;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;U9;74HCS165;74HCS165 DST3;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;Schéma seulement / à qualifier
+facade_patch;C11;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;U10;74HCS165;74HCS165 DST4;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;Schéma seulement / à qualifier
+facade_patch;C12;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;U11;74HCS165;74HCS165 DST5;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;Schéma seulement / à qualifier
+facade_patch;C13;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;U12;74HCS165;74HCS165 DST6;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;Schéma seulement / à qualifier
+facade_patch;C14;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;U13;74HCS165;74HCS165 DST7;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;Schéma seulement / à qualifier
+facade_patch;C15;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;J52;Jack_Mono_Switch;VCO 1 / Pitch;;1;Référence mécanique / câblage à choisir
+facade_patch;R75;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R76;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C16;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D37;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J53;Jack_Mono_Switch;VCO 1 / PWM;;1;Référence mécanique / câblage à choisir
+facade_patch;R77;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R78;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C17;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D38;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J54;Jack_Mono_Switch;VCO 1 / FM;;1;Référence mécanique / câblage à choisir
+facade_patch;R79;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R80;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C18;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D39;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J55;Jack_Mono_Switch;VCO 1 / Sync;;1;Référence mécanique / câblage à choisir
+facade_patch;R81;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R82;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C19;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D40;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J56;Jack_Mono_Switch;VCO 2 / Pitch;;1;Référence mécanique / câblage à choisir
+facade_patch;R83;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R84;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C20;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D41;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J57;Jack_Mono_Switch;VCO 2 / PWM;;1;Référence mécanique / câblage à choisir
+facade_patch;R85;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R86;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C21;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D42;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J58;Jack_Mono_Switch;VCO 2 / FM;;1;Référence mécanique / câblage à choisir
+facade_patch;R87;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R88;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C22;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D43;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J59;Jack_Mono_Switch;VCO 2 / Sync;;1;Référence mécanique / câblage à choisir
+facade_patch;R89;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R90;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C23;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D44;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J60;Jack_Mono_Switch;VCF / Audio;;1;Référence mécanique / câblage à choisir
+facade_patch;R91;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R92;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C24;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D45;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J61;Jack_Mono_Switch;VCF / Cutoff;;1;Référence mécanique / câblage à choisir
+facade_patch;R93;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R94;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C25;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D46;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J62;Jack_Mono_Switch;VCF / Reso;;1;Référence mécanique / câblage à choisir
+facade_patch;R95;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R96;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C26;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D47;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J63;Jack_Mono_Switch;VCF / Drive;;1;Référence mécanique / câblage à choisir
+facade_patch;R97;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R98;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C27;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D48;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J64;Jack_Mono_Switch;ENV / Gate;;1;Référence mécanique / câblage à choisir
+facade_patch;R99;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R100;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C28;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D49;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J65;Jack_Mono_Switch;ENV / Retrig;;1;Référence mécanique / câblage à choisir
+facade_patch;R101;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R102;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C29;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D50;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J66;Jack_Mono_Switch;ENV / Velocity;;1;Référence mécanique / câblage à choisir
+facade_patch;R103;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R104;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C30;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D51;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J67;Jack_Mono_Switch;LFO / L1 Rate;;1;Référence mécanique / câblage à choisir
+facade_patch;R105;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R106;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C31;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D52;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J68;Jack_Mono_Switch;LFO / L2 Rate;;1;Référence mécanique / câblage à choisir
+facade_patch;R107;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R108;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C32;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D53;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J69;Jack_Mono_Switch;LFO / Reset;;1;Référence mécanique / câblage à choisir
+facade_patch;R109;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R110;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C33;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D54;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J70;Jack_Mono_Switch;LFO / Clock;;1;Référence mécanique / câblage à choisir
+facade_patch;R111;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R112;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C34;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D55;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J71;Jack_Mono_Switch;MIX / Mix A;;1;Référence mécanique / câblage à choisir
+facade_patch;R113;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R114;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C35;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D56;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J72;Jack_Mono_Switch;MIX / Mix B;;1;Référence mécanique / câblage à choisir
+facade_patch;R115;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R116;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C36;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D57;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J73;Jack_Mono_Switch;MIX / Mix C;;1;Référence mécanique / câblage à choisir
+facade_patch;R117;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R118;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C37;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D58;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J74;Jack_Mono_Switch;VCA / Audio;;1;Référence mécanique / câblage à choisir
+facade_patch;R119;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R120;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C38;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D59;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J75;Jack_Mono_Switch;VCA / CV;;1;Référence mécanique / câblage à choisir
+facade_patch;R121;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R122;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C39;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D60;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J76;Jack_Mono_Switch;VCA / Gain CV;;1;Référence mécanique / câblage à choisir
+facade_patch;R123;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R124;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C40;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D61;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J77;Jack_Mono_Switch;SEQ A / Clock;;1;Référence mécanique / câblage à choisir
+facade_patch;R125;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R126;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C41;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D62;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J78;Jack_Mono_Switch;SEQ A / Reset;;1;Référence mécanique / câblage à choisir
+facade_patch;R127;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R128;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C42;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D63;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J79;Jack_Mono_Switch;SEQ A / Transp.;;1;Référence mécanique / câblage à choisir
+facade_patch;R129;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R130;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C43;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D64;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J80;Jack_Mono_Switch;SEQ B / Len CV;;1;Référence mécanique / câblage à choisir
+facade_patch;R131;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R132;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C44;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D65;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J81;Jack_Mono_Switch;SEQ B / Slide;;1;Référence mécanique / câblage à choisir
+facade_patch;R133;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R134;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C45;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D66;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J82;Jack_Mono_Switch;SEQ B / Transp. 2;;1;Référence mécanique / câblage à choisir
+facade_patch;R135;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R136;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C46;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D67;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J83;Jack_Mono_Switch;FX / Audio;;1;Référence mécanique / câblage à choisir
+facade_patch;R137;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R138;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C47;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D68;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J84;Jack_Mono_Switch;FX / Time;;1;Référence mécanique / câblage à choisir
+facade_patch;R139;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R140;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C48;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D69;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J85;Jack_Mono_Switch;FX / Fdbk;;1;Référence mécanique / câblage à choisir
+facade_patch;R141;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R142;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C49;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D70;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J86;Jack_Mono_Switch;FX / Depth;;1;Référence mécanique / câblage à choisir
+facade_patch;R143;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R144;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C50;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D71;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J87;Jack_Mono_Switch;RANDOM / Trig;;1;Référence mécanique / câblage à choisir
+facade_patch;R145;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R146;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C51;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D72;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J88;Jack_Mono_Switch;RANDOM / S&H In;;1;Référence mécanique / câblage à choisir
+facade_patch;R147;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R148;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C52;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D73;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J89;Jack_Mono_Switch;RANDOM / Slew In;;1;Référence mécanique / câblage à choisir
+facade_patch;R149;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R150;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C53;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D74;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J90;Jack_Mono_Switch;DRUM / Kick;;1;Référence mécanique / câblage à choisir
+facade_patch;R151;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R152;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C54;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D75;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J91;Jack_Mono_Switch;DRUM / Snare;;1;Référence mécanique / câblage à choisir
+facade_patch;R153;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R154;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C55;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D76;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J92;Jack_Mono_Switch;DRUM / Hats;;1;Référence mécanique / câblage à choisir
+facade_patch;R155;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R156;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C56;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D77;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J93;Jack_Mono_Switch;DRUM / Perc;;1;Référence mécanique / câblage à choisir
+facade_patch;R157;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R158;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C57;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D78;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J94;Jack_Mono_Switch;RHYTHM / Clock;;1;Référence mécanique / câblage à choisir
+facade_patch;R159;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R160;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C58;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D79;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J95;Jack_Mono_Switch;RHYTHM / Reset;;1;Référence mécanique / câblage à choisir
+facade_patch;R161;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R162;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C59;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D80;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J96;Jack_Mono_Switch;RHYTHM / Fill CV;;1;Référence mécanique / câblage à choisir
+facade_patch;R163;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R164;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C60;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D81;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J97;Jack_Mono_Switch;LOOPER / Rec;;1;Référence mécanique / câblage à choisir
+facade_patch;R165;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R166;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C61;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D82;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J98;Jack_Mono_Switch;LOOPER / Play;;1;Référence mécanique / câblage à choisir
+facade_patch;R167;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R168;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C62;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D83;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J99;Jack_Mono_Switch;LOOPER / Overdub;;1;Référence mécanique / câblage à choisir
+facade_patch;R169;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R170;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C63;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D84;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J100;Jack_Mono_Switch;LOOPER / Clear;;1;Référence mécanique / câblage à choisir
+facade_patch;R171;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R172;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C64;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D85;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J101;Jack_Mono_Switch;CV I/O / Vers Out A;;1;Référence mécanique / câblage à choisir
+facade_patch;R173;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R174;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C65;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D86;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J102;Jack_Mono_Switch;CV I/O / Vers Out B;;1;Référence mécanique / câblage à choisir
+facade_patch;R175;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R176;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C66;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D87;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J103;Jack_Mono_Switch;CV I/O / Vers Out C;;1;Référence mécanique / câblage à choisir
+facade_patch;R177;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R178;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C67;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D88;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J104;Jack_Mono_Switch;CV I/O / Vers Out D;;1;Référence mécanique / câblage à choisir
+facade_patch;R179;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R180;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C68;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D89;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J105;Jack_Mono_Switch;UTIL / Att A;;1;Référence mécanique / câblage à choisir
+facade_patch;R181;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R182;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C69;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D90;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J106;Jack_Mono_Switch;UTIL / Att B;;1;Référence mécanique / câblage à choisir
+facade_patch;R183;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R184;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C70;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D91;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J107;Jack_Mono_Switch;UTIL / Mix A;;1;Référence mécanique / câblage à choisir
+facade_patch;R185;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R186;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C71;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D92;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+facade_patch;J108;Jack_Mono_Switch;UTIL / Mix B;;1;Référence mécanique / câblage à choisir
+facade_patch;R187;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;R188;R;82k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;C72;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+facade_patch;D93;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23;1;Schéma seulement / à qualifier
+face_maitre;J1;Conn_01x04;Audio depuis le fond de panier;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+face_maitre;RV1;Potentiometer;A10K piste A (volume G);;1;Référence mécanique / câblage à choisir
+face_maitre;RV2;Potentiometer;A10K piste B (volume D);;1;Référence mécanique / câblage à choisir
+face_maitre;J2;Conn_01x08;Module ampli casque 5V masse commune, entree AC 10k min (a qualifier);Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+face_maitre;C1;C;2.2uF film;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+face_maitre;C2;C;2.2uF film;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+face_maitre;C3;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+face_maitre;C4;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8;1;Schéma seulement / à qualifier
+face_maitre;J3;Jack_635_Stereo;Sortie casque;;1;Référence mécanique / câblage à choisir
+face_maitre;J4;Jack_635_Stereo;Sortie ligne L TS (ring non cable);;1;Référence mécanique / câblage à choisir
+face_maitre;J5;Jack_635_Stereo;Sortie ligne R TS (ring non cable);;1;Référence mécanique / câblage à choisir
+face_maitre;C5;C;2.2uF film;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+face_maitre;R1;R;100R;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+face_maitre;R2;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+face_maitre;C6;C;2.2uF film;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+face_maitre;R3;R;100R;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+face_maitre;R4;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+face_maitre;J6;Conn_01x12;Encodeur et transport vers fond de panier;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+face_maitre;SW1;RotaryEncoder_EC11;EC11 (Nav);;1;Référence mécanique / câblage à choisir
+face_maitre;SW2;SW_Push;Run;;1;Référence mécanique / câblage à choisir
+face_maitre;SW3;SW_Push;Stop;;1;Référence mécanique / câblage à choisir
+face_maitre;SW4;SW_Push;Rec;;1;Référence mécanique / câblage à choisir
+face_maitre;SW5;SW_Push;Page;;1;Référence mécanique / câblage à choisir
+face_maitre;SW6;SW_Push;Shift;;1;Référence mécanique / câblage à choisir
+face_maitre;SW7;SW_Push;F1;;1;Référence mécanique / câblage à choisir
+face_maitre;SW8;SW_Push;F2;;1;Référence mécanique / câblage à choisir
+face_maitre;J7;Conn_01x12;Afficheur 4 digits vers carte sequenceur;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+face_maitre;J8;Conn_UART_Sunton;Ecran Sunton 7 pouces;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+face_maitre;J9;Conn_01x02;Entree bloc externe 12V SELV, fuse et anti-inversion externes;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+face_maitre;SW9;SW_Power;Interrupteur general;;1;Référence mécanique / câblage à choisir
+face_maitre;R5;R;2.2k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+face_maitre;D1;LED;LED sous tension;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+face_maitre;J10;Conn_01x02;Vers buck du fond de panier;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+looper_rp2350;J1;Conn_01x04;Depuis backplane commande;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+looper_rp2350;J2;Conn_01x04;Depuis DAC principal (dry);Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+looper_rp2350;J3;Conn_01x04;Vers face maitre (mix);Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+looper_rp2350;J4;Conn_01x03;Alim analogique externe +/-12V;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+looper_rp2350;J5;Conn_01x03;Regulateur local 5V -> 3V3 (module);Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+looper_rp2350;J6;Conn_01x04;Oscillateur CMOS 12.288 MHz 3V3 (module);Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+looper_rp2350;C1;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;U1;PCM1808PW;PCM1808PW;Package_SO:TSSOP-14_4.4x5mm_P0.65mm;1;Schéma seulement / à qualifier
+looper_rp2350;R1;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;R2;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;R3;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;C2;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;C3;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8;1;Schéma seulement / à qualifier
+looper_rp2350;C4;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;C5;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8;1;Schéma seulement / à qualifier
+looper_rp2350;C6;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8;1;Schéma seulement / à qualifier
+looper_rp2350;C7;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;R4;R;22k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;R5;R;18k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;C8;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;C9;C;2.2uF film;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;R6;R;22k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;R7;R;18k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;C10;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;C11;C;2.2uF film;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;J7;Conn_PCM5102A;PCM5102A module wet (VIN exact a qualifier);Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+looper_rp2350;R8;R;10k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;J8;Conn_01x08;PGA2350 harness: 5V, GND, GP5, GP16, GP17, GP18, GP19, GND;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+looper_rp2350;J9;Conn_01x08;PGA2350 TFT: GP24,25,26,27,28,29 + 5V/GND (module);Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+looper_rp2350;J10;Conn_01x08;TFT module ST7796S harness;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+looper_rp2350;J11;Conn_01x10;PGA2350 LEDs GP6/7/10/11/12/13/14/15;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+looper_rp2350;R9;R;1k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;D1;LED;LED piste 1 PLAY;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;R10;R;1k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;D2;LED;LED piste 1 REC;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;R11;R;1k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;D3;LED;LED piste 2 PLAY;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;R12;R;1k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;D4;LED;LED piste 2 REC;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;R13;R;1k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;D5;LED;LED piste 3 PLAY;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;R14;R;1k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;D6;LED;LED piste 3 REC;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;R15;R;1k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;D7;LED;LED piste 4 PLAY;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;R16;R;1k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;D8;LED;LED piste 4 REC;LED_SMD:LED_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;R17;R;22k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;R18;R;22k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;R19;R;11k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;R20;R;22k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;R21;R;22k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;R22;R;100R;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;R23;R;22k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;R24;R;22k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;R25;R;11k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;R26;R;22k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;R27;R;22k 1%;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;R28;R;100R;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;U2;OPA4197IDR;OPA4197IDR;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm;1;Schéma seulement / à qualifier
+looper_rp2350;C12;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+looper_rp2350;C13;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+sequenceur;J1;Conn_01x05;Depuis fond de panier;Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical;1;PCB candidat / à qualifier
+sequenceur;U1;74AHCT125;74AHCT125;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm;1;PCB candidat / à qualifier
+sequenceur;C1;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;PCB candidat / à qualifier
+sequenceur;U2;MAX7219;MAX7219;Package_DIP:DIP-24_W7.62mm;1;PCB candidat / à qualifier
+sequenceur;RSET;R;28.0k 1%;Resistor_SMD:R_0805_2012Metric;1;PCB candidat / à qualifier
+sequenceur;C2;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;PCB candidat / à qualifier
+sequenceur;C3;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8;1;PCB candidat / à qualifier
+sequenceur;J2;Conn_01x10;LED de pas 1-8 (vers SEQ A);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;PCB candidat / à qualifier
+sequenceur;J3;Conn_01x10;LED de pas 9-16 (vers SEQ B);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;PCB candidat / à qualifier
+sequenceur;J4;Conn_Display_7Seg;Afficheur 4 digits cathode commune;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;PCB candidat / à qualifier
+tranche;J1;Conn_2x17_IDC;IDC 2x17 vers fond de panier;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;16;PCB candidat / à qualifier
+tranche;FB1;L_Ferrite;600R@100MHz;Inductor_SMD:L_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;C1;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8;16;PCB candidat / à qualifier
+tranche;C2;C;100nF;Capacitor_SMD:C_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;FB2;L_Ferrite;600R@100MHz;Inductor_SMD:L_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;C3;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8;16;PCB candidat / à qualifier
+tranche;C4;C;100nF;Capacitor_SMD:C_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;U1;CD74HC4067;CD74HC4067;Package_SO:SOIC-24W_7.5x15.4mm_P1.27mm;16;PCB candidat / à qualifier
+tranche;C5;C;100nF;Capacitor_SMD:C_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;U2;MCP3208;MCP3208;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;16;PCB candidat / à qualifier
+tranche;C6;C;100nF;Capacitor_SMD:C_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;C7;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8;16;PCB candidat / à qualifier
+tranche;J2;Conn_01x06;CV directs CH1-4 (CVIO seulement);Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical;16;PCB candidat / à qualifier
+tranche;R1;R;1M;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R2;R;1M;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R3;R;1M;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R4;R;1M;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;J3;Conn_01x20;Vers 16 potentiomètres / faders;Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical;16;PCB candidat / à qualifier
+tranche;R5;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;C8;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R6;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;C9;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R7;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;C10;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R8;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;C11;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R9;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;C12;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R10;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;C13;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R11;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;C14;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R12;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;C15;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R13;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;C16;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R14;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;C17;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R15;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;C18;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R16;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;C19;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R17;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;C20;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R18;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;C21;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R19;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;C22;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R20;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;C23;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;U3;74HC165;74HC165;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;16;PCB candidat / à qualifier
+tranche;C24;C;100nF;Capacitor_SMD:C_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R21;R;10k;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;C25;C;100nF;Capacitor_SMD:C_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R22;R;10k;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;C26;C;100nF;Capacitor_SMD:C_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R23;R;10k;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;C27;C;100nF;Capacitor_SMD:C_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R24;R;10k;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;C28;C;100nF;Capacitor_SMD:C_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R25;R;10k;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;C29;C;100nF;Capacitor_SMD:C_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R26;R;10k;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;C30;C;100nF;Capacitor_SMD:C_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R27;R;10k;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;C31;C;100nF;Capacitor_SMD:C_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R28;R;10k;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;C32;C;100nF;Capacitor_SMD:C_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;J4;Conn_01x10;Vers interrupteurs façade;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;16;PCB candidat / à qualifier
+tranche;U4;74HC595;74HC595;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;16;PCB candidat / à qualifier
+tranche;C33;C;100nF;Capacitor_SMD:C_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R29;R;1k;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R30;R;1k;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R31;R;1k;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R32;R;1k;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R33;R;1k;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R34;R;1k;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R35;R;1k;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;R36;R;1k;Resistor_SMD:R_0805_2012Metric;16;PCB candidat / à qualifier
+tranche;J5;Conn_01x10;Vers LED façade;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;16;PCB candidat / à qualifier
+usb_launchpad;J1;Conn_01x06;Depuis fond de panier;Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical;1;Schéma seulement / à qualifier
+usb_launchpad;U1;TPS2051B;TPS2051B;Package_TO_SOT_SMD:SOT-23-5;1;Schéma seulement / à qualifier
+usb_launchpad;R1;R;100k;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+usb_launchpad;C1;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+usb_launchpad;C2;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier
+usb_launchpad;C3;CP;120uF 10V low-ESR;Capacitor_SMD:CP_Elec_5x5.8;1;Schéma seulement / à qualifier
+usb_launchpad;U2;USBLC6-2SC6;USBLC6-2SC6;Package_TO_SOT_SMD:SOT-23-6;1;Schéma seulement / à qualifier
+usb_launchpad;J2;USB_A_Host;USB-A HOST LAUNCHPAD;;1;Référence mécanique / câblage à choisir
+usb_launchpad;R2;R;1M;Resistor_SMD:R_0805_2012Metric;1;Schéma seulement / à qualifier
+usb_launchpad;C4;C;1nF;Capacitor_SMD:C_0805_2012Metric;1;Schéma seulement / à qualifier

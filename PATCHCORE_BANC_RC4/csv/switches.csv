@@ -1,0 +1,83 @@
+﻿Index tranche;Clé;Tranche;Bit 74HC165;Interrupteur;Polarité
+0;VCO1;VCO 1;0;Oct -;actif bas
+0;VCO1;VCO 1;1;Oct +;actif bas
+0;VCO1;VCO 1;2;Ring;actif bas
+0;VCO1;VCO 1;3;Sub;actif bas
+1;VCO2;VCO 2;0;Oct -;actif bas
+1;VCO2;VCO 2;1;Oct +;actif bas
+1;VCO2;VCO 2;2;Ring;actif bas
+1;VCO2;VCO 2;3;Sync;actif bas
+2;VCF;VCF;0;LP / BP;actif bas
+2;VCF;VCF;1;HP;actif bas
+2;VCF;VCF;2;3 poles;actif bas
+2;VCF;VCF;3;Analog;actif bas
+3;ENV;ENV;0;Loop;actif bas
+3;ENV;ENV;1;Retrig;actif bas
+3;ENV;ENV;2;Expo;actif bas
+4;LFO;LFO;0;L1 Wave;actif bas
+4;LFO;LFO;1;L1 Sync;actif bas
+4;LFO;LFO;2;L2 Wave;actif bas
+4;LFO;LFO;3;L2 Sync;actif bas
+5;MIX;MIX;0;Noise Col;actif bas
+5;MIX;MIX;1;Ext Gain;actif bas
+5;MIX;MIX;2;Mono;actif bas
+6;VCA;VCA;0;Lin / Exp;actif bas
+6;VCA;VCA;1;Drive;actif bas
+6;VCA;VCA;2;Bypass;actif bas
+7;SEQA;SEQ A;0;1;actif bas
+7;SEQA;SEQ A;1;2;actif bas
+7;SEQA;SEQ A;2;3;actif bas
+7;SEQA;SEQ A;3;4;actif bas
+7;SEQA;SEQ A;4;5;actif bas
+7;SEQA;SEQ A;5;6;actif bas
+7;SEQA;SEQ A;6;7;actif bas
+7;SEQA;SEQ A;7;8;actif bas
+8;SEQB;SEQ B;0;9;actif bas
+8;SEQB;SEQ B;1;10;actif bas
+8;SEQB;SEQ B;2;11;actif bas
+8;SEQB;SEQ B;3;12;actif bas
+8;SEQB;SEQ B;4;13;actif bas
+8;SEQB;SEQ B;5;14;actif bas
+8;SEQB;SEQ B;6;15;actif bas
+8;SEQB;SEQ B;7;16;actif bas
+9;FX;FX;0;Sync;actif bas
+9;FX;FX;1;Ping;actif bas
+9;FX;FX;2;Bypass;actif bas
+10;RND;RANDOM;0;Source;actif bas
+10;RND;RANDOM;1;Quantize;actif bas
+10;RND;RANDOM;2;Loop;actif bas
+11;DRUM;DRUM;0;Kick 909;actif bas
+11;DRUM;DRUM;1;Snr Noise;actif bas
+11;DRUM;DRUM;2;Hat Choke;actif bas
+11;DRUM;DRUM;3;Perc Alt;actif bas
+11;DRUM;DRUM;4;Accent;actif bas
+11;DRUM;DRUM;5;Mute K;actif bas
+11;DRUM;DRUM;6;Mute S;actif bas
+11;DRUM;DRUM;7;Mute H;actif bas
+12;RHYTHM;RHYTHM;0;Run;actif bas
+12;RHYTHM;RHYTHM;1;x2;actif bas
+12;RHYTHM;RHYTHM;2;/2;actif bas
+12;RHYTHM;RHYTHM;3;Swing;actif bas
+12;RHYTHM;RHYTHM;4;Mute K;actif bas
+12;RHYTHM;RHYTHM;5;Mute S;actif bas
+12;RHYTHM;RHYTHM;6;Mute H;actif bas
+12;RHYTHM;RHYTHM;7;Mute P;actif bas
+13;LOOP;LOOPER;0;Piste 1;actif bas
+13;LOOP;LOOPER;1;Piste 2;actif bas
+13;LOOP;LOOPER;2;Piste 3;actif bas
+13;LOOP;LOOPER;3;Piste 4;actif bas
+13;LOOP;LOOPER;4;Sync;actif bas
+13;LOOP;LOOPER;5;Inverse;actif bas
+13;LOOP;LOOPER;6;Demi-vitesse;actif bas
+13;LOOP;LOOPER;7;Sauver;actif bas
+14;CVIO;CV I/O;0;A uni/bi;actif bas
+14;CVIO;CV I/O;1;B uni/bi;actif bas
+14;CVIO;CV I/O;2;C uni/bi;actif bas
+14;CVIO;CV I/O;3;D uni/bi;actif bas
+14;CVIO;CV I/O;4;In A att;actif bas
+14;CVIO;CV I/O;5;In B att;actif bas
+14;CVIO;CV I/O;6;In C att;actif bas
+14;CVIO;CV I/O;7;Quantize;actif bas
+15;UTIL;UTIL;0;Inv A;actif bas
+15;UTIL;UTIL;1;Inv B;actif bas
+15;UTIL;UTIL;2;DC;actif bas

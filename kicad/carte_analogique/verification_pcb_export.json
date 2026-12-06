@@ -1,0 +1,19 @@
+{
+  "board": "carte_analogique",
+  "components": 73,
+  "pads": 228,
+  "nets": 50,
+  "layers": [
+    "F.Cu",
+    "In1.Cu",
+    "In2.Cu",
+    "B.Cu"
+  ],
+  "netlist_mismatches": [],
+  "disconnected_nets": [],
+  "clearance_violations": [],
+  "edge_violations": [],
+  "min_observed_clearance_mm": 0.224,
+  "zone_filled_and_checked": false,
+  "native_drc": false
+}

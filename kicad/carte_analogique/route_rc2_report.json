@@ -1,0 +1,19 @@
+{
+  "board": "carte_analogique",
+  "size_mm": [
+    78,
+    58
+  ],
+  "footprints": 73,
+  "pads": 228,
+  "nets": 50,
+  "segments_grid": 1054,
+  "vias": 224,
+  "unrouted_pads": [],
+  "fanout_failed": [],
+  "clearance_violations": [],
+  "min_near_clearance_mm": 0.20900000000000318,
+  "copper_layers": 6,
+  "native_kicad_drc": "NOT RUN",
+  "release": false
+}

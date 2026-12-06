@@ -1,0 +1,1 @@
+BLOQUANT : KiCad CLI absent. Installer KiCad 9 et relancer.

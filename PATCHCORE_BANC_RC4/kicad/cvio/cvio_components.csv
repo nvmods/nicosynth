@@ -1,0 +1,73 @@
+﻿Reference;Symbol;Value;Footprint
+J1;Conn_01x08;Backplane CVIO;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical
+J2;Conn_01x03;Module externe +/-12V 3W minimum (a qualifier);Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+J3;Conn_01x02;Alimentation entree module symetrique;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+J4;Conn_01x06;Vers ADC direct CH1-4;Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+C1;C;100nF 50V;Capacitor_SMD:C_0805_2012Metric
+C2;CP;22uF 25V;Capacitor_SMD:CP_Elec_5x5.8
+C3;C;100nF 50V;Capacitor_SMD:C_0805_2012Metric
+C4;CP;22uF 25V;Capacitor_SMD:CP_Elec_5x5.8
+J5;Conn_01x03;Module reference 1.250V precision (REF3312 candidat);Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+C5;C;100nF;Capacitor_SMD:C_0805_2012Metric
+R1;R;1k;Resistor_SMD:R_0805_2012Metric
+U1;MCP4822;MCP4822-E/SN gain x1;Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+R2;R;10k;Resistor_SMD:R_0805_2012Metric
+C6;C;100nF;Capacitor_SMD:C_0805_2012Metric
+U2;MCP4822;MCP4822-E/SN gain x1;Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+R3;R;10k;Resistor_SMD:R_0805_2012Metric
+C7;C;100nF;Capacitor_SMD:C_0805_2012Metric
+J6;Jack_Mono_Switch;CV IN A;PATCHCORE:PATCHCORE_Terminal_3
+R4;R;100k 0.1%;Resistor_SMD:R_0805_2012Metric
+R5;R;60.0k 0.1%;Resistor_SMD:R_0805_2012Metric
+R6;R;150k 0.1%;Resistor_SMD:R_0805_2012Metric
+D1;BAT54S;BAT54S;Package_TO_SOT_SMD:SOT-23
+C8;C;1nF C0G;Capacitor_SMD:C_0805_2012Metric
+R7;R;100R;Resistor_SMD:R_0805_2012Metric
+C9;C;1nF;Capacitor_SMD:C_0805_2012Metric
+R8;R;40.0k 0.1%;Resistor_SMD:R_0805_2012Metric
+R9;R;10.0k 0.1%;Resistor_SMD:R_0805_2012Metric
+C10;C;47pF C0G (a qualifier);Capacitor_SMD:C_0805_2012Metric
+R10;R;1k;Resistor_SMD:R_0805_2012Metric
+J7;Jack_Mono_Switch;CV OUT A;PATCHCORE:PATCHCORE_Terminal_3
+J8;Jack_Mono_Switch;CV IN B;PATCHCORE:PATCHCORE_Terminal_3
+R11;R;100k 0.1%;Resistor_SMD:R_0805_2012Metric
+R12;R;60.0k 0.1%;Resistor_SMD:R_0805_2012Metric
+R13;R;150k 0.1%;Resistor_SMD:R_0805_2012Metric
+D2;BAT54S;BAT54S;Package_TO_SOT_SMD:SOT-23
+C11;C;1nF C0G;Capacitor_SMD:C_0805_2012Metric
+R14;R;100R;Resistor_SMD:R_0805_2012Metric
+C12;C;1nF;Capacitor_SMD:C_0805_2012Metric
+R15;R;40.0k 0.1%;Resistor_SMD:R_0805_2012Metric
+R16;R;10.0k 0.1%;Resistor_SMD:R_0805_2012Metric
+C13;C;47pF C0G (a qualifier);Capacitor_SMD:C_0805_2012Metric
+R17;R;1k;Resistor_SMD:R_0805_2012Metric
+J9;Jack_Mono_Switch;CV OUT B;PATCHCORE:PATCHCORE_Terminal_3
+J10;Jack_Mono_Switch;CV IN C;PATCHCORE:PATCHCORE_Terminal_3
+R18;R;100k 0.1%;Resistor_SMD:R_0805_2012Metric
+R19;R;60.0k 0.1%;Resistor_SMD:R_0805_2012Metric
+R20;R;150k 0.1%;Resistor_SMD:R_0805_2012Metric
+D3;BAT54S;BAT54S;Package_TO_SOT_SMD:SOT-23
+C14;C;1nF C0G;Capacitor_SMD:C_0805_2012Metric
+R21;R;100R;Resistor_SMD:R_0805_2012Metric
+C15;C;1nF;Capacitor_SMD:C_0805_2012Metric
+R22;R;40.0k 0.1%;Resistor_SMD:R_0805_2012Metric
+R23;R;10.0k 0.1%;Resistor_SMD:R_0805_2012Metric
+C16;C;47pF C0G (a qualifier);Capacitor_SMD:C_0805_2012Metric
+R24;R;1k;Resistor_SMD:R_0805_2012Metric
+J11;Jack_Mono_Switch;CV OUT C;PATCHCORE:PATCHCORE_Terminal_3
+J12;Jack_Mono_Switch;CV IN D;PATCHCORE:PATCHCORE_Terminal_3
+R25;R;100k 0.1%;Resistor_SMD:R_0805_2012Metric
+R26;R;60.0k 0.1%;Resistor_SMD:R_0805_2012Metric
+R27;R;150k 0.1%;Resistor_SMD:R_0805_2012Metric
+D4;BAT54S;BAT54S;Package_TO_SOT_SMD:SOT-23
+C17;C;1nF C0G;Capacitor_SMD:C_0805_2012Metric
+R28;R;100R;Resistor_SMD:R_0805_2012Metric
+C18;C;1nF;Capacitor_SMD:C_0805_2012Metric
+R29;R;40.0k 0.1%;Resistor_SMD:R_0805_2012Metric
+R30;R;10.0k 0.1%;Resistor_SMD:R_0805_2012Metric
+C19;C;47pF C0G (a qualifier);Capacitor_SMD:C_0805_2012Metric
+R31;R;1k;Resistor_SMD:R_0805_2012Metric
+J13;Jack_Mono_Switch;CV OUT D;PATCHCORE:PATCHCORE_Terminal_3
+U3;TLV9004IDR;TLV9004IDR;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm
+U4;OPA4197IDR;OPA4197IDR;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm
+C20;C;100nF;Capacitor_SMD:C_0805_2012Metric

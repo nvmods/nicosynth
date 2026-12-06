@@ -1,0 +1,20 @@
+panel_rnd fanout failures []
+panel_rnd CTRL_RAW0 2 / 2
+panel_rnd CTRL_RAW1 2 / 2
+panel_rnd CTRL_RAW2 2 / 2
+panel_rnd CTRL_RAW3 2 / 2
+panel_rnd DST35_TIP 2 / 2
+panel_rnd DST36_TIP 2 / 2
+panel_rnd DST37_TIP 2 / 2
+panel_rnd LED0 2 / 2
+panel_rnd LED1 2 / 2
+panel_rnd LED2 2 / 2
+panel_rnd SRC19_TIP 2 / 2
+panel_rnd SRC20_TIP 2 / 2
+panel_rnd SRC21_TIP 2 / 2
+panel_rnd SW0 2 / 2
+panel_rnd SW1 2 / 2
+panel_rnd SW2 2 / 2
+panel_rnd +3V3_PATCH 6 / 6
+panel_rnd GND 24 / 24
+{"board": "panel_rnd", "size_mm": [76.2, 175], "footprints": 20, "pads": 90, "nets": 18, "segments_grid": 174, "vias": 3, "unrouted_pads": [], "fanout_failed": [], "clearance_violations": 0, "min_near_clearance_mm": null, "copper_layers": 2, "ground_layer_reserved": false, "native_kicad_drc": "NOT RUN", "release": false}

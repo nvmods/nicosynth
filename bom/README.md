@@ -1,0 +1,2 @@
+# BOM RC4 active
+Utiliser `BOM_RC4_par_carte.csv`, `BOM_RC4_par_reference.csv` et `BOM_RC4_complements_physiques.csv`. Les quantités de montage tiennent compte de la répétition des cartes, des 93 jacks et 36 LED source effectivement utilisés, et distinguent les pastilles de connexion des organes à acheter. Les compléments physiques ne s'additionnent pas automatiquement aux lignes des schémas (doublons signalés). Références fabricant et mécanique non qualifiées. Les BOM V4.4/RC1/RC2/RC3 sont conservées comme historique.

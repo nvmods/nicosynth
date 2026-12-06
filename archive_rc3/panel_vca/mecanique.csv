@@ -1,0 +1,16 @@
+﻿Panneau;Repere;Type;X_mm;Y_mm;Percage_mm
+VCA;POT1;pot;18.24;31.00;7.0
+VCA;POT2;pot;42.72;31.00;7.0
+VCA;POT3;pot;18.24;53.00;7.0
+VCA;SWI1;switch;14.16;75.00;6.0
+VCA;SWI2;switch;30.48;75.00;6.0
+VCA;SWI3;switch;46.80;75.00;6.0
+VCA;JAC1;jack_in;18.24;125.00;6.0
+VCA;JAC2;jack_in;42.72;125.00;6.0
+VCA;JAC3;jack_in;18.24;139.00;6.0
+VCA;JAC1;jack_out;18.24;159.00;6.0
+VCA;LED1;led;12.14;155.00;3.2
+VCA;MOU1;mount;7.50;4.00;oblong 5.5x3.2
+VCA;MOU2;mount;53.46;4.00;oblong 5.5x3.2
+VCA;MOU3;mount;7.50;171.00;oblong 5.5x3.2
+VCA;MOU4;mount;53.46;171.00;oblong 5.5x3.2

@@ -1,0 +1,11 @@
+PASS inactive / channel filter
+PASS last-note priority and legato fallback
+PASS RC4 note/gate ignores expressive events
+PASS expressive pitch bend, velocity, modulation
+PASS sustain release, re-strike and channel independence
+PASS CC123, reset controllers, panic, virtual and PC independence
+PASS strict keyboard PCM equals manual RC4 path exactly
+PASS note produces audio and releases, no sequencer fallback
+PASS expression changes actual DSP output, not merely UI
+PASS return to sequencer
+10 tests MIDI + DSP OK

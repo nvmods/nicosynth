@@ -1,0 +1,25 @@
+{
+  "layers": 4,
+  "width_mm": 412.0,
+  "height_mm": 280.0,
+  "boards": 8,
+  "unique_designs": 7,
+  "source_objects": {
+    "footprint": 554,
+    "segment": 11261,
+    "via": 1731,
+    "zone": 9
+  },
+  "nets": 510,
+  "tabs": 38,
+  "mousebite_holes": 228,
+  "routed_slots": 38,
+  "tooling_holes": 4,
+  "fiducials": 3,
+  "min_track_pad_to_slot_mm": 1.497,
+  "min_track_pad_to_mousebite_mm": 1.347,
+  "bare_board_area_utilization_pct": 74.3,
+  "native_drc": false,
+  "zones_filled": false,
+  "status": "CANDIDAT NON LIBERE"
+}

@@ -1,0 +1,20 @@
+{
+  "board": "panel_loop",
+  "size_mm": [
+    182.88,
+    175
+  ],
+  "footprints": 23,
+  "pads": 88,
+  "nets": 22,
+  "segments_grid": 257,
+  "vias": 23,
+  "unrouted_pads": [],
+  "fanout_failed": [],
+  "clearance_violations": [],
+  "min_near_clearance_mm": null,
+  "copper_layers": 2,
+  "ground_layer_reserved": false,
+  "native_kicad_drc": "NOT RUN",
+  "release": false
+}

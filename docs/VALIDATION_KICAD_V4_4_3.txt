@@ -1,0 +1,10 @@
+OK    kicad/backplane/backplane.kicad_sch: 22 bibliothèques, 97 symboles, 44 unités
+OK    kicad/carte_analogique/carte_analogique.kicad_sch: 17 bibliothèques, 57 symboles, 34 unités
+OK    kicad/facade_patch/facade_patch.kicad_sch: 13 bibliothèques, 512 symboles, 26 unités
+OK    kicad/face_maitre/face_maitre.kicad_sch: 19 bibliothèques, 30 symboles, 38 unités
+OK    kicad/sequenceur/sequenceur.kicad_sch: 10 bibliothèques, 12 symboles, 20 unités
+OK    kicad/tranche/tranche.kicad_sch: 15 bibliothèques, 79 symboles, 30 unités
+OK    kicad/usb_launchpad/usb_launchpad.kicad_sch: 11 bibliothèques, 15 symboles, 22 unités
+
+Schémas contrôlés : 7
+Validation KiCad V4.4.3 : RÉUSSIE

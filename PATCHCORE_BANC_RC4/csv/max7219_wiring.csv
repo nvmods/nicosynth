@@ -1,0 +1,15 @@
+Source;Signal;Destination;Notes
+ESP32-S3 GPIO38;DIN_3V3;74AHCT125 A1;Entrée niveau 3,3 V (VIH du AHCT = 2,0 V)
+74AHCT125 Y1;DIN_5V;MAX7219 DIN;Sortie niveau 5 V (VIH du MAX7219 = 3,5 V)
+ESP32-S3 GPIO39;CLK_3V3;74AHCT125 A2;
+74AHCT125 Y2;CLK_5V;MAX7219 CLK;Horloge max 10 MHz, bit-bang bien en dessous
+ESP32-S3 GPIO40;LOAD_3V3;74AHCT125 A3;
+74AHCT125 Y3;LOAD_5V;MAX7219 LOAD/CS;
+74AHCT125 /OE1,/OE2,/OE3;ENABLE;DGND;Toujours activés
+74AHCT125 A4;INUTILISÉ;DGND;Entrée d'un canal non utilisé : jamais flottante
+74AHCT125 /OE4;INUTILISÉ;+5V;Canal 4 en haute impédance
+74AHCT125 VCC;5V;5V_DIGI;100 nF au plus près
+MAX7219 V+;5V;5V_DIGI;100 nF + 10 µF à proximité immédiate
+MAX7219 ISET;RSET;28.0 kΩ vers V+;≈15 mA crête/segment (Vled 2,0 V). Minimum absolu 9,53 kΩ = 40 mA
+MAX7219 DOUT;NON CONNECTÉ;-;Sortie 5 V : ne jamais la renvoyer vers l'ESP32
+MAX7219 GND;GND;DGND;Les deux broches GND du boîtier doivent être câblées

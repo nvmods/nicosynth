@@ -1,0 +1,20 @@
+{
+  "board": "panel_vcf",
+  "size_mm": [
+    76.2,
+    175
+  ],
+  "footprints": 22,
+  "pads": 96,
+  "nets": 20,
+  "segments_grid": 222,
+  "vias": 6,
+  "unrouted_pads": [],
+  "fanout_failed": [],
+  "clearance_violations": [],
+  "min_near_clearance_mm": null,
+  "copper_layers": 2,
+  "ground_layer_reserved": false,
+  "native_kicad_drc": "NOT RUN",
+  "release": false
+}

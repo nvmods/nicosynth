@@ -1,0 +1,580 @@
+﻿Carte;Repère;Symbole;Valeur;Empreinte indicative;Nb cartes;Qté montage machine;Statut
+tranche;J1;Conn_2x17_IDC;IDC 2x17 vers fond de panier;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;16;16;Empreinte candidate à qualifier
+tranche;FB1;L_Ferrite;600R@100MHz;Inductor_SMD:L_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;C1;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8;16;16;Empreinte candidate à qualifier
+tranche;C2;C;100nF;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;FB2;L_Ferrite;600R@100MHz;Inductor_SMD:L_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;C3;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8;16;16;Empreinte candidate à qualifier
+tranche;C4;C;100nF;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;U1;CD74HC4067;CD74HC4067;Package_SO:SOIC-24W_7.5x15.4mm_P1.27mm;16;16;Empreinte candidate à qualifier
+tranche;C5;C;100nF;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;U2;MCP3208;MCP3208;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;16;16;Empreinte candidate à qualifier
+tranche;C6;C;100nF;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;C7;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8;16;16;Empreinte candidate à qualifier
+tranche;J2;Conn_01x06;CV directs CH1-4 (CVIO seulement);Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical;16;16;Empreinte candidate à qualifier
+tranche;R1;R;1M;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R2;R;1M;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R3;R;1M;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R4;R;1M;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;J3;Conn_01x20;Vers 16 potentiomètres / faders;Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical;16;16;Empreinte candidate à qualifier
+tranche;R5;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;C8;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R6;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;C9;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R7;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;C10;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R8;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;C11;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R9;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;C12;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R10;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;C13;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R11;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;C14;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R12;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;C15;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R13;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;C16;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R14;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;C17;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R15;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;C18;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R16;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;C19;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R17;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;C20;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R18;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;C21;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R19;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;C22;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R20;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;C23;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;U3;74HC165;74HC165;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;16;16;Empreinte candidate à qualifier
+tranche;C24;C;100nF;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R21;R;10k;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;C25;C;100nF;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R22;R;10k;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;C26;C;100nF;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R23;R;10k;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;C27;C;100nF;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R24;R;10k;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;C28;C;100nF;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R25;R;10k;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;C29;C;100nF;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R26;R;10k;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;C30;C;100nF;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R27;R;10k;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;C31;C;100nF;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R28;R;10k;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;C32;C;100nF;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;J4;Conn_01x10;Vers interrupteurs façade;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;16;16;Empreinte candidate à qualifier
+tranche;U4;74HC595;74HC595;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;16;16;Empreinte candidate à qualifier
+tranche;C33;C;100nF;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R29;R;1k;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R30;R;1k;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R31;R;1k;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R32;R;1k;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R33;R;1k;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R34;R;1k;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R35;R;1k;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R36;R;1k;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;J5;Conn_01x10;Vers LED façade;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;16;16;Empreinte candidate à qualifier
+tranche;J6;RC4_Conn_6;J6 chain patch (vers maitre);Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical;16;16;Empreinte candidate à qualifier
+tranche;J7;RC4_Conn_6;J7 chain patch (vers tranche suivante);Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical;16;16;Empreinte candidate à qualifier
+tranche;J8;RC4_Conn_10;Patch facade 4 IN + 4 OUT;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;16;16;Empreinte candidate à qualifier
+tranche;J9;RC4_Conn_2;USB OC sur TR15 uniquement;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical;16;16;Empreinte candidate à qualifier
+tranche;U5;74HC595;74HC595 patch local;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;16;16;Empreinte candidate à qualifier
+tranche;U6;74HCS165;74HCS165 patch local;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;16;16;Empreinte candidate à qualifier
+tranche;R37;R;100k;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R38;R;10k;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R39;R;10k;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R40;R;100k;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R41;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;16;16;Empreinte candidate à qualifier
+tranche;Q1;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;16;16;Empreinte candidate à qualifier
+tranche;R42;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R43;R;82k 1%;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;C36;C;220pF;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;D1;BAT54S;BAT54S clamp candidat;Package_TO_SOT_SMD:SOT-23;16;16;Empreinte candidate à qualifier
+tranche;R44;R;100k;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R45;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;16;16;Empreinte candidate à qualifier
+tranche;Q2;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;16;16;Empreinte candidate à qualifier
+tranche;R46;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R47;R;82k 1%;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;C37;C;220pF;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;D2;BAT54S;BAT54S clamp candidat;Package_TO_SOT_SMD:SOT-23;16;16;Empreinte candidate à qualifier
+tranche;R48;R;100k;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R49;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;16;16;Empreinte candidate à qualifier
+tranche;Q3;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;16;16;Empreinte candidate à qualifier
+tranche;R50;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R51;R;82k 1%;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;C38;C;220pF;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;D3;BAT54S;BAT54S clamp candidat;Package_TO_SOT_SMD:SOT-23;16;16;Empreinte candidate à qualifier
+tranche;R52;R;100k;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R53;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;16;16;Empreinte candidate à qualifier
+tranche;Q4;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;16;16;Empreinte candidate à qualifier
+tranche;R54;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;R55;R;82k 1%;Resistor_SMD:R_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;C39;C;220pF;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;D4;BAT54S;BAT54S clamp candidat;Package_TO_SOT_SMD:SOT-23;16;16;Empreinte candidate à qualifier
+tranche;C34;C;100nF;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+tranche;C35;C;100nF;Capacitor_SMD:C_0805_2012Metric;16;16;Empreinte candidate à qualifier
+panel_universel;J1;RC4_Conn_20;TR J3;Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical;16;16;Empreinte candidate à qualifier
+panel_universel;J2;RC4_Conn_10;TR J4;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;16;16;Empreinte candidate à qualifier
+panel_universel;J3;RC4_Conn_10;TR J8;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;16;16;Empreinte candidate à qualifier
+panel_universel;J4;RC4_Conn_10;TR J5;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;16;16;Empreinte candidate à qualifier
+panel_universel;RV1;RC4_Term_3;Pot/fader voie 0;PATCHCORE:PATCHCORE_Terminal_3;16;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_universel;RV2;RC4_Term_3;Pot/fader voie 1;PATCHCORE:PATCHCORE_Terminal_3;16;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_universel;RV3;RC4_Term_3;Pot/fader voie 2;PATCHCORE:PATCHCORE_Terminal_3;16;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_universel;RV4;RC4_Term_3;Pot/fader voie 3;PATCHCORE:PATCHCORE_Terminal_3;16;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_universel;RV5;RC4_Term_3;Pot/fader voie 4;PATCHCORE:PATCHCORE_Terminal_3;16;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_universel;RV6;RC4_Term_3;Pot/fader voie 5;PATCHCORE:PATCHCORE_Terminal_3;16;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_universel;RV7;RC4_Term_3;Pot/fader voie 6;PATCHCORE:PATCHCORE_Terminal_3;16;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_universel;RV8;RC4_Term_3;Pot/fader voie 7;PATCHCORE:PATCHCORE_Terminal_3;16;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_universel;RV9;RC4_Term_3;Pot/fader voie 8;PATCHCORE:PATCHCORE_Terminal_3;16;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_universel;RV10;RC4_Term_3;Pot/fader voie 9;PATCHCORE:PATCHCORE_Terminal_3;16;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_universel;RV11;RC4_Term_3;Pot/fader voie 10;PATCHCORE:PATCHCORE_Terminal_3;16;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_universel;RV12;RC4_Term_3;Pot/fader voie 11;PATCHCORE:PATCHCORE_Terminal_3;16;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_universel;SW1;RC4_Term_2;Switch 0;PATCHCORE:PATCHCORE_Terminal_2;16;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_universel;SW2;RC4_Term_2;Switch 1;PATCHCORE:PATCHCORE_Terminal_2;16;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_universel;SW3;RC4_Term_2;Switch 2;PATCHCORE:PATCHCORE_Terminal_2;16;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_universel;SW4;RC4_Term_2;Switch 3;PATCHCORE:PATCHCORE_Terminal_2;16;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_universel;SW5;RC4_Term_2;Switch 4;PATCHCORE:PATCHCORE_Terminal_2;16;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_universel;SW6;RC4_Term_2;Switch 5;PATCHCORE:PATCHCORE_Terminal_2;16;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_universel;SW7;RC4_Term_2;Switch 6;PATCHCORE:PATCHCORE_Terminal_2;16;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_universel;SW8;RC4_Term_2;Switch 7;PATCHCORE:PATCHCORE_Terminal_2;16;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_universel;JI1;RC4_Jack;Patch IN 0;PATCHCORE:PATCHCORE_PJ301M12;16;16;Empreinte candidate à qualifier
+panel_universel;JO1;RC4_Jack;Patch OUT 0;PATCHCORE:PATCHCORE_PJ301M12;16;14;Empreinte candidate à qualifier
+panel_universel;DOUT1;RC4_LED;LED source 0;PATCHCORE:PATCHCORE_LED3;16;14;Empreinte candidate à qualifier
+panel_universel;JI2;RC4_Jack;Patch IN 1;PATCHCORE:PATCHCORE_PJ301M12;16;16;Empreinte candidate à qualifier
+panel_universel;JO2;RC4_Jack;Patch OUT 1;PATCHCORE:PATCHCORE_PJ301M12;16;12;Empreinte candidate à qualifier
+panel_universel;DOUT2;RC4_LED;LED source 1;PATCHCORE:PATCHCORE_LED3;16;12;Empreinte candidate à qualifier
+panel_universel;JI3;RC4_Jack;Patch IN 2;PATCHCORE:PATCHCORE_PJ301M12;16;16;Empreinte candidate à qualifier
+panel_universel;JO3;RC4_Jack;Patch OUT 2;PATCHCORE:PATCHCORE_PJ301M12;16;8;Empreinte candidate à qualifier
+panel_universel;DOUT3;RC4_LED;LED source 2;PATCHCORE:PATCHCORE_LED3;16;8;Empreinte candidate à qualifier
+panel_universel;JI4;RC4_Jack;Patch IN 3;PATCHCORE:PATCHCORE_PJ301M12;16;9;Empreinte candidate à qualifier
+panel_universel;JO4;RC4_Jack;Patch OUT 3;PATCHCORE:PATCHCORE_PJ301M12;16;2;Empreinte candidate à qualifier
+panel_universel;DOUT4;RC4_LED;LED source 3;PATCHCORE:PATCHCORE_LED3;16;2;Empreinte candidate à qualifier
+distribution;J1;RC4_Group_IDC;Depuis carte maitre groupe 0 a 3 (IDC 40);Connector_IDC:IDC-Header_2x20_P2.54mm_Vertical;4;4;Empreinte candidate à qualifier
+distribution;J2;Conn_2x17_IDC;Tranche locale 0;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;4;4;Empreinte candidate à qualifier
+distribution;J3;Conn_2x17_IDC;Tranche locale 1;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;4;4;Empreinte candidate à qualifier
+distribution;J4;Conn_2x17_IDC;Tranche locale 2;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;4;4;Empreinte candidate à qualifier
+distribution;J5;Conn_2x17_IDC;Tranche locale 3;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;4;4;Empreinte candidate à qualifier
+distribution;C1;CP;22uF;Capacitor_SMD:CP_Elec_5x5.8;4;4;Empreinte candidate à qualifier
+distribution;C2;CP;22uF;Capacitor_SMD:CP_Elec_5x5.8;4;4;Empreinte candidate à qualifier
+panel_faders;J1;RC4_Term_3;Vers RV 0;PATCHCORE:PATCHCORE_Terminal_3;3;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_faders;RV1;RC4_Term_3;Fader 0 B10K;PATCHCORE:PATCHCORE_Terminal_3;3;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_faders;J2;RC4_Term_3;Vers RV 1;PATCHCORE:PATCHCORE_Terminal_3;3;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_faders;RV2;RC4_Term_3;Fader 1 B10K;PATCHCORE:PATCHCORE_Terminal_3;3;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_faders;J3;RC4_Term_3;Vers RV 2;PATCHCORE:PATCHCORE_Terminal_3;3;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_faders;RV3;RC4_Term_3;Fader 2 B10K;PATCHCORE:PATCHCORE_Terminal_3;3;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_faders;J4;RC4_Term_3;Vers RV 3;PATCHCORE:PATCHCORE_Terminal_3;3;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_faders;RV4;RC4_Term_3;Fader 3 B10K;PATCHCORE:PATCHCORE_Terminal_3;3;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_steps;RV1;RC4_Term_3;Pot pas 0;PATCHCORE:PATCHCORE_Terminal_3;2;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_steps;J1;RC4_Term_3;Vers RV 0;PATCHCORE:PATCHCORE_Terminal_3;2;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_steps;SW1;RC4_Term_2;Bouton pas 0;PATCHCORE:PATCHCORE_Terminal_2;2;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_steps;J10;RC4_Term_2;Vers SW 0;PATCHCORE:PATCHCORE_Terminal_2;2;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_steps;D1;RC4_LED;LED pas 0;PATCHCORE:PATCHCORE_LED3;2;2;Empreinte candidate à qualifier
+panel_steps;RV2;RC4_Term_3;Pot pas 1;PATCHCORE:PATCHCORE_Terminal_3;2;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_steps;J2;RC4_Term_3;Vers RV 1;PATCHCORE:PATCHCORE_Terminal_3;2;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_steps;SW2;RC4_Term_2;Bouton pas 1;PATCHCORE:PATCHCORE_Terminal_2;2;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_steps;J11;RC4_Term_2;Vers SW 1;PATCHCORE:PATCHCORE_Terminal_2;2;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_steps;D2;RC4_LED;LED pas 1;PATCHCORE:PATCHCORE_LED3;2;2;Empreinte candidate à qualifier
+panel_steps;RV3;RC4_Term_3;Pot pas 2;PATCHCORE:PATCHCORE_Terminal_3;2;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_steps;J3;RC4_Term_3;Vers RV 2;PATCHCORE:PATCHCORE_Terminal_3;2;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_steps;SW3;RC4_Term_2;Bouton pas 2;PATCHCORE:PATCHCORE_Terminal_2;2;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_steps;J12;RC4_Term_2;Vers SW 2;PATCHCORE:PATCHCORE_Terminal_2;2;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_steps;D3;RC4_LED;LED pas 2;PATCHCORE:PATCHCORE_LED3;2;2;Empreinte candidate à qualifier
+panel_steps;RV4;RC4_Term_3;Pot pas 3;PATCHCORE:PATCHCORE_Terminal_3;2;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_steps;J4;RC4_Term_3;Vers RV 3;PATCHCORE:PATCHCORE_Terminal_3;2;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_steps;SW4;RC4_Term_2;Bouton pas 3;PATCHCORE:PATCHCORE_Terminal_2;2;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_steps;J13;RC4_Term_2;Vers SW 3;PATCHCORE:PATCHCORE_Terminal_2;2;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_steps;D4;RC4_LED;LED pas 3;PATCHCORE:PATCHCORE_LED3;2;2;Empreinte candidate à qualifier
+panel_steps;RV5;RC4_Term_3;Pot pas 4;PATCHCORE:PATCHCORE_Terminal_3;2;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_steps;J5;RC4_Term_3;Vers RV 4;PATCHCORE:PATCHCORE_Terminal_3;2;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_steps;SW5;RC4_Term_2;Bouton pas 4;PATCHCORE:PATCHCORE_Terminal_2;2;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_steps;J14;RC4_Term_2;Vers SW 4;PATCHCORE:PATCHCORE_Terminal_2;2;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_steps;D5;RC4_LED;LED pas 4;PATCHCORE:PATCHCORE_LED3;2;2;Empreinte candidate à qualifier
+panel_steps;RV6;RC4_Term_3;Pot pas 5;PATCHCORE:PATCHCORE_Terminal_3;2;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_steps;J6;RC4_Term_3;Vers RV 5;PATCHCORE:PATCHCORE_Terminal_3;2;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_steps;SW6;RC4_Term_2;Bouton pas 5;PATCHCORE:PATCHCORE_Terminal_2;2;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_steps;J15;RC4_Term_2;Vers SW 5;PATCHCORE:PATCHCORE_Terminal_2;2;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_steps;D6;RC4_LED;LED pas 5;PATCHCORE:PATCHCORE_LED3;2;2;Empreinte candidate à qualifier
+panel_steps;RV7;RC4_Term_3;Pot pas 6;PATCHCORE:PATCHCORE_Terminal_3;2;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_steps;J7;RC4_Term_3;Vers RV 6;PATCHCORE:PATCHCORE_Terminal_3;2;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_steps;SW7;RC4_Term_2;Bouton pas 6;PATCHCORE:PATCHCORE_Terminal_2;2;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_steps;J16;RC4_Term_2;Vers SW 6;PATCHCORE:PATCHCORE_Terminal_2;2;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_steps;D7;RC4_LED;LED pas 6;PATCHCORE:PATCHCORE_LED3;2;2;Empreinte candidate à qualifier
+panel_steps;RV8;RC4_Term_3;Pot pas 7;PATCHCORE:PATCHCORE_Terminal_3;2;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_steps;J8;RC4_Term_3;Vers RV 7;PATCHCORE:PATCHCORE_Terminal_3;2;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_steps;SW8;RC4_Term_2;Bouton pas 7;PATCHCORE:PATCHCORE_Terminal_2;2;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_steps;J17;RC4_Term_2;Vers SW 7;PATCHCORE:PATCHCORE_Terminal_2;2;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_steps;D8;RC4_LED;LED pas 7;PATCHCORE:PATCHCORE_LED3;2;2;Empreinte candidate à qualifier
+panel_steps;J20;RC4_Conn_10;MAX7219 J2 ou J3;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;2;2;Empreinte candidate à qualifier
+panel_cv_reel;CV1;RC4_Jack;CV 0;PATCHCORE:PATCHCORE_PJ301M12;1;1;Empreinte candidate à qualifier
+panel_cv_reel;J1;RC4_Term_3;CVIO J6;PATCHCORE:PATCHCORE_Terminal_3;1;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_cv_reel;CV2;RC4_Jack;CV 1;PATCHCORE:PATCHCORE_PJ301M12;1;1;Empreinte candidate à qualifier
+panel_cv_reel;J2;RC4_Term_3;CVIO J8;PATCHCORE:PATCHCORE_Terminal_3;1;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_cv_reel;CV3;RC4_Jack;CV 2;PATCHCORE:PATCHCORE_PJ301M12;1;1;Empreinte candidate à qualifier
+panel_cv_reel;J3;RC4_Term_3;CVIO J10;PATCHCORE:PATCHCORE_Terminal_3;1;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_cv_reel;CV4;RC4_Jack;CV 3;PATCHCORE:PATCHCORE_PJ301M12;1;1;Empreinte candidate à qualifier
+panel_cv_reel;J4;RC4_Term_3;CVIO J12;PATCHCORE:PATCHCORE_Terminal_3;1;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_cv_reel;CV5;RC4_Jack;CV 4;PATCHCORE:PATCHCORE_PJ301M12;1;1;Empreinte candidate à qualifier
+panel_cv_reel;J5;RC4_Term_3;CVIO J7;PATCHCORE:PATCHCORE_Terminal_3;1;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_cv_reel;CV6;RC4_Jack;CV 5;PATCHCORE:PATCHCORE_PJ301M12;1;1;Empreinte candidate à qualifier
+panel_cv_reel;J6;RC4_Term_3;CVIO J9;PATCHCORE:PATCHCORE_Terminal_3;1;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_cv_reel;CV7;RC4_Jack;CV 6;PATCHCORE:PATCHCORE_PJ301M12;1;1;Empreinte candidate à qualifier
+panel_cv_reel;J7;RC4_Term_3;CVIO J11;PATCHCORE:PATCHCORE_Terminal_3;1;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+panel_cv_reel;CV8;RC4_Jack;CV 7;PATCHCORE:PATCHCORE_PJ301M12;1;1;Empreinte candidate à qualifier
+panel_cv_reel;J8;RC4_Term_3;CVIO J13;PATCHCORE:PATCHCORE_Terminal_3;1;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+backplane;U1;ESP32-S3-WROOM-1;ESP32-S3-WROOM-1-N16R8;RF_Module:ESP32-S3-WROOM-1;1;1;Empreinte candidate à qualifier
+backplane;C1;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;C2;CP;22uF;Capacitor_SMD:CP_Elec_5x5.8;1;1;Empreinte candidate à qualifier
+backplane;R1;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;C3;C;1uF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R2;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R3;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R4;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;SW1;SW_Push_RC4_SW1;BOOT;PATCHCORE:PATCHCORE_Terminal_2;1;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+backplane;SW2;SW_Push_RC4_SW2;RESET;PATCHCORE:PATCHCORE_Terminal_2;1;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+backplane;J1;Conn_01x04;UART0 programmation 3V3 (TX/RX croises);Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+backplane;J2;Conn_01x02_RC4_J2;Entree 12V protegee depuis face maitre;PATCHCORE:PATCHCORE_Power_2;1;1;Empreinte candidate à qualifier
+backplane;J3;Conn_Buck_RC4_J3;Module externe buck 12V -> 5V 5A (valider reference);PATCHCORE:PATCHCORE_Power_4;1;1;Empreinte candidate à qualifier
+backplane;C4;CP;220uF;Capacitor_SMD:CP_Elec_5x5.8;1;1;Empreinte candidate à qualifier
+backplane;FB1;L_Ferrite;600R;Inductor_SMD:L_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;J4;Conn_01x03;Module buck 5V -> 3V3 digital 2A;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+backplane;C5;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8;1;1;Empreinte candidate à qualifier
+backplane;FB2;L_Ferrite;600R;Inductor_SMD:L_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;J5;Conn_01x03;Module regulateur 3V3 analogique 300mA faible bruit;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+backplane;C6;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8;1;1;Empreinte candidate à qualifier
+backplane;U2;74HC595;74HC595 (CS_L);Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;Empreinte candidate à qualifier
+backplane;C7;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;U3;74HC595;74HC595 (CS_H);Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;Empreinte candidate à qualifier
+backplane;C8;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;U4;74HC595;74HC595 (AUX);Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;Empreinte candidate à qualifier
+backplane;C9;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R5;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R6;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R7;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R8;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R9;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R10;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R11;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R12;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R13;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R14;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R15;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R16;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R17;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R18;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R19;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R20;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R21;R;100k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R22;R;100k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R23;R;100k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R24;R;100k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R25;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R26;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;J6;Conn_01x08;CVIO puissance + SPI;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+backplane;J7;Conn_01x04;LOOPER commande / puissance;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+backplane;U5;74HC165;74HC165 (UI);Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;Empreinte candidate à qualifier
+backplane;C10;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R27;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;C11;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R28;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;C12;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R29;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;C13;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R30;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;C14;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R31;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;C15;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R32;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;C16;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R33;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;C17;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R34;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;C18;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R35;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;C19;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R36;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;C20;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;J8;Conn_01x12;Vers face maitre : encodeur et transport;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+backplane;R37;R;33R;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R38;R;33R;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;J9;Conn_PCM5102A;Module PCM5102A;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+backplane;R39;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R40;R;100R;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R41;R;100R;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;J10;Conn_01x04;Vers face maître;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+backplane;J11;Conn_UART_Sunton;Vers analyseur Sunton;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+backplane;J12;Conn_01x05;Vers carte séquenceur;Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+backplane;R42;R;22R 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R43;R;22R 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;R44;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+backplane;J13;Conn_01x06;Vers carte USB Launchpad;Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+backplane;J14;Conn_01x04;RESERVE futur filtre analogique (non monte);Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+backplane;J31;Conn_01x12;Vers carte façade patch matricielle;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+backplane;J40;RC4_Group_IDC;Distribution groupe 0 (IDC 40);Connector_IDC:IDC-Header_2x20_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+backplane;J41;RC4_Group_IDC;Distribution groupe 1 (IDC 40);Connector_IDC:IDC-Header_2x20_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+backplane;J42;RC4_Group_IDC;Distribution groupe 2 (IDC 40);Connector_IDC:IDC-Header_2x20_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+backplane;J43;RC4_Group_IDC;Distribution groupe 3 (IDC 40);Connector_IDC:IDC-Header_2x20_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+carte_analogique;J1;Conn_01x03;Power +/-12V;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+carte_analogique;J2;Conn_01x08;SPI + mode 00 DRY 01 LP 10 BP 11 HP;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+carte_analogique;J3;Conn_01x04;Mono send/return line;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+carte_analogique;J4;Conn_01x05;Test taps high impedance only;Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+carte_analogique;U1;SSI2164;SSI2164;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;Empreinte candidate à qualifier
+carte_analogique;U2;TL074;TL074IDR;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm;1;1;Empreinte candidate à qualifier
+carte_analogique;U3;TL074;TL074IDR;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm;1;1;Empreinte candidate à qualifier
+carte_analogique;U4;TL074;TL074IDR;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm;1;1;Empreinte candidate à qualifier
+carte_analogique;U5;MCP4822;MCP4822-E/SN;Package_SO:SOIC-8_3.9x4.9mm_P1.27mm;1;1;Empreinte candidate à qualifier
+carte_analogique;U6;DG409DY-E3;DG409DY-E3;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;1;Empreinte candidate à qualifier
+carte_analogique;C1;C_FILM;2.2uF film 50V P5 (check body);Capacitor_THT:C_Rect_L7.2mm_W3mm_P5.00mm;1;1;Empreinte candidate à qualifier
+carte_analogique;R1;R;100k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;R2;R;33k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;R3;R;33k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;R4;R;33k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;R5;R;33k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;R6;R;220R;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;C2;C;1200pF C0G;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;C3;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;R7;R;33k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;R8;R;220R;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;C4;C;1200pF C0G;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;C5;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;R9;R;33k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;R10;R;220R;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;C6;C;1200pF C0G;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;C7;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;R11;R;3.3k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;R12;R;33k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;R13;R;30k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;D1;Zener;BZT52C2V7;Diode_SMD:D_SOD-123;1;1;Empreinte candidate à qualifier
+carte_analogique;D2;Zener;BZT52C2V7;Diode_SMD:D_SOD-123;1;1;Empreinte candidate à qualifier
+carte_analogique;R14;R;36.3k 0.1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;R15;R;33k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;R16;R;33k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;R17;R;33k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;R18;R;33k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;R19;R;22k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;R20;R;220R;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;C8;C;1200pF C0G;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;R21;R;330k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;D3;D_1N4148W;1N4148W;Diode_SMD:D_SOD-123;1;1;Empreinte candidate à qualifier
+carte_analogique;D4;D_1N4148W;1N4148W;Diode_SMD:D_SOD-123;1;1;Empreinte candidate à qualifier
+carte_analogique;R22;R;33k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;R23;R;33k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;C9;C;220pF C0G (tune Cx);Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;R24;R;100k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;R25;R;100k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;R26;R;33k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;R27;R;33k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;R28;R;100k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;R29;R;100R;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;R30;R;1k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;C10;C;470nF X7R;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;R31;R;1k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;C11;C;470nF X7R;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;R32;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;R33;R;100k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;R34;R;100k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;C12;C;100nF 50V;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;C13;C;100nF 50V;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;C14;C;100nF 50V;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;C15;C;100nF 50V;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;C16;C;100nF 50V;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;C17;C;100nF 50V;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;C18;C;100nF 50V;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;C19;C;100nF 50V;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;C20;C;100nF 50V;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;C21;C;100nF 50V;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;C22;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;C23;C;10uF 10V;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+carte_analogique;C90;CP;22uF 25V;Capacitor_SMD:CP_Elec_5x5.8;1;1;Empreinte candidate à qualifier
+carte_analogique;C91;CP;22uF 25V;Capacitor_SMD:CP_Elec_5x5.8;1;1;Empreinte candidate à qualifier
+cvio;J1;Conn_01x08;Backplane CVIO;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+cvio;J2;Conn_01x03;Module externe +/-12V 3W minimum (a qualifier);Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+cvio;J3;Conn_01x02;Alimentation entree module symetrique;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+cvio;J4;Conn_01x06;Vers ADC direct CH1-4;Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+cvio;C1;C;100nF 50V;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;C2;CP;22uF 25V;Capacitor_SMD:CP_Elec_5x5.8;1;1;Empreinte candidate à qualifier
+cvio;C3;C;100nF 50V;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;C4;CP;22uF 25V;Capacitor_SMD:CP_Elec_5x5.8;1;1;Empreinte candidate à qualifier
+cvio;J5;Conn_01x03;Module reference 1.250V precision (REF3312 candidat);Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+cvio;C5;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;R1;R;1k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;U1;MCP4822;MCP4822-E/SN gain x1;Package_SO:SOIC-8_3.9x4.9mm_P1.27mm;1;1;Empreinte candidate à qualifier
+cvio;R2;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;C6;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;U2;MCP4822;MCP4822-E/SN gain x1;Package_SO:SOIC-8_3.9x4.9mm_P1.27mm;1;1;Empreinte candidate à qualifier
+cvio;R3;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;C7;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;J6;Jack_Mono_Switch;CV IN A;PATCHCORE:PATCHCORE_Terminal_3;1;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+cvio;R4;R;100k 0.1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;R5;R;60.0k 0.1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;R6;R;150k 0.1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;D1;BAT54S;BAT54S;Package_TO_SOT_SMD:SOT-23;1;1;Empreinte candidate à qualifier
+cvio;C8;C;1nF C0G;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;R7;R;100R;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;C9;C;1nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;R8;R;40.0k 0.1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;R9;R;10.0k 0.1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;C10;C;47pF C0G (a qualifier);Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;R10;R;1k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;J7;Jack_Mono_Switch;CV OUT A;PATCHCORE:PATCHCORE_Terminal_3;1;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+cvio;J8;Jack_Mono_Switch;CV IN B;PATCHCORE:PATCHCORE_Terminal_3;1;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+cvio;R11;R;100k 0.1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;R12;R;60.0k 0.1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;R13;R;150k 0.1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;D2;BAT54S;BAT54S;Package_TO_SOT_SMD:SOT-23;1;1;Empreinte candidate à qualifier
+cvio;C11;C;1nF C0G;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;R14;R;100R;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;C12;C;1nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;R15;R;40.0k 0.1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;R16;R;10.0k 0.1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;C13;C;47pF C0G (a qualifier);Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;R17;R;1k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;J9;Jack_Mono_Switch;CV OUT B;PATCHCORE:PATCHCORE_Terminal_3;1;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+cvio;J10;Jack_Mono_Switch;CV IN C;PATCHCORE:PATCHCORE_Terminal_3;1;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+cvio;R18;R;100k 0.1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;R19;R;60.0k 0.1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;R20;R;150k 0.1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;D3;BAT54S;BAT54S;Package_TO_SOT_SMD:SOT-23;1;1;Empreinte candidate à qualifier
+cvio;C14;C;1nF C0G;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;R21;R;100R;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;C15;C;1nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;R22;R;40.0k 0.1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;R23;R;10.0k 0.1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;C16;C;47pF C0G (a qualifier);Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;R24;R;1k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;J11;Jack_Mono_Switch;CV OUT C;PATCHCORE:PATCHCORE_Terminal_3;1;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+cvio;J12;Jack_Mono_Switch;CV IN D;PATCHCORE:PATCHCORE_Terminal_3;1;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+cvio;R25;R;100k 0.1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;R26;R;60.0k 0.1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;R27;R;150k 0.1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;D4;BAT54S;BAT54S;Package_TO_SOT_SMD:SOT-23;1;1;Empreinte candidate à qualifier
+cvio;C17;C;1nF C0G;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;R28;R;100R;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;C18;C;1nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;R29;R;40.0k 0.1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;R30;R;10.0k 0.1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;C19;C;47pF C0G (a qualifier);Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;R31;R;1k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+cvio;J13;Jack_Mono_Switch;CV OUT D;PATCHCORE:PATCHCORE_Terminal_3;1;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+cvio;U3;TLV9004IDR;TLV9004IDR;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm;1;1;Empreinte candidate à qualifier
+cvio;U4;OPA4197IDR;OPA4197IDR;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm;1;1;Empreinte candidate à qualifier
+cvio;C20;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;J1;Conn_01x04;Depuis backplane commande;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+looper_rp2350;J2;Conn_01x04;Depuis DAC principal (dry);Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+looper_rp2350;J3;Conn_01x04;Vers face maitre (mix);Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+looper_rp2350;J4;Conn_01x03;Alim analogique externe +/-12V;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+looper_rp2350;J5;Conn_01x03;Regulateur local 5V -> 3V3 (module);Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+looper_rp2350;J6;Conn_01x04;Oscillateur CMOS 12.288 MHz 3V3 (module);Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+looper_rp2350;C1;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;U1;PCM1808PW;PCM1808PW;Package_SO:TSSOP-14_4.4x5mm_P0.65mm;1;1;Empreinte candidate à qualifier
+looper_rp2350;R1;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;R2;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;R3;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;C2;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;C3;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8;1;1;Empreinte candidate à qualifier
+looper_rp2350;C4;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;C5;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8;1;1;Empreinte candidate à qualifier
+looper_rp2350;C6;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8;1;1;Empreinte candidate à qualifier
+looper_rp2350;C7;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;R4;R;22k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;R5;R;18k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;C8;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;C9;C;2.2uF film;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;R6;R;22k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;R7;R;18k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;C10;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;C11;C;2.2uF film;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;J7;Conn_PCM5102A;PCM5102A module wet (VIN exact a qualifier);Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+looper_rp2350;R8;R;10k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;J8;Conn_01x08;PGA2350 harness: 5V, GND, GP5, GP16, GP17, GP18, GP19, GND;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+looper_rp2350;J9;Conn_01x08;PGA2350 TFT: GP24,25,26,27,28,29 + 5V/GND (module);Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+looper_rp2350;J10;Conn_01x08;TFT module ST7796S harness;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+looper_rp2350;J11;Conn_01x10;PGA2350 LEDs GP6/7/10/11/12/13/14/15;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+looper_rp2350;R9;R;1k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;D1;LED;LED piste 1 PLAY;LED_SMD:LED_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;R10;R;1k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;D2;LED;LED piste 1 REC;LED_SMD:LED_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;R11;R;1k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;D3;LED;LED piste 2 PLAY;LED_SMD:LED_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;R12;R;1k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;D4;LED;LED piste 2 REC;LED_SMD:LED_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;R13;R;1k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;D5;LED;LED piste 3 PLAY;LED_SMD:LED_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;R14;R;1k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;D6;LED;LED piste 3 REC;LED_SMD:LED_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;R15;R;1k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;D7;LED;LED piste 4 PLAY;LED_SMD:LED_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;R16;R;1k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;D8;LED;LED piste 4 REC;LED_SMD:LED_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;R17;R;22k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;R18;R;22k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;R19;R;11k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;R20;R;22k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;R21;R;22k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;R22;R;100R;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;R23;R;22k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;R24;R;22k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;R25;R;11k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;R26;R;22k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;R27;R;22k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;R28;R;100R;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;U2;OPA4197IDR;OPA4197IDR;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm;1;1;Empreinte candidate à qualifier
+looper_rp2350;C12;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+looper_rp2350;C13;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+usb_launchpad;J1;Conn_01x06;Depuis fond de panier;Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+usb_launchpad;U1;TPS2051B;TPS2051B;Package_TO_SOT_SMD:SOT-23-5;1;1;Empreinte candidate à qualifier
+usb_launchpad;R1;R;100k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+usb_launchpad;C1;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+usb_launchpad;C2;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+usb_launchpad;C3;CP;120uF 10V low-ESR;Capacitor_SMD:CP_Elec_5x5.8;1;1;Empreinte candidate à qualifier
+usb_launchpad;U2;USBLC6-2SC6;USBLC6-2SC6;Package_TO_SOT_SMD:SOT-23-6;1;1;Empreinte candidate à qualifier
+usb_launchpad;J2;USB_A_Host;USB-A HOST LAUNCHPAD;PATCHCORE:PATCHCORE_USB_A;1;1;Empreinte candidate à qualifier
+usb_launchpad;R2;R;1M;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+usb_launchpad;C4;C;1nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+face_maitre;J1;Conn_01x04;Audio depuis le fond de panier;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+face_maitre;RV1;Potentiometer;A10K piste A (volume G);PATCHCORE:PATCHCORE_Terminal_3;1;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+face_maitre;RV2;Potentiometer;A10K piste B (volume D);PATCHCORE:PATCHCORE_Terminal_3;1;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+face_maitre;J2;Conn_01x08;Module ampli casque 5V masse commune, entree AC 10k min (a qualifier);Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+face_maitre;C1;C;2.2uF film;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+face_maitre;C2;C;2.2uF film;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+face_maitre;C3;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+face_maitre;C4;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8;1;1;Empreinte candidate à qualifier
+face_maitre;J3;Jack_635_Stereo;Sortie casque;PATCHCORE:PATCHCORE_Terminal_3;1;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+face_maitre;J4;Jack_635_Stereo;Sortie ligne L TS (ring non cable);PATCHCORE:PATCHCORE_Terminal_3;1;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+face_maitre;J5;Jack_635_Stereo;Sortie ligne R TS (ring non cable);PATCHCORE:PATCHCORE_Terminal_3;1;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+face_maitre;C5;C;2.2uF film;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+face_maitre;R1;R;100R;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+face_maitre;R2;R;100k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+face_maitre;C6;C;2.2uF film;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+face_maitre;R3;R;100R;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+face_maitre;R4;R;100k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+face_maitre;J6;Conn_01x12;Encodeur et transport vers fond de panier;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+face_maitre;SW1;RotaryEncoder_EC11;EC11 (Nav);PATCHCORE:PATCHCORE_Terminal_5;1;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+face_maitre;SW2;SW_Push;Run;PATCHCORE:PATCHCORE_Terminal_2;1;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+face_maitre;SW3;SW_Push;Stop;PATCHCORE:PATCHCORE_Terminal_2;1;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+face_maitre;SW4;SW_Push;Rec;PATCHCORE:PATCHCORE_Terminal_2;1;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+face_maitre;SW5;SW_Push;Page;PATCHCORE:PATCHCORE_Terminal_2;1;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+face_maitre;SW6;SW_Push;Shift;PATCHCORE:PATCHCORE_Terminal_2;1;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+face_maitre;SW7;SW_Push;F1;PATCHCORE:PATCHCORE_Terminal_2;1;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+face_maitre;SW8;SW_Push;F2;PATCHCORE:PATCHCORE_Terminal_2;1;0;"Pastilles / câble ou connecteur à choisir; pas un MPN"
+face_maitre;J7;Conn_01x12;Afficheur 4 digits vers carte sequenceur;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+face_maitre;J8;Conn_UART_Sunton;Ecran Sunton 7 pouces;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+face_maitre;J9;Conn_01x02;Entree bloc externe 12V SELV, fuse et anti-inversion externes;PATCHCORE:PATCHCORE_Power_2;1;1;Empreinte candidate à qualifier
+face_maitre;SW9;SW_Power;Interrupteur general;PATCHCORE:PATCHCORE_Power_4;1;1;Empreinte candidate à qualifier
+face_maitre;R5;R;2.2k;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+face_maitre;D1;LED;LED sous tension;LED_SMD:LED_0805_2012Metric;1;1;Empreinte candidate à qualifier
+face_maitre;J10;Conn_01x02;Vers buck du fond de panier;PATCHCORE:PATCHCORE_Power_2;1;1;Empreinte candidate à qualifier
+sequenceur;J1;Conn_01x05;Depuis fond de panier;Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+sequenceur;U1;74AHCT125;74AHCT125;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm;1;1;Empreinte candidate à qualifier
+sequenceur;C1;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+sequenceur;U2;MAX7219;MAX7219;Package_DIP:DIP-24_W7.62mm;1;1;Empreinte candidate à qualifier
+sequenceur;RSET;R;28.0k 1%;Resistor_SMD:R_0805_2012Metric;1;1;Empreinte candidate à qualifier
+sequenceur;C2;C;100nF;Capacitor_SMD:C_0805_2012Metric;1;1;Empreinte candidate à qualifier
+sequenceur;C3;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8;1;1;Empreinte candidate à qualifier
+sequenceur;J2;Conn_01x10;LED de pas 1-8 (vers SEQ A);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+sequenceur;J3;Conn_01x10;LED de pas 9-16 (vers SEQ B);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
+sequenceur;J4;Conn_Display_7Seg;Afficheur 4 digits cathode commune;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;1;Empreinte candidate à qualifier
