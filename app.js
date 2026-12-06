@@ -202,7 +202,10 @@ function handleWorkletMessage(m){
 }
 
 function createRack(){
-  for(const m of modules){
+  const top=['VCO 1','VCO 2','DRUM','MIX','VCF','VCA','FX','MASTER'];
+  const bottom=['SEQ A','SEQ B','RHYTHM','ENV','LFO','RANDOM','UTIL','CV I/O'];
+  for(const [row,names] of [['Top',top],['Bottom',bottom],['Aux',['LOOPER']]]) for(const name of names){
+    const m=modules.find(m=>m.name===name);
     const el=document.createElement('section'); el.className='module'; el.dataset.module=m.name; el.style.width=`${m.width}px`; el.style.setProperty('--cols',m.cols||3);
     el.innerHTML=`<h2>${m.name}</h2><div class="subtitle">${m.subtitle}</div>`;
     if(m.master) buildMaster(el); else {
@@ -218,7 +221,7 @@ function createRack(){
       if(m.outputs.length) io.append(buildJacks('OUT',m.outputs,m.name,true));
       el.append(io);
     }
-    $(`#row${m.row==='top'?'Top':'Bottom'}`).append(el);
+    $(`#row${row}`).append(el);
   }
 }
 
@@ -272,7 +275,7 @@ function formatParam(p,v){
 function buildSwitch(module,label){
   const b=document.createElement('button');b.className='switch';b.dataset.switch=`${module}:${label}`;
   b.innerHTML=`<span class="switch-lamp"></span><span>${label}</span>`;
-  b.addEventListener('click',()=>{const key=b.dataset.switch;state.switches[key]=!state.switches[key];b.classList.toggle('active',state.switches[key]);post({type:'switch',key,value:state.switches[key]})});
+  b.addEventListener('click',()=>{const key=b.dataset.switch;state.switches[key]=!state.switches[key];b.classList.toggle('active',state.switches[key]);post({type:'switch',key,value:state.switches[key]});drawCables()});
   return b;
 }
 function buildStepModes(start){
@@ -337,9 +340,55 @@ function updateRoutes(){
   $$('.in-jack').forEach(j=>j.classList.toggle('connected',!!state.routes[j.dataset.dest]));
   $$('.out-jack').forEach(j=>j.classList.toggle('connected',Object.values(state.routes).includes(j.dataset.source)));
 }
+// Normalisations DSP : les sources internes ne sont pas des jacks physiques.
+const normalLinks=[
+ ['VCO 1','MIX','MixInputA','audio','Onde sélectionnée VCO 1'],
+ ['VCO 2','MIX','MixInputB','audio','Onde sélectionnée VCO 2'],
+ ['VCO 1','MIX',null,'audio','Sub indépendant si activé'],
+ ['DRUM','MIX',null,'audio','Somme des percussions'],
+ ['MIX','VCF','VcfAudioIn','audio','Mélange audio'],
+ ['VCF','VCA','VcaAudioIn','audio','Sortie filtre (strict) / dry-wet'],
+ ['VCA','FX','FxAudioIn','audio','Signal amplifié'],
+ ['FX','MASTER',null,'audio','Signal final'],
+ ['ENV','VCF','VcfCutoffMod','mod','Enveloppe filtre'],
+ ['ENV','VCA','VcaCvIn','mod','Enveloppe de voix'],
+ ['LFO','VCO 1',null,'mod','Modulation interne de hauteur'],
+ ['LFO','VCO 2',null,'mod','Modulation interne de hauteur'],
+ ['LFO','VCF',null,'mod','Modulation interne du filtre']
+];
+function drawNormalLinks(svg,rr){
+  const mode=$('#normalLinks').value;
+  if(mode==='off')return;
+  normalLinks.forEach(([from,to,dest,type,label],i)=>{
+    if(mode==='audio'&&type!=='audio'||dest&&state.routes[dest])return;
+    if(i===2&&!state.switches['VCO 1:Sub'])return;
+    const a=$('.module[data-module="'+from+'"] h2'),b=$('.module[data-module="'+to+'"] h2');
+    if(!a||!b)return;
+    const ar=a.getBoundingClientRect(),br=b.getBoundingClientRect();
+    const x=ar.right-rr.left-7,y=ar.bottom-rr.top+5,X=br.left-rr.left+7,Y=br.bottom-rr.top+5;
+    const path=document.createElementNS('http://www.w3.org/2000/svg','path');
+    const bend=Math.max(y,Y)+16+(i%3)*7;
+    path.setAttribute('d','M '+x+' '+y+' C '+x+' '+bend+', '+X+' '+bend+', '+X+' '+Y);
+    path.setAttribute('class','normal-wire '+type);
+    path.setAttribute('marker-end','url(#normal-'+type+')');
+    svg.append(path);
+  });
+}
+function updateNormalGuide(){
+  const list=$('#normalRouteList');
+  list.replaceChildren();
+  for(const [from,to,dest,type,label] of normalLinks){
+    const li=document.createElement('li');
+    const patched=dest&&state.routes[dest], disabled=label.startsWith('Sub')&&!state.switches['VCO 1:Sub'];
+    li.textContent=from+' → '+to+' : '+label+(patched?' — remplacé par '+state.routes[dest]:disabled?' — désactivé':' — interne');
+    li.className=patched||disabled?'normal-replaced':type==='audio'?'normal-audio':'normal-mod';
+    list.append(li);
+  }
+}
 function drawCables(){
   const svg=$('#cableLayer'),rack=$('#rack'),rr=rack.getBoundingClientRect();
-  const w=rack.scrollWidth,h=rack.scrollHeight;svg.setAttribute('width',w);svg.setAttribute('height',h);svg.setAttribute('viewBox',`0 0 ${w} ${h}`);svg.innerHTML='';
+  const w=rack.scrollWidth,h=rack.scrollHeight;svg.setAttribute('width',w);svg.setAttribute('height',h);svg.setAttribute('viewBox',`0 0 ${w} ${h}`);svg.innerHTML='<defs><marker id="normal-audio" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#34d399"/></marker><marker id="normal-mod" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#94a3b8"/></marker></defs>';
+  drawNormalLinks(svg,rr);updateNormalGuide();
   const palette=['#ff4e5b','#f4a900','#34d399','#22b8f0','#b072ff','#ff7bd5','#e5ec5b','#ff8b45'];
   for(const [dest,source] of Object.entries(state.routes)){
     const a=$(`.out-jack[data-source="${CSS.escape(source)}"]`),b=$(`.in-jack[data-dest="${CSS.escape(dest)}"]`);if(!a||!b)continue;
@@ -457,6 +506,7 @@ function init(){
   $('#saveState').addEventListener('click',exportState);$('#loadState').addEventListener('change',e=>e.target.files[0]&&importState(e.target.files[0]));$('#recordButton').addEventListener('click',toggleRecording);
   const gate=$('#testGate');const note=()=>+$('#testNote').value;let testHeld=false,testTimer=null;const down=()=>{if(keyboardState?.active)return;clearTimeout(testTimer);testHeld=true;gate.classList.add('active');startAudio().then(()=>{if(testHeld&&!keyboardState?.active)post({type:'manual',values:{active:true,gate:true,freq:note(),velocity:1}})}).catch(console.error)};const up=()=>{testHeld=false;post({type:'manual',values:{gate:false}});clearTimeout(testTimer);testTimer=setTimeout(()=>post({type:'manual',values:{active:false}}),500);gate.classList.remove('active')};gate.addEventListener('pointerdown',down);gate.addEventListener('pointerup',up);gate.addEventListener('pointercancel',up);gate.addEventListener('pointerleave',e=>{if(e.buttons)up()});window.addEventListener('blur',up);
   addEventListener('resize',drawCables);$('#rackViewport').addEventListener('scroll',drawCables,{passive:true});
+  $('#normalLinks').addEventListener('change',drawCables);
   applyPreset('Basse de démonstration RC4');setupKeyboard();setTimeout(drawCables,100);
 }
 
