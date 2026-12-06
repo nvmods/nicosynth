@@ -1,17 +1,17 @@
-# Refonte tranche – candidat, NON FABRICABLE
+# Refonte tranche – candidat routé, NON FABRICABLE
 
-Projet isolé du RC4 actif. Ouvrir `tranche.kicad_pro`. Ne pas remplacer les panneaux RC4 ni produire de Gerber.
+Ouvrir `tranche.kicad_pro` dans ce dossier. Le RC4 actif et les panneaux existants restent inchangés.
 
-## Réalisé
-- 119 composants réimplantés, 100 × 100 mm, 4 couches, brochage et netlist d'origine conservés.
-- J1 bus à gauche, J3 potentiomètres à droite, ADC/MUX en haut, alimentation à gauche au centre, switches et LEDs en bas de part et d'autre, patch au centre bas (4 groupes), J8 en bas.
-- Tous les anciens segments/vias supprimés. 48 nouvelles liaisons locales directes sur F.Cu entre connecteurs et réseaux RC/LED, contrôlées géométriquement contre les rectangles de pads candidats. Aucun routage global effectué.
-- Zone GND In1.Cu conservée non remplie. Réserver In1.Cu exclusivement au plan de masse ; F.Cu/B.Cu signaux et In2.Cu alimentation/signaux si nécessaire. Les références sont provisoirement en F.Fab ; la sérigraphie finale doit être replacée.
+## État du routage
+- 119 composants, 424 pastilles, 108 réseaux ; implantation 100 × 100 mm conservée.
+- 1368 segments, 243 vias traversants de 0,6/0,3 mm. Pistes de 0,25 mm ; espacement géométrique contrôlé à 0,20 mm sur F.Cu, In2.Cu et B.Cu.
+- In1.Cu réservé à GND ; zone non remplie. 69 raccordements de pastilles SMD au plan ; 51 fanouts de signaux préparés sur les circuits encombrés.
+- Aucun échec de routage, aucune violation géométrique ni discontinuité de réseau détectée par les contrôles maison ; continuité GND conditionnelle au remplissage effectif de la zone. Voir routing_report.json. Ce résultat ne remplace pas le DRC natif.
 
-## Avant le routage complet
-1. Vérifier les empreintes exactes selon les références BOM. Remplacer les empreintes synthétiques avec les bibliothèques KiCad et contrôler pad par pad. Synchroniser le schéma (F8) et les descriptions ; contrôler les noms de nets et éviter toute déconnexion. Les 48 segments candidats peuvent devoir être ajustés/supprimés lors du remplacement des empreintes.
-2. Vérifier connecteurs, orientation, insertion, fixation, séparation des rails, découplage et contraintes de fabrication. Les fixations n'ont pas été ajoutées faute de contraintes mécaniques confirmées.
-3. Router d'abord MUX_COM, VREF et alimentations/découplage, puis SPI et registres, puis entrées et sorties. Garder In1.Cu sans pistes de signal, connecter GND des SMD via des vias de masse proches, remplir les zones (B). Vérifier retour de courant, bruit ADC, chutes de tension et accès mécaniques. Un routeur DSN/SES éventuel ne remplace pas ces vérifications.
-4. ERC/DRC natifs KiCad, parité schéma/PCB et nettoyage sérigraphie. Ne pas ignorer les erreurs ; aucune libération de fabrication avant contrôle complet.
+## Validation à effectuer
+1. Ouvrir le PCB, remplir les zones (B) et lancer le DRC natif (Inspecter > Contrôle des règles de conception). Exporter le rapport complet, avec parité schéma/PCB si disponible.
+2. Vérifier les empreintes exactes selon les références BOM : les géométries restent les empreintes synthétiques initiales. Remplacer et synchroniser avec les empreintes officielles ; revalider les pistes après toute modification.
+3. Optimiser les angles à 45°, les courants de retour et les pistes d'alimentation selon les courants réels ; vérifier le découplage et la sensibilité de l'ADC. Contrôler les vias en impasse, la sérigraphie et les fixations mécaniques. Les références sont provisoirement en F.Fab.
+4. ERC/DRC natifs et contrôle mécanique avant toute fabrication. Aucun Gerber ni panneau régénéré.
 
-Ce dossier ne remplace pas `kicad/tranche` ni les bancs/panneaux. Les données géométriques proviennent des empreintes candidates d'origine, pas des empreintes officielles validées. Aucun DRC natif exécuté ici.
+Ne pas fabriquer sur la seule foi du contrôle géométrique. Aucun DRC KiCad natif n'a été exécuté dans cet environnement.
