@@ -373,7 +373,7 @@ const NORMAL_LINKS = [
     "source": "Vco1Sub",
     "targetParam": "ExtLevel",
     "type": "audio",
-    "group": "extra",
+    "group": "core",
     "condition": "sub",
     "note": "Sous-oscillateur activé par Sub ; dosé par Ext."
   },
@@ -462,18 +462,28 @@ const NORMAL_LINKS = [
     "note": "Fréquence de base du séquenceur, distincte de l’entrée de modulation Pitch."
   },
   {
-    "from": "SEQ · hauteur interne",
+    "from": "SEQ A · hauteur interne",
+    "to": "VCO 2 · hauteur",
+    "module": "SEQ A",
+    "targetParam": "Vco2Tune",
+    "type": "cv",
+    "group": "extra",
+    "condition": "seqShared",
+    "note": "Hors PARA, VCO 2 suit la même hauteur de base que VCO 1."
+  },
+  {
+    "from": "SEQ B · seconde hauteur",
     "to": "VCO 2 · hauteur",
     "module": "SEQ B",
     "targetParam": "Vco2Tune",
     "type": "cv",
     "group": "extra",
-    "condition": "seq2",
-    "note": "En PARA, VCO 2 reçoit la seconde ligne ; sinon même hauteur de base que VCO 1."
+    "condition": "seqPara",
+    "note": "En PARA, VCO 2 reçoit la seconde ligne du séquenceur, même en mode clavier."
   },
   {
     "from": "LFO 1",
-    "to": "VCO 1 et 2 · pitch",
+    "to": "VCO 1 · pitch",
     "source": "Lfo1",
     "targetParam": "Vco1Tune",
     "type": "cv",
@@ -481,8 +491,26 @@ const NORMAL_LINKS = [
     "note": "Dosé par L1 Pitch ; s’ajoute aux autres modulations des deux VCO."
   },
   {
+    "from": "LFO 1",
+    "to": "VCO 2 · pitch",
+    "source": "Lfo1",
+    "targetParam": "Vco2Tune",
+    "type": "cv",
+    "group": "extra",
+    "note": "Dosé par L1 Pitch ; s’ajoute aux autres modulations des deux VCO."
+  },
+  {
     "from": "LFO 2",
-    "to": "VCO 1 et 2 · pitch",
+    "to": "VCO 1 · pitch",
+    "source": "Lfo2",
+    "targetParam": "Vco1Tune",
+    "type": "cv",
+    "group": "extra",
+    "note": "Dosé par L2 Pitch ; s’ajoute aux autres modulations des deux VCO."
+  },
+  {
+    "from": "LFO 2",
+    "to": "VCO 2 · pitch",
     "source": "Lfo2",
     "targetParam": "Vco2Tune",
     "type": "cv",
@@ -564,7 +592,9 @@ const NORMAL_LINKS = [
 ];
 function normalStatus(link,context){
   if(link.condition==='seq'&&context.keys)return 'clavier';
-  if(link.condition==='seq2'&&context.keys&&!context.para)return 'clavier';
+  if(link.condition==='seqShared'&&context.para)return 'PARA';
+  if(link.condition==='seqShared'&&context.keys)return 'clavier';
+  if(link.condition==='seqPara'&&!context.para)return 'inactif';
   if(link.condition==='sub'&&!context.sub)return 'inactif';
   if(link.condition==='amp'&&context.bypass)return 'bypass';
   if(link.dest&&context.routes[link.dest])return 'remplacé';
