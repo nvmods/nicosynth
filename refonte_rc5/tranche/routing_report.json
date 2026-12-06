@@ -1,0 +1,76 @@
+{
+  "base_sha": "733804c73d5fd477f60b241f05505203070e9b67",
+  "footprints": 119,
+  "pads": 424,
+  "nets": 108,
+  "tracks": 2933,
+  "vias": 200,
+  "ground_smd_fanouts": 68,
+  "unrouted_pads": [
+    {
+      "net": "GND",
+      "ref": "R2",
+      "pin": "2"
+    },
+    {
+      "net": "OUT595_SER_IN",
+      "ref": "J1",
+      "pin": "26"
+    },
+    {
+      "net": "PATCH_GATE0",
+      "ref": "Q1",
+      "pin": "1"
+    },
+    {
+      "net": "PATCH_GATE0",
+      "ref": "R40",
+      "pin": "1"
+    },
+    {
+      "net": "PATCH_GATE3",
+      "ref": "R52",
+      "pin": "1"
+    },
+    {
+      "net": "PATCH_GATE3",
+      "ref": "Q4",
+      "pin": "1"
+    },
+    {
+      "net": "IO_SHIFT_CLK",
+      "ref": "U5",
+      "pin": "11"
+    },
+    {
+      "net": "IO_SHIFT_CLK",
+      "ref": "U6",
+      "pin": "2"
+    },
+    {
+      "net": "IO_SHIFT_CLK",
+      "ref": "U4",
+      "pin": "11"
+    }
+  ],
+  "clearance_violations": [],
+  "clearance_mm": 0.2,
+  "signal_layers": [
+    "F.Cu",
+    "In2.Cu",
+    "B.Cu"
+  ],
+  "ground_layer": "In1.Cu",
+  "ground_zone": "unfilled; native KiCad fill + connectivity required",
+  "track_width_mm": 0.25,
+  "via_diameter_mm": 0.6,
+  "via_drill_mm": 0.3,
+  "limitations": [
+    "Grid-based Manhattan routes; 45° optimization pending",
+    "Existing unqualified synthetic footprints",
+    "Power width and signal integrity review pending",
+    "Native ERC/DRC not run",
+    "Ground zone not filled; no fabrication release"
+  ],
+  "release": false
+}
