@@ -1,0 +1,24 @@
+{
+  "base_sha": "aaa2ca032886716a2eec27ea74ea975221d79f29",
+  "footprints": 119,
+  "pads": 424,
+  "nets": 108,
+  "board_mm": [
+    100,
+    100
+  ],
+  "courtyard_rect_overlap_count": 0,
+  "initial_manual_segments": 48,
+  "skipped": [],
+  "old_tracks_removed": 1987,
+  "old_vias_removed": 351,
+  "ground_zone": "In1.Cu, unfilled, reserve for GND",
+  "status": "PLACEMENT + INITIAL ROUTES ONLY; NOT FABRICABLE",
+  "native_drc": "NOT RUN",
+  "limitations": [
+    "Existing synthetic footprints, exact library verification pending",
+    "No remaining signal routing, power distribution or ground stitching",
+    "Mechanical mounting not fixed",
+    "No panel regeneration"
+  ]
+}

@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "PATCHCORE") (type "KiCad") (uri "${KIPRJMOD}/../../kicad/PATCHCORE.pretty") (options "") (descr "Candidates a qualifier")))
