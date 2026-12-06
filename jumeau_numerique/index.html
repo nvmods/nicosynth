@@ -90,10 +90,29 @@
       </article>
     </section>
 
+
+    <details class="patch-guide panelish" open>
+      <summary>COMPRENDRE LE SYNTHÉ · guide de chaînage</summary>
+      <div class="guide-body">
+        <p>Un patch n'est pas obligatoire : le moteur possède des connexions internes. Les pointillés du rack sont une aide de lecture, pas des câbles ni une mesure d'activité. Les traits pleins sont les patchs ajoutés par l'utilisateur.</p>
+        <div class="guide-chain" aria-label="Chaîne audio normale"><b>VCO 1 + VCO 2 + bruit / DRUM</b><span>→</span><b>MIX</b><span>→</span><b>VCF</b><span>→</span><b>VCA</b><span>→</span><b>FX</b><span>→</span><b>MASTER</b></div>
+        <div class="guide-types"><span class="signal-tag audio">Audio</span> le son · <span class="signal-tag cv">CV</span> la modulation · <span class="signal-tag gate">Gate</span> le déclenchement</div>
+        <p id="normalNoteSource"></p>
+        <div class="guide-lessons">
+          <section><h3>1 · Fabriquer un son</h3><p>VCO = source, Wave = forme d'onde, Tune = hauteur. MIX règle les proportions. VCF Cutoff/Reso colore le son. VCA règle l'amplitude. ENV VCA A/D/S/R = attaque, décroissance, maintien, relâchement. ENV VCF façonne le timbre.</p><p><b>À essayer :</b> charger Clavier · basse ronde, passer sur Clavier, jouer une note longue, puis tourner Cutoff et augmenter VCA R. Aucun câble nécessaire.</p></section>
+          <section><h3>2 · Moduler le son</h3><p>LFO = variation répétitive. RANDOM = variation aléatoire. UTIL = atténuer, inverser ou mélanger des CV. Les boutons L1/L2 Pitch et Filter agissent déjà sans câble.</p><p><b>À essayer :</b> LFO 1 OUT → VCO 1 Pitch IN ; changer L1 Rate. Ensuite retirer le câble en cliquant l'entrée sans sortie sélectionnée. Pour moduler le filtre sans perdre son enveloppe, essayer L1 Filter. Un câble vers VCF Cutoff remplace l'enveloppe VCF et reste dosé par Env Amt.</p></section>
+          <section><h3>3 · Déclencher et rythmer</h3><p>SEQ fournit des notes et une horloge. RHYTHM distribue les gates aux quatre DRUM. Le clavier fournit directement hauteur/gate et prend priorité sur ENV Gate.</p><p><b>À essayer :</b> en source Séquenceur, charger Groove DRUM + RHYTHM, puis RUN. Modifier K Fill / H Fill. Pour ajouter une liaison explicite, Clock OUT → RHYTHM Clock IN.</p></section>
+          <section><h3>4 · Changer le chemin</h3><p>Cliquer une sortie jaune puis une entrée bleue compatible. Une entrée reçoit un seul câble. Un câble sur une entrée normalisée remplace son signal par défaut ; le retirer rétablit ce chemin.</p><p><b>À essayer :</b> sur basse ronde, connecter VCO 1 Saw → VCF Audio : le MIX est contourné. Retirer le câble pour retrouver le mix. Attention aux boucles de rétroaction : commencer avec Master bas.</p></section>
+        </div>
+        <p>CV I/O : interfaces ±5 V externes. FX : chorus/delay. LOOPER : seules ses commandes sont simulées, pas son audio. En RC4 strict, certaines commandes sont sans effet. Ce guide décrit le DSP, pas un schéma électrique ni la validation du matériel.</p>
+        <details><summary>Connexions internes · état et remplacements</summary><ul id="normalRouteList" class="normal-route-list"></ul><p>La liste décrit les principaux chemins logiques : les niveaux nuls, le transport arrêté et les gates au repos ne sont pas représentés comme des déconnexions. Des traitements internes fixes (ring, keytracking, vélocité, etc.) restent dans le moteur.</p></details>
+      </div>
+    </details>
+
     <section class="rack-shell">
       <div class="rack-titlebar">
         <span>RACK RC4 — deux rangées</span>
-        <span class="legend"><i class="jack-dot in"></i> entrée <i class="jack-dot out"></i> sortie</span>
+        <label class="normal-mode">Connexions internes <select id="normalCableMode"><option value="core" selected>Chaîne principale</option><option value="all">Tous les chemins du guide</option><option value="off">Masquées</option></select></label><span class="legend"><i class="jack-dot in"></i> entrée <i class="jack-dot out"></i> sortie · <i class="normal-key audio"></i> audio <i class="normal-key cv"></i> CV <i class="normal-key gate"></i> gate</span>
       </div>
       <div id="rackViewport" class="rack-viewport">
         <div id="rack" class="rack">
