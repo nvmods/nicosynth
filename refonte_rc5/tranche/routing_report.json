@@ -1,48 +1,14 @@
 {
-  "base_sha": "07d911a8aa2efd258cc127a9bb68f4631b95e0e7",
+  "base_sha": "4a161665d309ce1f368fc63d9952861eb1246ead",
   "footprints": 119,
   "pads": 424,
   "nets": 108,
-  "tracks": 1176,
-  "vias": 210,
-  "ground_smd_fanouts": 68,
-  "unrouted_pads": [
-    {
-      "net": "GND",
-      "ref": "U5",
-      "pin": "8"
-    },
-    {
-      "net": "+3V3_DIGI",
-      "ref": "U5",
-      "pin": "16"
-    },
-    {
-      "net": "LEDQ0",
-      "ref": "R29",
-      "pin": "1"
-    },
-    {
-      "net": "LEDQ7",
-      "ref": "R36",
-      "pin": "1"
-    },
-    {
-      "net": "PATCH595_IN",
-      "ref": "U5",
-      "pin": "14"
-    },
-    {
-      "net": "PATCH_OE_N",
-      "ref": "U5",
-      "pin": "13"
-    },
-    {
-      "net": "SHIFT_LATCH",
-      "ref": "U5",
-      "pin": "12"
-    }
-  ],
+  "tracks": 1368,
+  "vias": 243,
+  "ground_smd_fanouts": 69,
+  "signal_fanouts": 51,
+  "unrouted_pads": [],
+  "geometric_connectivity": [],
   "clearance_violations": [],
   "clearance_mm": 0.2,
   "signal_layers": [
