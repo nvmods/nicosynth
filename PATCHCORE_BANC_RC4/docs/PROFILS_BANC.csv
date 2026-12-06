@@ -1,0 +1,9 @@
+﻿Profil;TR0/A;TR1/B;ID A;ID B;Commande
+01;VCO1;MIX;0;5;python outils/choisir_profil.py VCO1 MIX
+02;LFO;VCF;4;2;python outils/choisir_profil.py LFO VCF
+03;ENV;VCA;3;6;python outils/choisir_profil.py ENV VCA
+04;SEQA;SEQB;7;8;python outils/choisir_profil.py SEQA SEQB
+05;DRUM;RHYTHM;11;12;python outils/choisir_profil.py DRUM RHYTHM
+06;CVIO;UTIL;14;15;python outils/choisir_profil.py CVIO UTIL
+07;LOOP;FX;13;9;python outils/choisir_profil.py LOOP FX
+08;VCO2;RND;1;10;python outils/choisir_profil.py VCO2 RND

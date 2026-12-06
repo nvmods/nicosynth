@@ -1,0 +1,8 @@
+panel_faders fanout failures []
+panel_faders FADER0 2 / 2
+panel_faders FADER1 2 / 2
+panel_faders FADER2 2 / 2
+panel_faders FADER3 2 / 2
+panel_faders 3V3A 8 / 8
+panel_faders GND 8 / 8
+{"board": "panel_faders", "size_mm": [90, 85], "footprints": 8, "pads": 24, "nets": 6, "segments_grid": 57, "vias": 0, "unrouted_pads": [], "fanout_failed": [], "clearance_violations": 0, "min_near_clearance_mm": null, "copper_layers": 2, "ground_layer_reserved": false, "native_kicad_drc": "NOT RUN", "release": false}

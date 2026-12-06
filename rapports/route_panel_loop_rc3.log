@@ -1,0 +1,24 @@
+panel_loop fanout failures []
+panel_loop CTRL_RAW0 2 / 2
+panel_loop CTRL_RAW1 2 / 2
+panel_loop CTRL_RAW2 2 / 2
+panel_loop CTRL_RAW3 2 / 2
+panel_loop CTRL_RAW4 2 / 2
+panel_loop CTRL_RAW5 2 / 2
+panel_loop CTRL_RAW6 2 / 2
+panel_loop CTRL_RAW7 2 / 2
+panel_loop DST45_TIP 2 / 2
+panel_loop DST46_TIP 2 / 2
+panel_loop DST47_TIP 2 / 2
+panel_loop DST48_TIP 2 / 2
+panel_loop SW0 2 / 2
+panel_loop SW1 2 / 2
+panel_loop SW2 2 / 2
+panel_loop SW3 2 / 2
+panel_loop SW4 2 / 2
+panel_loop SW5 2 / 2
+panel_loop SW6 2 / 2
+panel_loop SW7 2 / 2
+panel_loop +3V3_PATCH 10 / 10
+panel_loop GND 26 / 26
+{"board": "panel_loop", "size_mm": [182.88, 175], "footprints": 23, "pads": 88, "nets": 22, "segments_grid": 257, "vias": 23, "unrouted_pads": [], "fanout_failed": [], "clearance_violations": 0, "min_near_clearance_mm": null, "copper_layers": 2, "ground_layer_reserved": false, "native_kicad_drc": "NOT RUN", "release": false}

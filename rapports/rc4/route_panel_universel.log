@@ -1,0 +1,36 @@
+panel_universel fanout failures []
+panel_universel CTRL_RAW0 2 / 2
+panel_universel CTRL_RAW1 2 / 2
+panel_universel CTRL_RAW10 2 / 2
+panel_universel CTRL_RAW11 2 / 2
+panel_universel CTRL_RAW2 2 / 2
+panel_universel CTRL_RAW3 2 / 2
+panel_universel CTRL_RAW4 2 / 2
+panel_universel CTRL_RAW5 2 / 2
+panel_universel CTRL_RAW6 2 / 2
+panel_universel CTRL_RAW7 2 / 2
+panel_universel CTRL_RAW8 2 / 2
+panel_universel CTRL_RAW9 2 / 2
+panel_universel DST0_TIP 2 / 2
+panel_universel DST1_TIP 2 / 2
+panel_universel DST2_TIP 2 / 2
+panel_universel DST3_TIP 2 / 2
+panel_universel LED0 2 / 2
+panel_universel LED1 2 / 2
+panel_universel LED2 2 / 2
+panel_universel LED3 2 / 2
+panel_universel SRC0_TIP 2 / 2
+panel_universel SRC1_TIP 2 / 2
+panel_universel SRC2_TIP 2 / 2
+panel_universel SRC3_TIP 2 / 2
+panel_universel SW0 2 / 2
+panel_universel SW1 2 / 2
+panel_universel SW2 2 / 2
+panel_universel SW3 2 / 2
+panel_universel SW4 2 / 2
+panel_universel SW5 2 / 2
+panel_universel SW6 2 / 2
+panel_universel SW7 2 / 2
+panel_universel +3V3_PATCH 14 / 14
+panel_universel GND 40 / 40
+{"board": "panel_universel", "size_mm": [100, 100], "footprints": 36, "pads": 134, "nets": 34, "segments_grid": 375, "vias": 7, "unrouted_pads": [], "fanout_failed": [], "clearance_violations": 0, "min_near_clearance_mm": null, "copper_layers": 2, "ground_layer_reserved": false, "native_kicad_drc": "NOT RUN", "release": false}

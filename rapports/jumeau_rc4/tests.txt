@@ -1,0 +1,18 @@
+Contrat RC4 OK : 36 sources, 57 destinations, 124 commandes ADC, 82 contacts, 2052 combinaisons de patch, tests CV / commandes inactives / looper.
+DSP OK
+{
+  initial: { rms: 0.09583156121260769, peak: 0.4457533359527588 },
+  strict: { rms: 0.09861159891561228, peak: 0.42524489760398865 },
+  paraphonic: { rms: 0.11009316683371592, peak: 0.44776758551597595 },
+  patched: { rms: 0.0986444090085895, peak: 0.44350162148475647 },
+  drums: { rms: 0.20024867620138018, peak: 0.5319375991821289 },
+  externalOverride: { rms: 0, peak: 0 }
+}
+VCO/VCF/VCA: NRMSE=1.996% corr=0.999801 max=0.067110 CVerr=0.00e+0
+FM/PWM/VCF patché: NRMSE=0.328% corr=1.000000 max=0.000763 CVerr=0.00e+0
+Paraphonie: NRMSE=1.943% corr=0.999812 max=0.062014 CVerr=0.00e+0
+CV in/out: NRMSE=1.996% corr=0.999801 max=0.067110 CVerr=3.49e-7
+FX double mono: NRMSE=1.973% corr=0.999805 max=0.066866 CVerr=0.00e+0
+DRUM/RHYTHM: NRMSE=0.002% corr=1.000000 max=0.000061 CVerr=0.00e+0
+SEQ tempo: NRMSE=2.621% corr=0.999656 max=0.117557 CVerr=0.00e+0
+Comparaison RC4 native OK

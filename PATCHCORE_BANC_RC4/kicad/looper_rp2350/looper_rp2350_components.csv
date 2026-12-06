@@ -1,0 +1,63 @@
+﻿Reference;Symbol;Value;Footprint
+J1;Conn_01x04;Depuis backplane commande;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+J2;Conn_01x04;Depuis DAC principal (dry);Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+J3;Conn_01x04;Vers face maitre (mix);Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+J4;Conn_01x03;Alim analogique externe +/-12V;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+J5;Conn_01x03;Regulateur local 5V -> 3V3 (module);Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+J6;Conn_01x04;Oscillateur CMOS 12.288 MHz 3V3 (module);Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+C1;C;100nF;Capacitor_SMD:C_0805_2012Metric
+U1;PCM1808PW;PCM1808PW;Package_SO:TSSOP-14_4.4x5mm_P0.65mm
+R1;R;10k;Resistor_SMD:R_0805_2012Metric
+R2;R;10k;Resistor_SMD:R_0805_2012Metric
+R3;R;10k;Resistor_SMD:R_0805_2012Metric
+C2;C;100nF;Capacitor_SMD:C_0805_2012Metric
+C3;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8
+C4;C;100nF;Capacitor_SMD:C_0805_2012Metric
+C5;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8
+C6;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8
+C7;C;100nF;Capacitor_SMD:C_0805_2012Metric
+R4;R;22k 1%;Resistor_SMD:R_0805_2012Metric
+R5;R;18k 1%;Resistor_SMD:R_0805_2012Metric
+C8;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+C9;C;2.2uF film;Capacitor_SMD:C_0805_2012Metric
+R6;R;22k 1%;Resistor_SMD:R_0805_2012Metric
+R7;R;18k 1%;Resistor_SMD:R_0805_2012Metric
+C10;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+C11;C;2.2uF film;Capacitor_SMD:C_0805_2012Metric
+J7;Conn_PCM5102A;PCM5102A module wet (VIN exact a qualifier);Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical
+R8;R;10k;Resistor_SMD:R_0805_2012Metric
+J8;Conn_01x08;PGA2350 harness: 5V, GND, GP5, GP16, GP17, GP18, GP19, GND;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical
+J9;Conn_01x08;PGA2350 TFT: GP24,25,26,27,28,29 + 5V/GND (module);Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical
+J10;Conn_01x08;TFT module ST7796S harness;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical
+J11;Conn_01x10;PGA2350 LEDs GP6/7/10/11/12/13/14/15;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical
+R9;R;1k;Resistor_SMD:R_0805_2012Metric
+D1;LED;LED piste 1 PLAY;LED_SMD:LED_0805_2012Metric
+R10;R;1k;Resistor_SMD:R_0805_2012Metric
+D2;LED;LED piste 1 REC;LED_SMD:LED_0805_2012Metric
+R11;R;1k;Resistor_SMD:R_0805_2012Metric
+D3;LED;LED piste 2 PLAY;LED_SMD:LED_0805_2012Metric
+R12;R;1k;Resistor_SMD:R_0805_2012Metric
+D4;LED;LED piste 2 REC;LED_SMD:LED_0805_2012Metric
+R13;R;1k;Resistor_SMD:R_0805_2012Metric
+D5;LED;LED piste 3 PLAY;LED_SMD:LED_0805_2012Metric
+R14;R;1k;Resistor_SMD:R_0805_2012Metric
+D6;LED;LED piste 3 REC;LED_SMD:LED_0805_2012Metric
+R15;R;1k;Resistor_SMD:R_0805_2012Metric
+D7;LED;LED piste 4 PLAY;LED_SMD:LED_0805_2012Metric
+R16;R;1k;Resistor_SMD:R_0805_2012Metric
+D8;LED;LED piste 4 REC;LED_SMD:LED_0805_2012Metric
+R17;R;22k 1%;Resistor_SMD:R_0805_2012Metric
+R18;R;22k 1%;Resistor_SMD:R_0805_2012Metric
+R19;R;11k 1%;Resistor_SMD:R_0805_2012Metric
+R20;R;22k 1%;Resistor_SMD:R_0805_2012Metric
+R21;R;22k 1%;Resistor_SMD:R_0805_2012Metric
+R22;R;100R;Resistor_SMD:R_0805_2012Metric
+R23;R;22k 1%;Resistor_SMD:R_0805_2012Metric
+R24;R;22k 1%;Resistor_SMD:R_0805_2012Metric
+R25;R;11k 1%;Resistor_SMD:R_0805_2012Metric
+R26;R;22k 1%;Resistor_SMD:R_0805_2012Metric
+R27;R;22k 1%;Resistor_SMD:R_0805_2012Metric
+R28;R;100R;Resistor_SMD:R_0805_2012Metric
+U2;OPA4197IDR;OPA4197IDR;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm
+C12;C;100nF;Capacitor_SMD:C_0805_2012Metric
+C13;C;100nF;Capacitor_SMD:C_0805_2012Metric

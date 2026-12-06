@@ -1,0 +1,20 @@
+{
+  "board": "cvio",
+  "size_mm": [
+    90,
+    85
+  ],
+  "footprints": 72,
+  "pads": 204,
+  "nets": 43,
+  "segments_grid": 1033,
+  "vias": 210,
+  "unrouted_pads": [],
+  "fanout_failed": [],
+  "clearance_violations": [],
+  "min_near_clearance_mm": null,
+  "copper_layers": 4,
+  "ground_layer_reserved": false,
+  "native_kicad_drc": "NOT RUN",
+  "release": false
+}

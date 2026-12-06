@@ -1,0 +1,13 @@
+{
+  "models": 13,
+  "physical_boards": 49,
+  "pads": 2254,
+  "nets": 530,
+  "errors_geometry": 0,
+  "harness_pins": 1768,
+  "equivalence_checks": 573,
+  "chain_out_bytes": 35,
+  "chain_in_bytes": 33,
+  "dma_bytes": 36,
+  "native_drc": false
+}

@@ -1,0 +1,81 @@
+﻿Reference;Symbol;Value;Footprint
+J1;Conn_2x17_IDC;IDC 2x17 vers fond de panier;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical
+FB1;L_Ferrite;600R@100MHz;Inductor_SMD:L_0805_2012Metric
+C1;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8
+C2;C;100nF;Capacitor_SMD:C_0805_2012Metric
+FB2;L_Ferrite;600R@100MHz;Inductor_SMD:L_0805_2012Metric
+C3;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8
+C4;C;100nF;Capacitor_SMD:C_0805_2012Metric
+U1;CD74HC4067;CD74HC4067;Package_SO:SOIC-24W_7.5x15.4mm_P1.27mm
+C5;C;100nF;Capacitor_SMD:C_0805_2012Metric
+U2;MCP3208;MCP3208;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+C6;C;100nF;Capacitor_SMD:C_0805_2012Metric
+C7;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8
+J2;Conn_01x06;CV directs CH1-4 (CVIO seulement);Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+R1;R;1M;Resistor_SMD:R_0805_2012Metric
+R2;R;1M;Resistor_SMD:R_0805_2012Metric
+R3;R;1M;Resistor_SMD:R_0805_2012Metric
+R4;R;1M;Resistor_SMD:R_0805_2012Metric
+J3;Conn_01x20;Vers 16 potentiomètres / faders;Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical
+R5;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric
+C8;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric
+R6;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric
+C9;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric
+R7;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric
+C10;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric
+R8;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric
+C11;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric
+R9;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric
+C12;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric
+R10;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric
+C13;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric
+R11;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric
+C14;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric
+R12;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric
+C15;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric
+R13;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric
+C16;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric
+R14;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric
+C17;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric
+R15;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric
+C18;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric
+R16;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric
+C19;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric
+R17;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric
+C20;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric
+R18;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric
+C21;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric
+R19;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric
+C22;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric
+R20;R;2.2k 1%;Resistor_SMD:R_0805_2012Metric
+C23;C;100nF X7R;Capacitor_SMD:C_0805_2012Metric
+U3;74HC165;74HC165;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+C24;C;100nF;Capacitor_SMD:C_0805_2012Metric
+R21;R;10k;Resistor_SMD:R_0805_2012Metric
+C25;C;100nF;Capacitor_SMD:C_0805_2012Metric
+R22;R;10k;Resistor_SMD:R_0805_2012Metric
+C26;C;100nF;Capacitor_SMD:C_0805_2012Metric
+R23;R;10k;Resistor_SMD:R_0805_2012Metric
+C27;C;100nF;Capacitor_SMD:C_0805_2012Metric
+R24;R;10k;Resistor_SMD:R_0805_2012Metric
+C28;C;100nF;Capacitor_SMD:C_0805_2012Metric
+R25;R;10k;Resistor_SMD:R_0805_2012Metric
+C29;C;100nF;Capacitor_SMD:C_0805_2012Metric
+R26;R;10k;Resistor_SMD:R_0805_2012Metric
+C30;C;100nF;Capacitor_SMD:C_0805_2012Metric
+R27;R;10k;Resistor_SMD:R_0805_2012Metric
+C31;C;100nF;Capacitor_SMD:C_0805_2012Metric
+R28;R;10k;Resistor_SMD:R_0805_2012Metric
+C32;C;100nF;Capacitor_SMD:C_0805_2012Metric
+J4;Conn_01x10;Vers interrupteurs façade;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical
+U4;74HC595;74HC595;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+C33;C;100nF;Capacitor_SMD:C_0805_2012Metric
+R29;R;1k;Resistor_SMD:R_0805_2012Metric
+R30;R;1k;Resistor_SMD:R_0805_2012Metric
+R31;R;1k;Resistor_SMD:R_0805_2012Metric
+R32;R;1k;Resistor_SMD:R_0805_2012Metric
+R33;R;1k;Resistor_SMD:R_0805_2012Metric
+R34;R;1k;Resistor_SMD:R_0805_2012Metric
+R35;R;1k;Resistor_SMD:R_0805_2012Metric
+R36;R;1k;Resistor_SMD:R_0805_2012Metric
+J5;Conn_01x10;Vers LED façade;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical

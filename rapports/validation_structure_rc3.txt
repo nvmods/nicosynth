@@ -1,0 +1,28 @@
+OK    kicad/backplane/backplane.kicad_sch: 19 bibliothèques, 104 symboles, 38 unités
+OK    kicad/carte_analogique/carte_analogique.kicad_sch: 14 bibliothèques, 73 symboles, 28 unités
+OK    kicad/cvio/cvio.kicad_sch: 12 bibliothèques, 72 symboles, 24 unités
+OK    kicad/facade_patch/facade_patch.kicad_sch: 15 bibliothèques, 383 symboles, 30 unités
+OK    kicad/face_maitre/face_maitre.kicad_sch: 14 bibliothèques, 33 symboles, 28 unités
+OK    kicad/looper_rp2350/looper_rp2350.kicad_sch: 11 bibliothèques, 62 symboles, 22 unités
+OK    kicad/panel_cvio/panel_cvio.kicad_sch: 7 bibliothèques, 48 symboles, 14 unités
+OK    kicad/panel_drum/panel_drum.kicad_sch: 6 bibliothèques, 36 symboles, 12 unités
+OK    kicad/panel_env/panel_env.kicad_sch: 7 bibliothèques, 26 symboles, 14 unités
+OK    kicad/panel_fx/panel_fx.kicad_sch: 7 bibliothèques, 17 symboles, 14 unités
+OK    kicad/panel_lfo/panel_lfo.kicad_sch: 7 bibliothèques, 22 symboles, 14 unités
+OK    kicad/panel_loop/panel_loop.kicad_sch: 6 bibliothèques, 23 symboles, 12 unités
+OK    kicad/panel_mix/panel_mix.kicad_sch: 7 bibliothèques, 21 symboles, 14 unités
+OK    kicad/panel_rhythm/panel_rhythm.kicad_sch: 6 bibliothèques, 26 symboles, 12 unités
+OK    kicad/panel_rnd/panel_rnd.kicad_sch: 7 bibliothèques, 20 symboles, 14 unités
+OK    kicad/panel_seqa/panel_seqa.kicad_sch: 7 bibliothèques, 41 symboles, 14 unités
+OK    kicad/panel_seqb/panel_seqb.kicad_sch: 7 bibliothèques, 41 symboles, 14 unités
+OK    kicad/panel_util/panel_util.kicad_sch: 7 bibliothèques, 21 symboles, 14 unités
+OK    kicad/panel_vca/panel_vca.kicad_sch: 7 bibliothèques, 15 symboles, 14 unités
+OK    kicad/panel_vcf/panel_vcf.kicad_sch: 7 bibliothèques, 22 symboles, 14 unités
+OK    kicad/panel_vco1/panel_vco1.kicad_sch: 7 bibliothèques, 25 symboles, 14 unités
+OK    kicad/panel_vco2/panel_vco2.kicad_sch: 7 bibliothèques, 23 symboles, 14 unités
+OK    kicad/sequenceur/sequenceur.kicad_sch: 8 bibliothèques, 10 symboles, 16 unités
+OK    kicad/tranche/tranche.kicad_sch: 12 bibliothèques, 80 symboles, 24 unités
+OK    kicad/usb_launchpad/usb_launchpad.kicad_sch: 7 bibliothèques, 10 symboles, 14 unités
+
+Schémas contrôlés : 25
+Validation structurelle KiCad V4.5-RC1 : RÉUSSIE

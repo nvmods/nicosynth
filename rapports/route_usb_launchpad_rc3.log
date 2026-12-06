@@ -1,0 +1,12 @@
+usb_launchpad fanout failures []
+usb_launchpad GND 10 / 10
+usb_launchpad USB_DP_PORT 2 / 2
+usb_launchpad USB_DM_PORT 2 / 2
+usb_launchpad USB_DP_HOST 2 / 2
+usb_launchpad USB_DM_HOST 2 / 2
+usb_launchpad USB_OC_N 2 / 2
+usb_launchpad +5V 3 / 3
+usb_launchpad USB_VBUS_EN 3 / 3
+usb_launchpad USB_SHIELD 4 / 4
+usb_launchpad +5V_USB 5 / 5
+{"board": "usb_launchpad", "size_mm": [52, 35], "footprints": 10, "pads": 35, "nets": 10, "segments_grid": 133, "vias": 26, "unrouted_pads": [], "fanout_failed": [], "clearance_violations": 0, "min_near_clearance_mm": null, "copper_layers": 2, "ground_layer_reserved": false, "native_kicad_drc": "NOT RUN", "release": false}

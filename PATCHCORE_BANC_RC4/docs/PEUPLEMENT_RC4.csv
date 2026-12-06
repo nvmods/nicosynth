@@ -1,0 +1,17 @@
+﻿Tranche;Module;Analogiques;Switches;Patch IN;Patch OUT;IDs sources (ordre JO);Commandes (ordre RV);Switches (ordre SW);Destinations (ordre JI)
+0;VCO1;7;4;4;3;1,2,17;Tune,Fine,Wave,PWM,FM,Sync,Glide;Oct -,Oct +,Ring,Sub;Pitch,PWM,FM,Sync
+1;VCO2;7;4;4;2;3,4;Tune,Fine,Wave,PWM,FM,Ring,Detune;Oct -,Oct +,Ring,Sync;Pitch,PWM,FM,Sync
+2;VCF;6;4;4;2;6,8;Cutoff,Reso,Env Amt,Drive,Keytrack,Morph;LP / BP,HP,3 poles,Analog;Audio,Cutoff,Reso,Drive
+3;ENV;10;3;3;3;10,11,16;VCF A,VCF D,VCF S,VCF R,VCA A,VCA D,VCA S,VCA R,Vel VCF,Vel VCA;Loop,Retrig,Expo;Gate,Retrig,Velocity
+4;LFO;6;4;4;2;12,13;L1 Rate,L1 Pitch,L1 Filter,L2 Rate,L2 Pitch,L2 Filter;L1 Wave,L1 Sync,L2 Wave,L2 Sync;L1 Rate,L2 Rate,Reset,Clock
+5;MIX;7;3;3;2;5,18;VCO 1,VCO 2,Noise,Ext,Master,Chorus,Delay;Noise Col,Ext Gain,Mono;Mix A,Mix B,Mix C
+6;VCA;3;3;3;1;7;Gain,CV Amt,Offset;Lin / Exp,Drive,Bypass;Audio,CV,Gain CV
+7;SEQA;11;8;3;3;14,15,28;1,2,3,4,5,6,7,8,Tempo,Swing,Gate Len;1,2,3,4,5,6,7,8;Clock,Reset,Transp.
+8;SEQB;11;8;3;3;25,26,27;9,10,11,12,13,14,15,16,Length,Dir,Slide;9,10,11,12,13,14,15,16;Len CV,Slide,Transp. 2
+9;FX;4;3;4;1;9;Time,Feedback,Ch Rate,Ch Depth;Sync,Ping,Bypass;Audio,Time,Fdbk,Depth
+10;RND;4;3;3;3;19,20,21;Rate,Range,Slew,Prob;Source,Quantize,Loop;Trig,S&H In,Slew In
+11;DRUM;12;8;4;4;29,30,31,32;Kick Tune,Kick Dec,Kick Drive,Snr Tune,Snr Snap,Snr Dec,Hat Tone,Hat Cl,Hat Op,Perc Tone,Perc Dec,Perc Type;Kick 909,Snr Noise,Hat Choke,Perc Alt,Accent,Mute K,Mute S,Mute H;Kick,Snare,Hats,Perc
+12;RHYTHM;12;8;3;0;;K Len,K Fill,K Rot,S Len,S Fill,S Rot,H Len,H Fill,H Rot,P Len,P Fill,P Rot;Run,x2,/2,Swing,Mute K,Mute S,Mute H,Mute P;Clock,Reset,Fill CV
+13;LOOP;8;8;4;0;;Piste 1,Piste 2,Piste 3,Piste 4,Longueur,Entree,Fondu,Vitesse;Piste 1,Piste 2,Piste 3,Piste 4,Sync,Inverse,Demi-vitesse,Sauver;Rec,Play,Overdub,Clear
+14;CVIO;8;8;4;4;33,34,35,36;Out A,Out B,Out C,Out D,In A,In B,In C,In D;A uni/bi,B uni/bi,C uni/bi,D uni/bi,In A att,In B att,In C att,Quantize;Vers Out A,Vers Out B,Vers Out C,Vers Out D
+15;UTIL;4;3;4;3;22,23,24;Att A,Att B,Offset,CV Mix;Inv A,Inv B,DC;Att A,Att B,Mix A,Mix B

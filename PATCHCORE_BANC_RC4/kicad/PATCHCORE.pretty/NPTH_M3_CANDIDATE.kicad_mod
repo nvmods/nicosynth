@@ -1,0 +1,1 @@
+(footprint "NPTH_M3_CANDIDATE" (version 20240108) (generator patchcore) (layer "F.Cu") (attr exclude_from_pos_files exclude_from_bom) (fp_text reference "REF**" (at 0 -2) (layer "F.SilkS") hide (effects (font (size .8 .8) (thickness .12)))) (pad "" np_thru_hole circle (at 0 0) (size 3.2 3.2) (drill 3.2) (layers "*.Cu" "*.Mask")))

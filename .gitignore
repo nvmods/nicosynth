@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+node_modules/
+.pio/
+build/
+*.kicad_prl
+*.lck
+*.bak
+*-backups/
+.DS_Store
+Thumbs.db

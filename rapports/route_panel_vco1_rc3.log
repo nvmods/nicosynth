@@ -1,0 +1,25 @@
+panel_vco1 fanout failures []
+panel_vco1 CTRL_RAW0 2 / 2
+panel_vco1 CTRL_RAW1 2 / 2
+panel_vco1 CTRL_RAW2 2 / 2
+panel_vco1 CTRL_RAW3 2 / 2
+panel_vco1 CTRL_RAW4 2 / 2
+panel_vco1 CTRL_RAW5 2 / 2
+panel_vco1 CTRL_RAW6 2 / 2
+panel_vco1 DST00_TIP 2 / 2
+panel_vco1 DST01_TIP 2 / 2
+panel_vco1 DST02_TIP 2 / 2
+panel_vco1 DST03_TIP 2 / 2
+panel_vco1 LED0 2 / 2
+panel_vco1 LED1 2 / 2
+panel_vco1 LED2 2 / 2
+panel_vco1 SRC01_TIP 2 / 2
+panel_vco1 SRC02_TIP 2 / 2
+panel_vco1 SRC17_TIP 2 / 2
+panel_vco1 SW0 2 / 2
+panel_vco1 SW1 2 / 2
+panel_vco1 SW2 2 / 2
+panel_vco1 SW3 2 / 2
+panel_vco1 +3V3_PATCH 9 / 9
+panel_vco1 GND 29 / 29
+{"board": "panel_vco1", "size_mm": [86.36, 175], "footprints": 25, "pads": 105, "nets": 23, "segments_grid": 247, "vias": 7, "unrouted_pads": [], "fanout_failed": [], "clearance_violations": 0, "min_near_clearance_mm": null, "copper_layers": 2, "ground_layer_reserved": false, "native_kicad_drc": "NOT RUN", "release": false}

@@ -1,0 +1,88 @@
+
+=== AUDIT SYNTHÉ V4.5-RC1 — PROTOTYPE ===
+  OK       définition canonique : tranches = 16
+  OK       définition canonique : sources = 36
+  OK       définition canonique : destinations = 57
+  OK       définition canonique : controls = 124
+  OK       définition canonique : switches = 82
+  OK       définition canonique : source_bytes = 5
+  OK       définition canonique : dest_bytes = 8
+  OK       aucun Param dupliqué
+  OK       aucun paramètre commandé par deux organes physiques
+  OK       niveaux VCO présents uniquement sur la tranche MIX
+  OK       LOOPER 36 HP avec TFT 3,5 pouces
+  OK       LOOPER : 8 commandes analogiques et 8 interrupteurs
+  OK       CV I/O : 12 lectures analogiques et 8 interrupteurs
+  OK       CV I/O 32 HP : 8 prises CV réelles déclarées hors matrice
+  OK       source 36 = CV In D de type Modulation
+  OK       firmware : 16 tranches
+  OK       firmware : matrice 36 × 57
+  OK       GPIO42 réellement affecté au LOOPER
+  OK       sources LOOPER/CV I/O intégrées au composant ESP-IDF
+  OK       sorties CV protégées entre tâches par atomiques
+  OK       mise à l'échelle et quantification CV consommées dans le moteur
+  OK       commandes physiques LOOPER envoyées au RP2350
+  OK       entrées CV prioritaires et façade balayée par tranches
+  OK       CV In D n'est plus déclaré comme audio
+  OK       aucun GPIO ESP32-S3 dupliqué
+  OK       flash/PSRAM, USB Host et console UART préservés
+  OK       SourceId contient 36 sources
+  OK       DestinationId contient 57 destinations
+  OK       57 bindings de destinations dans la matrice
+  OK       liaison compilation entre bindings et dimension canonique
+  OK       tailles commentées des chaînes 595/165 alignées V4.4.2
+  OK       API LOOPER expose commandes et snapshot d'affichage
+  OK       échanges inter-cœurs sans data race évidente
+  OK       enregistrement libre terminé à la longueur réellement capturée
+  OK       vitesse, inversion, demi-vitesse et fondu implémentés
+  OK       buffer audio alloué en PSRAM avec repli SRAM
+  OK       build ciblé PGA2350 et bibliothèque hardware_psram
+  OK       pilote TFT ST7796S 480×320 déclaré
+  OK       rendu direct par zones, sans framebuffer complet
+  OK       brochage TFT SPI explicite
+  OK       protocole UART transporte les huit commandes LOOPER
+  OK       face LOOPER contient la fenêtre TFT 3,5 pouces
+  OK       face CV I/O sépare prises réelles et patch logique
+  OK       face CV I/O : 40 perçages dont 4 CV IN et 4 CV OUT physiques
+  OK       source_ids.csv : 36 lignes
+  OK       patch_destinations.csv : 57 lignes
+  OK       controls.csv : 124 lignes
+  OK       switches.csv : 82 lignes
+  OK       patch_matrix_wiring.csv : 93 lignes
+  OK       looper_tft_wiring.csv : 13 lignes
+  OK       cvio_conditioning.csv : 8 lignes
+  OK       cvio_front_ports.csv : 16 lignes
+  OK       syntaxe Python : audit.py
+  OK       syntaxe Python : audit_facade.py
+  OK       syntaxe Python : boards.py
+  OK       syntaxe Python : bom_rc1.py
+  OK       syntaxe Python : gen_csv.py
+  OK       syntaxe Python : gen_docs.py
+  OK       syntaxe Python : gen_firmware.py
+  OK       syntaxe Python : kigen.py
+  OK       syntaxe Python : machine.py
+  OK       syntaxe Python : panels.py
+  OK       syntaxe Python : preflight_fabrication.py
+  OK       syntaxe Python : validate_kicad.py
+  OK       bancs de tests fonctionnels V4.4.2
+  OK       schémas contrôlés structurellement (pas ERC natif)
+  OK       aucun suffixe unité/style KiCad dupliqué
+  OK       documentation écran 3,5 pouces
+  OK       documentation LOOPER et CV I/O
+  OK       BOM RC1 par repère
+  OK       BOM RC1 consolidée par carte
+  OK       schémas actifs : ancienne fausse entrée Audio In supprimée
+  OK       schémas actifs : GPIO42 affecté au LOOPER
+  OK       jumeau numérique : façades LOOPER et CV I/O
+  OK       jumeau numérique : huit ports CV physiques distincts du patch
+  OK       import CMake du Pico SDK fourni
+  ATTENTION Le jumeau représente l'interface LOOPER, mais pas encore son tampon audio RP2350/PSRAM.
+  ATTENTION La commande Sauver est transportée, mais le pilote microSD/persistance n'est pas encore implémenté.
+  BLOQUANT  LOOPER: pilote PIO esclave écrit, mais compilation Pico SDK et validation matérielle/DMA non effectuées.
+  BLOQUANT  Schéma LOOPER de prototype généré ; empreinte PGA2350, alimentation et audio non qualifiés.
+  BLOQUANT  CV I/O: schéma généré, simulation, démarrage et calibration non qualifiés.
+  BLOQUANT  Le gabarit et les perçages du TFT doivent être validés sur la référence réellement achetée.
+  BLOQUANT  Filtre SSI2164 désactivé et archivé: intégration analogique non terminée.
+  BLOQUANT  Pas de PCB routé, ERC natif ni DRC; choix mécaniques et protection à valider.
+
+76 contrôles réussis, 2 avertissement(s), 6 bloquant(s) fabrication, 0 échec(s) de cohérence

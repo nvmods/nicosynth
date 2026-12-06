@@ -1,0 +1,26 @@
+﻿Panneau;Repere;Type;X_mm;Y_mm;Percage_mm
+VCO 1;POT1;pot;18.39;31.00;7.0
+VCO 1;POT2;pot;43.18;31.00;7.0
+VCO 1;POT3;pot;67.97;31.00;7.0
+VCO 1;POT4;pot;18.39;53.00;7.0
+VCO 1;POT5;pot;43.18;53.00;7.0
+VCO 1;POT6;pot;67.97;53.00;7.0
+VCO 1;POT7;pot;18.39;75.00;7.0
+VCO 1;SWI1;switch;13.44;97.00;6.0
+VCO 1;SWI2;switch;28.31;97.00;6.0
+VCO 1;SWI3;switch;43.18;97.00;6.0
+VCO 1;SWI4;switch;58.05;97.00;6.0
+VCO 1;JAC1;jack_in;18.39;125.00;6.0
+VCO 1;JAC2;jack_in;43.18;125.00;6.0
+VCO 1;JAC3;jack_in;67.97;125.00;6.0
+VCO 1;JAC4;jack_in;18.39;139.00;6.0
+VCO 1;JAC1;jack_out;18.39;159.00;6.0
+VCO 1;LED1;led;12.29;155.00;3.2
+VCO 1;JAC2;jack_out;43.18;159.00;6.0
+VCO 1;LED2;led;37.08;155.00;3.2
+VCO 1;JAC3;jack_out;67.97;159.00;6.0
+VCO 1;LED3;led;61.87;155.00;3.2
+VCO 1;MOU1;mount;7.50;4.00;oblong 5.5x3.2
+VCO 1;MOU2;mount;78.86;4.00;oblong 5.5x3.2
+VCO 1;MOU3;mount;7.50;171.00;oblong 5.5x3.2
+VCO 1;MOU4;mount;78.86;171.00;oblong 5.5x3.2

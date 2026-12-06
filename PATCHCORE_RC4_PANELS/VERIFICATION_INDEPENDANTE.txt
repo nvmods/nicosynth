@@ -1,0 +1,2 @@
+2L PASS: 7 boards; {'footprints': 180, 'pads': 611, 'segment': 1996, 'via': 78, 'zone': 7}; 29 closed edge loops; all source copper, pad geometry and zones preserved; isolated net namespaces.
+4L PASS: 8 boards; {'footprints': 554, 'pads': 2225, 'segment': 11261, 'via': 1731, 'zone': 9}; 39 closed edge loops; all source copper, pad geometry and zones preserved; isolated net namespaces.

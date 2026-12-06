@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#0d1117">
-  <title>Synthé V4.4.2 — Jumeau numérique</title>
+  <title>Synthé RC4 — Jumeau numérique</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="topbar">
     <div class="brand">
       <span class="brand-dot"></span>
-      <div><strong>SYNTHÉ V4.4.2</strong><small>Jumeau numérique</small></div>
+      <div><strong>SYNTHÉ RC4</strong><small>Jumeau numérique RC4.2 · MIDI</small></div>
     </div>
     <div class="transport compact">
       <button id="audioStart" class="power primary">DÉMARRER L’AUDIO</button>
@@ -37,8 +37,8 @@
       <button id="clearPatch">DÉBRANCHER LES CÂBLES</button>
       <label>Modèle DSP
         <select id="modelSelect">
-          <option value="intended">Fonctions de façade corrigées</option>
-          <option value="strict">Firmware V4.4.2 strict</option>
+          <option value="strict" selected>RC4 physique — DSP actuel</option>
+          <option value="intended">Expérimental — non disponible sur RC4</option>
         </select>
       </label>
       <button id="saveState">EXPORTER LE PATCH</button>
@@ -46,6 +46,23 @@
       <button id="recordButton">● ENREGISTRER WAV</button>
     </section>
 
+    <section class="midi-panel panelish" aria-label="Clavier MIDI">
+      <div class="card-title"><span>JEU AU CLAVIER · MIDI USB</span><span id="midiStatus" role="status">Non connecté</span></div>
+      <div class="midi-controls">
+        <button id="midiConnect" class="primary">CONNECTER MIDI</button>
+        <label>Entrée MIDI<select id="midiInput"><option value="">— Choisir un clavier —</option></select></label>
+        <label>Canal<select id="midiChannel"><option value="-1">Tous (Omni)</option></select></label>
+        <label>Source de notes<select id="keyboardSource"><option value="seq">Séquenceur RC4</option><option value="keys">Clavier (VCO 1 + 2)</option></select></label>
+        <label>Expression<select id="keyboardProfile"><option value="rc4">RC4 · hauteur / gate</option><option value="expressive">Prototype · expressif</option></select></label>
+        <button id="midiPanic" class="danger">PANIC · RELÂCHER</button>
+      </div>
+      <div id="midiReadout" aria-live="off">Aucune note · — Hz</div>
+      <p id="midiHint">Connectez votre clavier USB-MIDI puis choisissez Clavier. RUN permet de relancer le séquenceur en parallèle ; PARA affecte le VCO 2 au séquenceur. Le mode expressif est une extension à porter sur le firmware.</p>
+      <details class="virtual-piano" open><summary>Clavier virtuel · souris, tactile ou clavier PC</summary>
+        <div class="midi-controls"><label>Octave clavier PC<select id="pcOctave"><option value="36">Do2</option><option value="48">Do3</option><option value="60" selected>Do4</option><option value="72">Do5</option></select></label><label class="pc-enable"><input type="checkbox" id="pcKeys"> Activer touches PC (rangée A–J sur AZERTY)</label></div>
+        <div class="piano-scroll"><div id="virtualKeys" class="piano-keys"></div></div>
+      </details>
+    </section>
     <section class="lab-grid">
       <article class="scope-card panelish">
         <div class="card-title"><span>ANALYSEUR MASTER</span><span id="peakText">−∞ dBFS</span></div>
@@ -75,7 +92,7 @@
 
     <section class="rack-shell">
       <div class="rack-titlebar">
-        <span>RACK V4.4.2 — deux rangées</span>
+        <span>RACK RC4 — deux rangées</span>
         <span class="legend"><i class="jack-dot in"></i> entrée <i class="jack-dot out"></i> sortie</span>
       </div>
       <div id="rackViewport" class="rack-viewport">
@@ -89,13 +106,7 @@
 
     <details class="notes panelish">
       <summary>Écarts détectés entre la façade et le firmware fourni</summary>
-      <div class="notes-body">
-        <p>Le mode « Fonctions de façade corrigées » rend actifs les éléments présents sur la façade mais encore inertes dans <code>audio.cpp</code> : filtre 24 dB, ping-pong, synchronisation du délai, couleur de bruit, gain EXT et horloge interne de RANDOM via son potentiomètre Rate.</p>
-        <p>Le mode « Firmware V4.4.2 strict » conserve le comportement actuel du code ESP32. Il est utile pour comparer ce que produirait le firmware tel quel avec l’intention ergonomique de la façade.</p>
-        <p>Le contact VCO 1 bit 2 est nommé « Ring » dans le CSV et sur la face avant, mais traité comme une activation de hard-sync dans le moteur. Le jumeau le signale sans masquer cette incohérence.</p>
-        <p>DRUM et RHYTHM sont simulés en V4.4.2 : x2, /2, Swing, Accent, hats Open/Closed/Choke et remplacement strict du rythme interne par un trigger externe.</p>
-      <p>LOOPER et CV I/O sont représentés avec leur câblage et leurs commandes. Le CV I/O est exploitable comme modulation ; le tampon audio du LOOPER RP2350 reste hors simulation navigateur.</p></div>
-    </details>
+      <div class="notes-body"><p>Le mode RC4 est le mode par défaut : 48 kHz, PCM 16 bits, double mono, filtre numérique 12 dB/octave. Le SSI2164 séparé n'est pas inséré dans le DSP. Le mode expérimental n'est pas une prédiction du matériel.</p><p>Non actifs sur RC4 : VCF 3 poles / Analog, FX Sync/Ping, MIX Noise Col/Ext Gain, RANDOM Rate/Loop, ENV Retrig (contact), VCO1 Sync (potar), SeqLenCv/SeqSlideCv. Le contact Ring du VCO1 active en réalité le hard sync. Les commandes estompées sont sans effet. Les CV virtuelles correspondent aux entrées externes, non à des potentiomètres supplémentaires. Les presets sont des réglages de démonstration à reproduire physiquement, pas des mémoires de la machine. CV : valeurs nominales, pas calibration. LOOPER : commandes simulées, audio et état RP2350 non émulés. Les retards de scan et le bruit analogique ne sont pas reproduits.</p></div></details>
   </main>
 
   <template id="knobTemplate">
@@ -107,6 +118,7 @@
     </div>
   </template>
 
+  <script src="midi-core.js"></script>
   <script type="module" src="app.js"></script>
 </body>
 </html>

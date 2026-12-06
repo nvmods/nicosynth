@@ -1,0 +1,19 @@
+{
+  "board": "sequenceur",
+  "size_mm": [
+    78,
+    43
+  ],
+  "footprints": 10,
+  "pads": 83,
+  "nets": 25,
+  "segments_grid": 272,
+  "vias": 24,
+  "unrouted_pads": [],
+  "fanout_failed": [],
+  "clearance_violations": [],
+  "min_near_clearance_mm": null,
+  "copper_layers": 4,
+  "native_kicad_drc": "NOT RUN",
+  "release": false
+}

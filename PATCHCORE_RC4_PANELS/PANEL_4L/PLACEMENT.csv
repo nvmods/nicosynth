@@ -1,0 +1,9 @@
+﻿ID;Design source;Couches;X mm;Y mm;Largeur mm;Hauteur mm
+TR_A;tranche;4;301.5;10.5;100.0;100.0
+TR_B;tranche;4;301.5;118.5;100.0;100.0
+DIST;distribution;4;10.5;183.5;100.0;85.0
+ESP32;backplane;4;10.5;10.5;185.0;165.0
+VCF;carte_analogique;4;203.5;10.5;85.0;65.0
+CVIO;cvio;4;203.5;83.5;90.0;85.0
+LOOPER;looper_rp2350;4;118.5;183.5;120.0;85.0
+SEQ_DRV;sequenceur;4;301.5;226.5;78.0;43.0

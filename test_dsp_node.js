@@ -34,7 +34,7 @@ send(para,{type:'params',values:{SeqLength:1,MixVco2Level:.55,DelayMix:.25}});
 const c=render(para,360);
 if(c.rms<1e-4)throw new Error('Le mode paraphonique produit du silence');
 
-const patched=new global.Processor();
+const patched=new global.Processor();send(patched,{type:'model',value:'intended'});
 send(patched,{type:'routes',values:{VcfCutoffMod:'Lfo1',RndTrigIn:'SeqGate',DelayTimeMod:'SlewOut'}});
 send(patched,{type:'switches',values:{'RANDOM:Loop':true,'RANDOM:Quantize':true,'FX:Ping':true,'VCF:24 dB':true}});
 const d=render(patched,360);
@@ -55,7 +55,8 @@ if(e.rms<1e-4)throw new Error('DRUM + RHYTHM produit du silence');
 // pas s'y additionner. Le niveau résiduel doit donc s'effondrer.
 const override=new global.Processor();send(override,{type:'params',values:drumParams});
 send(override,{type:'switches',values:drumSwitches});send(override,{type:'stepModes',values:Array(16).fill(1)});
-send(override,{type:'routes',values:{DrumKickTrig:'AttenAOut'}});
+send(override,{type:'stepModes',values:Array(16).fill(0)});
+send(override,{type:'routes',values:{DrumKickTrig:'SeqGate'}});
 const f=render(override,900);
 if(f.rms>e.rms*.12)throw new Error('Le trigger externe ne remplace pas RHYTHM');
 

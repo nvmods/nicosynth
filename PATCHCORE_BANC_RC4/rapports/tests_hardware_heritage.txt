@@ -1,0 +1,10 @@
+test_boot_aux (__main__.Tests.test_boot_aux) ... ok
+test_cvio (__main__.Tests.test_cvio) ... ok
+test_looper (__main__.Tests.test_looper) ... ok
+test_module_boot (__main__.Tests.test_module_boot) ... ok
+test_schematic_no_endpoint_collisions (__main__.Tests.test_schematic_no_endpoint_collisions) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.232s
+
+OK

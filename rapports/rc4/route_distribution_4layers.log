@@ -1,0 +1,29 @@
+distribution fanout failures []
+distribution LED_OUT 2 / 2
+distribution SW_OUT 2 / 2
+distribution SPI_MOSI 5 / 5
+distribution SPI_MISO 5 / 5
+distribution SPI_SCLK 5 / 5
+distribution GND 68 / 68
+distribution 3V3A 11 / 11
+distribution 3V3D 7 / 7
+distribution MUX_S0 5 / 5
+distribution MUX_S1 5 / 5
+distribution MUX_S2 5 / 5
+distribution MUX_S3 5 / 5
+distribution SHIFT_CLK 5 / 5
+distribution SHIFT_LATCH 5 / 5
+distribution SHIFT_PL_N 5 / 5
+distribution CS0 2 / 2
+distribution CS1 2 / 2
+distribution CS2 2 / 2
+distribution CS3 2 / 2
+distribution LED_1 2 / 2
+distribution LED_2 2 / 2
+distribution LED_3 2 / 2
+distribution LED_IN 2 / 2
+distribution SW_1 2 / 2
+distribution SW_2 2 / 2
+distribution SW_3 2 / 2
+distribution SW_IN 2 / 2
+{"board": "distribution", "size_mm": [100, 85], "footprints": 7, "pads": 180, "nets": 27, "segments_grid": 509, "vias": 8, "unrouted_pads": [], "fanout_failed": [], "clearance_violations": 0, "min_near_clearance_mm": null, "copper_layers": 4, "ground_layer_reserved": false, "native_kicad_drc": "NOT RUN", "release": false}

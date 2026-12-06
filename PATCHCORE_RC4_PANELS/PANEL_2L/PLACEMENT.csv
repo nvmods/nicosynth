@@ -1,0 +1,8 @@
+﻿ID;Design source;Couches;X mm;Y mm;Largeur mm;Hauteur mm
+FAC_A;panel_universel;2;10.5;10.5;100.0;100.0
+FAC_B;panel_universel;2;10.5;118.5;100.0;100.0
+FADERS;panel_faders;2;10.5;231.5;90.0;85.0
+STEPS;panel_steps;2;118.5;10.5;100.0;90.0
+CV_JACKS;panel_cv_reel;2;118.5;108.5;90.0;72.0
+USB;usb_launchpad;2;118.5;188.5;52.0;35.0
+MAITRE_UI;face_maitre;2;108.5;231.5;112.0;76.0

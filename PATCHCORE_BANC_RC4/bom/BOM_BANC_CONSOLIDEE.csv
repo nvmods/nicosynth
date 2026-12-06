@@ -1,0 +1,275 @@
+﻿Symbole;Valeur;Empreinte indicative;Qté positions banc;Emplacements;Attention
+2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23;8;tranche:Q1,Q2,Q3,Q4;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+74AHCT125;74AHCT125;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm;1;sequenceur:U1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+74HC165;74HC165;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;2;tranche:U3;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+74HC165;74HC165 (UI);Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;backplane:U5;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+74HC595;74HC595;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;2;tranche:U4;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+74HC595;74HC595 (AUX);Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;backplane:U4;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+74HC595;74HC595 (CS_H);Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;backplane:U3;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+74HC595;74HC595 (CS_L);Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;backplane:U2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+74HC595;74HC595 patch local;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;2;tranche:U5;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+74HCS165;74HCS165 patch local;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;2;tranche:U6;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+BAT54S;BAT54S;Package_TO_SOT_SMD:SOT-23;4;cvio:D1,D2,D3,D4;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+BAT54S;BAT54S clamp candidat;Package_TO_SOT_SMD:SOT-23;8;tranche:D1,D2,D3,D4;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+C;100nF;Capacitor_SMD:C_0805_2012Metric;63;backplane:C1,C7,C8,C9,C10,C11,C12,C13,C14,C15,C16,C17,C18,C19,C20 | carte_analogique:C22 | cvio:C5,C6,C7,C20 | face_maitre:C3 | looper_rp2350:C1,C2,C4,C7,C12,C13 | sequenceur:C1,C2 | tranche:C2,C4,C5,C6,C24,C25,C26,C27,C28,C29,C30,C31,C32,C33,C34,C35 | usb_launchpad:C1,C2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+C;100nF 50V;Capacitor_SMD:C_0805_2012Metric;12;carte_analogique:C12,C13,C14,C15,C16,C17,C18,C19,C20,C21 | cvio:C1,C3;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+C;100nF X7R;Capacitor_SMD:C_0805_2012Metric;32;tranche:C8,C9,C10,C11,C12,C13,C14,C15,C16,C17,C18,C19,C20,C21,C22,C23;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+C;10uF 10V;Capacitor_SMD:C_0805_2012Metric;1;carte_analogique:C23;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+C;1200pF C0G;Capacitor_SMD:C_0805_2012Metric;4;carte_analogique:C2,C4,C6,C8;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+C;1nF;Capacitor_SMD:C_0805_2012Metric;5;cvio:C9,C12,C15,C18 | usb_launchpad:C4;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+C;1nF C0G;Capacitor_SMD:C_0805_2012Metric;4;cvio:C8,C11,C14,C17;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+C;1uF;Capacitor_SMD:C_0805_2012Metric;1;backplane:C3;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+C;2.2uF film;Capacitor_SMD:C_0805_2012Metric;6;face_maitre:C1,C2,C5,C6 | looper_rp2350:C9,C11;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+C;220pF;Capacitor_SMD:C_0805_2012Metric;8;tranche:C36,C37,C38,C39;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+C;220pF C0G;Capacitor_SMD:C_0805_2012Metric;5;carte_analogique:C3,C5,C7 | looper_rp2350:C8,C10;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+C;220pF C0G (tune Cx);Capacitor_SMD:C_0805_2012Metric;1;carte_analogique:C9;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+C;470nF X7R;Capacitor_SMD:C_0805_2012Metric;2;carte_analogique:C10,C11;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+C;47pF C0G (a qualifier);Capacitor_SMD:C_0805_2012Metric;4;cvio:C10,C13,C16,C19;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+CD74HC4067;CD74HC4067;Package_SO:SOIC-24W_7.5x15.4mm_P1.27mm;2;tranche:U1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+CP;10uF;Capacitor_SMD:CP_Elec_5x5.8;13;backplane:C5,C6 | face_maitre:C4 | looper_rp2350:C3,C5,C6 | sequenceur:C3 | tranche:C1,C3,C7;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+CP;120uF 10V low-ESR;Capacitor_SMD:CP_Elec_5x5.8;1;usb_launchpad:C3;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+CP;220uF;Capacitor_SMD:CP_Elec_5x5.8;1;backplane:C4;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+CP;22uF;Capacitor_SMD:CP_Elec_5x5.8;3;backplane:C2 | distribution:C1,C2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+CP;22uF 25V;Capacitor_SMD:CP_Elec_5x5.8;4;carte_analogique:C90,C91 | cvio:C2,C4;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+C_FILM;2.2uF film 50V P5 (check body);Capacitor_THT:C_Rect_L7.2mm_W3mm_P5.00mm;1;carte_analogique:C1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x02;Alimentation entree module symetrique;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical;1;cvio:J3;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x02;Entree bloc externe 12V SELV, fuse et anti-inversion externes;PATCHCORE:PATCHCORE_Power_2;1;face_maitre:J9;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x02;Vers buck du fond de panier;PATCHCORE:PATCHCORE_Power_2;1;face_maitre:J10;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x02_RC4_J2;Entree 12V protegee depuis face maitre;PATCHCORE:PATCHCORE_Power_2;1;backplane:J2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x03;Alim analogique externe +/-12V;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;looper_rp2350:J4;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x03;Module buck 5V -> 3V3 digital 2A;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;backplane:J4;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x03;Module externe +/-12V 3W minimum (a qualifier);Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;cvio:J2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x03;Module reference 1.250V precision (REF3312 candidat);Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;cvio:J5;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x03;Module regulateur 3V3 analogique 300mA faible bruit;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;backplane:J5;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x03;Power +/-12V;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;carte_analogique:J1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x03;Regulateur local 5V -> 3V3 (module);Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;1;looper_rp2350:J5;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x04;Audio depuis le fond de panier;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;face_maitre:J1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x04;Depuis DAC principal (dry);Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;looper_rp2350:J2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x04;Depuis backplane commande;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;looper_rp2350:J1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x04;LOOPER commande / puissance;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;backplane:J7;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x04;Mono send/return line;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;carte_analogique:J3;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x04;Oscillateur CMOS 12.288 MHz 3V3 (module);Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;looper_rp2350:J6;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x04;RESERVE futur filtre analogique (non monte);Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;backplane:J14;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x04;UART0 programmation 3V3 (TX/RX croises);Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;backplane:J1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x04;Vers face maitre (mix);Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;looper_rp2350:J3;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x04;Vers face maître;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;backplane:J10;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x05;Depuis fond de panier;Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical;1;sequenceur:J1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x05;Test taps high impedance only;Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical;1;carte_analogique:J4;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x05;Vers carte séquenceur;Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical;1;backplane:J12;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x06;CV directs CH1-4 (CVIO seulement);Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical;2;tranche:J2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x06;Depuis fond de panier;Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical;1;usb_launchpad:J1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x06;Vers ADC direct CH1-4;Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical;1;cvio:J4;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x06;Vers carte USB Launchpad;Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical;1;backplane:J13;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x08;Backplane CVIO;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;cvio:J1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x08;CVIO puissance + SPI;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;backplane:J6;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x08;Module ampli casque 5V masse commune, entree AC 10k min (a qualifier);Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;face_maitre:J2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x08;PGA2350 TFT: GP24,25,26,27,28,29 + 5V/GND (module);Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;looper_rp2350:J9;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x08;PGA2350 harness: 5V, GND, GP5, GP16, GP17, GP18, GP19, GND;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;looper_rp2350:J8;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x08;SPI + mode 00 DRY 01 LP 10 BP 11 HP;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;carte_analogique:J2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x08;TFT module ST7796S harness;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical;1;looper_rp2350:J10;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x10;LED de pas 1-8 (vers SEQ A);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;sequenceur:J2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x10;LED de pas 9-16 (vers SEQ B);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;sequenceur:J3;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x10;PGA2350 LEDs GP6/7/10/11/12/13/14/15;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;looper_rp2350:J11;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x10;Vers LED façade;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;2;tranche:J5;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x10;Vers interrupteurs façade;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;2;tranche:J4;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x12;Afficheur 4 digits vers carte sequenceur;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;face_maitre:J7;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x12;Encodeur et transport vers fond de panier;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;face_maitre:J6;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x12;Vers carte façade patch matricielle;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;backplane:J31;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x12;Vers face maitre : encodeur et transport;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;backplane:J8;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_01x20;Vers 16 potentiomètres / faders;Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical;2;tranche:J3;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_2x17_IDC;IDC 2x17 vers fond de panier;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;2;tranche:J1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_2x17_IDC;Tranche locale 0;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;distribution:J2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_2x17_IDC;Tranche locale 1;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;distribution:J3;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_2x17_IDC;Tranche locale 2;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;distribution:J4;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_2x17_IDC;Tranche locale 3;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical;1;distribution:J5;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_Buck_RC4_J3;Module externe buck 12V -> 5V 5A (valider reference);PATCHCORE:PATCHCORE_Power_4;1;backplane:J3;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_Display_7Seg;Afficheur 4 digits cathode commune;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;sequenceur:J4;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_PCM5102A;Module PCM5102A;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;backplane:J9;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_PCM5102A;PCM5102A module wet (VIN exact a qualifier);Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical;1;looper_rp2350:J7;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_UART_Sunton;Ecran Sunton 7 pouces;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;face_maitre:J8;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Conn_UART_Sunton;Vers analyseur Sunton;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical;1;backplane:J11;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+DG409DY-E3;DG409DY-E3;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;carte_analogique:U6;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+D_1N4148W;1N4148W;Diode_SMD:D_SOD-123;2;carte_analogique:D3,D4;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+ESP32-S3-WROOM-1;ESP32-S3-WROOM-1-N16R8;RF_Module:ESP32-S3-WROOM-1;1;backplane:U1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Jack_635_Stereo;Sortie casque;PATCHCORE:PATCHCORE_Terminal_3;1;face_maitre:J3;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Jack_635_Stereo;Sortie ligne L TS (ring non cable);PATCHCORE:PATCHCORE_Terminal_3;1;face_maitre:J4;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Jack_635_Stereo;Sortie ligne R TS (ring non cable);PATCHCORE:PATCHCORE_Terminal_3;1;face_maitre:J5;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Jack_Mono_Switch;CV IN A;PATCHCORE:PATCHCORE_Terminal_3;1;cvio:J6;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Jack_Mono_Switch;CV IN B;PATCHCORE:PATCHCORE_Terminal_3;1;cvio:J8;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Jack_Mono_Switch;CV IN C;PATCHCORE:PATCHCORE_Terminal_3;1;cvio:J10;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Jack_Mono_Switch;CV IN D;PATCHCORE:PATCHCORE_Terminal_3;1;cvio:J12;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Jack_Mono_Switch;CV OUT A;PATCHCORE:PATCHCORE_Terminal_3;1;cvio:J7;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Jack_Mono_Switch;CV OUT B;PATCHCORE:PATCHCORE_Terminal_3;1;cvio:J9;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Jack_Mono_Switch;CV OUT C;PATCHCORE:PATCHCORE_Terminal_3;1;cvio:J11;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Jack_Mono_Switch;CV OUT D;PATCHCORE:PATCHCORE_Terminal_3;1;cvio:J13;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+LED;LED piste 1 PLAY;LED_SMD:LED_0805_2012Metric;1;looper_rp2350:D1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+LED;LED piste 1 REC;LED_SMD:LED_0805_2012Metric;1;looper_rp2350:D2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+LED;LED piste 2 PLAY;LED_SMD:LED_0805_2012Metric;1;looper_rp2350:D3;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+LED;LED piste 2 REC;LED_SMD:LED_0805_2012Metric;1;looper_rp2350:D4;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+LED;LED piste 3 PLAY;LED_SMD:LED_0805_2012Metric;1;looper_rp2350:D5;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+LED;LED piste 3 REC;LED_SMD:LED_0805_2012Metric;1;looper_rp2350:D6;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+LED;LED piste 4 PLAY;LED_SMD:LED_0805_2012Metric;1;looper_rp2350:D7;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+LED;LED piste 4 REC;LED_SMD:LED_0805_2012Metric;1;looper_rp2350:D8;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+LED;LED sous tension;LED_SMD:LED_0805_2012Metric;1;face_maitre:D1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+L_Ferrite;600R;Inductor_SMD:L_0805_2012Metric;2;backplane:FB1,FB2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+L_Ferrite;600R@100MHz;Inductor_SMD:L_0805_2012Metric;4;tranche:FB1,FB2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+MAX7219;MAX7219;Package_DIP:DIP-24_W7.62mm;1;sequenceur:U2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+MCP3208;MCP3208;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;2;tranche:U2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+MCP4822;MCP4822-E/SN;Package_SO:SOIC-8_3.9x4.9mm_P1.27mm;1;carte_analogique:U5;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+MCP4822;MCP4822-E/SN gain x1;Package_SO:SOIC-8_3.9x4.9mm_P1.27mm;2;cvio:U1,U2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+OPA4197IDR;OPA4197IDR;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm;2;cvio:U4 | looper_rp2350:U2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+PCM1808PW;PCM1808PW;Package_SO:TSSOP-14_4.4x5mm_P0.65mm;1;looper_rp2350:U1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Potentiometer;A10K piste A (volume G);PATCHCORE:PATCHCORE_Terminal_3;1;face_maitre:RV1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Potentiometer;A10K piste B (volume D);PATCHCORE:PATCHCORE_Terminal_3;1;face_maitre:RV2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+R;10.0k 0.1%;Resistor_SMD:R_0805_2012Metric;4;cvio:R9,R16,R23,R30;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+R;100R;Resistor_SMD:R_0805_2012Metric;11;backplane:R40,R41 | carte_analogique:R29 | cvio:R7,R14,R21,R28 | face_maitre:R1,R3 | looper_rp2350:R22,R28;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+R;100k;Resistor_SMD:R_0805_2012Metric;21;backplane:R21,R22,R23,R24 | carte_analogique:R1,R28,R33,R34 | face_maitre:R2,R4 | tranche:R37,R40,R44,R48,R52 | usb_launchpad:R1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+R;100k 0.1%;Resistor_SMD:R_0805_2012Metric;4;cvio:R4,R11,R18,R25;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+R;100k 1%;Resistor_SMD:R_0805_2012Metric;2;carte_analogique:R24,R25;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+R;10k;Resistor_SMD:R_0805_2012Metric;61;backplane:R1,R2,R3,R4,R5,R6,R7,R8,R9,R10,R11,R12,R13,R14,R15,R16,R17,R18,R19,R20,R25,R26,R27,R28,R29,R30,R31,R32,R33,R34,R35,R36,R39,R44 | carte_analogique:R32 | cvio:R2,R3 | looper_rp2350:R1,R2,R3,R8 | tranche:R21,R22,R23,R24,R25,R26,R27,R28,R38,R39;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+R;11k 1%;Resistor_SMD:R_0805_2012Metric;2;looper_rp2350:R19,R25;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+R;150k 0.1%;Resistor_SMD:R_0805_2012Metric;4;cvio:R6,R13,R20,R27;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+R;18k 1%;Resistor_SMD:R_0805_2012Metric;2;looper_rp2350:R5,R7;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+R;1M;Resistor_SMD:R_0805_2012Metric;9;tranche:R1,R2,R3,R4 | usb_launchpad:R2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+R;1k;Resistor_SMD:R_0805_2012Metric;31;carte_analogique:R30,R31 | cvio:R1,R10,R17,R24,R31 | looper_rp2350:R9,R10,R11,R12,R13,R14,R15,R16 | tranche:R29,R30,R31,R32,R33,R34,R35,R36;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+R;2.2k;Resistor_SMD:R_0805_2012Metric;1;face_maitre:R5;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+R;2.2k 1%;Resistor_SMD:R_0805_2012Metric;32;tranche:R5,R6,R7,R8,R9,R10,R11,R12,R13,R14,R15,R16,R17,R18,R19,R20;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+R;220R;Resistor_SMD:R_0805_2012Metric;4;carte_analogique:R6,R8,R10,R20;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+R;22R 1%;Resistor_SMD:R_0805_2012Metric;2;backplane:R42,R43;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+R;22k 1%;Resistor_SMD:R_0805_2012Metric;11;carte_analogique:R19 | looper_rp2350:R4,R6,R17,R18,R20,R21,R23,R24,R26,R27;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+R;28.0k 1%;Resistor_SMD:R_0805_2012Metric;1;sequenceur:RSET;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+R;3.3k;Resistor_SMD:R_0805_2012Metric;1;carte_analogique:R11;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+R;30k 1%;Resistor_SMD:R_0805_2012Metric;1;carte_analogique:R13;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+R;330k;Resistor_SMD:R_0805_2012Metric;1;carte_analogique:R21;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+R;33R;Resistor_SMD:R_0805_2012Metric;2;backplane:R37,R38;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+R;33k 1%;Resistor_SMD:R_0805_2012Metric;15;carte_analogique:R2,R3,R4,R5,R7,R9,R12,R15,R16,R17,R18,R22,R23,R26,R27;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+R;36.3k 0.1%;Resistor_SMD:R_0805_2012Metric;1;carte_analogique:R14;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+R;4.7k 1%;Resistor_SMD:R_0805_2012Metric;8;tranche:R42,R46,R50,R54;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+R;40.0k 0.1%;Resistor_SMD:R_0805_2012Metric;4;cvio:R8,R15,R22,R29;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+R;60.0k 0.1%;Resistor_SMD:R_0805_2012Metric;4;cvio:R5,R12,R19,R26;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+R;82k 1%;Resistor_SMD:R_0805_2012Metric;8;tranche:R43,R47,R51,R55;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Conn_10;MAX7219 J2 ou J3;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;1;panel_steps:J20;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Conn_10;Patch facade 4 IN + 4 OUT;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;2;tranche:J8;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Conn_10;TR J4;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;2;panel_universel:J2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Conn_10;TR J5;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;2;panel_universel:J4;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Conn_10;TR J8;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical;2;panel_universel:J3;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Conn_2;USB OC sur TR15 uniquement;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical;2;tranche:J9;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Conn_20;TR J3;Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical;2;panel_universel:J1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Conn_6;J6 chain patch (vers maitre);Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical;2;tranche:J6;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Conn_6;J7 chain patch (vers tranche suivante);Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical;2;tranche:J7;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Group_IDC;Depuis carte maitre groupe 0 a 3 (IDC 40);Connector_IDC:IDC-Header_2x20_P2.54mm_Vertical;1;distribution:J1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Group_IDC;Distribution groupe 0 (IDC 40);Connector_IDC:IDC-Header_2x20_P2.54mm_Vertical;1;backplane:J40;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Group_IDC;Distribution groupe 1 (IDC 40);Connector_IDC:IDC-Header_2x20_P2.54mm_Vertical;1;backplane:J41;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Group_IDC;Distribution groupe 2 (IDC 40);Connector_IDC:IDC-Header_2x20_P2.54mm_Vertical;1;backplane:J42;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Group_IDC;Distribution groupe 3 (IDC 40);Connector_IDC:IDC-Header_2x20_P2.54mm_Vertical;1;backplane:J43;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Jack;CV 0;PATCHCORE:PATCHCORE_PJ301M12;1;panel_cv_reel:CV1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Jack;CV 1;PATCHCORE:PATCHCORE_PJ301M12;1;panel_cv_reel:CV2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Jack;CV 2;PATCHCORE:PATCHCORE_PJ301M12;1;panel_cv_reel:CV3;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Jack;CV 3;PATCHCORE:PATCHCORE_PJ301M12;1;panel_cv_reel:CV4;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Jack;CV 4;PATCHCORE:PATCHCORE_PJ301M12;1;panel_cv_reel:CV5;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Jack;CV 5;PATCHCORE:PATCHCORE_PJ301M12;1;panel_cv_reel:CV6;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Jack;CV 6;PATCHCORE:PATCHCORE_PJ301M12;1;panel_cv_reel:CV7;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Jack;CV 7;PATCHCORE:PATCHCORE_PJ301M12;1;panel_cv_reel:CV8;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Jack;Patch IN 0;PATCHCORE:PATCHCORE_PJ301M12;2;panel_universel:JI1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Jack;Patch IN 1;PATCHCORE:PATCHCORE_PJ301M12;2;panel_universel:JI2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Jack;Patch IN 2;PATCHCORE:PATCHCORE_PJ301M12;2;panel_universel:JI3;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Jack;Patch IN 3;PATCHCORE:PATCHCORE_PJ301M12;2;panel_universel:JI4;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Jack;Patch OUT 0;PATCHCORE:PATCHCORE_PJ301M12;2;panel_universel:JO1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Jack;Patch OUT 1;PATCHCORE:PATCHCORE_PJ301M12;2;panel_universel:JO2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Jack;Patch OUT 2;PATCHCORE:PATCHCORE_PJ301M12;2;panel_universel:JO3;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Jack;Patch OUT 3;PATCHCORE:PATCHCORE_PJ301M12;2;panel_universel:JO4;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_LED;LED pas 0;PATCHCORE:PATCHCORE_LED3;1;panel_steps:D1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_LED;LED pas 1;PATCHCORE:PATCHCORE_LED3;1;panel_steps:D2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_LED;LED pas 2;PATCHCORE:PATCHCORE_LED3;1;panel_steps:D3;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_LED;LED pas 3;PATCHCORE:PATCHCORE_LED3;1;panel_steps:D4;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_LED;LED pas 4;PATCHCORE:PATCHCORE_LED3;1;panel_steps:D5;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_LED;LED pas 5;PATCHCORE:PATCHCORE_LED3;1;panel_steps:D6;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_LED;LED pas 6;PATCHCORE:PATCHCORE_LED3;1;panel_steps:D7;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_LED;LED pas 7;PATCHCORE:PATCHCORE_LED3;1;panel_steps:D8;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_LED;LED source 0;PATCHCORE:PATCHCORE_LED3;2;panel_universel:DOUT1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_LED;LED source 1;PATCHCORE:PATCHCORE_LED3;2;panel_universel:DOUT2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_LED;LED source 2;PATCHCORE:PATCHCORE_LED3;2;panel_universel:DOUT3;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_LED;LED source 3;PATCHCORE:PATCHCORE_LED3;2;panel_universel:DOUT4;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_2;Bouton pas 0;PATCHCORE:PATCHCORE_Terminal_2;1;panel_steps:SW1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_2;Bouton pas 1;PATCHCORE:PATCHCORE_Terminal_2;1;panel_steps:SW2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_2;Bouton pas 2;PATCHCORE:PATCHCORE_Terminal_2;1;panel_steps:SW3;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_2;Bouton pas 3;PATCHCORE:PATCHCORE_Terminal_2;1;panel_steps:SW4;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_2;Bouton pas 4;PATCHCORE:PATCHCORE_Terminal_2;1;panel_steps:SW5;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_2;Bouton pas 5;PATCHCORE:PATCHCORE_Terminal_2;1;panel_steps:SW6;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_2;Bouton pas 6;PATCHCORE:PATCHCORE_Terminal_2;1;panel_steps:SW7;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_2;Bouton pas 7;PATCHCORE:PATCHCORE_Terminal_2;1;panel_steps:SW8;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_2;Switch 0;PATCHCORE:PATCHCORE_Terminal_2;2;panel_universel:SW1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_2;Switch 1;PATCHCORE:PATCHCORE_Terminal_2;2;panel_universel:SW2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_2;Switch 2;PATCHCORE:PATCHCORE_Terminal_2;2;panel_universel:SW3;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_2;Switch 3;PATCHCORE:PATCHCORE_Terminal_2;2;panel_universel:SW4;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_2;Switch 4;PATCHCORE:PATCHCORE_Terminal_2;2;panel_universel:SW5;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_2;Switch 5;PATCHCORE:PATCHCORE_Terminal_2;2;panel_universel:SW6;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_2;Switch 6;PATCHCORE:PATCHCORE_Terminal_2;2;panel_universel:SW7;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_2;Switch 7;PATCHCORE:PATCHCORE_Terminal_2;2;panel_universel:SW8;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_2;Vers SW 0;PATCHCORE:PATCHCORE_Terminal_2;1;panel_steps:J10;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_2;Vers SW 1;PATCHCORE:PATCHCORE_Terminal_2;1;panel_steps:J11;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_2;Vers SW 2;PATCHCORE:PATCHCORE_Terminal_2;1;panel_steps:J12;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_2;Vers SW 3;PATCHCORE:PATCHCORE_Terminal_2;1;panel_steps:J13;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_2;Vers SW 4;PATCHCORE:PATCHCORE_Terminal_2;1;panel_steps:J14;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_2;Vers SW 5;PATCHCORE:PATCHCORE_Terminal_2;1;panel_steps:J15;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_2;Vers SW 6;PATCHCORE:PATCHCORE_Terminal_2;1;panel_steps:J16;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_2;Vers SW 7;PATCHCORE:PATCHCORE_Terminal_2;1;panel_steps:J17;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;CVIO J10;PATCHCORE:PATCHCORE_Terminal_3;1;panel_cv_reel:J3;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;CVIO J11;PATCHCORE:PATCHCORE_Terminal_3;1;panel_cv_reel:J7;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;CVIO J12;PATCHCORE:PATCHCORE_Terminal_3;1;panel_cv_reel:J4;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;CVIO J13;PATCHCORE:PATCHCORE_Terminal_3;1;panel_cv_reel:J8;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;CVIO J6;PATCHCORE:PATCHCORE_Terminal_3;1;panel_cv_reel:J1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;CVIO J7;PATCHCORE:PATCHCORE_Terminal_3;1;panel_cv_reel:J5;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;CVIO J8;PATCHCORE:PATCHCORE_Terminal_3;1;panel_cv_reel:J2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;CVIO J9;PATCHCORE:PATCHCORE_Terminal_3;1;panel_cv_reel:J6;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;Fader 0 B10K;PATCHCORE:PATCHCORE_Terminal_3;1;panel_faders:RV1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;Fader 1 B10K;PATCHCORE:PATCHCORE_Terminal_3;1;panel_faders:RV2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;Fader 2 B10K;PATCHCORE:PATCHCORE_Terminal_3;1;panel_faders:RV3;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;Fader 3 B10K;PATCHCORE:PATCHCORE_Terminal_3;1;panel_faders:RV4;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;Pot pas 0;PATCHCORE:PATCHCORE_Terminal_3;1;panel_steps:RV1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;Pot pas 1;PATCHCORE:PATCHCORE_Terminal_3;1;panel_steps:RV2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;Pot pas 2;PATCHCORE:PATCHCORE_Terminal_3;1;panel_steps:RV3;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;Pot pas 3;PATCHCORE:PATCHCORE_Terminal_3;1;panel_steps:RV4;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;Pot pas 4;PATCHCORE:PATCHCORE_Terminal_3;1;panel_steps:RV5;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;Pot pas 5;PATCHCORE:PATCHCORE_Terminal_3;1;panel_steps:RV6;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;Pot pas 6;PATCHCORE:PATCHCORE_Terminal_3;1;panel_steps:RV7;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;Pot pas 7;PATCHCORE:PATCHCORE_Terminal_3;1;panel_steps:RV8;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;Pot/fader voie 0;PATCHCORE:PATCHCORE_Terminal_3;2;panel_universel:RV1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;Pot/fader voie 1;PATCHCORE:PATCHCORE_Terminal_3;2;panel_universel:RV2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;Pot/fader voie 10;PATCHCORE:PATCHCORE_Terminal_3;2;panel_universel:RV11;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;Pot/fader voie 11;PATCHCORE:PATCHCORE_Terminal_3;2;panel_universel:RV12;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;Pot/fader voie 2;PATCHCORE:PATCHCORE_Terminal_3;2;panel_universel:RV3;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;Pot/fader voie 3;PATCHCORE:PATCHCORE_Terminal_3;2;panel_universel:RV4;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;Pot/fader voie 4;PATCHCORE:PATCHCORE_Terminal_3;2;panel_universel:RV5;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;Pot/fader voie 5;PATCHCORE:PATCHCORE_Terminal_3;2;panel_universel:RV6;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;Pot/fader voie 6;PATCHCORE:PATCHCORE_Terminal_3;2;panel_universel:RV7;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;Pot/fader voie 7;PATCHCORE:PATCHCORE_Terminal_3;2;panel_universel:RV8;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;Pot/fader voie 8;PATCHCORE:PATCHCORE_Terminal_3;2;panel_universel:RV9;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;Pot/fader voie 9;PATCHCORE:PATCHCORE_Terminal_3;2;panel_universel:RV10;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;Vers RV 0;PATCHCORE:PATCHCORE_Terminal_3;2;panel_faders:J1 | panel_steps:J1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;Vers RV 1;PATCHCORE:PATCHCORE_Terminal_3;2;panel_faders:J2 | panel_steps:J2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;Vers RV 2;PATCHCORE:PATCHCORE_Terminal_3;2;panel_faders:J3 | panel_steps:J3;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;Vers RV 3;PATCHCORE:PATCHCORE_Terminal_3;2;panel_faders:J4 | panel_steps:J4;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;Vers RV 4;PATCHCORE:PATCHCORE_Terminal_3;1;panel_steps:J5;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;Vers RV 5;PATCHCORE:PATCHCORE_Terminal_3;1;panel_steps:J6;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;Vers RV 6;PATCHCORE:PATCHCORE_Terminal_3;1;panel_steps:J7;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RC4_Term_3;Vers RV 7;PATCHCORE:PATCHCORE_Terminal_3;1;panel_steps:J8;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric;8;tranche:R41,R45,R49,R53;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+RotaryEncoder_EC11;EC11 (Nav);PATCHCORE:PATCHCORE_Terminal_5;1;face_maitre:SW1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+SSI2164;SSI2164;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm;1;carte_analogique:U1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+SW_Power;Interrupteur general;PATCHCORE:PATCHCORE_Power_4;1;face_maitre:SW9;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+SW_Push;F1;PATCHCORE:PATCHCORE_Terminal_2;1;face_maitre:SW7;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+SW_Push;F2;PATCHCORE:PATCHCORE_Terminal_2;1;face_maitre:SW8;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+SW_Push;Page;PATCHCORE:PATCHCORE_Terminal_2;1;face_maitre:SW5;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+SW_Push;Rec;PATCHCORE:PATCHCORE_Terminal_2;1;face_maitre:SW4;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+SW_Push;Run;PATCHCORE:PATCHCORE_Terminal_2;1;face_maitre:SW2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+SW_Push;Shift;PATCHCORE:PATCHCORE_Terminal_2;1;face_maitre:SW6;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+SW_Push;Stop;PATCHCORE:PATCHCORE_Terminal_2;1;face_maitre:SW3;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+SW_Push_RC4_SW1;BOOT;PATCHCORE:PATCHCORE_Terminal_2;1;backplane:SW1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+SW_Push_RC4_SW2;RESET;PATCHCORE:PATCHCORE_Terminal_2;1;backplane:SW2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+TL074;TL074IDR;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm;3;carte_analogique:U2,U3,U4;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+TLV9004IDR;TLV9004IDR;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm;1;cvio:U3;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+TPS2051B;TPS2051B;Package_TO_SOT_SMD:SOT-23-5;1;usb_launchpad:U1;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+USBLC6-2SC6;USBLC6-2SC6;Package_TO_SOT_SMD:SOT-23-6;1;usb_launchpad:U2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+USB_A_Host;USB-A HOST LAUNCHPAD;PATCHCORE:PATCHCORE_USB_A;1;usb_launchpad:J2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter
+Zener;BZT52C2V7;Diode_SMD:D_SOD-123;2;carte_analogique:D1,D2;Positions candidates : borniers/liaisons/modules ne sont pas tous des pièces physiques à acheter

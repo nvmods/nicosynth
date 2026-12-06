@@ -1,0 +1,384 @@
+﻿Reference;Symbol;Value;Footprint
+J1;Conn_01x12;Depuis fond de panier;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical
+C1;CP;22uF;Capacitor_SMD:CP_Elec_5x5.8
+C2;C;100nF;Capacitor_SMD:C_0805_2012Metric
+U1;74HC595;74HC595 SRC0;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+C3;C;100nF;Capacitor_SMD:C_0805_2012Metric
+U2;74HC595;74HC595 SRC1;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+C4;C;100nF;Capacitor_SMD:C_0805_2012Metric
+U3;74HC595;74HC595 SRC2;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+C5;C;100nF;Capacitor_SMD:C_0805_2012Metric
+U4;74HC595;74HC595 SRC3;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+C6;C;100nF;Capacitor_SMD:C_0805_2012Metric
+U5;74HC595;74HC595 SRC4;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+C7;C;100nF;Capacitor_SMD:C_0805_2012Metric
+R1;R;0R;Resistor_SMD:R_0805_2012Metric
+R2;R;100k;Resistor_SMD:R_0805_2012Metric
+R3;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q1;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R4;R;100k;Resistor_SMD:R_0805_2012Metric
+R5;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q2;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R6;R;100k;Resistor_SMD:R_0805_2012Metric
+R7;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q3;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R8;R;100k;Resistor_SMD:R_0805_2012Metric
+R9;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q4;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R10;R;100k;Resistor_SMD:R_0805_2012Metric
+R11;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q5;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R12;R;100k;Resistor_SMD:R_0805_2012Metric
+R13;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q6;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R14;R;100k;Resistor_SMD:R_0805_2012Metric
+R15;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q7;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R16;R;100k;Resistor_SMD:R_0805_2012Metric
+R17;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q8;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R18;R;100k;Resistor_SMD:R_0805_2012Metric
+R19;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q9;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R20;R;100k;Resistor_SMD:R_0805_2012Metric
+R21;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q10;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R22;R;100k;Resistor_SMD:R_0805_2012Metric
+R23;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q11;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R24;R;100k;Resistor_SMD:R_0805_2012Metric
+R25;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q12;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R26;R;100k;Resistor_SMD:R_0805_2012Metric
+R27;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q13;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R28;R;100k;Resistor_SMD:R_0805_2012Metric
+R29;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q14;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R30;R;100k;Resistor_SMD:R_0805_2012Metric
+R31;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q15;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R32;R;100k;Resistor_SMD:R_0805_2012Metric
+R33;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q16;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R34;R;100k;Resistor_SMD:R_0805_2012Metric
+R35;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q17;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R36;R;100k;Resistor_SMD:R_0805_2012Metric
+R37;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q18;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R38;R;100k;Resistor_SMD:R_0805_2012Metric
+R39;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q19;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R40;R;100k;Resistor_SMD:R_0805_2012Metric
+R41;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q20;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R42;R;100k;Resistor_SMD:R_0805_2012Metric
+R43;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q21;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R44;R;100k;Resistor_SMD:R_0805_2012Metric
+R45;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q22;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R46;R;100k;Resistor_SMD:R_0805_2012Metric
+R47;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q23;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R48;R;100k;Resistor_SMD:R_0805_2012Metric
+R49;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q24;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R50;R;100k;Resistor_SMD:R_0805_2012Metric
+R51;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q25;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R52;R;100k;Resistor_SMD:R_0805_2012Metric
+R53;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q26;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R54;R;100k;Resistor_SMD:R_0805_2012Metric
+R55;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q27;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R56;R;100k;Resistor_SMD:R_0805_2012Metric
+R57;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q28;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R58;R;100k;Resistor_SMD:R_0805_2012Metric
+R59;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q29;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R60;R;100k;Resistor_SMD:R_0805_2012Metric
+R61;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q30;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R62;R;100k;Resistor_SMD:R_0805_2012Metric
+R63;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q31;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R64;R;100k;Resistor_SMD:R_0805_2012Metric
+R65;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q32;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R66;R;100k;Resistor_SMD:R_0805_2012Metric
+R67;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q33;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R68;R;100k;Resistor_SMD:R_0805_2012Metric
+R69;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q34;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R70;R;100k;Resistor_SMD:R_0805_2012Metric
+R71;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q35;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R72;R;100k;Resistor_SMD:R_0805_2012Metric
+R73;R_1206;1k 1% 0.25W;Resistor_SMD:R_1206_3216Metric
+Q36;2N7002;2N7002 drain ouvert;Package_TO_SOT_SMD:SOT-23
+R74;R;100k;Resistor_SMD:R_0805_2012Metric
+U6;74HCS165;74HCS165 DST0;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+C8;C;100nF;Capacitor_SMD:C_0805_2012Metric
+U7;74HCS165;74HCS165 DST1;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+C9;C;100nF;Capacitor_SMD:C_0805_2012Metric
+U8;74HCS165;74HCS165 DST2;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+C10;C;100nF;Capacitor_SMD:C_0805_2012Metric
+U9;74HCS165;74HCS165 DST3;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+C11;C;100nF;Capacitor_SMD:C_0805_2012Metric
+U10;74HCS165;74HCS165 DST4;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+C12;C;100nF;Capacitor_SMD:C_0805_2012Metric
+U11;74HCS165;74HCS165 DST5;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+C13;C;100nF;Capacitor_SMD:C_0805_2012Metric
+U12;74HCS165;74HCS165 DST6;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+C14;C;100nF;Capacitor_SMD:C_0805_2012Metric
+U13;74HCS165;74HCS165 DST7;Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+C15;C;100nF;Capacitor_SMD:C_0805_2012Metric
+R75;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R76;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C16;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D37;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R77;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R78;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C17;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D38;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R79;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R80;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C18;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D39;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R81;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R82;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C19;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D40;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R83;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R84;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C20;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D41;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R85;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R86;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C21;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D42;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R87;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R88;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C22;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D43;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R89;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R90;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C23;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D44;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R91;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R92;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C24;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D45;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R93;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R94;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C25;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D46;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R95;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R96;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C26;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D47;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R97;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R98;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C27;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D48;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R99;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R100;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C28;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D49;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R101;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R102;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C29;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D50;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R103;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R104;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C30;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D51;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R105;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R106;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C31;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D52;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R107;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R108;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C32;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D53;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R109;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R110;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C33;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D54;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R111;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R112;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C34;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D55;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R113;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R114;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C35;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D56;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R115;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R116;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C36;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D57;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R117;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R118;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C37;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D58;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R119;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R120;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C38;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D59;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R121;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R122;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C39;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D60;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R123;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R124;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C40;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D61;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R125;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R126;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C41;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D62;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R127;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R128;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C42;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D63;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R129;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R130;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C43;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D64;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R131;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R132;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C44;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D65;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R133;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R134;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C45;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D66;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R135;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R136;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C46;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D67;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R137;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R138;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C47;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D68;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R139;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R140;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C48;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D69;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R141;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R142;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C49;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D70;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R143;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R144;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C50;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D71;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R145;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R146;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C51;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D72;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R147;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R148;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C52;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D73;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R149;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R150;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C53;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D74;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R151;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R152;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C54;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D75;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R153;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R154;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C55;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D76;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R155;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R156;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C56;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D77;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R157;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R158;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C57;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D78;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R159;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R160;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C58;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D79;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R161;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R162;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C59;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D80;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R163;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R164;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C60;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D81;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R165;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R166;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C61;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D82;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R167;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R168;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C62;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D83;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R169;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R170;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C63;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D84;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R171;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R172;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C64;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D85;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R173;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R174;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C65;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D86;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R175;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R176;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C66;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D87;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R177;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R178;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C67;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D88;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R179;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R180;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C68;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D89;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R181;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R182;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C69;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D90;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R183;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R184;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C70;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D91;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R185;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R186;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C71;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D92;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+R187;R;4.7k 1%;Resistor_SMD:R_0805_2012Metric
+R188;R;82k 1%;Resistor_SMD:R_0805_2012Metric
+C72;C;220pF C0G;Capacitor_SMD:C_0805_2012Metric
+D93;BAT54S;BAT54S clamp double;Package_TO_SOT_SMD:SOT-23
+J200;RC3_Conn_9;Panel 00 VCO 1 patch;Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical
+J201;RC3_Conn_8;Panel 01 VCO 2 patch;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical
+J202;RC3_Conn_8;Panel 02 VCF patch;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical
+J203;RC3_Conn_8;Panel 03 ENV patch;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical
+J204;RC3_Conn_8;Panel 04 LFO patch;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical
+J205;RC3_Conn_7;Panel 05 MIX patch;Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical
+J206;RC3_Conn_6;Panel 06 VCA patch;Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+J207;RC3_Conn_8;Panel 07 SEQ A patch;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical
+J208;RC3_Conn_8;Panel 08 SEQ B patch;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical
+J209;RC3_Conn_7;Panel 09 FX patch;Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical
+J210;RC3_Conn_8;Panel 10 RANDOM patch;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical
+J211;RC3_Conn_10;Panel 11 DRUM patch;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical
+J212;RC3_Conn_5;Panel 12 RHYTHM patch;Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical
+J213;RC3_Conn_6;Panel 13 LOOPER patch;Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+J214;RC3_Conn_10;Panel 14 CV I/O patch;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical
+J215;RC3_Conn_9;Panel 15 UTIL patch;Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical

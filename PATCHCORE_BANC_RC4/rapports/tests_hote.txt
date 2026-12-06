@@ -1,0 +1,20 @@
+loop_engine V4.4.2 : tous les tests passent
+cvio_math : tous les tests passent
+looper 0/0 : EMPTY EMPTY EMPTY EMPTY speed 1.00
+looper hote: 4 pistes, 0.83 s/piste
+.......
+----------------------------------------------------------------------
+Ran 7 tests in 0.000s
+
+OK
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.003s
+
+OK
+.........
+----------------------------------------------------------------------
+Ran 9 tests in 0.002s
+
+OK
+Tous les tests V4.4.2 passent.

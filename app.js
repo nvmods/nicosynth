@@ -8,7 +8,7 @@ const DEFAULTS = {
   Cutoff:.42,Resonance:.22,FilterEnvAmount:.48,Drive:.12,Keytrack:.35,FilterMorph:0,
   VcfA:.02,VcfD:.22,VcfS:.18,VcfR:.22,VcaA:.01,VcaD:.15,VcaS:.65,VcaR:.18,VelToVcf:.18,VelToVca:.2,
   Lfo1Rate:.12,Lfo1ToPitch:.02,Lfo1ToFilter:.06,Lfo2Rate:.08,Lfo2ToPitch:0,Lfo2ToFilter:.03,
-  NoiseLevel:.02,ExtLevel:.1,Master:.72,ChorusAmount:.12,DelayMix:.14,FilterDryWet:1,ChorusSend:1,DelaySend:1,
+  NoiseLevel:.02,ExtLevel:.1,Master:.72,ChorusAmount:.12,DelayMix:.14,FilterDryWet:1,ChorusSend:.4,DelaySend:.5,
   DelayTime:.26,DelayFeedback:.24,ChorusRate:.18,ChorusDepth:.34,Tempo:.35,Swing:.5,GateLength:.5,
   SeqStep1:.20,SeqStep2:.26,SeqStep3:.32,SeqStep4:.38,SeqStep5:.44,SeqStep6:.32,SeqStep7:.26,SeqStep8:.14,
   SeqStep9:.20,SeqStep10:.26,SeqStep11:.32,SeqStep12:.38,SeqStep13:.44,SeqStep14:.32,SeqStep15:.26,SeqStep16:.14,
@@ -36,7 +36,7 @@ const modules = [
   outputs:[['Saw','Vco2Saw',3,'Audio'],['Pulse','Vco2Pulse',4,'Audio']]},
  {name:'VCF',subtitle:'Filtre',row:'top',width:180,cols:3,
   controls:[['Cutoff','Cutoff'],['Reso','Resonance'],['Env Amt','FilterEnvAmount'],['Drive','Drive'],['Keytrack','Keytrack'],['Morph','FilterMorph']],
-  switches:['LP / BP','HP','24 dB'],
+  switches:['LP / BP','HP','3 poles','Analog'],
   inputs:[['Audio','VcfAudioIn','Audio'],['Cutoff','VcfCutoffMod','Modulation'],['Reso','VcfResonanceMod','Modulation'],['Drive','VcfDriveMod','Modulation']],
   outputs:[['VCF','VcfOut',6,'Audio'],['Drive','DriveOut',8,'Audio']]},
  {name:'ENV',subtitle:'Enveloppes VCF / VCA',row:'top',width:300,cols:4,
@@ -111,42 +111,68 @@ for (const m of modules) for (const [label,key,accepted] of m.inputs||[]) destMe
 
 const state = {
   params:{...DEFAULTS}, switches:{}, routes:{}, stepModes:[1,1,0,2,1,0,3,1,0,0,0,0,0,0,0,0],
-  running:true, para:false, model:'intended', selectedSource:null, currentStep:0,
+  running:true, para:false, model:'strict', selectedSource:null, currentStep:0,
 };
 
 const PRESETS = {
-  'Basse initiale V4.4.2': {params:{},switches:{'VCO 1:Sub':true},routes:{},modes:[1,1,0,2,1,0,3,1,0,0,0,0,0,0,0,0],para:false},
+  'Basse de démonstration RC4': {params:{},switches:{'VCO 1:Sub':true},routes:{},modes:[1,1,0,2,1,0,3,1,0,0,0,0,0,0,0,0],para:false},
   'Paraphonie — deux têtes': {params:{Vco1Wave:.06,Vco2Wave:.72,Vco2Tune:.58,MixVco2Level:.48,Cutoff:.5,Resonance:.34,DelayMix:.24,DelayTime:.38,ChorusAmount:.22,SeqLength:1,SeqSlide:.3,Tempo:.29},switches:{'VCO 1:Sub':true,'FX:Ping':true},routes:{},modes:[1,1,2,1,3,1,2,1,1,3,1,2,1,1,3,2],para:true},
-  'Mouvement aléatoire': {params:{Cutoff:.3,Resonance:.48,FilterEnvAmount:.22,RndRate:.32,RndRange:.34,RndSlew:.48,RndProbability:.72,Lfo1Rate:.18,DelayMix:.28,DelayFeedback:.42,ChorusAmount:.28,Tempo:.22},switches:{'RANDOM:Quantize':true,'RANDOM:Loop':true,'FX:Ping':true,'VCF:24 dB':true},routes:{Vco2PitchMod:'SampleHold',VcfCutoffMod:'Lfo1',DelayTimeMod:'SlewOut'},modes:[1,0,2,0,1,3,0,1,2,0,1,0,3,1,0,2],para:false},
-  'Percussions bruitées': {params:{MixVco1Level:.15,MixVco2Level:.08,NoiseLevel:.72,Cutoff:.2,Resonance:.7,FilterEnvAmount:.9,VcfA:0,VcfD:.06,VcfS:0,VcfR:.04,VcaA:0,VcaD:.04,VcaS:0,VcaR:.03,Drive:.55,GateLength:.16,Tempo:.58,DelayMix:.12,RndRange:.7},switches:{'MIX:Noise Col':true,'VCF:24 dB':true,'VCA:Drive':true},routes:{RndTrigIn:'SeqGate',VcfCutoffMod:'RandomOut'},modes:[2,0,1,0,2,0,1,3,2,0,1,0,2,0,1,0],para:false},
-  'Drone auto-modulé': {params:{Vco1Wave:.1,Vco2Wave:.12,MixVco1Level:.46,MixVco2Level:.42,Vco2Detune:.57,Cutoff:.36,Resonance:.6,Drive:.32,VcaGain:.72,VcaCvAmount:0,VcaOffset:.82,Lfo1Rate:.08,Lfo2Rate:.04,DelayMix:.36,DelayFeedback:.55,DelayTime:.55,ChorusAmount:.38,ChorusDepth:.65,Master:.55},switches:{'VCO 1:Sub':true,'FX:Ping':true,'VCF:24 dB':true,'VCA:Lin / Exp':true},routes:{VcfCutoffMod:'Lfo1',Vco1PitchMod:'Lfo2',DelayTimeMod:'SlewOut'},modes:Array(16).fill(0),para:false},
-  'Boucle de filtre contrôlée': {params:{MixVco1Level:.4,MixVco2Level:.18,Cutoff:.28,Resonance:.72,Drive:.32,VcaGain:1,VcaCvAmount:1,DelayMix:.08,Master:.48},switches:{'VCF:24 dB':false},routes:{MixInputC:'VcfOut',VcfCutoffMod:'Lfo1'},modes:[1,0,1,0,2,0,3,0,1,0,1,0,2,0,3,0],para:false},
+  'Mouvement aléatoire': {params:{Cutoff:.3,Resonance:.48,FilterEnvAmount:.22,RndRate:.32,RndRange:.34,RndSlew:.48,RndProbability:.72,Lfo1Rate:.18,DelayMix:.28,DelayFeedback:.42,ChorusAmount:.28,Tempo:.22},switches:{'RANDOM:Quantize':true,'RANDOM:Loop':true,'FX:Ping':true,'VCF:3 poles':true},routes:{Vco2PitchMod:'SampleHold',VcfCutoffMod:'Lfo1',DelayTimeMod:'SlewOut'},modes:[1,0,2,0,1,3,0,1,2,0,1,0,3,1,0,2],para:false},
+  'Percussions bruitées': {params:{MixVco1Level:.15,MixVco2Level:.08,NoiseLevel:.72,Cutoff:.2,Resonance:.7,FilterEnvAmount:.9,VcfA:0,VcfD:.06,VcfS:0,VcfR:.04,VcaA:0,VcaD:.04,VcaS:0,VcaR:.03,Drive:.55,GateLength:.16,Tempo:.58,DelayMix:.12,RndRange:.7},switches:{'MIX:Noise Col':true,'VCF:3 poles':true,'VCA:Drive':true},routes:{RndTrigIn:'SeqGate',VcfCutoffMod:'RandomOut'},modes:[2,0,1,0,2,0,1,3,2,0,1,0,2,0,1,0],para:false},
+  'Drone auto-modulé': {params:{Vco1Wave:.1,Vco2Wave:.12,MixVco1Level:.46,MixVco2Level:.42,Vco2Detune:.57,Cutoff:.36,Resonance:.6,Drive:.32,VcaGain:.72,VcaCvAmount:0,VcaOffset:.82,Lfo1Rate:.08,Lfo2Rate:.04,DelayMix:.36,DelayFeedback:.55,DelayTime:.55,ChorusAmount:.38,ChorusDepth:.65,Master:.55},switches:{'VCO 1:Sub':true,'FX:Ping':true,'VCF:3 poles':true,'VCA:Lin / Exp':true},routes:{VcfCutoffMod:'Lfo1',Vco1PitchMod:'Lfo2',DelayTimeMod:'SlewOut'},modes:Array(16).fill(0),para:false},
+  'Boucle de filtre contrôlée': {params:{MixVco1Level:.4,MixVco2Level:.18,Cutoff:.28,Resonance:.72,Drive:.32,VcaGain:1,VcaCvAmount:1,DelayMix:.08,Master:.48},switches:{'VCF:3 poles':false},routes:{MixInputC:'VcfOut',VcfCutoffMod:'Lfo1'},modes:[1,0,1,0,2,0,3,0,1,0,1,0,2,0,3,0],para:false},
   'Groove DRUM + RHYTHM': {params:{MixVco1Level:0,MixVco2Level:0,NoiseLevel:0,Master:.7,Tempo:.46,DrumKickTune:.38,DrumKickDecay:.46,DrumKickDrive:.42,DrumSnareSnap:.72,DrumHatTone:.64,DrumHatClosed:.18,DrumHatOpen:.55,EucKickLength:.47,EucKickFill:.25,EucSnareLength:.47,EucSnareFill:.13,EucSnareRotate:.25,EucHatLength:.47,EucHatFill:.5,EucPercLength:.47,EucPercFill:.13,EucPercRotate:.5},switches:{'RHYTHM:Run':true,'RHYTHM:Swing':true,'DRUM:Kick 909':true,'DRUM:Hat Choke':true,'DRUM:Accent':true},routes:{},modes:[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],para:false},
 };
 
+Object.assign(PRESETS,{
+  'Clavier · basse ronde':{params:{MixVco1Level:.65,MixVco2Level:.22,Vco2Wave:.7,NoiseLevel:0,Cutoff:.30,Resonance:.25,FilterEnvAmount:.4,VcaA:.005,VcaD:.15,VcaS:.8,VcaR:.13,DelayMix:0,ChorusAmount:0,Vco1Glide:0,Master:.55},switches:{'VCO 1:Sub':true},routes:{},modes:Array(16).fill(0),para:false},
+  'Clavier · lead vintage':{params:{Vco1Wave:.4,Vco2Wave:.05,MixVco1Level:.53,MixVco2Level:.36,Vco2Detune:.57,Cutoff:.48,Resonance:.35,FilterEnvAmount:.2,VcaA:.015,VcaS:.8,VcaR:.24,DelayMix:.20,ChorusAmount:.14,NoiseLevel:0,Vco1Glide:.035,Master:.5},switches:{},routes:{},modes:Array(16).fill(0),para:false},
+  'Clavier · texture évolutive (mono)':{params:{Vco1Wave:.72,Vco2Wave:.05,Vco2Detune:.58,MixVco1Level:.52,MixVco2Level:.42,Cutoff:.38,Resonance:.35,VcfA:.46,VcfD:.50,VcfS:.5,VcfR:.5,VcaA:.42,VcaS:.8,VcaR:.5,Lfo1Rate:.16,FilterEnvAmount:.22,DelayMix:.26,DelayFeedback:.37,ChorusAmount:.35,Master:.48,NoiseLevel:.025},switches:{},routes:{VcfCutoffMod:'Lfo1'},modes:Array(16).fill(0),para:false},
+});
+const FIXED_RC4={FilterDryWet:1,ChorusSend:.4,DelaySend:.5};
+const INACTIVE_RC4=new Set(['VCO 1:Vco1Sync','VCF:3 poles','VCF:Analog','ENV:Retrig','MIX:Noise Col','MIX:Ext Gain','FX:Sync','FX:Ping','RANDOM:RndRate','RANDOM:Loop','SEQ B:SeqLenCv','SEQ B:SeqSlideCv']);
+function refreshModelWarnings(){
+  for(const el of document.querySelectorAll('.switch,.control,.in-jack')){
+    const mod=el.closest('[data-module]')?.dataset.module;
+    const key=el.dataset.switch||(mod+':'+(el.dataset.dest||el.querySelector('input[data-param]')?.dataset.param));
+    const inactive=state.model==='strict'&&INACTIVE_RC4.has(key)||key==='VCF:Analog'||key==='VCO 1:Vco1Sync';
+    el.classList.toggle('not-implemented',inactive);if(inactive){el.title='Sans effet dans ce modèle du firmware';}else if(el.title==='Sans effet dans ce modèle du firmware')el.removeAttribute('title');
+  }
+}
 let audioCtx=null, synthNode=null, analyser=null, recorder=null, recording=false, recL=[], recR=[];
 let timeData, freqData;
+let keyboardState=null, audioStarting=null;
 
 function post(msg){ if(synthNode) synthNode.port.postMessage(msg); }
+function hardwareParam(k,v){if(state.model==='strict'&&k in FIXED_RC4)return FIXED_RC4[k];const n=clamp(Number(v));return k.startsWith('CvInRaw')?Math.round((.5+(n-.5)*(3/3.3))*4095)/4095:n;}
 function sendFullState(){
-  post({type:'params',values:state.params}); post({type:'switches',values:state.switches});
+  post({type:'params',values:Object.fromEntries(Object.entries(state.params).map(([k,v])=>[k,hardwareParam(k,v)]))}); post({type:'switches',values:state.switches});
   post({type:'routes',values:state.routes}); post({type:'stepModes',values:state.stepModes});
   post({type:'model',value:state.model});
   post({type:'running',value:state.running});
   post({type:'para',value:state.para});
+  if(keyboardState)post({type:'keyboard',values:keyboardState});
 }
 
 async function startAudio(){
-  if(audioCtx){ await audioCtx.resume(); return; }
-  audioCtx=new AudioContext({latencyHint:'interactive'});
+  if(audioStarting)return audioStarting;
+  if(audioCtx&&synthNode){await audioCtx.resume();return;}
+  audioStarting=initializeAudio().catch(async e=>{if(audioCtx)await audioCtx.close().catch(()=>{});audioCtx=null;synthNode=null;analyser=null;$('#audioState').textContent='ERREUR AUDIO';$('#audioState').className='status-off';throw e;}).finally(()=>{audioStarting=null;});
+  return audioStarting;
+}
+function startAudioSafe(){return startAudio().catch(e=>{ $('#midiStatus').textContent='Audio : '+e.message;console.error(e); });}
+async function initializeAudio(){
+  audioCtx=new AudioContext({latencyHint:'interactive',sampleRate:48000});
+  if(audioCtx.sampleRate!==48000){await audioCtx.close();audioCtx=null;throw new Error('Le moteur RC4 exige 48 kHz.');}
   await audioCtx.audioWorklet.addModule('synth-worklet.js');
   synthNode=new AudioWorkletNode(audioCtx,'synth-v441-processor',{numberOfInputs:0,numberOfOutputs:1,outputChannelCount:[2]});
   analyser=audioCtx.createAnalyser(); analyser.fftSize=2048; analyser.smoothingTimeConstant=.72;
-  const masterGain=audioCtx.createGain(); masterGain.gain.value=.86;
+  const masterGain=audioCtx.createGain(); masterGain.gain.value=1;
   synthNode.connect(analyser); analyser.connect(masterGain); masterGain.connect(audioCtx.destination);
   setupRecorder();
   synthNode.port.onmessage=e=>handleWorkletMessage(e.data);
   sendFullState();
+  await audioCtx.resume();
   $('#audioStart').textContent='AUDIO ACTIF'; $('#audioStart').classList.add('active');
   $('#audioState').textContent='AUDIO ACTIF'; $('#audioState').className='status-on';
   timeData=new Uint8Array(analyser.fftSize); freqData=new Uint8Array(analyser.frequencyBinCount);
@@ -170,6 +196,8 @@ function handleWorkletMessage(m){
     $('#bpmValue').textContent=m.bpm.toFixed(1); $('#stepValue').textContent=String(m.step+1);
     $('#paraButton').classList.toggle('active',m.para);
     updateStepLights(); updateMeters(m.taps,m.peak);
+    if(m.cvOut)m.cvOut.forEach((v,i)=>{const el=document.querySelector(`[data-cv-out="${i}"]`);if(el)el.textContent=`${v.volts.toFixed(3)} V (nominal)`;});
+    if(m.loopLast){const el=document.querySelector('.looper-screen small');if(el)el.textContent=`Dernière commande simulée : T${m.loopLast.track} ${m.loopLast.command} — sans accusé RP2350`;}
   }
 }
 
@@ -178,7 +206,7 @@ function createRack(){
     const el=document.createElement('section'); el.className='module'; el.dataset.module=m.name; el.style.width=`${m.width}px`; el.style.setProperty('--cols',m.cols||3);
     el.innerHTML=`<h2>${m.name}</h2><div class="subtitle">${m.subtitle}</div>`;
     if(m.master) buildMaster(el); else {
-      if(m.looper){const screen=document.createElement('div');screen.className='looper-screen';screen.innerHTML='<div class="looper-screen-title">LOOPER 4 PISTES <b>V4.4.2</b></div>'+[1,2,3,4].map((n,i)=>`<div class="looper-track"><span>T${n}</span><i style="width:${[72,45,88,30][i]}%"></i><em>${['PLAY','EMPTY','REC','STOP'][i]}</em></div>`).join('')+'<small>APERÇU UI — moteur audio RP2350 non simulé dans le navigateur</small>';el.append(screen);}
+      if(m.looper){const screen=document.createElement('div');screen.className='looper-screen';screen.innerHTML='<div class="looper-screen-title">LOOPER 4 PISTES <b>RC4</b></div>'+[1,2,3,4].map((n,i)=>`<div class="looper-track"><span>T${n}</span><i style="width:0%"></i><em>—</em></div>`).join('')+'<small>COMMANDES UART SIMULÉES — pas de retour RP2350</small>';el.append(screen);}
       const controls=document.createElement('div'); controls.className='controls';
       for(const c of m.controls) controls.append(buildControl(c[0],c[1],c[2]));
       el.append(controls);
@@ -214,7 +242,7 @@ function buildControl(label,param,type){
 }
 
 function setParam(param,value){
-  state.params[param]=clamp(value); post({type:'param',name:param,value:state.params[param]});
+  state.params[param]=clamp(value); post({type:'param',name:param,value:hardwareParam(param,state.params[param])});
   $$(`[data-param="${CSS.escape(param)}"]`).forEach(el=>{
     if(el.tagName==='INPUT')el.value=state.params[param];
     const wrap=el.closest('.control'); if(wrap)updateControlDisplay(wrap,param,state.params[param]);
@@ -265,7 +293,7 @@ function buildPhysicalCvPorts(module){
   const grid=document.createElement('div');grid.className='physical-cv-grid';
   for(let i=0;i<4;i++){
     const col=document.createElement('div');col.className='physical-cv-channel';
-    col.innerHTML=`<span class="physical-cv-jack in" title="Entrée analogique réelle −5…+5 V"></span><b>${module.physicalInputs[i]}</b><small>tension réelle</small><span class="physical-cv-jack out" title="Sortie analogique réelle"></span><b>${module.physicalOutputs[i]}</b>`;
+    col.innerHTML=`<span class="physical-cv-jack in" title="Entrée analogique réelle −5…+5 V"></span><b>${module.physicalInputs[i]}</b><small>tension réelle</small><span class="physical-cv-jack out" title="Sortie analogique réelle"></span><b>${module.physicalOutputs[i]}</b><small data-cv-out="${i}">— V</small>`;
     grid.append(col);
   }
   section.append(grid);return section;
@@ -325,7 +353,7 @@ function drawCables(){
 }
 
 function buildMaster(el){
-  el.innerHTML+=`<div class="master-display"><div><div id="masterScreen">SYNTHÉ V4.4.2</div><small>FFT · PATCH · SÉQUENCEUR</small></div></div>
+  el.innerHTML+=`<div class="master-display"><div><div id="masterScreen">SYNTHÉ RC4</div><small>FFT · PATCH · SÉQUENCEUR</small></div></div>
   <div class="master-buttons"><button data-master="run">RUN</button><button data-master="stop">STOP</button><button data-master="rec">REC</button><button data-master="page">PAGE</button><button data-master="reset">SHIFT</button><button data-master="para">F1</button><button data-master="f2">F2</button></div>`;
   const volume=buildControl('Volume','Master');el.append(volume);
   $$('.master-buttons button',el).forEach(b=>b.addEventListener('click',()=>masterAction(b.dataset.master)));
@@ -333,16 +361,16 @@ function buildMaster(el){
 function masterAction(a){
   if(a==='run'||a==='stop'||a==='reset'||a==='para')transport(a);
   else if(a==='rec')toggleRecording();
-  else if(a==='page')$('#masterScreen').textContent=['SYNTHÉ V4.4.2','PATCH MATRIX','ANALYSEUR','SÉQUENCEUR'][Math.floor(Math.random()*4)];
+  else if(a==='page')$('#masterScreen').textContent=['SYNTHÉ RC4','PATCH MATRIX','ANALYSEUR','SÉQUENCEUR'][Math.floor(Math.random()*4)];
 }
 function transport(action){post({type:'transport',action});if(action==='run')state.running=true;if(action==='stop')state.running=false;if(action==='para')state.para=!state.para;if(action==='reset')state.currentStep=0;updateStepLights();$('#paraButton').classList.toggle('active',state.para)}
 
 function applyPreset(name){
   const pr=PRESETS[name];if(!pr)return;
-  state.params={...DEFAULTS,...pr.params};state.switches={...pr.switches};state.routes={...pr.routes};state.stepModes=[...pr.modes];state.para=!!pr.para;state.running=true;
+  state.params={...DEFAULTS,...pr.params};state.switches={...pr.switches};state.routes={...pr.routes};state.stepModes=[...pr.modes];state.para=!!pr.para;state.running=!(keyboardState?.active);
   $$('input[data-param]').forEach(i=>{i.value=state.params[i.dataset.param];updateControlDisplay(i.closest('.control'),i.dataset.param,+i.value)});
   $$('.switch').forEach(b=>b.classList.toggle('active',!!state.switches[b.dataset.switch]));
-  sendFullState();post({type:'transport',action:'run'});updateRoutes();updateStepLights();drawCables();
+  sendFullState();post({type:'transport',action:state.running?'run':'stop'});updateRoutes();updateStepLights();drawCables();
   $('#patchHint').textContent=`Patch « ${name} » chargé.`;
 }
 function varyPreset(){
@@ -374,30 +402,62 @@ function exportWav(){
   const left=concatFloat32(recL),right=concatFloat32(recR);if(!left.length)return;
   const buffer=new ArrayBuffer(44+left.length*4),view=new DataView(buffer);writeStr(view,0,'RIFF');view.setUint32(4,36+left.length*4,true);writeStr(view,8,'WAVE');writeStr(view,12,'fmt ');view.setUint32(16,16,true);view.setUint16(20,1,true);view.setUint16(22,2,true);view.setUint32(24,audioCtx.sampleRate,true);view.setUint32(28,audioCtx.sampleRate*4,true);view.setUint16(32,4,true);view.setUint16(34,16,true);writeStr(view,36,'data');view.setUint32(40,left.length*4,true);
   let o=44;for(let i=0;i<left.length;i++){view.setInt16(o,Math.max(-32768,Math.min(32767,left[i]*32767)),true);o+=2;view.setInt16(o,Math.max(-32768,Math.min(32767,right[i]*32767)),true);o+=2}
-  download(new Blob([view],{type:'audio/wav'}),`synthe_v4_4_1_${new Date().toISOString().replace(/[:.]/g,'-')}.wav`);
+  download(new Blob([view],{type:'audio/wav'}),`synthe_rc4_${new Date().toISOString().replace(/[:.]/g,'-')}.wav`);
 }
 function concatFloat32(chunks){const n=chunks.reduce((a,c)=>a+c.length,0),out=new Float32Array(n);let o=0;for(const c of chunks){out.set(c,o);o+=c.length}return out}
 function writeStr(v,o,s){for(let i=0;i<s.length;i++)v.setUint8(o+i,s.charCodeAt(i))}
 function download(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
 
-function exportState(){download(new Blob([JSON.stringify({...state,selectedSource:null,currentStep:0},null,2)],{type:'application/json'}),'patch_synthe_v4_4_1.json')}
+function exportState(){download(new Blob([JSON.stringify({...state,selectedSource:null,currentStep:0},null,2)],{type:'application/json'}),'patch_synthe_rc4.json')}
 async function importState(file){
-  const data=JSON.parse(await file.text());state.params={...DEFAULTS,...data.params};state.switches={...data.switches};state.routes={...data.routes};state.stepModes=(data.stepModes||state.stepModes).slice(0,16);state.para=!!data.para;state.model=data.model||'intended';
-  $$('input[data-param]').forEach(i=>{i.value=state.params[i.dataset.param];updateControlDisplay(i.closest('.control'),i.dataset.param,+i.value)});$$('.switch').forEach(b=>b.classList.toggle('active',!!state.switches[b.dataset.switch]));$('#modelSelect').value=state.model;sendFullState();updateRoutes();updateStepLights();drawCables();
+  const data=JSON.parse(await file.text());state.params={...DEFAULTS};for(const [k,v] of Object.entries(data.params||{}))if(k in DEFAULTS&&Number.isFinite(Number(v)))state.params[k]=clamp(Number(v));state.switches={...data.switches};if('VCF:24 dB' in state.switches){state.switches['VCF:3 poles']=!!state.switches['VCF:24 dB'];delete state.switches['VCF:24 dB'];}state.routes=Object.fromEntries(Object.entries(data.routes||{}).filter(([d,s])=>destMeta[d]&&sourceMeta[s]&&compatible(sourceMeta[s].type,destMeta[d].accepted)));state.stepModes=(data.stepModes||state.stepModes).slice(0,16);state.para=!!data.para;state.model='strict';
+  $$('input[data-param]').forEach(i=>{i.value=state.params[i.dataset.param];updateControlDisplay(i.closest('.control'),i.dataset.param,+i.value)});$$('.switch').forEach(b=>b.classList.toggle('active',!!state.switches[b.dataset.switch]));$('#modelSelect').value=state.model;sendFullState();refreshModelWarnings();updateRoutes();updateStepLights();drawCables();
+}
+
+function setupKeyboard(){
+  const {Keyboard}=globalThis.PatchcoreMidi;
+  const names=['Do','Do♯','Ré','Ré♯','Mi','Fa','Fa♯','Sol','Sol♯','La','La♯','Si'];
+  const noteName=n=>`${names[n%12]}${Math.floor(n/12)-1}`;
+  const keyboard=new Keyboard(v=>{
+    keyboardState=v;post({type:'keyboard',values:v});
+    $('#midiReadout').textContent=`${v.gate?noteName(v.note)+' · '+v.freq.toFixed(2)+' Hz · vélocité '+Math.round(v.velocity*127):'Aucune note active'} · ${v.held.length} touche(s) · Pitch ${v.expressive?(v.bend*2).toFixed(2)+' demi-tons':'RC4'} · Mod ${Math.round(v.mod*127)}${v.sustain?' · Sustain':''}`;
+    for(const key of $$('.piano-key'))key.classList.toggle('playing',v.held.includes(+key.dataset.note));
+  });
+  let access=null,input=null,selectedId='',connecting=false;
+  const channel=$('#midiChannel'),source=$('#keyboardSource'),profile=$('#keyboardProfile');
+  for(let i=0;i<16;i++)channel.add(new Option(String(i+1),String(i)));
+  function selectKeyboard(){if(source.value!=='keys'){source.value='keys';activate();}}
+  function activate(){const active=source.value==='keys';keyboard.setActive(active);$('#testGate').disabled=active;if(active){post({type:'manual',values:{active:false,gate:false}});transport('stop');if(state.para)transport('para');} }
+  source.addEventListener('change',()=>{activate();if(keyboard.active)startAudioSafe();});
+  profile.addEventListener('change',()=>{keyboard.setExpressive(profile.value==='expressive');$('#midiHint').textContent=keyboard.expressive?'Prototype expressif : vélocité, molette ±2 demi-tons, modulation LFO1 jusqu’à ±1 demi-ton, sustain. Extension logicielle non portée sur ESP32.':'RC4 : hauteur/gate selon le chemin manuel du firmware. Vélocité, pitch bend, modulation et sustain non utilisés. RUN : rythmes/séquenceur ; PARA : VCO 2 au séquenceur.';});
+  channel.addEventListener('change',()=>keyboard.setChannel(+channel.value));
+  $('#midiPanic').addEventListener('click',()=>keyboard.reset());
+  function selectInput(id){if(input)input.onmidimessage=null;input=null;keyboard.reset();selectedId=id;const candidate=access?.inputs.get(id);if(candidate?.state==='connected'){input=candidate;input.onmidimessage=e=>{if(input!==candidate)return;keyboard.message(e.data);};$('#midiStatus').textContent='Connecté : '+(candidate.name||candidate.id);}else $('#midiStatus').textContent='Aucun clavier sélectionné';}
+  function refreshInputs(auto=false){if(!access)return;const list=[...access.inputs.values()].filter(p=>p.state==='connected');const sel=$('#midiInput');sel.replaceChildren(new Option('— Choisir un clavier —',''));for(const p of list)sel.add(new Option([p.manufacturer,p.name].filter(Boolean).join(' · ')||p.id,p.id));if(selectedId&&list.some(p=>p.id===selectedId)){sel.value=selectedId;if(!input||input.state!=='connected')selectInput(selectedId);}else{if(input)selectInput('');if(auto&&list.length===1){sel.value=list[0].id;selectInput(sel.value);}else{sel.value='';$('#midiStatus').textContent=list.length?'Choisir le clavier MIDI':'Aucun périphérique MIDI détecté';}}}
+  $('#midiInput').addEventListener('change',e=>{selectInput(e.target.value);if(input){selectKeyboard();startAudioSafe();}});
+  $('#midiConnect').addEventListener('click',async()=>{if(connecting)return;if(!navigator.requestMIDIAccess){$('#midiStatus').textContent='Web MIDI indisponible : ouvrir Chrome ou Edge sur localhost';return;}connecting=true;try{selectKeyboard();const audio=startAudioSafe();access=await navigator.requestMIDIAccess({sysex:false});access.onstatechange=()=>refreshInputs();refreshInputs(true);await audio;}catch(e){$('#midiStatus').textContent='MIDI refusé ou indisponible : '+e.message;}finally{connecting=false;}});
+  const piano=$('#virtualKeys'),black=n=>[1,3,6,8,10].includes(n%12),whiteCount=29;let whites=0;
+  for(let n=36;n<=84;n++){const key=document.createElement('button');const isBlack=black(n);key.type='button';key.className='piano-key '+(isBlack?'black':'white');key.dataset.note=n;key.setAttribute('aria-label',noteName(n));key.style.width=(100/whiteCount*(isBlack?.62:1))+'%';key.style.left=(100/whiteCount*(isBlack?whites-.31:whites))+'%';if(!isBlack)whites++;key.textContent=n%12===0?noteName(n):'';let pointerIds=new Set();key.addEventListener('pointerdown',e=>{if(e.button!==0)return;e.preventDefault();key.setPointerCapture(e.pointerId);pointerIds.add(e.pointerId);selectKeyboard();keyboard.on(n,100,0,'virtual:'+e.pointerId);startAudioSafe();});const off=e=>{if(pointerIds.delete(e.pointerId))keyboard.off(n,0,'virtual:'+e.pointerId);};key.addEventListener('pointerup',off);key.addEventListener('pointercancel',off);key.addEventListener('lostpointercapture',off);piano.append(key);}
+  const pcMap={KeyQ:0,Digit2:1,KeyW:2,Digit3:3,KeyE:4,KeyR:5,Digit5:6,KeyT:7,Digit6:8,KeyY:9,Digit7:10,KeyU:11,KeyI:12,Digit9:13,KeyO:14,Digit0:15,KeyP:16};const pcHeld=new Map();
+  window.addEventListener('keydown',e=>{if(!$('#pcKeys').checked||e.repeat||e.ctrlKey||e.altKey||e.metaKey||e.shiftKey||e.target?.closest?.('input,select,textarea,button,[contenteditable=true],[role=slider]')||!(e.code in pcMap))return;e.preventDefault();const n=+$('#pcOctave').value+pcMap[e.code];selectKeyboard();pcHeld.set(e.code,n);keyboard.on(n,100,0,'pc');startAudioSafe();});
+  window.addEventListener('keyup',e=>{if(pcHeld.has(e.code)){keyboard.off(pcHeld.get(e.code),0,'pc');pcHeld.delete(e.code);}});
+  $('#pcKeys').addEventListener('change',()=>{pcHeld.clear();keyboard.releaseSource('pc');});
+  window.addEventListener('blur',()=>{pcHeld.clear();keyboard.reset();});document.addEventListener('visibilitychange',()=>{if(document.hidden){pcHeld.clear();keyboard.reset();}});
+  keyboard.emit();
 }
 
 function init(){
-  createRack();setupMeters();updateRoutes();updateStepLights();
+  createRack();refreshModelWarnings();setupMeters();updateRoutes();updateStepLights();
   const sel=$('#presetSelect');Object.keys(PRESETS).forEach(n=>sel.add(new Option(n,n)));
-  $('#audioStart').addEventListener('click',startAudio);$('#loadPreset').addEventListener('click',()=>applyPreset(sel.value));$('#randomizePreset').addEventListener('click',varyPreset);
+  $('#audioStart').addEventListener('click',startAudioSafe);$('#loadPreset').addEventListener('click',()=>applyPreset(sel.value));$('#randomizePreset').addEventListener('click',varyPreset);
   $('#clearPatch').addEventListener('click',()=>{for(const d of Object.keys(state.routes))post({type:'route',dest:d,source:'None'});state.routes={};updateRoutes();drawCables()});
   $('#cancelCable').addEventListener('click',()=>{state.selectedSource=null;$$('.jack.selected').forEach(x=>x.classList.remove('selected'));$('#patchHint').textContent='Cliquez une sortie jaune, puis une entrée bleue.'});
   $$('[data-transport]').forEach(b=>b.addEventListener('click',()=>transport(b.dataset.transport)));
-  $('#modelSelect').addEventListener('change',e=>{state.model=e.target.value;post({type:'model',value:state.model})});
+  $('#modelSelect').addEventListener('change',e=>{state.model=e.target.value;sendFullState();refreshModelWarnings()});
   $('#saveState').addEventListener('click',exportState);$('#loadState').addEventListener('change',e=>e.target.files[0]&&importState(e.target.files[0]));$('#recordButton').addEventListener('click',toggleRecording);
-  const gate=$('#testGate');const note=()=>+$('#testNote').value;const down=()=>{startAudio().then(()=>post({type:'manual',values:{active:true,gate:true,freq:note(),velocity:1}}));gate.classList.add('active')};const up=()=>{post({type:'manual',values:{gate:false}});setTimeout(()=>post({type:'manual',values:{active:false}}),500);gate.classList.remove('active')};gate.addEventListener('pointerdown',down);gate.addEventListener('pointerup',up);gate.addEventListener('pointercancel',up);gate.addEventListener('pointerleave',e=>{if(e.buttons)up()});
+  const gate=$('#testGate');const note=()=>+$('#testNote').value;let testHeld=false,testTimer=null;const down=()=>{if(keyboardState?.active)return;clearTimeout(testTimer);testHeld=true;gate.classList.add('active');startAudio().then(()=>{if(testHeld&&!keyboardState?.active)post({type:'manual',values:{active:true,gate:true,freq:note(),velocity:1}})}).catch(console.error)};const up=()=>{testHeld=false;post({type:'manual',values:{gate:false}});clearTimeout(testTimer);testTimer=setTimeout(()=>post({type:'manual',values:{active:false}}),500);gate.classList.remove('active')};gate.addEventListener('pointerdown',down);gate.addEventListener('pointerup',up);gate.addEventListener('pointercancel',up);gate.addEventListener('pointerleave',e=>{if(e.buttons)up()});window.addEventListener('blur',up);
   addEventListener('resize',drawCables);$('#rackViewport').addEventListener('scroll',drawCables,{passive:true});
-  applyPreset('Basse initiale V4.4.2');setTimeout(drawCables,100);
+  applyPreset('Basse de démonstration RC4');setupKeyboard();setTimeout(drawCables,100);
 }
 
 init();

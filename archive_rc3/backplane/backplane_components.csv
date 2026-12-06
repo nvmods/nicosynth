@@ -1,0 +1,105 @@
+﻿Reference;Symbol;Value;Footprint
+U1;ESP32-S3-WROOM-1;ESP32-S3-WROOM-1-N16R8;RF_Module:ESP32-S3-WROOM-1
+C1;C;100nF;Capacitor_SMD:C_0805_2012Metric
+C2;CP;22uF;Capacitor_SMD:CP_Elec_5x5.8
+R1;R;10k;Resistor_SMD:R_0805_2012Metric
+C3;C;1uF;Capacitor_SMD:C_0805_2012Metric
+R2;R;10k;Resistor_SMD:R_0805_2012Metric
+R3;R;10k;Resistor_SMD:R_0805_2012Metric
+R4;R;10k;Resistor_SMD:R_0805_2012Metric
+SW1;SW_Push;BOOT;PATCHCORE:PATCHCORE_Terminal_2
+SW2;SW_Push;RESET;PATCHCORE:PATCHCORE_Terminal_2
+J1;Conn_01x04;UART0 programmation 3V3 (TX/RX croises);Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+J2;Conn_01x02;Entree 12V protegee depuis face maitre;PATCHCORE:PATCHCORE_Power_2
+J3;Conn_Buck;Module externe buck 12V -> 5V 5A (valider reference);PATCHCORE:PATCHCORE_Power_4
+C4;CP;220uF;Capacitor_SMD:CP_Elec_5x5.8
+FB1;L_Ferrite;600R;Inductor_SMD:L_0805_2012Metric
+J4;Conn_01x03;Module buck 5V -> 3V3 digital 2A;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+C5;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8
+FB2;L_Ferrite;600R;Inductor_SMD:L_0805_2012Metric
+J5;Conn_01x03;Module regulateur 3V3 analogique 300mA faible bruit;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+C6;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8
+U2;74HC595;74HC595 (CS_L);Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+C7;C;100nF;Capacitor_SMD:C_0805_2012Metric
+U3;74HC595;74HC595 (CS_H);Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+C8;C;100nF;Capacitor_SMD:C_0805_2012Metric
+U4;74HC595;74HC595 (AUX);Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+C9;C;100nF;Capacitor_SMD:C_0805_2012Metric
+R5;R;10k;Resistor_SMD:R_0805_2012Metric
+R6;R;10k;Resistor_SMD:R_0805_2012Metric
+R7;R;10k;Resistor_SMD:R_0805_2012Metric
+R8;R;10k;Resistor_SMD:R_0805_2012Metric
+R9;R;10k;Resistor_SMD:R_0805_2012Metric
+R10;R;10k;Resistor_SMD:R_0805_2012Metric
+R11;R;10k;Resistor_SMD:R_0805_2012Metric
+R12;R;10k;Resistor_SMD:R_0805_2012Metric
+R13;R;10k;Resistor_SMD:R_0805_2012Metric
+R14;R;10k;Resistor_SMD:R_0805_2012Metric
+R15;R;10k;Resistor_SMD:R_0805_2012Metric
+R16;R;10k;Resistor_SMD:R_0805_2012Metric
+R17;R;10k;Resistor_SMD:R_0805_2012Metric
+R18;R;10k;Resistor_SMD:R_0805_2012Metric
+R19;R;10k;Resistor_SMD:R_0805_2012Metric
+R20;R;10k;Resistor_SMD:R_0805_2012Metric
+R21;R;100k;Resistor_SMD:R_0805_2012Metric
+R22;R;100k;Resistor_SMD:R_0805_2012Metric
+R23;R;100k;Resistor_SMD:R_0805_2012Metric
+R24;R;100k;Resistor_SMD:R_0805_2012Metric
+R25;R;10k;Resistor_SMD:R_0805_2012Metric
+R26;R;10k;Resistor_SMD:R_0805_2012Metric
+J6;Conn_01x08;CVIO puissance + SPI;Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical
+J7;Conn_01x04;LOOPER commande / puissance;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+U5;74HC165;74HC165 (UI);Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+C10;C;100nF;Capacitor_SMD:C_0805_2012Metric
+R27;R;10k;Resistor_SMD:R_0805_2012Metric
+C11;C;100nF;Capacitor_SMD:C_0805_2012Metric
+R28;R;10k;Resistor_SMD:R_0805_2012Metric
+C12;C;100nF;Capacitor_SMD:C_0805_2012Metric
+R29;R;10k;Resistor_SMD:R_0805_2012Metric
+C13;C;100nF;Capacitor_SMD:C_0805_2012Metric
+R30;R;10k;Resistor_SMD:R_0805_2012Metric
+C14;C;100nF;Capacitor_SMD:C_0805_2012Metric
+R31;R;10k;Resistor_SMD:R_0805_2012Metric
+C15;C;100nF;Capacitor_SMD:C_0805_2012Metric
+R32;R;10k;Resistor_SMD:R_0805_2012Metric
+C16;C;100nF;Capacitor_SMD:C_0805_2012Metric
+R33;R;10k;Resistor_SMD:R_0805_2012Metric
+C17;C;100nF;Capacitor_SMD:C_0805_2012Metric
+R34;R;10k;Resistor_SMD:R_0805_2012Metric
+C18;C;100nF;Capacitor_SMD:C_0805_2012Metric
+R35;R;10k;Resistor_SMD:R_0805_2012Metric
+C19;C;100nF;Capacitor_SMD:C_0805_2012Metric
+R36;R;10k;Resistor_SMD:R_0805_2012Metric
+C20;C;100nF;Capacitor_SMD:C_0805_2012Metric
+J8;Conn_01x12;Vers face maitre : encodeur et transport;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical
+R37;R;33R;Resistor_SMD:R_0805_2012Metric
+R38;R;33R;Resistor_SMD:R_0805_2012Metric
+J9;Conn_PCM5102A;Module PCM5102A;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical
+R39;R;10k;Resistor_SMD:R_0805_2012Metric
+R40;R;100R;Resistor_SMD:R_0805_2012Metric
+R41;R;100R;Resistor_SMD:R_0805_2012Metric
+J10;Conn_01x04;Vers face maître;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+J11;Conn_UART_Sunton;Vers analyseur Sunton;Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+J12;Conn_01x05;Vers carte séquenceur;Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical
+R42;R;22R 1%;Resistor_SMD:R_0805_2012Metric
+R43;R;22R 1%;Resistor_SMD:R_0805_2012Metric
+R44;R;10k;Resistor_SMD:R_0805_2012Metric
+J13;Conn_01x06;Vers carte USB Launchpad;Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+J14;Conn_01x04;RESERVE futur filtre analogique (non monte);Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+J15;Conn_2x17_IDC;Tranche 0 - VCO 1;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical
+J16;Conn_2x17_IDC;Tranche 1 - VCO 2;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical
+J17;Conn_2x17_IDC;Tranche 2 - VCF;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical
+J18;Conn_2x17_IDC;Tranche 3 - ENV;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical
+J19;Conn_2x17_IDC;Tranche 4 - LFO;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical
+J20;Conn_2x17_IDC;Tranche 5 - MIX;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical
+J21;Conn_2x17_IDC;Tranche 6 - VCA;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical
+J22;Conn_2x17_IDC;Tranche 7 - SEQ A;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical
+J23;Conn_2x17_IDC;Tranche 8 - SEQ B;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical
+J24;Conn_2x17_IDC;Tranche 9 - FX;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical
+J25;Conn_2x17_IDC;Tranche 10 - RANDOM;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical
+J26;Conn_2x17_IDC;Tranche 11 - DRUM;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical
+J27;Conn_2x17_IDC;Tranche 12 - RHYTHM;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical
+J28;Conn_2x17_IDC;Tranche 13 - LOOPER;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical
+J29;Conn_2x17_IDC;Tranche 14 - CV I/O;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical
+J30;Conn_2x17_IDC;Tranche 15 - UTIL;Connector_IDC:IDC-Header_2x17_P2.54mm_Vertical
+J31;Conn_01x12;Vers carte façade patch matricielle;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical

@@ -1,0 +1,27 @@
+﻿Panneau;Repere;Type;X_mm;Y_mm;Percage_mm
+ENV;FAD1;fader;12.17;56.00;slot 2.5x60.0
+ENV;FAD2;fader;22.51;56.00;slot 2.5x60.0
+ENV;FAD3;fader;32.85;56.00;slot 2.5x60.0
+ENV;FAD4;fader;43.19;56.00;slot 2.5x60.0
+ENV;FAD5;fader;53.53;56.00;slot 2.5x60.0
+ENV;FAD6;fader;63.87;56.00;slot 2.5x60.0
+ENV;FAD7;fader;74.21;56.00;slot 2.5x60.0
+ENV;FAD8;fader;84.56;56.00;slot 2.5x60.0
+ENV;POT1;pot;16.59;109.00;7.0
+ENV;POT2;pot;37.77;109.00;7.0
+ENV;SWI1;switch;104.14;29.00;6.0
+ENV;SWI2;switch;116.98;29.00;6.0
+ENV;SWI3;switch;129.82;29.00;6.0
+ENV;JAC1;jack_in;116.98;83.00;6.0
+ENV;JAC2;jack_in;116.98;97.00;6.0
+ENV;JAC3;jack_in;116.98;111.00;6.0
+ENV;JAC1;jack_out;116.98;131.00;6.0
+ENV;LED1;led;110.88;127.00;3.2
+ENV;JAC2;jack_out;116.98;145.00;6.0
+ENV;LED2;led;110.88;141.00;3.2
+ENV;JAC3;jack_out;116.98;159.00;6.0
+ENV;LED3;led;110.88;155.00;3.2
+ENV;MOU1;mount;7.50;4.00;oblong 5.5x3.2
+ENV;MOU2;mount;134.74;4.00;oblong 5.5x3.2
+ENV;MOU3;mount;7.50;171.00;oblong 5.5x3.2
+ENV;MOU4;mount;134.74;171.00;oblong 5.5x3.2

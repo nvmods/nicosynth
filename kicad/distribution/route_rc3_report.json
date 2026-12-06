@@ -1,0 +1,20 @@
+{
+  "board": "distribution",
+  "size_mm": [
+    100,
+    85
+  ],
+  "footprints": 7,
+  "pads": 180,
+  "nets": 27,
+  "segments_grid": 509,
+  "vias": 8,
+  "unrouted_pads": [],
+  "fanout_failed": [],
+  "clearance_violations": [],
+  "min_near_clearance_mm": null,
+  "copper_layers": 4,
+  "ground_layer_reserved": false,
+  "native_kicad_drc": "NOT RUN",
+  "release": false
+}

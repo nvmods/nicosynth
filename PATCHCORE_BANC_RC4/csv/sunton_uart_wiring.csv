@@ -1,0 +1,5 @@
+Carte;Signal;GPIO;Vers
+Synthé principal;UART1_TX;47;Sunton GPIO17 RX
+Synthé principal;UART1_RX;48;Sunton GPIO18 TX
+Synthé principal;DGND;-;Sunton GND
+Sunton;Alimentation;5V;Branche 5V dédiée

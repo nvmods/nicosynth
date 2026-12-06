@@ -1,0 +1,41 @@
+﻿Panneau;Repere;Type;X_mm;Y_mm;Percage_mm
+CV I/O;POT1;pot;27.82;31.00;7.0
+CV I/O;SWI1;switch;27.82;51.00;6.0
+CV I/O;POT2;pot;27.82;70.00;7.0
+CV I/O;SWI2;switch;27.82;90.00;6.0
+CV I/O;POT3;pot;63.46;31.00;7.0
+CV I/O;SWI3;switch;63.46;51.00;6.0
+CV I/O;POT4;pot;63.46;70.00;7.0
+CV I/O;SWI4;switch;63.46;90.00;6.0
+CV I/O;POT5;pot;99.10;31.00;7.0
+CV I/O;SWI5;switch;99.10;51.00;6.0
+CV I/O;POT6;pot;99.10;70.00;7.0
+CV I/O;SWI6;switch;99.10;90.00;6.0
+CV I/O;POT7;pot;134.74;31.00;7.0
+CV I/O;SWI7;switch;134.74;51.00;6.0
+CV I/O;POT8;pot;134.74;70.00;7.0
+CV I/O;SWI8;switch;134.74;90.00;6.0
+CV I/O;CV_1;cv_physical_in;27.82;111.00;6.0
+CV I/O;JAC1;jack_out;27.82;128.00;6.0
+CV I/O;LED1;led;21.72;124.00;3.2
+CV I/O;JAC1;jack_in;27.82;145.00;6.0
+CV I/O;CV_1;cv_physical_out;27.82;162.00;6.0
+CV I/O;CV_2;cv_physical_in;63.46;111.00;6.0
+CV I/O;JAC2;jack_out;63.46;128.00;6.0
+CV I/O;LED2;led;57.36;124.00;3.2
+CV I/O;JAC2;jack_in;63.46;145.00;6.0
+CV I/O;CV_2;cv_physical_out;63.46;162.00;6.0
+CV I/O;CV_3;cv_physical_in;99.10;111.00;6.0
+CV I/O;JAC3;jack_out;99.10;128.00;6.0
+CV I/O;LED3;led;93.00;124.00;3.2
+CV I/O;JAC3;jack_in;99.10;145.00;6.0
+CV I/O;CV_3;cv_physical_out;99.10;162.00;6.0
+CV I/O;CV_4;cv_physical_in;134.74;111.00;6.0
+CV I/O;JAC4;jack_out;134.74;128.00;6.0
+CV I/O;LED4;led;128.64;124.00;3.2
+CV I/O;JAC4;jack_in;134.74;145.00;6.0
+CV I/O;CV_4;cv_physical_out;134.74;162.00;6.0
+CV I/O;MOU1;mount;7.50;4.00;oblong 5.5x3.2
+CV I/O;MOU2;mount;155.06;4.00;oblong 5.5x3.2
+CV I/O;MOU3;mount;7.50;171.00;oblong 5.5x3.2
+CV I/O;MOU4;mount;155.06;171.00;oblong 5.5x3.2

@@ -1,0 +1,17 @@
+{
+  "board": "usb_launchpad",
+  "components": 10,
+  "pads": 35,
+  "nets": 10,
+  "layers": [
+    "F.Cu",
+    "B.Cu"
+  ],
+  "netlist_mismatches": [],
+  "disconnected_nets": [],
+  "clearance_violations": [],
+  "edge_violations": [],
+  "min_observed_clearance_mm": 0.223,
+  "zone_filled_and_checked": false,
+  "native_drc": false
+}

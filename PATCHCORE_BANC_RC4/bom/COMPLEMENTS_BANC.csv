@@ -1,0 +1,39 @@
+﻿Sous-ensemble;Désignation;Quantité indicative banc;Note / éviter les doublons
+Commandes;Potentiomètres B10K linéaires;24;"12 par façade ; réutiliser les 8 potars nécessaires pour le panneau pas ; pas de doublon"
+Commandes;Poussoirs momentanes / switches bistables;16 positions;"8 par façade, organes amovibles ; choisir types selon profil ; 8 poussoirs requis pour le panneau pas, réutilisables"
+Commandes;Faders B10K 60 mm;4;Une extension réutilisée ENV/LOOP, à la place des potars correspondants
+Patch logique;Jacks mono 3.5 mm;16;"8 par façade, 4 IN + 4 OUT ; couleurs distinctes, déjà symbolisés"
+CV réel;Jacks mono 3.5 mm avec contact normal IN;8;Verts, 4 IN + 4 OUT, déjà symbolisés
+LED;LED 3 mm monochromes;16;8 source + 8 pas, déjà symbolisées
+LED;LED bicolore cathode commune;4;REC/PLAY looper, 8 diodes dans BOM
+Maître;Potar stéréo A10K;1;"Deux pistes = un composant ; pas deux potars"
+Maître;Encodeur EC11 avec poussoir;1;Brochage à figer
+Maître;Poussoirs transport;7;Déjà symbolisés, hors encodeur
+Maître;Interrupteur alimentation DC;1;Calibre selon alimentation réelle, protection en amont
+Maître;Jacks 6.35 mm;3;1 TRS casque, 2 TS ligne, montage mécanique à qualifier
+Maître;Afficheur 4 digits cathode commune;1;Vérifier pinout et courant
+Audio;Module PCM5102A;2;Main + wet looper, VIN / brochage à vérifier
+Audio;Ampli casque à masse commune;1;Pas sortie BTL, niveau/impédance à vérifier
+Looper;Pimoroni PGA2350 A4;1;Module câblé, pas footprint présumé
+Looper;TFT ST7796S 3.5 SPI;1;Révision exacte et logique 3,3 V à qualifier
+Looper;Oscillateur CMOS 12.288 MHz 3.3V;1;Brochage EN et jitter
+Analyseur;Sunton ESP32-8048S070;1;Réutiliser si disponible
+USB;Launchpad Mini MK1/MK2;1;"Réutiliser si disponible ; seulement après validation USB"
+Alimentation;Bloc SELV 12V + protection;1;"Courant à déterminer ; privilégier alimentation de labo limitée au banc"
+Alimentation;Buck 12V vers 5V;1;Modèle 5A candidat, ne pas transiter 5A sur pistes génériques
+Alimentation;Buck 5V vers 3.3V numérique;1;2A candidat
+Alimentation;Régulateur 3.3V faible bruit;1;300mA candidat, bilan de courant à vérifier
+Alimentation;Régulateur local looper 3.3V;1;Selon consommation réelle
+Alimentation;Source symétrique ±12V;1;"Alim de labo pour VCF/LOOP/CVIO ; convertisseur final et faisceaux à qualifier"
+CV;Référence 1.250 V;1;"REF3312 candidat ; vérifier brochage, capacite, précision"
+Câbles;Nappe IDC40 détrompée;1;MASTER J40 vers DIST0 J1
+Câbles;Nappe IDC34 détrompée;2;DIST0 J2/J3 vers TR0/TR1
+Câbles;Fiches IDC40 pour pontage;3;Deux ponts indépendants par fiche
+Câbles;Fiches IDC34 pour pontage;2;Deux ponts indépendants par fiche
+Câbles;Adaptateur patch maître + câble 6 points;1 + 1;Voir CSV banc, connecteurs détrompés
+Câbles;Retour OC deux conducteurs;1;Vers dernière tranche TR1
+Câbles;Nappes façade 20 et 10 points;2 jeux;"3 câbles 10 points et 1 de 20 par façade ; non interchangeables"
+Câbles;Faisceaux modules et extensions;selon CSV;Ne pas réutiliser une nappe RC3 sans contrôle
+Banc;MCU 3.3 V externe (Pico/ESP);1;Pour pilotage SSI2164 indépendant, réutiliser un module déjà disponible
+Banc;USB-UART niveau 3.3V;1;Programmation UART0 du maître
+Banc;Multimètre, scope, générateur et charge électronique;réutiliser;Mesures à courant limité et charge haute impédance, aucune connexion directe secteur

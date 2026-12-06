@@ -1,0 +1,36 @@
+panel_drum fanout failures []
+panel_drum CTRL_RAW0 2 / 2
+panel_drum CTRL_RAW1 2 / 2
+panel_drum CTRL_RAW10 2 / 2
+panel_drum CTRL_RAW11 2 / 2
+panel_drum CTRL_RAW2 2 / 2
+panel_drum CTRL_RAW3 2 / 2
+panel_drum CTRL_RAW4 2 / 2
+panel_drum CTRL_RAW5 2 / 2
+panel_drum CTRL_RAW6 2 / 2
+panel_drum CTRL_RAW7 2 / 2
+panel_drum CTRL_RAW8 2 / 2
+panel_drum CTRL_RAW9 2 / 2
+panel_drum DST38_TIP 2 / 2
+panel_drum DST39_TIP 2 / 2
+panel_drum DST40_TIP 2 / 2
+panel_drum DST41_TIP 2 / 2
+panel_drum LED0 2 / 2
+panel_drum LED1 2 / 2
+panel_drum LED2 2 / 2
+panel_drum LED3 2 / 2
+panel_drum SRC29_TIP 2 / 2
+panel_drum SRC30_TIP 2 / 2
+panel_drum SRC31_TIP 2 / 2
+panel_drum SRC32_TIP 2 / 2
+panel_drum SW0 2 / 2
+panel_drum SW1 2 / 2
+panel_drum SW2 2 / 2
+panel_drum SW3 2 / 2
+panel_drum SW4 2 / 2
+panel_drum SW5 2 / 2
+panel_drum SW6 2 / 2
+panel_drum SW7 2 / 2
+panel_drum +3V3_PATCH 14 / 14
+panel_drum GND 40 / 40
+{"board": "panel_drum", "size_mm": [116.84, 175], "footprints": 36, "pads": 134, "nets": 34, "segments_grid": 378, "vias": 12, "unrouted_pads": [], "fanout_failed": [], "clearance_violations": 0, "min_near_clearance_mm": null, "copper_layers": 2, "ground_layer_reserved": false, "native_kicad_drc": "NOT RUN", "release": false}

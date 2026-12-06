@@ -1,0 +1,11 @@
+PASS profils 0/5
+PASS profils 4/2
+PASS profils 3/6
+PASS profils 7/8
+PASS profils 11/12
+PASS profils 14/15
+PASS profils 13/9
+PASS profils 1/10
+PASS profils 15/14
+PASS 10 ponts de bypass, correspondance netlists RC4
+PASS 13 modèles PCB présents

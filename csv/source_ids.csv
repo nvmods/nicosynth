@@ -1,0 +1,37 @@
+﻿Source;Enum firmware;Tranche;Jack;Type;74HC595;Bit;Étage
+1;Vco1Saw;VCO 1;Saw;Audio;SRC0;0;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+2;Vco1Pulse;VCO 1;Pulse;Audio;SRC0;1;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+3;Vco2Saw;VCO 2;Saw;Audio;SRC0;2;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+4;Vco2Pulse;VCO 2;Pulse;Audio;SRC0;3;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+5;Noise;MIX;Noise;Audio;SRC0;4;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+6;VcfOut;VCF;VCF;Audio;SRC0;5;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+7;VcaOut;VCA;VCA;Audio;SRC0;6;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+8;DriveOut;VCF;Drive;Audio;SRC0;7;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+9;FxOut;FX;FX;Audio;SRC1;0;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+10;EnvVcf;ENV;Env VCF;Modulation;SRC1;1;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+11;EnvVca;ENV;Env VCA;Modulation;SRC1;2;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+12;Lfo1;LFO;LFO 1;Modulation;SRC1;3;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+13;Lfo2;LFO;LFO 2;Modulation;SRC1;4;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+14;SeqCv;SEQ A;Seq CV;Modulation;SRC1;5;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+15;SeqGate;SEQ A;Seq Gate;Gate;SRC1;6;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+16;Velocity;ENV;Velocity;Modulation;SRC1;7;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+17;Vco1Sub;VCO 1;Sub;Audio;SRC2;0;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+18;MixOut;MIX;Mix;Audio;SRC2;1;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+19;SampleHold;RANDOM;S&H;Modulation;SRC2;2;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+20;RandomOut;RANDOM;Random;Modulation;SRC2;3;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+21;SlewOut;RANDOM;Slew;Modulation;SRC2;4;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+22;AttenAOut;UTIL;Att A;Modulation;SRC2;5;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+23;AttenBOut;UTIL;Att B;Modulation;SRC2;6;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+24;CvMixOut;UTIL;CV Mix;Modulation;SRC2;7;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+25;SeqCv2;SEQ B;CV 2;Modulation;SRC3;0;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+26;SeqGate2;SEQ B;Gate 2;Gate;SRC3;1;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+27;SeqAccent;SEQ B;Accent;Gate;SRC3;2;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+28;ClockOut;SEQ A;Clock;Gate;SRC3;3;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+29;KickOut;DRUM;Kick;Audio;SRC3;4;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+30;SnareOut;DRUM;Snare;Audio;SRC3;5;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+31;HatsOut;DRUM;Hats;Audio;SRC3;6;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+32;PercOut;DRUM;Perc;Audio;SRC3;7;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+33;CvInA;CV I/O;CV In A;Modulation;SRC4;0;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+34;CvInB;CV I/O;CV In B;Modulation;SRC4;1;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+35;CvInC;CV I/O;CV In C;Modulation;SRC4;2;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP
+36;CvInD;CV I/O;CV In D;Modulation;SRC4;3;74HC595 -> 2N7002 open-drain -> 1 kΩ -> TIP

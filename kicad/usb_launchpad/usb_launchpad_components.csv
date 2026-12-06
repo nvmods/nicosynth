@@ -1,0 +1,11 @@
+﻿Reference;Symbol;Value;Footprint
+J1;Conn_01x06;Depuis fond de panier;Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+U1;TPS2051B;TPS2051B;Package_TO_SOT_SMD:SOT-23-5
+R1;R;100k;Resistor_SMD:R_0805_2012Metric
+C1;C;100nF;Capacitor_SMD:C_0805_2012Metric
+C2;C;100nF;Capacitor_SMD:C_0805_2012Metric
+C3;CP;120uF 10V low-ESR;Capacitor_SMD:CP_Elec_5x5.8
+U2;USBLC6-2SC6;USBLC6-2SC6;Package_TO_SOT_SMD:SOT-23-6
+J2;USB_A_Host;USB-A HOST LAUNCHPAD;PATCHCORE:PATCHCORE_USB_A
+R2;R;1M;Resistor_SMD:R_0805_2012Metric
+C4;C;1nF;Capacitor_SMD:C_0805_2012Metric

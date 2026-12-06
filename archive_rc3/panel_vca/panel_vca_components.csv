@@ -1,0 +1,16 @@
+﻿Reference;Symbol;Value;Footprint
+RV1;RC3_Term_3;Gain B10K terminals;PATCHCORE:PATCHCORE_Terminal_3
+RV2;RC3_Term_3;CV Amt B10K terminals;PATCHCORE:PATCHCORE_Terminal_3
+RV3;RC3_Term_3;Offset B10K terminals;PATCHCORE:PATCHCORE_Terminal_3
+SW1;RC3_Term_2;Lin / Exp;PATCHCORE:PATCHCORE_Terminal_2
+SW2;RC3_Term_2;Drive;PATCHCORE:PATCHCORE_Terminal_2
+SW3;RC3_Term_2;Bypass;PATCHCORE:PATCHCORE_Terminal_2
+J1;RC3_Conn_20;TR6 J3;Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical
+J2;RC3_Conn_10;TR6 J4;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical
+J3;RC3_Conn_6;MATRIX J206;Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+JI1;RC3_Jack;Audio;PATCHCORE:PATCHCORE_PJ301M12
+JI2;RC3_Jack;CV;PATCHCORE:PATCHCORE_PJ301M12
+JI3;RC3_Jack;Gain CV;PATCHCORE:PATCHCORE_PJ301M12
+JO1;RC3_Jack;SRC07_TIP;PATCHCORE:PATCHCORE_PJ301M12
+J4;RC3_Conn_10;TR6 J5;Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical
+DOUT1;RC3_LED;Source LED 1;PATCHCORE:PATCHCORE_LED3

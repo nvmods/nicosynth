@@ -1,0 +1,21 @@
+panel_mix fanout failures []
+panel_mix CTRL_RAW0 2 / 2
+panel_mix CTRL_RAW1 2 / 2
+panel_mix CTRL_RAW2 2 / 2
+panel_mix CTRL_RAW3 2 / 2
+panel_mix CTRL_RAW4 2 / 2
+panel_mix CTRL_RAW5 2 / 2
+panel_mix CTRL_RAW6 2 / 2
+panel_mix DST19_TIP 2 / 2
+panel_mix DST20_TIP 2 / 2
+panel_mix DST21_TIP 2 / 2
+panel_mix LED0 2 / 2
+panel_mix LED1 2 / 2
+panel_mix SRC05_TIP 2 / 2
+panel_mix SRC18_TIP 2 / 2
+panel_mix SW0 2 / 2
+panel_mix SW1 2 / 2
+panel_mix SW2 2 / 2
+panel_mix +3V3_PATCH 9 / 9
+panel_mix GND 25 / 25
+{"board": "panel_mix", "size_mm": [76.2, 175], "footprints": 21, "pads": 93, "nets": 19, "segments_grid": 224, "vias": 9, "unrouted_pads": [], "fanout_failed": [], "clearance_violations": 0, "min_near_clearance_mm": null, "copper_layers": 2, "ground_layer_reserved": false, "native_kicad_drc": "NOT RUN", "release": false}

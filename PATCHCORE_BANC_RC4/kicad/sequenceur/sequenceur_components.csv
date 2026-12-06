@@ -1,0 +1,11 @@
+﻿Reference;Symbol;Value;Footprint
+J1;Conn_01x05;Depuis fond de panier;Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical
+U1;74AHCT125;74AHCT125;Package_SO:SOIC-14_3.9x8.7mm_P1.27mm
+C1;C;100nF;Capacitor_SMD:C_0805_2012Metric
+U2;MAX7219;MAX7219;Package_DIP:DIP-24_W7.62mm
+RSET;R;28.0k 1%;Resistor_SMD:R_0805_2012Metric
+C2;C;100nF;Capacitor_SMD:C_0805_2012Metric
+C3;CP;10uF;Capacitor_SMD:CP_Elec_5x5.8
+J2;Conn_01x10;LED de pas 1-8 (vers SEQ A);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical
+J3;Conn_01x10;LED de pas 9-16 (vers SEQ B);Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical
+J4;Conn_Display_7Seg;Afficheur 4 digits cathode commune;Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical

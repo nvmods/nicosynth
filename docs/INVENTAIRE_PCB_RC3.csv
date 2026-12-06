@@ -1,0 +1,26 @@
+﻿Carte;Multiplicité;Couches;Largeur mm;Hauteur mm;Pastilles;Réseaux;Écarts netlist;Réseaux disjoints;Écarts cuivre;Écarts bord;DRC natif;Libération
+backplane;1;4;240;225;872;118;0;0;0;0;NON EXÉCUTÉ;NON
+carte_analogique;1;4;85;65;228;50;0;0;0;0;NON EXÉCUTÉ;NON
+cvio;1;4;90;85;204;43;0;0;0;0;NON EXÉCUTÉ;NON
+facade_patch;1;4;266;233;1144;248;0;0;0;0;NON EXÉCUTÉ;NON
+face_maitre;1;2;112;76;106;42;0;0;0;0;NON EXÉCUTÉ;NON
+looper_rp2350;1;4;120;85;194;56;0;0;0;0;NON EXÉCUTÉ;NON
+panel_cvio;1;2;162.56;175;170;38;0;0;0;0;NON EXÉCUTÉ;NON
+panel_drum;1;2;116.84;175;134;34;0;0;0;0;NON EXÉCUTÉ;NON
+panel_env;1;2;142.24;175;108;24;0;0;0;0;NON EXÉCUTÉ;NON
+panel_fx;1;2;60.96;175;82;15;0;0;0;0;NON EXÉCUTÉ;NON
+panel_lfo;1;2;76.2;175;96;20;0;0;0;0;NON EXÉCUTÉ;NON
+panel_loop;1;2;182.88;175;88;22;0;0;0;0;NON EXÉCUTÉ;NON
+panel_mix;1;2;76.2;175;93;19;0;0;0;0;NON EXÉCUTÉ;NON
+panel_rhythm;1;2;86.36;175;96;25;0;0;0;0;NON EXÉCUTÉ;NON
+panel_rnd;1;2;76.2;175;90;18;0;0;0;0;NON EXÉCUTÉ;NON
+panel_seqa;1;4;152.4;175;147;39;0;0;0;0;NON EXÉCUTÉ;NON
+panel_seqb;1;4;152.4;175;147;39;0;0;0;0;NON EXÉCUTÉ;NON
+panel_util;1;2;76.2;175;94;19;0;0;0;0;NON EXÉCUTÉ;NON
+panel_vca;1;2;60.96;175;75;13;0;0;0;0;NON EXÉCUTÉ;NON
+panel_vcf;1;2;76.2;175;96;20;0;0;0;0;NON EXÉCUTÉ;NON
+panel_vco1;1;2;86.36;175;105;23;0;0;0;0;NON EXÉCUTÉ;NON
+panel_vco2;1;2;76.2;175;99;21;0;0;0;0;NON EXÉCUTÉ;NON
+sequenceur;1;4;78;43;83;25;0;0;0;0;NON EXÉCUTÉ;NON
+tranche;16;4;91;99;294;82;0;0;0;0;NON EXÉCUTÉ;NON
+usb_launchpad;1;2;52;35;35;10;0;0;0;0;NON EXÉCUTÉ;NON

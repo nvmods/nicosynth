@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="193.040mm" height="175.000mm" viewBox="0 0 193.040 175.000">
+<rect width="193.040" height="175.000" fill="#1c2026"/>
+<rect x="0.2" y="0.2" width="192.640" height="174.600" fill="none" stroke="#39414b" stroke-width="0.4"/>
+<text x="96.520" y="9.000" font-family="DejaVu Sans" font-size="3.60" fill="#e8e6e1" text-anchor="middle" font-weight="bold" letter-spacing="0.40">MASTER</text>
+<text x="96.520" y="13.200" font-family="DejaVu Sans" font-size="2.10" fill="#8a929c" text-anchor="middle" font-weight="normal" letter-spacing="0.20">Écran, transport, sortie, USB Host</text>
+<line x1="4.000" y1="15.600" x2="189.040" y2="15.600" stroke="#39414b" stroke-width="0.40"/>
+<rect x="19.420" y="20.000" width="154.200" height="85.900" rx="1.50" fill="#0a0d11" stroke="#4a5361" stroke-width="0.50"/>
+<rect x="16.920" y="17.500" width="159.200" height="90.900" rx="2.00" fill="none" stroke="#8a929c" stroke-width="0.30"/>
+<text x="96.520" y="62.950" font-family="DejaVu Sans" font-size="3.20" fill="#39414b" text-anchor="middle" font-weight="bold" letter-spacing="0.50">SUNTON 7″  800 x 480</text>
+<text x="19.420" y="17.000" font-family="DejaVu Sans" font-size="1.60" fill="#8a929c" text-anchor="start" font-weight="normal" letter-spacing="0.00">Decoupe 154,2 x 85,9 mm</text>
+<rect x="6.000" y="113.900" width="50.000" height="19.000" rx="1.20" fill="#0a0d11" stroke="#e0a33c" stroke-width="0.40"/>
+<text x="31.000" y="125.800" font-family="DejaVu Sans" font-size="7.00" fill="#3a2a12" text-anchor="middle" font-weight="bold" letter-spacing="0.60">8.8.8.8.</text>
+<text x="31.000" y="136.900" font-family="DejaVu Sans" font-size="1.80" fill="#e0a33c" text-anchor="middle" font-weight="bold" letter-spacing="0.10">BPM / PATTERN / PAGE</text>
+<circle cx="74.000" cy="123.400" r="7.000" fill="#2a3038" stroke="#cfd4da" stroke-width="0.35"/>
+<circle cx="74.000" cy="123.400" r="3.500" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<line x1="74.000" y1="116.400" x2="74.000" y2="118.200" stroke="#cfd4da" stroke-width="0.50"/>
+<line x1="68.272" y1="129.128" x2="67.565" y2="129.835" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="65.900" y1="123.400" x2="64.900" y2="123.400" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="68.272" y1="117.672" x2="67.565" y2="116.965" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="74.000" y1="115.300" x2="74.000" y2="114.300" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="79.728" y1="117.672" x2="80.435" y2="116.965" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="82.100" y1="123.400" x2="83.100" y2="123.400" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="79.728" y1="129.128" x2="80.435" y2="129.835" stroke="#8a929c" stroke-width="0.25"/>
+<text x="74.000" y="113.000" font-family="DejaVu Sans" font-size="2.20" fill="#cfd4da" text-anchor="middle" font-weight="bold" letter-spacing="0.15">NAV</text>
+<text x="74.000" y="135.800" font-family="DejaVu Sans" font-size="1.60" fill="#8a929c" text-anchor="middle" font-weight="normal" letter-spacing="0.00">PUSH = VALIDER</text>
+<circle cx="95.000" cy="123.400" r="3.900" fill="#2a3038" stroke="#9aa4b0" stroke-width="0.35"/>
+<circle cx="95.000" cy="123.400" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="95.000" y="118.000" font-family="DejaVu Sans" font-size="1.95" fill="#9aa4b0" text-anchor="middle" font-weight="bold" letter-spacing="0.10">RUN</text>
+<circle cx="109.000" cy="123.400" r="3.900" fill="#2a3038" stroke="#9aa4b0" stroke-width="0.35"/>
+<circle cx="109.000" cy="123.400" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="109.000" y="118.000" font-family="DejaVu Sans" font-size="1.95" fill="#9aa4b0" text-anchor="middle" font-weight="bold" letter-spacing="0.10">STOP</text>
+<circle cx="123.000" cy="123.400" r="3.900" fill="#2a3038" stroke="#9aa4b0" stroke-width="0.35"/>
+<circle cx="123.000" cy="123.400" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="123.000" y="118.000" font-family="DejaVu Sans" font-size="1.95" fill="#9aa4b0" text-anchor="middle" font-weight="bold" letter-spacing="0.10">REC</text>
+<circle cx="137.000" cy="123.400" r="3.900" fill="#2a3038" stroke="#9aa4b0" stroke-width="0.35"/>
+<circle cx="137.000" cy="123.400" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="137.000" y="118.000" font-family="DejaVu Sans" font-size="1.95" fill="#9aa4b0" text-anchor="middle" font-weight="bold" letter-spacing="0.10">PAGE</text>
+<circle cx="151.000" cy="123.400" r="3.900" fill="#2a3038" stroke="#9aa4b0" stroke-width="0.35"/>
+<circle cx="151.000" cy="123.400" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="151.000" y="118.000" font-family="DejaVu Sans" font-size="1.95" fill="#9aa4b0" text-anchor="middle" font-weight="bold" letter-spacing="0.10">SHIFT</text>
+<circle cx="165.000" cy="123.400" r="3.900" fill="#2a3038" stroke="#9aa4b0" stroke-width="0.35"/>
+<circle cx="165.000" cy="123.400" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="165.000" y="118.000" font-family="DejaVu Sans" font-size="1.95" fill="#9aa4b0" text-anchor="middle" font-weight="bold" letter-spacing="0.10">F1</text>
+<circle cx="179.000" cy="123.400" r="3.900" fill="#2a3038" stroke="#9aa4b0" stroke-width="0.35"/>
+<circle cx="179.000" cy="123.400" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="179.000" y="118.000" font-family="DejaVu Sans" font-size="1.95" fill="#9aa4b0" text-anchor="middle" font-weight="bold" letter-spacing="0.10">F2</text>
+<text x="95.000" y="134.400" font-family="DejaVu Sans" font-size="1.60" fill="#8a929c" text-anchor="start" font-weight="normal" letter-spacing="0.00">Bits 1 a 7 du registre 74HC165 UI du fond de panier</text>
+<circle cx="20.000" cy="154.900" r="7.000" fill="#2a3038" stroke="#cfd4da" stroke-width="0.35"/>
+<circle cx="20.000" cy="154.900" r="3.500" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<line x1="20.000" y1="147.900" x2="20.000" y2="149.700" stroke="#cfd4da" stroke-width="0.50"/>
+<line x1="14.272" y1="160.628" x2="13.565" y2="161.335" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="11.900" y1="154.900" x2="10.900" y2="154.900" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="14.272" y1="149.172" x2="13.565" y2="148.465" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="20.000" y1="146.800" x2="20.000" y2="145.800" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="25.728" y1="149.172" x2="26.435" y2="148.465" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="28.100" y1="154.900" x2="29.100" y2="154.900" stroke="#8a929c" stroke-width="0.25"/>
+<line x1="25.728" y1="160.628" x2="26.435" y2="161.335" stroke="#8a929c" stroke-width="0.25"/>
+<text x="20.000" y="144.500" font-family="DejaVu Sans" font-size="2.20" fill="#cfd4da" text-anchor="middle" font-weight="bold" letter-spacing="0.15">VOLUME</text>
+<text x="20.000" y="167.300" font-family="DejaVu Sans" font-size="1.60" fill="#8a929c" text-anchor="middle" font-weight="normal" letter-spacing="0.00">ATTENUATION PASSIVE</text>
+<circle cx="50.000" cy="154.900" r="6.000" fill="#15191e" stroke="#cfd4da" stroke-width="0.45"/>
+<circle cx="50.000" cy="154.900" r="3.250" fill="#05070a" stroke="none" stroke-width="0.25"/>
+<text x="50.000" y="164.300" font-family="DejaVu Sans" font-size="2.00" fill="#cfd4da" text-anchor="middle" font-weight="bold" letter-spacing="0.10">CASQUE</text>
+<circle cx="76.000" cy="154.900" r="6.000" fill="#15191e" stroke="#e0a33c" stroke-width="0.45"/>
+<circle cx="76.000" cy="154.900" r="3.250" fill="#05070a" stroke="none" stroke-width="0.25"/>
+<text x="76.000" y="164.300" font-family="DejaVu Sans" font-size="2.00" fill="#e0a33c" text-anchor="middle" font-weight="bold" letter-spacing="0.10">OUT L</text>
+<circle cx="100.000" cy="154.900" r="6.000" fill="#15191e" stroke="#e0a33c" stroke-width="0.45"/>
+<circle cx="100.000" cy="154.900" r="3.250" fill="#05070a" stroke="none" stroke-width="0.25"/>
+<text x="100.000" y="164.300" font-family="DejaVu Sans" font-size="2.00" fill="#e0a33c" text-anchor="middle" font-weight="bold" letter-spacing="0.10">OUT R</text>
+<text x="76.000" y="167.700" font-family="DejaVu Sans" font-size="1.60" fill="#8a929c" text-anchor="middle" font-weight="normal" letter-spacing="0.00">Prises APRES le volume</text>
+<circle cx="135.000" cy="154.900" r="3.900" fill="#2a3038" stroke="#9aa4b0" stroke-width="0.35"/>
+<circle cx="135.000" cy="154.900" r="3.000" fill="none" stroke="#8a929c" stroke-width="0.20" stroke-dasharray="0.6 0.6"/>
+<text x="135.000" y="149.500" font-family="DejaVu Sans" font-size="1.95" fill="#9aa4b0" text-anchor="middle" font-weight="bold" letter-spacing="0.10">POWER</text>
+<circle cx="152.000" cy="154.900" r="1.600" fill="#3a4450" stroke="#8a929c" stroke-width="0.20"/>
+<text x="152.000" y="161.500" font-family="DejaVu Sans" font-size="1.70" fill="#8a929c" text-anchor="middle" font-weight="normal" letter-spacing="0.00">ON</text>
+<rect x="169.750" y="151.300" width="14.500" height="7.200" rx="0.80" fill="#090c10" stroke="#4aa3c7" stroke-width="0.45"/>
+<text x="177.000" y="164.300" font-family="DejaVu Sans" font-size="1.80" fill="#4aa3c7" text-anchor="middle" font-weight="bold" letter-spacing="0.10">LAUNCHPAD</text>
+<text x="96.520" y="172.400" font-family="DejaVu Sans" font-size="1.80" fill="#5d6670" text-anchor="middle" font-weight="normal" letter-spacing="0.00">38 HP  ·  193.0 x 175.0 mm  ·  aucune carte tranche</text>
+<rect x="4.750" y="2.400" width="5.5" height="3.2" rx="1.6" fill="none" stroke="#8a929c" stroke-width="0.25"/>
+<rect x="182.790" y="2.400" width="5.5" height="3.2" rx="1.6" fill="none" stroke="#8a929c" stroke-width="0.25"/>
+<rect x="4.750" y="169.400" width="5.5" height="3.2" rx="1.6" fill="none" stroke="#8a929c" stroke-width="0.25"/>
+<rect x="182.790" y="169.400" width="5.5" height="3.2" rx="1.6" fill="none" stroke="#8a929c" stroke-width="0.25"/>
+</svg>

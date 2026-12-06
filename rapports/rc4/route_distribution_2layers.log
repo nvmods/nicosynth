@@ -1,0 +1,29 @@
+distribution fanout failures []
+distribution LED_OUT 2 / 2
+distribution SW_OUT 2 / 2
+distribution SPI_MOSI 5 / 5
+distribution SPI_MISO 5 / 5
+distribution SPI_SCLK 1 / 5
+distribution GND 68 / 68
+distribution 3V3A 2 / 11
+distribution 3V3D 2 / 7
+distribution MUX_S0 5 / 5
+distribution MUX_S1 5 / 5
+distribution MUX_S2 5 / 5
+distribution MUX_S3 5 / 5
+distribution SHIFT_CLK 5 / 5
+distribution SHIFT_LATCH 5 / 5
+distribution SHIFT_PL_N 5 / 5
+distribution CS0 1 / 2
+distribution CS1 2 / 2
+distribution CS2 1 / 2
+distribution CS3 2 / 2
+distribution LED_1 1 / 2
+distribution LED_2 2 / 2
+distribution LED_3 2 / 2
+distribution LED_IN 2 / 2
+distribution SW_1 1 / 2
+distribution SW_2 2 / 2
+distribution SW_3 2 / 2
+distribution SW_IN 1 / 2
+{"board": "distribution", "size_mm": [100, 85], "footprints": 7, "pads": 180, "nets": 27, "segments_grid": 573, "vias": 49, "unrouted_pads": [["SPI_SCLK", "J2", 5], ["SPI_SCLK", "J3", 5], ["SPI_SCLK", "J4", 5], ["SPI_SCLK", "J5", 5], ["3V3A", "J2", 31], ["3V3A", "J2", 33], ["3V3A", "J3", 31], ["3V3A", "J3", 33], ["3V3A", "J4", 31], ["3V3A", "J4", 33], ["3V3A", "C2", 1], ["3V3A", "J5", 31], ["3V3A", "J5", 33], ["3V3D", "J2", 29], ["3V3D", "C1", 1], ["3V3D", "J3", 29], ["3V3D", "J4", 29], ["3V3D", "J5", 29], ["CS0", "J2", 11], ["CS2", "J4", 11], ["LED_1", "J3", 26], ["SW_1", "J3", 22], ["SW_IN", "J5", 21]], "fanout_failed": [], "clearance_violations": 0, "min_near_clearance_mm": null, "copper_layers": 2, "ground_layer_reserved": false, "native_kicad_drc": "NOT RUN", "release": false}

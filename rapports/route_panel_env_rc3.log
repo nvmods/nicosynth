@@ -1,0 +1,26 @@
+panel_env fanout failures []
+panel_env CTRL_RAW0 2 / 2
+panel_env CTRL_RAW1 2 / 2
+panel_env CTRL_RAW2 2 / 2
+panel_env CTRL_RAW3 2 / 2
+panel_env CTRL_RAW4 2 / 2
+panel_env CTRL_RAW5 2 / 2
+panel_env CTRL_RAW6 2 / 2
+panel_env CTRL_RAW7 2 / 2
+panel_env CTRL_RAW8 2 / 2
+panel_env CTRL_RAW9 2 / 2
+panel_env DST12_TIP 2 / 2
+panel_env DST13_TIP 2 / 2
+panel_env DST14_TIP 2 / 2
+panel_env LED0 2 / 2
+panel_env LED1 2 / 2
+panel_env LED2 2 / 2
+panel_env SRC10_TIP 2 / 2
+panel_env SRC11_TIP 2 / 2
+panel_env SRC16_TIP 2 / 2
+panel_env SW0 2 / 2
+panel_env SW1 2 / 2
+panel_env SW2 2 / 2
+panel_env +3V3_PATCH 12 / 12
+panel_env GND 30 / 30
+{"board": "panel_env", "size_mm": [142.24, 175], "footprints": 26, "pads": 108, "nets": 24, "segments_grid": 262, "vias": 7, "unrouted_pads": [], "fanout_failed": [], "clearance_violations": 0, "min_near_clearance_mm": null, "copper_layers": 2, "ground_layer_reserved": false, "native_kicad_drc": "NOT RUN", "release": false}

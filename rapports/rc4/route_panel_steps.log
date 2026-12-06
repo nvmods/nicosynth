@@ -1,0 +1,29 @@
+panel_steps fanout failures []
+panel_steps BTN0 2 / 2
+panel_steps BTN1 2 / 2
+panel_steps BTN2 2 / 2
+panel_steps BTN3 2 / 2
+panel_steps BTN4 2 / 2
+panel_steps BTN5 2 / 2
+panel_steps BTN6 2 / 2
+panel_steps BTN7 2 / 2
+panel_steps SEG0 2 / 2
+panel_steps SEG1 2 / 2
+panel_steps SEG2 2 / 2
+panel_steps SEG3 2 / 2
+panel_steps SEG4 2 / 2
+panel_steps SEG5 2 / 2
+panel_steps SEG6 2 / 2
+panel_steps SEG7 2 / 2
+panel_steps STEP0 2 / 2
+panel_steps STEP1 2 / 2
+panel_steps STEP2 2 / 2
+panel_steps STEP3 2 / 2
+panel_steps STEP4 2 / 2
+panel_steps STEP5 2 / 2
+panel_steps STEP6 2 / 2
+panel_steps STEP7 2 / 2
+panel_steps DIG 10 / 10
+panel_steps 3V3A 16 / 16
+panel_steps GND 32 / 32
+{"board": "panel_steps", "size_mm": [100, 90], "footprints": 41, "pads": 106, "nets": 27, "segments_grid": 232, "vias": 6, "unrouted_pads": [], "fanout_failed": [], "clearance_violations": 0, "min_near_clearance_mm": null, "copper_layers": 2, "ground_layer_reserved": false, "native_kicad_drc": "NOT RUN", "release": false}

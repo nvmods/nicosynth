@@ -1,0 +1,14 @@
+﻿PCB;Largeur mm;Hauteur mm;Couches;Quantité machine;Lot indicatif;Pastilles;Réseaux;Erreurs contrôle Python;Statut
+tranche;100.0;100.0;4;16;20;424;108;0;NON LIBERE
+panel_universel;100.0;100.0;2;16;20;134;34;0;NON LIBERE
+distribution;100.0;85.0;4;4;5;180;27;0;NON LIBERE
+panel_faders;90.0;85.0;2;3;5;24;6;0;NON LIBERE
+panel_steps;100.0;90.0;2;2;5;106;27;0;NON LIBERE
+panel_cv_reel;90.0;72.0;2;1;5;48;9;0;NON LIBERE
+backplane;185.0;165.0;4;1;5;488;93;0;NON LIBERE
+carte_analogique;85.0;65.0;4;1;5;228;50;0;NON LIBERE
+cvio;90.0;85.0;4;1;5;204;43;0;NON LIBERE
+looper_rp2350;120.0;85.0;4;1;5;194;56;0;NON LIBERE
+usb_launchpad;52.0;35.0;2;1;5;35;10;0;NON LIBERE
+face_maitre;112.0;76.0;2;1;5;106;42;0;NON LIBERE
+sequenceur;78.0;43.0;4;1;5;83;25;0;NON LIBERE

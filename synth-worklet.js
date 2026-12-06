@@ -1,9 +1,16 @@
 /*
- * Jumeau numérique Synthé V4.4.2
+ * Jumeau numérique PATCHCORE RC4.1
  * Moteur AudioWorklet inspiré du firmware ESP32-S3 fourni dans le projet.
  * Le moteur ne dépend d'aucune bibliothèque externe.
  */
 
+const SOURCE_TYPES = Object.freeze({"Vco1Saw": "Audio", "Vco1Pulse": "Audio", "Vco2Saw": "Audio", "Vco2Pulse": "Audio", "Noise": "Audio", "VcfOut": "Audio", "VcaOut": "Audio", "DriveOut": "Audio", "FxOut": "Audio", "EnvVcf": "Modulation", "EnvVca": "Modulation", "Lfo1": "Modulation", "Lfo2": "Modulation", "SeqCv": "Modulation", "SeqGate": "Gate", "Velocity": "Modulation", "Vco1Sub": "Audio", "MixOut": "Audio", "SampleHold": "Modulation", "RandomOut": "Modulation", "SlewOut": "Modulation", "AttenAOut": "Modulation", "AttenBOut": "Modulation", "CvMixOut": "Modulation", "SeqCv2": "Modulation", "SeqGate2": "Gate", "SeqAccent": "Gate", "ClockOut": "Gate", "KickOut": "Audio", "SnareOut": "Audio", "HatsOut": "Audio", "PercOut": "Audio", "CvInA": "Modulation", "CvInB": "Modulation", "CvInC": "Modulation", "CvInD": "Modulation"});
+const DEST_TYPES = Object.freeze({"Vco1PitchMod": "Modulation", "Vco1PwmMod": "Modulation", "Vco1FmMod": "AnySignal", "Vco1SyncIn": "GateOrAudio", "Vco2PitchMod": "Modulation", "Vco2PwmMod": "Modulation", "Vco2FmMod": "AnySignal", "Vco2SyncIn": "GateOrAudio", "VcfAudioIn": "Audio", "VcfCutoffMod": "Modulation", "VcfResonanceMod": "Modulation", "VcfDriveMod": "Modulation", "EnvGateIn": "Gate", "EnvRetrigIn": "Gate", "EnvVelocityIn": "Modulation", "Lfo1RateMod": "Modulation", "Lfo2RateMod": "Modulation", "LfoResetIn": "Gate", "LfoClockIn": "Gate", "MixInputA": "Audio", "MixInputB": "Audio", "MixInputC": "Audio", "VcaAudioIn": "Audio", "VcaCvIn": "Modulation", "VcaGainCv": "Modulation", "SeqClockIn": "Gate", "SeqResetIn": "Gate", "SeqTransposeIn": "Modulation", "SeqLenCv": "Modulation", "SeqSlideCv": "Modulation", "SeqTranspose2In": "Modulation", "FxAudioIn": "Audio", "DelayTimeMod": "Modulation", "DelayFeedbackMod": "Modulation", "ChorusDepthMod": "Modulation", "RndTrigIn": "Gate", "RndSampleIn": "AnySignal", "RndSlewIn": "Modulation", "DrumKickTrig": "Gate", "DrumSnareTrig": "Gate", "DrumHatTrig": "Gate", "DrumPercTrig": "Gate", "EucClockIn": "Gate", "EucResetIn": "Gate", "EucFillCv": "Modulation", "LoopRecTrig": "Gate", "LoopPlayTrig": "Gate", "LoopOverdubTrig": "Gate", "LoopClearTrig": "Gate", "CvOutSrcA": "AnySignal", "CvOutSrcB": "AnySignal", "CvOutSrcC": "AnySignal", "CvOutSrcD": "AnySignal", "UtilAttenAIn": "AnySignal", "UtilAttenBIn": "AnySignal", "UtilMixAIn": "Modulation", "UtilMixBIn": "Modulation"});
+const compatibleRoute = (d,s) => !!DEST_TYPES[d] && (s === "None" || (!!SOURCE_TYPES[s] && (DEST_TYPES[d] === "AnySignal" || DEST_TYPES[d] === SOURCE_TYPES[s] || (DEST_TYPES[d] === "GateOrAudio" && ["Gate","Audio"].includes(SOURCE_TYPES[s])))));
+const cppRound = x => Math.sign(x)*Math.floor(Math.abs(x)+.5);
+const finite01 = (v, fallback) => Number.isFinite(Number(v)) ? clamp(Number(v)) : fallback;
+const cvInput = (raw,gain,attenuate,quantize) => { let v=clamp((clamp(raw)-.5)*2.2*clamp(gain)*2*(attenuate?.5:1),-1,1); return quantize?cppRound(v*60)/60:v; };
+const cvOutput = (signal,offset,unipolar) => {const normalized=clamp(signal+bipolar(offset),unipolar?0:-1,1); const code=cppRound((normalized*.5+.5)*4000);return {normalized,code,volts:code*.0025-5}; };
 const TAU = Math.PI * 2;
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const bipolar = (x) => x * 2 - 1;
@@ -234,15 +241,15 @@ class Sequencer {
     this.cursor = 0; this.direction = 1; this.phase = 0; this.running = true;
     this.para = false; this.resetReq = false; this.prevGate = false;
     this.clockIn = new GateDetect(); this.resetIn = new GateDetect();
-    this.sinceEdge = 0; this.clockPeriod = sr * 0.125; this.clockPulse = 0;
-    this.glide = new Slew(110); this.glide2 = new Slew(110);
+    this.sinceEdge = 0; this.clockPeriod = 0; this.clockPulse = 0;
+    this.glide = new Slew(0); this.glide2 = new Slew(0); this.rng = new Rng();
   }
   length(lenCv = 0) {
     const raw = clamp(this.p.SeqLength + lenCv * 0.25);
     return clamp(Math.floor(raw * 15 + 1.5), 1, 16);
   }
   directionMode() { return Math.min(3, Math.floor(clamp(this.p.SeqDirection) * 4)); }
-  stepSemi(index, transpose) { return Math.round(this.p[`SeqStep${index + 1}`] * 36) + Math.round(transpose * 12); }
+  stepSemi(index, transpose) { return Math.round(this.p[`SeqStep${index + 1}`] * 36) + cppRound(transpose * 12); }
   hz(semi) { return 55 * Math.pow(2, semi / 12); }
   advance(c, len, dir) {
     if (dir === 0) return (c + 1) % len;
@@ -253,7 +260,7 @@ class Sequencer {
       if (c + this.direction < 0) { this.direction = 1; return c + 1; }
       return c + this.direction;
     }
-    return Math.floor(Math.random() * len) % len;
+    return Math.floor(this.rng.uni() * len) % len;
   }
   tick(extClock, clocked, extReset, transpose, transpose2, lenCv = 0, slideCv = 0) {
     const len = this.length(lenCv);
@@ -310,7 +317,7 @@ const DEFAULT_PARAMS = {
   Cutoff:.42,Resonance:.22,FilterEnvAmount:.48,Drive:.12,Keytrack:.35,FilterMorph:0,
   VcfA:.02,VcfD:.22,VcfS:.18,VcfR:.22,VcaA:.01,VcaD:.15,VcaS:.65,VcaR:.18,VelToVcf:.18,VelToVca:.2,
   Lfo1Rate:.12,Lfo1ToPitch:.02,Lfo1ToFilter:.06,Lfo2Rate:.08,Lfo2ToPitch:0,Lfo2ToFilter:.03,
-  NoiseLevel:.02,ExtLevel:.1,Master:.72,ChorusAmount:.12,DelayMix:.14,FilterDryWet:1,ChorusSend:1,DelaySend:1,
+  NoiseLevel:.02,ExtLevel:.1,Master:.72,ChorusAmount:.12,DelayMix:.14,FilterDryWet:1,ChorusSend:.4,DelaySend:.5,
   DelayTime:.26,DelayFeedback:.24,ChorusRate:.18,ChorusDepth:.34,Tempo:.35,Swing:.5,GateLength:.5,
   SeqStep1:.20,SeqStep2:.26,SeqStep3:.32,SeqStep4:.38,SeqStep5:.44,SeqStep6:.32,SeqStep7:.26,SeqStep8:.14,
   SeqStep9:.20,SeqStep10:.26,SeqStep11:.32,SeqStep12:.38,SeqStep13:.44,SeqStep14:.32,SeqStep15:.26,SeqStep16:.14,
@@ -338,8 +345,8 @@ class SynthV441Processor extends AudioWorkletProcessor {
     this.o1 = new Osc(); this.o2 = new Osc(); this.subFlip = false;
     this.ampEnv = new ADSR(); this.ampEnv2 = new ADSR(); this.filterEnv = new ADSR();
     this.filter = new SVF(); this.filter2 = new SVF();
-    this.porta1 = new Slew(110); this.porta2 = new Slew(110); this.rndSlew = new Slew(0);
-    this.cutSmooth = new OnePole(400);
+    this.porta1 = new Slew(0); this.porta2 = new Slew(0); this.rndSlew = new Slew(0);
+    this.cutSmooth = new OnePole(0);
     this.lfo1 = new Lfo(); this.lfo2 = new Lfo();
     this.envGate = new GateDetect(); this.envRetrig = new GateDetect(); this.panelRetrig = new GateDetect(); this.rndTrig = new GateDetect();
     this.sync1 = new GateDetect(); this.sync2 = new GateDetect();
@@ -352,19 +359,23 @@ class SynthV441Processor extends AudioWorkletProcessor {
     this.chorusPhase = 0; this.sampleHold = 0; this.randomValue = 0;
     this.prevGate = false; this.prevGate2 = false; this.rndPhase = 0;
     this.manual = {active:false, gate:false, freq:110, velocity:1};
-    this.model = 'intended';
+    this.keyboard = {active:false,gate:false,freq:440,velocity:1,expressive:false,mod:0};
+    this.model = 'strict';
+    this.cvOut = Array.from({length:4},()=>cvOutput(0,.5,false));
+    this.loopEdges = Array.from({length:4},()=>new GateDetect()); this.loopCommands = Array(4).fill(null); this.loopPreviousSave=false; this.loopLast=null; this.loopDispatch=0;
+    this.perf={pattern:[0,0,0,0],accent:[0,0,0,0],enabled:true,fill:false,overrides:{}};
     this.meterCount = 0; this.meterPeak = 0; this.lastTaps = new Float32Array(8);
     this.port.onmessage = (e) => this.message(e.data);
   }
 
   message(m) {
     if (!m || typeof m !== 'object') return;
-    if (m.type === 'param' && m.name in this.p) this.p[m.name] = clamp(Number(m.value));
-    else if (m.type === 'params') Object.entries(m.values || {}).forEach(([k,v]) => { if (k in this.p) this.p[k] = clamp(Number(v)); });
+    if (m.type === 'param' && m.name in this.p) this.p[m.name] = finite01(m.value,this.p[m.name]);
+    else if (m.type === 'params') Object.entries(m.values || {}).forEach(([k,v]) => { if (k in this.p) this.p[k] = finite01(v,this.p[k]); });
     else if (m.type === 'switch') this.sw[m.key] = !!m.value;
     else if (m.type === 'switches') this.sw = {...m.values};
-    else if (m.type === 'route') this.routes[DEST[m.dest] || 0] = SOURCE[m.source] || 0;
-    else if (m.type === 'routes') { this.routes.fill(0); Object.entries(m.values || {}).forEach(([d,s]) => this.routes[DEST[d] || 0] = SOURCE[s] || 0); }
+    else if (m.type === 'route') {if(DEST[m.dest]) this.routes[DEST[m.dest]]=compatibleRoute(m.dest,m.source)?SOURCE[m.source]:0;}
+    else if (m.type === 'routes') { this.routes.fill(0); Object.entries(m.values || {}).forEach(([d,s]) => {if(DEST[d] && compatibleRoute(d,s))this.routes[DEST[d]]=SOURCE[s];}); }
     else if (m.type === 'stepMode') this.seq.modes[clamp(m.index|0,0,15)] = clamp(m.mode|0,0,3);
     else if (m.type === 'stepModes') (m.values || []).slice(0,16).forEach((v,i)=>this.seq.modes[i]=clamp(v|0,0,3));
     else if (m.type === 'transport') {
@@ -374,14 +385,16 @@ class SynthV441Processor extends AudioWorkletProcessor {
       if (m.action === 'toggle') this.seq.running = !this.seq.running;
       if (m.action === 'para') this.seq.para = !this.seq.para;
     }
-    else if (m.type === 'manual') Object.assign(this.manual, m.values || {});
+    else if (m.type === 'manual') {const v=m.values||{};for(const k of ['active','gate'])if(k in v)this.manual[k]=!!v[k];if(Number.isFinite(v.freq)&&v.freq>0)this.manual.freq=v.freq;if(Number.isFinite(v.velocity))this.manual.velocity=clamp(v.velocity);}
+    else if(m.type==='keyboard'){const v=m.values||{};for(const k of ['active','gate','expressive'])if(k in v)this.keyboard[k]=!!v[k];if(Number.isFinite(v.freq)&&v.freq>0)this.keyboard.freq=clamp(v.freq,1,20000);if(Number.isFinite(v.velocity))this.keyboard.velocity=clamp(v.velocity);if(Number.isFinite(v.mod))this.keyboard.mod=clamp(v.mod);}
+    else if(m.type==='performance'){const v=m.values||{};for(const k of ['pattern','accent'])if(Array.isArray(v[k]))this.perf[k]=Array.from({length:4},(_,i)=>(Number(v[k][i])|0)&65535);for(const k of ['enabled','fill'])if(k in v)this.perf[k]=!!v[k];if(v.overrides)this.perf.overrides={...v.overrides};}
     else if (m.type === 'running') this.seq.running = !!m.value;
     else if (m.type === 'para') this.seq.para = !!m.value;
-    else if (m.type === 'model') this.model = m.value === 'strict' ? 'strict' : 'intended';
+    else if (m.type === 'model') this.model = m.value === 'intended' ? 'intended' : 'strict';
     else if (m.type === 'requestState') this.sendState();
   }
 
-  swOn(module, label) { return !!this.sw[`${module}:${label}`]; }
+  swOn(module, label) { const key=`${module}:${label}`; const v=this.perf.overrides[key];return typeof v==='boolean'?v:!!this.sw[key]; }
   resolve(destName, fallback = 0) {
     const sid = this.routes[DEST[destName] || 0];
     return sid ? this.frame[sid] : fallback;
@@ -410,10 +423,10 @@ class SynthV441Processor extends AudioWorkletProcessor {
     const oct2 = (this.swOn('VCO 2','Oct -')?-1:0)+(this.swOn('VCO 2','Oct +')?1:0);
     const ringOn = this.swOn('VCO 2','Ring');
     const subOn = this.swOn('VCO 1','Sub');
-    const sync1On = this.swOn('VCO 1','Ring'); // incohérence de façade conservée en mode strict
+    const sync1On = this.swOn('VCO 1','Ring') || this.swOn('VCO 1','Sync'); // incohérence de façade conservée en mode strict
     const sync2On = this.swOn('VCO 2','Sync');
     const lpBp = this.swOn('VCF','LP / BP'), hp = this.swOn('VCF','HP');
-    const vcf24 = this.swOn('VCF','24 dB');
+    const vcf24 = this.swOn('VCF','3 poles') || this.swOn('VCF','24 dB');
     const vcfMode = lpBp ? 1 : hp ? 2 : 0;
     const lfo1Wave = this.swOn('LFO','L1 Wave') ? .6 : .1;
     const lfo2Wave = this.swOn('LFO','L2 Wave') ? .8 : .3;
@@ -438,12 +451,13 @@ class SynthV441Processor extends AudioWorkletProcessor {
       f[SOURCE.Lfo2] = this.lfo2.tick(l2r,lfo2Wave,lfo2Sync,lclock,clockPatched,lreset,this.rng,sr);
 
       const seqOut = this.seq.tick(this.resolve('SeqClockIn'),seqClockPatched,this.resolve('SeqResetIn'),
-        this.resolve('SeqTransposeIn'),this.resolve('SeqTranspose2In'),this.resolve('SeqLenCv'),this.resolve('SeqSlideCv'));
+        this.resolve('SeqTransposeIn'),this.resolve('SeqTranspose2In'),strict?0:this.resolve('SeqLenCv'),strict?0:this.resolve('SeqSlideCv'));
       f[SOURCE.SeqCv]=seqOut.cv; f[SOURCE.SeqGate]=seqOut.gate; f[SOURCE.SeqCv2]=seqOut.cv2;
       f[SOURCE.SeqGate2]=seqOut.gate2; f[SOURCE.SeqAccent]=seqOut.accent; f[SOURCE.ClockOut]=seqOut.clock; f[SOURCE.Velocity]=seqOut.velocity;
 
       let gateNow, baseHz;
-      if (this.manual.active) { gateNow=!!this.manual.gate; baseHz=this.manual.freq; f[SOURCE.Velocity]=this.manual.velocity; }
+      if (this.keyboard.active) { gateNow=this.keyboard.gate; baseHz=this.keyboard.freq; if(this.keyboard.expressive)f[SOURCE.Velocity]=this.keyboard.velocity; }
+      else if (this.manual.active) { gateNow=!!this.manual.gate; baseHz=this.manual.freq; if(!strict)f[SOURCE.Velocity]=this.manual.velocity; }
       else { const eg=this.resolve('EnvGateIn',seqOut.gate); gateNow=gatePatched ? (this.envGate.rising(eg)||this.envGate.high) : seqOut.gate>.5; baseHz=seqOut.frequency; }
       if (envLoop && this.ampEnv.idle()) { this.ampEnv.retrigger(); this.filterEnv.retrigger(); }
       if (gateNow!==this.prevGate) { this.ampEnv.gate(gateNow); this.filterEnv.gate(gateNow); this.prevGate=gateNow; }
@@ -454,7 +468,7 @@ class SynthV441Processor extends AudioWorkletProcessor {
       if (gate2!==this.prevGate2) { this.ampEnv2.gate(gate2); this.prevGate2=gate2; }
       const smoothHz2=this.seq.para?this.porta2.process(seqOut.frequency2,glideTime,sr):smoothHz;
 
-      const lfoPitch=f[SOURCE.Lfo1]*p.Lfo1ToPitch*.5+f[SOURCE.Lfo2]*p.Lfo2ToPitch*.5;
+      const lfoPitch=f[SOURCE.Lfo1]*p.Lfo1ToPitch*.5+f[SOURCE.Lfo2]*p.Lfo2ToPitch*.5+(this.keyboard.active&&this.keyboard.expressive?f[SOURCE.Lfo1]*this.keyboard.mod/12:0);
       this.o1.freq=clamp(smoothHz*Math.pow(2,oct1+(p.Vco1Tune-.5)*2+(p.Vco1Fine-.5)/12+this.resolve('Vco1PitchMod')*.25+lfoPitch+this.resolve('Vco1FmMod')*p.Vco1Fm*2),1,sr*.45);
       this.o2.freq=clamp(smoothHz2*Math.pow(2,oct2+(p.Vco2Tune-.5)*2+(p.Vco2Fine-.5)/12+(p.Vco2Detune-.5)/24+this.resolve('Vco2PitchMod')*.25+lfoPitch+this.resolve('Vco2FmMod')*p.Vco2Fm*2),1,sr*.45);
       this.o1.pw=clamp(.05+.9*p.Vco1Pwm+this.resolve('Vco1PwmMod')*.25,.05,.95);
@@ -484,7 +498,7 @@ class SynthV441Processor extends AudioWorkletProcessor {
       if (!strict && rndLoop && this.rndPhase<.002) trig=1;
       if (this.rndTrig.rising(trig) && this.rng.uni()<=p.RndProbability+.05) {
         let held=(rndExt?this.resolve('RndSampleIn',f[SOURCE.Noise]):this.rng.bi())*p.RndRange;
-        if(rndQuant) held=Math.round(held*24)/24;
+        if(rndQuant) held=cppRound(held*24)/24;
         this.sampleHold=held; this.randomValue=this.rng.bi()*p.RndRange;
       }
       f[SOURCE.SampleHold]=this.sampleHold; f[SOURCE.RandomOut]=this.randomValue;
@@ -497,30 +511,36 @@ class SynthV441Processor extends AudioWorkletProcessor {
       const mx=this.resolve('UtilMixAIn',f[SOURCE.AttenAOut]), my=this.resolve('UtilMixBIn',f[SOURCE.AttenBOut]);
       f[SOURCE.CvMixOut]=mx*(1-p.UtilCvMix)+my*p.UtilCvMix;
 
-      const qcv=this.swOn('CV I/O','Quantize');
-      const cvRaw=[p.CvInRawA,p.CvInRawB,p.CvInRawC,p.CvInRawD];
-      const cvGain=[p.CvInGainA,p.CvInGainB,p.CvInGainC,p.CvInGainD];
-      for(let ci=0;ci<4;ci++){
-        let cv=bipolar(cvRaw[ci])*(cvGain[ci]*2);
-        if(ci<3&&this.swOn('CV I/O',`In ${'ABC'[ci]} att`))cv*=.2;
-        if(qcv)cv=Math.round(cv*60)/60;
-        f[SOURCE.CvInA+ci]=clamp(cv,-1,1);
-      }
-
-      const eucClock=this.resolve('EucClockIn',seqOut.clock),eucReset=this.resolve('EucResetIn'),eucFill=this.resolve('EucFillCv');
+      const eucClock=this.resolve('EucClockIn',seqOut.clock),eucReset=this.resolve('EucResetIn'),eucFill=this.resolve('EucFillCv')+(this.perf.fill?1:0);
       if(this.eucReset.rising(eucReset)){this.eucStep=0;this.rhythmClock.reset()}
       const rhythmEdge=this.rhythmClock.tick(eucClock,rhythmX2,rhythmDiv2,rhythmSwing,sr);
-      const ep=[false,false,false,false];let eucAccent=false;
-      if(rhythmEdge&&eucRun){const st=this.eucStep;eucAccent=drumAccent&&((st&3)===0);const l=['EucKickLength','EucSnareLength','EucHatLength','EucPercLength'],fi=['EucKickFill','EucSnareFill','EucHatFill','EucPercFill'],ro=['EucKickRotate','EucSnareRotate','EucHatRotate','EucPercRotate'];for(let v=0;v<4;v++){const n=1+Math.floor(p[l[v]]*15+.5),k=Math.floor(clamp(p[fi[v]]+eucFill*.5)*n+.5),r=Math.floor(p[ro[v]]*n),muted=this.swOn('RHYTHM',['Mute K','Mute S','Mute H','Mute P'][v]);ep[v]=!muted&&euclid(st,n,k,r)}this.eucStep=(this.eucStep+1)&0x3fffffff}
+      const ep=[false,false,false,false];const eucAccent=[false,false,false,false];
+      if(rhythmEdge&&eucRun){const st=this.eucStep;const l=['EucKickLength','EucSnareLength','EucHatLength','EucPercLength'],fi=['EucKickFill','EucSnareFill','EucHatFill','EucPercFill'],ro=['EucKickRotate','EucSnareRotate','EucHatRotate','EucPercRotate'];for(let v=0;v<4;v++){const n=1+Math.floor(p[l[v]]*15+.5),k=Math.floor(clamp(p[fi[v]]+eucFill*.5)*n+.5),r=Math.floor(p[ro[v]]*n),muted=this.swOn('RHYTHM',['Mute K','Mute S','Mute H','Mute P'][v]);ep[v]=!muted&&(euclid(st,n,k,r)||(this.perf.enabled&&!!(this.perf.pattern[v]&(1<<(st&15)))));eucAccent[v]=drumAccent&&(((st&3)===0)||(!!(this.perf.accent[v]&(1<<(st&15)))))}this.eucStep=(this.eucStep+1)&0x3fffffff}
       const kt=this.resolve('DrumKickTrig',ep[0]?1:0),st=this.resolve('DrumSnareTrig',ep[1]?1:0),ht=this.resolve('DrumHatTrig',ep[2]?1:0),pt=this.resolve('DrumPercTrig',ep[3]?1:0),acc=1.35;
-      if(this.kickTrig.rising(kt))this.kick.trigger(drumAccent&&(this.connected('DrumKickTrig')||eucAccent)?acc:1);
-      if(this.snareTrig.rising(st))this.snare.trigger(drumAccent&&(this.connected('DrumSnareTrig')||eucAccent)?acc:1);
-      if(this.hatTrig.rising(ht)){const a=drumAccent&&(this.connected('DrumHatTrig')||eucAccent);if(hatChoke&&!a)this.hats.choke();this.hats.trigger(a,a?acc:1)}
-      if(this.percTrig.rising(pt))this.perc.trigger(drumAccent&&(this.connected('DrumPercTrig')||eucAccent)?acc:1);
+      if(this.kickTrig.rising(kt))this.kick.trigger(drumAccent&&(this.connected('DrumKickTrig')||eucAccent[0])?acc:1);
+      if(this.snareTrig.rising(st))this.snare.trigger(drumAccent&&(this.connected('DrumSnareTrig')||eucAccent[1])?acc:1);
+      if(this.hatTrig.rising(ht)){const a=drumAccent&&(this.connected('DrumHatTrig')||eucAccent[2]);if(hatChoke&&!a)this.hats.choke();this.hats.trigger(a,a?acc:1)}
+      if(this.percTrig.rising(pt))this.perc.trigger(drumAccent&&(this.connected('DrumPercTrig')||eucAccent[3])?acc:1);
       f[SOURCE.KickOut]=muteKick?0:this.kick.tick(p.DrumKickTune,p.DrumKickDecay,p.DrumKickDrive,kick909,sr);
       f[SOURCE.SnareOut]=muteSnare?0:this.snare.tick(p.DrumSnareTune,p.DrumSnareSnap,p.DrumSnareDecay,snareBright,this.rng,sr);
       f[SOURCE.HatsOut]=muteHats?0:this.hats.tick(p.DrumHatTone,p.DrumHatClosed,p.DrumHatOpen,sr);
-      f[SOURCE.PercOut]=this.perc.tick(p.DrumPercTone,p.DrumPercDecay,percAlt?1:p.DrumPercType,this.rng,sr);
+      f[SOURCE.PercOut]=this.swOn('DRUM','Mute P')?0:this.perc.tick(p.DrumPercTone,p.DrumPercDecay,percAlt?1:p.DrumPercType,this.rng,sr);
+
+      // RC4: CV after DRUM/RHYTHM, before MIX (same feedback ordering as C++).
+      const qcv=this.swOn('CV I/O','Quantize');
+      for(let ci=0;ci<4;ci++){
+        const ch='ABCD'[ci];
+        f[SOURCE.CvInA+ci]=cvInput(p['CvInRaw'+ch],p['CvInGain'+ch],ci<3&&this.swOn('CV I/O',`In ${ch} att`),qcv);
+      }
+      for(let ci=0;ci<4;ci++){const ch='ABCD'[ci];this.cvOut[ci]=cvOutput(this.resolve('CvOutSrc'+ch),p['CvOutOffset'+ch],this.swOn('CV I/O',`${ch} uni/bi`));}
+      // Only commands toward the RP2350 are modeled; no fictitious audio or ack.
+      let track=0; for(let t=0;t<4;t++)if(this.swOn('LOOPER',`Piste ${t+1}`)){track=t;break;}
+      for(let t=0;t<4;t++)if(this.loopEdges[t].rising(this.resolve(['LoopRecTrig','LoopPlayTrig','LoopOverdubTrig','LoopClearTrig'][t])))this.loopCommands[track]=t+1;
+      const save=this.swOn('LOOPER','Sauver');if(save&&!this.loopPreviousSave)this.loopCommands[track]=5;this.loopPreviousSave=save;
+      if(++this.loopDispatch>=Math.round(sr*.005)){
+        for(let t=0;t<4;t++)if(this.loopCommands[t]!==null){this.loopLast={track:t+1,command:['Stop','Rec','Play','Overdub','Clear','Save'][this.loopCommands[t]]};this.loopCommands[t]=null;}
+        this.loopDispatch=0;
+      }
 
       const w1=this.o1.selected(p.Vco1Wave,sr), w2=this.o2.selected(p.Vco2Wave,sr);
       const ring=ringOn?w1*w2*p.Vco2Ring:0;
@@ -569,14 +589,14 @@ class SynthV441Processor extends AudioWorkletProcessor {
       const fxR=fxBypass?fxIn:fxIn+delayedR*p.DelayMix*p.DelaySend+chorR*p.ChorusAmount*p.ChorusSend;
       f[SOURCE.FxOut]=(fxL+fxR)*.5;
       const l=Math.tanh(fxL*p.Master*.9)*.85, r=Math.tanh(fxR*p.Master*.9)*.85;
-      left[i]=l; right[i]=r;
+      left[i]=strict?Math.trunc(clamp(l,-1,1)*32767)/32767:l; right[i]=strict?left[i]:r;
       const peak=Math.max(Math.abs(l),Math.abs(r)); if(peak>this.meterPeak)this.meterPeak=peak;
       this.lastTaps[0]=f[SOURCE.Vco1Saw];this.lastTaps[1]=f[SOURCE.Vco2Saw];this.lastTaps[2]=src;this.lastTaps[3]=driven;
       this.lastTaps[4]=wet;this.lastTaps[5]=vca;this.lastTaps[6]=f[SOURCE.FxOut];this.lastTaps[7]=(l+r)*.5;
     }
     this.meterCount += left.length;
     if(this.meterCount>=2048){
-      this.port.postMessage({type:'meter',peak:this.meterPeak,taps:Array.from(this.lastTaps),step:this.seq.cursor,bpm:40+200*p.Tempo,running:this.seq.running,para:this.seq.para});
+      this.port.postMessage({type:'meter',peak:this.meterPeak,taps:Array.from(this.lastTaps),cvOut:this.cvOut,loopLast:this.loopLast,step:this.seq.cursor,bpm:40+200*p.Tempo,running:this.seq.running,para:this.seq.para});
       this.meterCount=0;this.meterPeak=0;
     }
     return true;

@@ -1,0 +1,17 @@
+{
+  "board": "panel_vco1",
+  "components": 25,
+  "pads": 105,
+  "nets": 23,
+  "layers": [
+    "F.Cu",
+    "B.Cu"
+  ],
+  "netlist_mismatches": [],
+  "disconnected_nets": [],
+  "clearance_violations": [],
+  "edge_violations": [],
+  "min_observed_clearance_mm": 0.243,
+  "zone_filled_and_checked": false,
+  "native_drc": false
+}

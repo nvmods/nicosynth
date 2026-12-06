@@ -1,0 +1,28 @@
+Sous-système;Référence / valeur;Désignation;Quantité;Statut;Notes
+Patch matrice;74HC595;Registre de sélection de sources;4;AJOUT;Un bit par gate MOSFET
+Patch matrice;2N7002;Interrupteur open-drain de source;32;AJOUT;SOT-23
+Patch matrice;1 kΩ 1 %;Résistance série de source;32;AJOUT;Fan-out et limitation de courant
+Patch matrice;100 kΩ;Pull-down de gate;32;AJOUT;Source ouverte au boot
+Patch matrice;74HCS165;Registre d'entrée Schmitt;7;AJOUT;49 destinations + /OC USB sur le premier bit libre
+Patch matrice;4,7 kΩ 1 %;Résistance série d'entrée;49;AJOUT;Courant de clamp limité
+Patch matrice;82 kΩ 1 %;Pull-up d'entrée;49;AJOUT;Repos logique haut
+Patch matrice;220 pF C0G;Filtrage d'entrée;49;AJOUT;À valider avec câbles réels
+Patch matrice;BAT54S;Double diode de clamp;49;AJOUT;Pin 1 GND, pin 3 nœud, pin 2 3V3
+Backplane;74HC595;CS ADC + AUX;3;MODIFIÉ;/OE commun GPIO8, AUX3 commande le VBUS USB
+Backplane;100 kΩ;Pull-down AUX au démarrage;3;AJOUT;AUX_SEL0, AUX_SEL1 et AUX_ENGAGE maintenus bas pendant /OE
+Tranches;CD74HC4067;MUX de commandes;14;MODIFIÉ;16 voies de commandes disponibles
+USB Launchpad;USB-A femelle;Connecteur hôte de face maître;1;AJOUT;Vérifier l'empreinte mécanique
+USB Launchpad;TPS2051B;Interrupteur high-side USB protégé;1;AJOUT;EN actif haut depuis AUX3, /OC actif bas
+USB Launchpad;USBLC6-2SC6;Protection ESD D+ / D-;1;AJOUT;Au plus près du connecteur USB-A
+USB Launchpad;22 Ω 1 %;Résistances série USB D+ / D-;2;AJOUT;Fond de panier, près de l'ESP32-S3
+USB Launchpad;120 µF 10 V low-ESR;Réservoir VBUS;1;AJOUT;Près du connecteur
+USB Launchpad;100 nF X7R;Découplage VBUS / switch;2;AJOUT;IN et OUT du TPS2051B
+USB Launchpad;100 kΩ;Pull-down Enable USB;1;AJOUT;VBUS coupé pendant le boot
+USB Launchpad;10 kΩ;Pull-up /OC;1;AJOUT;/OC vers bit libre 49 de la chaîne 74HCS165
+USB Launchpad;1 MΩ;Liaison blindage vers masse;1;OPTION;En parallèle avec 1 nF
+USB Launchpad;1 nF;Liaison HF blindage vers masse;1;OPTION;En parallèle avec 1 MΩ
+USB Launchpad;Connecteur 1×6;Liaison fond de panier / carte USB;2;AJOUT;+5V, GND, D-, D+, EN, /OC
+USB Launchpad;Paire USB interne courte;Liaison D- / D+ appairée;1;AJOUT;Paire torsadée ou PCB à impédance contrôlée
+USB Launchpad;Connecteur UART 1×4;Programmation 3V3 TTL;1;AJOUT;GPIO43 TX, GPIO44 RX, 3V3, GND
+USB Launchpad;PCB carte USB Host;Carte dédiée derrière la face maître;1;AJOUT;TPS2051B, ESD, USB-A et condensateurs
+SUPPRIMÉ;R-ID / pull-down ADC;Identification résistive;32;SUPPRIMÉ;Archivé V4.2

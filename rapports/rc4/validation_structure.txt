@@ -1,0 +1,16 @@
+OK    kicad/backplane/backplane.kicad_sch: 20 bibliothèques, 92 symboles, 40 unités
+OK    kicad/carte_analogique/carte_analogique.kicad_sch: 14 bibliothèques, 73 symboles, 28 unités
+OK    kicad/cvio/cvio.kicad_sch: 12 bibliothèques, 72 symboles, 24 unités
+OK    kicad/distribution/distribution.kicad_sch: 3 bibliothèques, 7 symboles, 6 unités
+OK    kicad/face_maitre/face_maitre.kicad_sch: 14 bibliothèques, 33 symboles, 28 unités
+OK    kicad/looper_rp2350/looper_rp2350.kicad_sch: 11 bibliothèques, 62 symboles, 22 unités
+OK    kicad/panel_cv_reel/panel_cv_reel.kicad_sch: 2 bibliothèques, 16 symboles, 4 unités
+OK    kicad/panel_faders/panel_faders.kicad_sch: 1 bibliothèques, 8 symboles, 2 unités
+OK    kicad/panel_steps/panel_steps.kicad_sch: 4 bibliothèques, 41 symboles, 8 unités
+OK    kicad/panel_universel/panel_universel.kicad_sch: 6 bibliothèques, 36 symboles, 12 unités
+OK    kicad/sequenceur/sequenceur.kicad_sch: 8 bibliothèques, 10 symboles, 16 unités
+OK    kicad/tranche/tranche.kicad_sch: 19 bibliothèques, 119 symboles, 38 unités
+OK    kicad/usb_launchpad/usb_launchpad.kicad_sch: 7 bibliothèques, 10 symboles, 14 unités
+
+Schémas contrôlés : 13
+Validation structurelle KiCad V4.5-RC1 : RÉUSSIE
