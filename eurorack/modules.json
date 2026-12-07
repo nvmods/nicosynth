@@ -1,0 +1,524 @@
+{
+  "schema_version": 1,
+  "status": "candidate_not_for_fabrication",
+  "rack_hp": 84,
+  "occupied_hp": 68,
+  "voltage_range_semantics": "Nominal useful range, not absolute maximum. Inputs require independently qualified protection. Signal kind is a descriptive label, not a cable restriction.",
+  "power": {
+    "rails_v": [
+      -12,
+      0,
+      12
+    ],
+    "bus_cv_gate": false
+  },
+  "modules": [
+    {
+      "id": "MIDI",
+      "hp": 8,
+      "inputs": [],
+      "outputs": [
+        {
+          "id": "pitch",
+          "kind": "pitch_1v_oct",
+          "range_v": [
+            0,
+            8
+          ]
+        },
+        {
+          "id": "gate",
+          "kind": "gate",
+          "range_v": [
+            0,
+            5
+          ]
+        },
+        {
+          "id": "velocity",
+          "kind": "cv",
+          "range_v": [
+            0,
+            5
+          ]
+        },
+        {
+          "id": "mod",
+          "kind": "cv",
+          "range_v": [
+            0,
+            5
+          ]
+        },
+        {
+          "id": "clock",
+          "kind": "gate",
+          "range_v": [
+            0,
+            5
+          ]
+        },
+        {
+          "id": "reset",
+          "kind": "gate",
+          "range_v": [
+            0,
+            5
+          ]
+        }
+      ],
+      "controls": [
+        "channel",
+        "octave",
+        "bend_range"
+      ]
+    },
+    {
+      "id": "VCO1",
+      "hp": 8,
+      "inputs": [
+        {
+          "id": "pitch",
+          "kind": "pitch_1v_oct",
+          "range_v": [
+            0,
+            8
+          ]
+        },
+        {
+          "id": "fm",
+          "kind": "cv",
+          "range_v": [
+            -5,
+            5
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "id": "wave",
+          "kind": "audio",
+          "range_v": [
+            -5,
+            5
+          ]
+        }
+      ],
+      "controls": [
+        "coarse",
+        "fine",
+        "waveform",
+        "fm_depth"
+      ]
+    },
+    {
+      "id": "VCO2",
+      "hp": 8,
+      "inputs": [
+        {
+          "id": "pitch",
+          "kind": "pitch_1v_oct",
+          "range_v": [
+            0,
+            8
+          ]
+        },
+        {
+          "id": "fm",
+          "kind": "cv",
+          "range_v": [
+            -5,
+            5
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "id": "wave",
+          "kind": "audio",
+          "range_v": [
+            -5,
+            5
+          ]
+        }
+      ],
+      "controls": [
+        "coarse",
+        "fine",
+        "waveform",
+        "fm_depth"
+      ]
+    },
+    {
+      "id": "MIX",
+      "hp": 4,
+      "inputs": [
+        {
+          "id": "in1",
+          "kind": "audio",
+          "range_v": [
+            -5,
+            5
+          ]
+        },
+        {
+          "id": "in2",
+          "kind": "audio",
+          "range_v": [
+            -5,
+            5
+          ]
+        },
+        {
+          "id": "in3",
+          "kind": "audio",
+          "range_v": [
+            -5,
+            5
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "id": "out",
+          "kind": "audio",
+          "range_v": [
+            -5,
+            5
+          ]
+        }
+      ],
+      "controls": [
+        "level1",
+        "level2",
+        "level3"
+      ]
+    },
+    {
+      "id": "VCF",
+      "hp": 8,
+      "inputs": [
+        {
+          "id": "in",
+          "kind": "audio",
+          "range_v": [
+            -5,
+            5
+          ]
+        },
+        {
+          "id": "cutoff_cv",
+          "kind": "cv",
+          "range_v": [
+            -5,
+            5
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "id": "lp",
+          "kind": "audio",
+          "range_v": [
+            -5,
+            5
+          ]
+        }
+      ],
+      "controls": [
+        "cutoff",
+        "resonance",
+        "cv_depth"
+      ]
+    },
+    {
+      "id": "VCA",
+      "hp": 6,
+      "inputs": [
+        {
+          "id": "in1",
+          "kind": "audio",
+          "range_v": [
+            -5,
+            5
+          ]
+        },
+        {
+          "id": "cv1",
+          "kind": "cv",
+          "range_v": [
+            0,
+            8
+          ]
+        },
+        {
+          "id": "in2",
+          "kind": "audio",
+          "range_v": [
+            -5,
+            5
+          ]
+        },
+        {
+          "id": "cv2",
+          "kind": "cv",
+          "range_v": [
+            0,
+            8
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "id": "out1",
+          "kind": "audio",
+          "range_v": [
+            -5,
+            5
+          ]
+        },
+        {
+          "id": "out2",
+          "kind": "audio",
+          "range_v": [
+            -5,
+            5
+          ]
+        }
+      ],
+      "controls": [
+        "gain1",
+        "gain2"
+      ]
+    },
+    {
+      "id": "EG",
+      "hp": 8,
+      "inputs": [
+        {
+          "id": "gate1",
+          "kind": "gate",
+          "range_v": [
+            0,
+            5
+          ]
+        },
+        {
+          "id": "gate2",
+          "kind": "gate",
+          "range_v": [
+            0,
+            5
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "id": "env1",
+          "kind": "cv",
+          "range_v": [
+            0,
+            8
+          ]
+        },
+        {
+          "id": "env2",
+          "kind": "cv",
+          "range_v": [
+            0,
+            8
+          ]
+        }
+      ],
+      "controls": [
+        "a1",
+        "d1",
+        "s1",
+        "r1",
+        "a2",
+        "d2",
+        "s2",
+        "r2"
+      ]
+    },
+    {
+      "id": "LFO",
+      "hp": 6,
+      "inputs": [
+        {
+          "id": "clock",
+          "kind": "gate",
+          "range_v": [
+            0,
+            5
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "id": "wave",
+          "kind": "cv",
+          "range_v": [
+            -5,
+            5
+          ]
+        },
+        {
+          "id": "square",
+          "kind": "gate",
+          "range_v": [
+            0,
+            5
+          ]
+        }
+      ],
+      "controls": [
+        "rate",
+        "shape",
+        "sync"
+      ]
+    },
+    {
+      "id": "UTIL",
+      "hp": 6,
+      "inputs": [
+        {
+          "id": "mult_in",
+          "kind": "cv",
+          "range_v": [
+            -8,
+            8
+          ]
+        },
+        {
+          "id": "att_in",
+          "kind": "cv",
+          "range_v": [
+            -5,
+            5
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "id": "mult1",
+          "kind": "cv",
+          "range_v": [
+            -8,
+            8
+          ]
+        },
+        {
+          "id": "mult2",
+          "kind": "cv",
+          "range_v": [
+            -8,
+            8
+          ]
+        },
+        {
+          "id": "mult3",
+          "kind": "cv",
+          "range_v": [
+            -8,
+            8
+          ]
+        },
+        {
+          "id": "att_out",
+          "kind": "cv",
+          "range_v": [
+            -5,
+            5
+          ]
+        }
+      ],
+      "controls": [
+        "attenuverter",
+        "offset"
+      ]
+    },
+    {
+      "id": "OUT",
+      "hp": 6,
+      "inputs": [
+        {
+          "id": "left",
+          "kind": "audio",
+          "range_v": [
+            -5,
+            5
+          ]
+        },
+        {
+          "id": "right",
+          "kind": "audio",
+          "range_v": [
+            -5,
+            5
+          ]
+        }
+      ],
+      "outputs": [],
+      "controls": [
+        "volume"
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "id": "empty",
+      "connections": []
+    },
+    {
+      "id": "first_voice",
+      "connections": [
+        {
+          "from": "MIDI.pitch",
+          "to": "UTIL.mult_in"
+        },
+        {
+          "from": "UTIL.mult1",
+          "to": "VCO1.pitch"
+        },
+        {
+          "from": "UTIL.mult2",
+          "to": "VCO2.pitch"
+        },
+        {
+          "from": "MIDI.gate",
+          "to": "EG.gate1"
+        },
+        {
+          "from": "VCO1.wave",
+          "to": "MIX.in1"
+        },
+        {
+          "from": "VCO2.wave",
+          "to": "MIX.in2"
+        },
+        {
+          "from": "MIX.out",
+          "to": "VCF.in"
+        },
+        {
+          "from": "VCF.lp",
+          "to": "VCA.in1"
+        },
+        {
+          "from": "EG.env1",
+          "to": "VCA.cv1"
+        },
+        {
+          "from": "VCA.out1",
+          "to": "OUT.left"
+        },
+        {
+          "from": "LFO.wave",
+          "to": "VCF.cutoff_cv"
+        }
+      ],
+      "notes": "Set both oscillator waveforms and mixer gains, open cutoff, moderate resonance, set ADSR, set LFO depth low, VCA initial gain zero and output volume low. Left output only; optional independent right cable for dual mono."
+    }
+  ]
+}
