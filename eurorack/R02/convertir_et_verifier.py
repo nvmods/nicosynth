@@ -9,11 +9,11 @@ ROOT = Path(__file__).resolve().parent
 def locate():
     candidates = [os.environ.get("KICAD_CLI"), shutil.which("kicad-cli"), shutil.which("kicad-cli.exe")]
     if os.name == "nt":
-        candidates += [str(p) for p in sorted(Path(os.environ.get("ProgramFiles", r"C:\Program Files")).glob("KiCad/10*/bin/kicad-cli.exe"), reverse=True)]
+        candidates += [str(p) for p in sorted((p for p in Path(os.environ.get("ProgramFiles", r"C:\Program Files")).glob("KiCad/*/bin/kicad-cli.exe") if p.parent.parent.name.startswith(("9.","10."))), key=lambda p: tuple(int(x) for x in p.parent.parent.name.split(".") if x.isdigit()), reverse=True)]
     for p in candidates:
         if p and Path(p).is_file():
             return p
-    raise SystemExit("KiCad 10 CLI introuvable. Definir KICAD_CLI avec son chemin complet.")
+    raise SystemExit("KiCad 9/10 CLI introuvable. Definir KICAD_CLI avec son chemin complet.")
 
 def run(cli, args, log, cwd):
     try:
@@ -34,13 +34,16 @@ def net_signature(path):
     return comps, nets
 
 def main():
-    parser = argparse.ArgumentParser(description="Migration KiCad 10 non destructive + ERC et comparaison de connectivite.")
+    parser = argparse.ArgumentParser(description="Migration KiCad 9/10 non destructive + ERC et comparaison de connectivite.")
     parser.add_argument("--cli", help="Chemin de kicad-cli")
     args = parser.parse_args()
     cli = args.cli or locate()
     version = subprocess.run([cli,"version"], capture_output=True,text=True,check=True).stdout.strip()
-    if not version.startswith("10."):
-        raise SystemExit("Version 10 attendue, trouve: "+version)
+    if not version.startswith(("9.", "10.")):
+        raise SystemExit("Version 9 ou 10 attendue, trouve: "+version)
+    upgrade_probe = subprocess.run([cli,"sch","upgrade","--help"], capture_output=True, text=True)
+    can_upgrade = upgrade_probe.returncode == 0
+    print("KiCad:",version,"Migration CLI disponible:",can_upgrade)
     src = ROOT/"modules"
     work = Path(tempfile.mkdtemp(prefix="NicoSynth_R02_",dir=ROOT))
     copied = work/"modules"
@@ -57,6 +60,13 @@ def main():
         if orig.suffix==".sch":
             before=stem.with_suffix(".before.xml")
             pre=run(cli,["sch","export","netlist","--format","kicadxml","--output",before,orig],stem.with_suffix(".before.log"),orig.parent)
+            if not can_upgrade:
+                state="MIGRATION_GUI_REQUISE"
+                result=run(cli,["sch","erc","--exit-code-violations","--output",stem.with_suffix(".erc.txt"),orig],stem.with_suffix(".erc.log"),orig.parent)
+                erc="OK" if result==0 else f"A_CONTROLER_{result}"
+                rows.append([rel,state,"NON_EFFECTUEE",erc])
+                print(i,rel,state,erc,flush=True)
+                continue
             out=orig.with_suffix(".kicad_sch")
             if out.exists():
                 state="CONFLIT_FICHIER"; rows.append([rel,state,parity,erc]); continue

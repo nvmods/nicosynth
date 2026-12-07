@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "NicoSynth_AS3340")(type "KiCad")(uri "${KIPRJMOD}/NicoSynth_AS3340.pretty")(options "")(descr "AS3340 local footprints - CERN-OHL-P-2.0"))
+)
