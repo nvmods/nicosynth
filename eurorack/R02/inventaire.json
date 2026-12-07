@@ -1,0 +1,131 @@
+{
+  "base_commit": "5e1bb708b15085a47fc6e00fcd76702b9246bb1f",
+  "external_sources": [
+    {
+      "path": "modules/OSC_AS3340",
+      "url": "https://github.com/mohoyt/as3340_vco",
+      "tree": "6a99a37a1d5c187e6c8ac0f35fed1b12cf958e5d",
+      "license": "CERN-OHL-P-2.0",
+      "status": "native upstream unchanged, not ERC-tested"
+    },
+    {
+      "path": "modules/analog_rafaelmartins",
+      "url": "https://github.com/rafaelmartins/eurorack",
+      "tree": "0da3d7d3128ad855f97179a8e1185ff3641fa1fd",
+      "license": "CERN-OHL-S-2.0 (hardware; library own license)",
+      "status": "native upstream unchanged, not ERC-tested"
+    }
+  ],
+  "native": [
+    "modules/OSC_AS3340/3340_vco.kicad_sch",
+    "modules/analog_rafaelmartins/modules/as3310-adsr/pcb/back/as3310-adsr_back.kicad_sch",
+    "modules/analog_rafaelmartins/modules/as3310-adsr/pcb/front/as3310-adsr_front.kicad_sch",
+    "modules/analog_rafaelmartins/modules/as3360-vca/pcb/as3360-vca.kicad_sch",
+    "modules/importes/hagiwo_cats/Modules/HAGIWO/Sync LFO/Electronics/Main/HAGIWO Sync LFO Main.kicad_sch",
+    "modules/importes/hagiwo_cats/Modules/HAGIWO/VCF Diode Ladder Filter/Electronics/Main/VCF Diode Ladder Filter.kicad_sch",
+    "modules/importes/hagiwo_cats/Modules/Slim Line/Buffered Multiple SMD/Electronics/Main/Buffered Multiple SMD Main.kicad_sch",
+    "modules/importes/hagiwo_cats/Modules/Slim Line/Clock Divider/Electronics/Main/Slimline Clock Divider SMD Main.kicad_sch",
+    "modules/importes/hagiwo_cats/Modules/Slim Line/Rectifier SMD/Electronics/Main/Rectifier Main.kicad_sch",
+    "modules/importes/hagiwo_cats/Modules/Slim Line/Rectifier/Electronics/Main/Rectifier Main.kicad_sch",
+    "modules/importes/hagiwo_cats/Modules/Slim Line/Sample&Hold SMD/Electronics/Main/Sample_and_Hold SMD Main.kicad_sch",
+    "modules/importes/hagiwo_cats/Modules/Slim Line/Sample&Hold/Electronics/Main/S&H Main.kicad_sch",
+    "modules/importes/hagiwo_cats/Modules/Standard Line/Envelope Follower/Electronics/Main/Envelope Follower Main.kicad_sch",
+    "modules/importes/hagiwo_vco_smd/kicad/HagiwoVCO.kicad_sch",
+    "modules/importes/europi/hardware/surface-mount/europi-surface-mount.kicad_sch"
+  ],
+  "legacy": [
+    "modules/importes/hagiwo_cats/Modules/CGS/Analog Switch Matrix/Electronics/Control/CGS Analog Switch Matrix Control.sch",
+    "modules/importes/hagiwo_cats/Modules/CGS/Analog Switch Matrix/Electronics/Main/CGS Analog Switch Matrix Main.sch",
+    "modules/importes/hagiwo_cats/Modules/HAGIWO/4Ch Sample Player/Electronics/Main/HAGIWO 4Ch Sampler.sch",
+    "modules/importes/hagiwo_cats/Modules/HAGIWO/6Ch Trigger Sequencer/Electronics/Main/HAGIWO 6Ch Gate Sequencer Main.sch",
+    "modules/importes/hagiwo_cats/Modules/HAGIWO/Arduino VCO/Electronics/Main/Arduino VCO Main.sch",
+    "modules/importes/hagiwo_cats/Modules/HAGIWO/Display/Electronics/Main/HAGIWO Display Main.sch",
+    "modules/importes/hagiwo_cats/Modules/HAGIWO/Multiout/Electronics/Control/HAGIWO MultiOut Control.sch",
+    "modules/importes/hagiwo_cats/Modules/HAGIWO/Multiout/Electronics/Main/HAGIWO MultiOut Main.sch",
+    "modules/importes/hagiwo_cats/Modules/HAGIWO/Ringfolder/Electronics/Main/HAGIWO Ring Modulator Main.sch",
+    "modules/importes/hagiwo_cats/Modules/Haraldswerk/NGF-E LFO/Electronics/Main/Haraldswerk NGF-E LFO Main.sch",
+    "modules/importes/hagiwo_cats/Modules/MFOS/Dual VCA #2/Electronics/Control/Dual VCA #2 Control.sch",
+    "modules/importes/hagiwo_cats/Modules/MFOS/Dual VCA #2/Electronics/Main/Dual VCA #2 Main.sch",
+    "modules/importes/hagiwo_cats/Modules/MFOS/Eight Stage Phase Shifter/Electronics/Control/MFOS Eight Stage Phase Shifter - Control.sch",
+    "modules/importes/hagiwo_cats/Modules/MFOS/Eight Stage Phase Shifter/Electronics/Main/MFOS Eight Stage Phase Shifter - Main.sch",
+    "modules/importes/hagiwo_cats/Modules/MFOS/Noise Cornucopia/Electronics/Control/MFOS Noise Cornucopia Control.sch",
+    "modules/importes/hagiwo_cats/Modules/MFOS/Noise Cornucopia/Electronics/Main 1/MFOS Noise Cornucopia Main 1.sch",
+    "modules/importes/hagiwo_cats/Modules/MFOS/Noise Cornucopia/Electronics/Main 2/MFOS Noise Cornucopia Main 2.sch",
+    "modules/importes/hagiwo_cats/Modules/Slim Line/Buffered Multiple/Electronics/Main/Buffered Multiple Main.sch",
+    "modules/importes/hagiwo_cats/Modules/Slim Line/Precision Adder/Electronics/Main/Slim Precision Adder Main.sch",
+    "modules/importes/hagiwo_cats/Modules/Slim Line/Single Attenuator/Electronics/Main/Single Attenuator.sch",
+    "modules/importes/hagiwo_cats/Modules/Slim Line/VCA/Electronics/Main/Slimline VCA Main.sch",
+    "modules/importes/hagiwo_cats/Modules/Slim Line/Voltage Controlled Switch/Electronics/Main/Slimline Voltage Controlled Switch - Main.sch",
+    "modules/importes/hagiwo_cats/Modules/Standard Line/4Ch Mixer/Electronics/Main/4CH Mixer.sch",
+    "modules/importes/hagiwo_cats/Modules/Standard Line/Abakus/Electronics/Control/Abakus Control.sch",
+    "modules/importes/hagiwo_cats/Modules/Standard Line/Abakus/Electronics/Main/Abakus Main.sch",
+    "modules/importes/hagiwo_cats/Modules/Standard Line/Atari Punk Console/Electronics/Main/APC Eurorack Main.sch",
+    "modules/importes/hagiwo_cats/Modules/Standard Line/Baby8 Sequencer/Electronics/Main/Baby 8.sch",
+    "modules/importes/hagiwo_cats/Modules/Standard Line/Classic ADSR/Electronics/Main/Classic ADSR Main.sch",
+    "modules/importes/hagiwo_cats/Modules/Standard Line/Clock Divider/Electronics/Control/Clock Divider Control.sch",
+    "modules/importes/hagiwo_cats/Modules/Standard Line/Clock Divider/Electronics/Main/Clock Divider Main.sch",
+    "modules/importes/hagiwo_cats/Modules/Standard Line/LFO/Electronics/Main/LFO Main.sch",
+    "modules/importes/hagiwo_cats/Modules/Standard Line/Manual Gate/Electronics/Control/Manual Gate Control.sch",
+    "modules/importes/hagiwo_cats/Modules/Standard Line/Manual Gate/Electronics/Main/Manual Gate Main.sch",
+    "modules/importes/hagiwo_cats/Modules/Standard Line/Power Module/Electronics/Main/Power Modul Main.sch",
+    "modules/importes/hagiwo_cats/Modules/Standard Line/Vactrol VCF/Electronics/Main/Vactrol VCF - Main.sch",
+    "modules/importes/hagiwo_cats/Modules/YuSynth/Balanced Modulator/Electronics/Main/YuSynth Dual Balanced Modulator Main.sch",
+    "modules/importes/hagiwo_cats/Modules/YuSynth/Improved Steiner VCF/Electronics/Control/YuSynth Improved Steiner VCF Control.sch",
+    "modules/importes/hagiwo_cats/Modules/YuSynth/Improved Steiner VCF/Electronics/Main/YuSynth Improved Steiner VCF Main.sch",
+    "modules/importes/hagiwo_vdco/hagiwo_osc.sch"
+  ],
+  "erica_pdf_pending": [
+    {
+      "path": "eurorack/R01/sources_importees/archives_extraites/erica_legacy_000_Bassline DIY/Bassline DIY/DIYBASS2 schematics.pdf",
+      "status": "TRANSCRIPTION_MANUELLE_NON_EFFECTUEE"
+    },
+    {
+      "path": "eurorack/R01/sources_importees/archives_extraites/erica_legacy_001_BBD DIY/BBD DIY/DIYBBD2_assembly/DIYBBD2.pdf",
+      "status": "TRANSCRIPTION_MANUELLE_NON_EFFECTUEE"
+    },
+    {
+      "path": "eurorack/R01/sources_importees/archives_extraites/erica_legacy_002_Delay DIY/Delay DIY/DIY_Delay/DIY Delay assembly/DIY_DELAY6.pdf",
+      "status": "TRANSCRIPTION_MANUELLE_NON_EFFECTUEE"
+    },
+    {
+      "path": "eurorack/R01/sources_importees/archives_extraites/erica_legacy_003_Dual VCA DIY/Dual VCA DIY/DIY_Dual_VCA_v3_Assembly/DIY_Dual_VCA_v3.pdf",
+      "status": "TRANSCRIPTION_MANUELLE_NON_EFFECTUEE"
+    },
+    {
+      "path": "eurorack/R01/sources_importees/archives_extraites/erica_legacy_004_Envelope DIY/Envelope DIY/DIY_Polivoks_EG_v2_2.pdf",
+      "status": "TRANSCRIPTION_MANUELLE_NON_EFFECTUEE"
+    },
+    {
+      "path": "eurorack/R01/sources_importees/archives_extraites/erica_legacy_005_Midi-CV DIY/Midi-CV DIY/DIY_MIDI_CV_v1_1.pdf",
+      "status": "TRANSCRIPTION_MANUELLE_NON_EFFECTUEE"
+    },
+    {
+      "path": "eurorack/R01/sources_importees/archives_extraites/erica_legacy_006_Mixer DIY/Mixer DIY/DIY_Mixer.pdf",
+      "status": "TRANSCRIPTION_MANUELLE_NON_EFFECTUEE"
+    },
+    {
+      "path": "eurorack/R01/sources_importees/archives_extraites/erica_legacy_007_Modulator DIY/Modulator DIY/DIY_Modulator_Assembly/DIY_Polivoks_Modulator_v1_1.pdf",
+      "status": "TRANSCRIPTION_MANUELLE_NON_EFFECTUEE"
+    },
+    {
+      "path": "eurorack/R01/sources_importees/archives_extraites/erica_legacy_007_Modulator DIY/Modulator DIY/Zener Noise/DIY_Acid_Noise_v1_0.pdf",
+      "status": "TRANSCRIPTION_MANUELLE_NON_EFFECTUEE"
+    },
+    {
+      "path": "eurorack/R01/sources_importees/archives_extraites/erica_legacy_008_Output DIY/Output DIY/DIYOUT4.pdf",
+      "status": "TRANSCRIPTION_MANUELLE_NON_EFFECTUEE"
+    },
+    {
+      "path": "eurorack/R01/sources_importees/archives_extraites/erica_legacy_009_Polivoks VCF DIY/Polivoks VCF DIY/Polivoks VCF assembly/DIY_Polivoks_VCF.pdf",
+      "status": "TRANSCRIPTION_MANUELLE_NON_EFFECTUEE"
+    },
+    {
+      "path": "eurorack/R01/sources_importees/archives_extraites/erica_legacy_010_Swamp DIY/Swamp DIY/SWAMP12_Assembly/DIY_SWAMP12.pdf",
+      "status": "TRANSCRIPTION_MANUELLE_NON_EFFECTUEE"
+    },
+    {
+      "path": "eurorack/R01/sources_importees/archives_extraites/erica_legacy_011_VCO3 DIY/VCO3 DIY/DIYVCO3.pdf",
+      "status": "TRANSCRIPTION_MANUELLE_NON_EFFECTUEE"
+    }
+  ]
+}

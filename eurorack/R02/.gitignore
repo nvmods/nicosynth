@@ -1,0 +1,5 @@
+NicoSynth_R02_*/
+*.kicad_prl
+*-backups/
+*.lck
+fp-info-cache

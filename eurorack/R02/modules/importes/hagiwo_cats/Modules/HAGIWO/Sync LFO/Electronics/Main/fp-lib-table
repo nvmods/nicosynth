@@ -1,0 +1,13 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Connector_Audio_QingPu")(type "KiCad")(uri "${KIPRJMOD}/../../../../../Libraries/Footprints/CATs_Connector_Audio_QingPu.pretty")(options "")(descr "CATs upstream"))
+  (lib (name "CATs_Eurosynth_Specials")(type "KiCad")(uri "${KIPRJMOD}/../../../../../Libraries/Footprints/CATs_Eurosynth.pretty")(options "")(descr "CATs upstream"))
+  (lib (name "OLED")(type "KiCad")(uri "${KIPRJMOD}/../../../../../Libraries/Footprints/CATs_OLED.pretty")(options "")(descr "CATs upstream"))
+  (lib (name "Potentiometer_THT_Additional")(type "KiCad")(uri "${KIPRJMOD}/../../../../../Libraries/Footprints/CATs_Potentiometer_THT_Additional.pretty")(options "")(descr "CATs upstream"))
+  (lib (name "Switches_Additional")(type "KiCad")(uri "${KIPRJMOD}/../../../../../Libraries/Footprints/CATs_Switches_Additional.pretty")(options "")(descr "CATs upstream"))
+  (lib (name "Module_Additional")(type "KiCad")(uri "${KIPRJMOD}/../../../../../Libraries/Footprints/CATs_Module_Additional.pretty")(options "")(descr "CATs upstream"))
+  (lib (name "Eurorack_Frontpanels")(type "KiCad")(uri "${KIPRJMOD}/../../../../../Libraries/Footprints/CATS_Eurorack_Frontpanels.pretty")(options "")(descr "CATs upstream"))
+  (lib (name "Connector_MIDI")(type "KiCad")(uri "${KIPRJMOD}/../../../../../Libraries/Footprints/CATs_Connector_MIDI.pretty")(options "")(descr "CATs upstream"))
+  (lib (name "Connector_PCB")(type "KiCad")(uri "${KIPRJMOD}/../../../../../Libraries/Footprints/CATs_Connector_PCB.pretty")(options "")(descr "CATs upstream"))
+  (lib (name "Converter_ACDC")(type "KiCad")(uri "${KIPRJMOD}/../../../../../Libraries/Footprints/CATs_Converter_ACDC.pretty")(options "")(descr "CATs upstream"))
+)
