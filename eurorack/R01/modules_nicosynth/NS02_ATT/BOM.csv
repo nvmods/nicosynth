@@ -1,0 +1,7 @@
+Ref;Valeur;Empreinte;Symbole
+J1;IN 1;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical;Jack_TS_Header
+J2;100k LIN externe;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;Pot_Header
+J3;OUT 1;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical;Jack_TS_Header
+J4;IN 2;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical;Jack_TS_Header
+J5;100k LIN externe;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;Pot_Header
+J6;OUT 2;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical;Jack_TS_Header

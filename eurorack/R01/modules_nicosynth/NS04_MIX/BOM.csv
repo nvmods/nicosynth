@@ -1,0 +1,23 @@
+Ref;Valeur;Empreinte;Symbole
+J1;IN 1;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical;Jack_TS_Header
+J4;100k LIN externe;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;Pot_Header
+R1;100k;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal;Resistor
+J2;IN 2;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical;Jack_TS_Header
+J5;100k LIN externe;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;Pot_Header
+R2;100k;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal;Resistor
+J3;IN 3;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical;Jack_TS_Header
+J6;100k LIN externe;Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical;Pot_Header
+R3;100k;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal;Resistor
+U1;TL072CP;Package_DIP:DIP-8_W7.62mm;TL072_DIP8
+R4;100k;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal;Resistor
+R5;100k;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal;Resistor
+R6;100k;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal;Resistor
+R7;1k;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal;Resistor
+J7;OUT;Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical;Jack_TS_Header
+J8;EURORACK 2x5;Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical;Eurorack_10
+D1;1N5817;Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal;Diode
+D2;1N5817;Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal;Diode
+C1;100n;Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm;Capacitor
+C2;100n;Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm;Capacitor
+C3;10u/25V;Capacitor_THT:CP_Radial_D5.0mm_P2.00mm;PolarCap
+C4;10u/25V;Capacitor_THT:CP_Radial_D5.0mm_P2.00mm;PolarCap
