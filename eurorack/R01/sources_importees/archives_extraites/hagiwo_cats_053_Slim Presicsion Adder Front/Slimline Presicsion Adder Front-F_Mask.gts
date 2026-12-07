@@ -1,0 +1,49 @@
+G04 #@! TF.GenerationSoftware,KiCad,Pcbnew,(5.1.10)-1*
+G04 #@! TF.CreationDate,2022-02-10T11:56:52+01:00*
+G04 #@! TF.ProjectId,Slimline Presicsion Adder Front,536c696d-6c69-46e6-9520-507265736963,rev?*
+G04 #@! TF.SameCoordinates,Original*
+G04 #@! TF.FileFunction,Soldermask,Top*
+G04 #@! TF.FilePolarity,Negative*
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW (5.1.10)-1) date 2022-02-10 11:56:52*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%ADD10C,6.200000*%
+%ADD11C,3.200000*%
+G04 APERTURE END LIST*
+D10*
+G04 #@! TO.C,*
+X5600000Y-108700000D03*
+G04 #@! TD*
+G04 #@! TO.C,*
+X5600000Y-96000000D03*
+G04 #@! TD*
+G04 #@! TO.C,*
+X5600000Y-83300000D03*
+G04 #@! TD*
+G04 #@! TO.C,*
+X5600000Y-70600000D03*
+G04 #@! TD*
+G04 #@! TO.C,*
+X5600000Y-57900000D03*
+G04 #@! TD*
+G04 #@! TO.C,*
+X5600000Y-45200000D03*
+G04 #@! TD*
+G04 #@! TO.C,*
+X5600000Y-32500000D03*
+G04 #@! TD*
+G04 #@! TO.C,*
+X5600000Y-19800000D03*
+G04 #@! TD*
+D11*
+G04 #@! TO.C,*
+X2370000Y-125500000D03*
+G04 #@! TD*
+G04 #@! TO.C,*
+X2370000Y-3000000D03*
+G04 #@! TD*
+M02*

@@ -1,0 +1,50 @@
+G04 #@! TF.GenerationSoftware,KiCad,Pcbnew,(5.1.9)-1*
+G04 #@! TF.CreationDate,2021-12-16T14:27:19+01:00*
+G04 #@! TF.ProjectId,HAGIWO Ringfolder Front,48414749-574f-4205-9269-6e67666f6c64,rev?*
+G04 #@! TF.SameCoordinates,Original*
+G04 #@! TF.FileFunction,Soldermask,Top*
+G04 #@! TF.FilePolarity,Negative*
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW (5.1.9)-1) date 2021-12-16 14:27:19*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%ADD10C,6.200000*%
+%ADD11C,9.200000*%
+%ADD12O,5.900000X3.200000*%
+G04 APERTURE END LIST*
+D10*
+G04 #@! TO.C,*
+X23325000Y-109920000D03*
+G04 #@! TD*
+G04 #@! TO.C,*
+X6815000Y-109920000D03*
+G04 #@! TD*
+G04 #@! TO.C,*
+X23325000Y-100395000D03*
+G04 #@! TD*
+D11*
+G04 #@! TO.C,*
+X15070000Y-54795000D03*
+G04 #@! TD*
+G04 #@! TO.C,*
+X15070000Y-37015000D03*
+G04 #@! TD*
+D10*
+G04 #@! TO.C,*
+X6815000Y-100395000D03*
+G04 #@! TD*
+D11*
+G04 #@! TO.C,*
+X15070000Y-19235000D03*
+G04 #@! TD*
+D12*
+G04 #@! TO.C,Ref\u002A\u002A*
+X7500000Y-125400000D03*
+G04 #@! TD*
+G04 #@! TO.C,Ref\u002A\u002A*
+X7500000Y-3000000D03*
+G04 #@! TD*
+M02*

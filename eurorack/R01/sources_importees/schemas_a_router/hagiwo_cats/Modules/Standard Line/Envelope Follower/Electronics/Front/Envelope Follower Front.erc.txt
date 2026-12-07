@@ -1,0 +1,5 @@
+Rapport ERC (2026-12-07T09:49:14+0100, Encodage UTF8)
+
+***** Feuille /
+
+** messages ERC: 0  Erreurs 0  Avertissements 0

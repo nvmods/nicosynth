@@ -1,0 +1,45 @@
+G04 #@! TF.GenerationSoftware,KiCad,Pcbnew,(5.1.10)-1*
+G04 #@! TF.CreationDate,2022-05-17T20:36:47+02:00*
+G04 #@! TF.ProjectId,Vactrol VCF - Front,56616374-726f-46c2-9056-4346202d2046,rev?*
+G04 #@! TF.SameCoordinates,Original*
+G04 #@! TF.FileFunction,Soldermask,Top*
+G04 #@! TF.FilePolarity,Negative*
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW (5.1.10)-1) date 2022-05-17 20:36:47*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%ADD10C,6.100000*%
+%ADD11C,7.200000*%
+%ADD12C,3.200000*%
+G04 APERTURE END LIST*
+D10*
+G04 #@! TO.C,*
+X10500000Y-109970000D03*
+G04 #@! TD*
+G04 #@! TO.C,*
+X10500000Y-97270000D03*
+G04 #@! TD*
+G04 #@! TO.C,*
+X10500000Y-84570000D03*
+G04 #@! TD*
+D11*
+G04 #@! TO.C,*
+X10000000Y-64250000D03*
+G04 #@! TD*
+G04 #@! TO.C,*
+X10000000Y-43930000D03*
+G04 #@! TD*
+G04 #@! TO.C,*
+X10000000Y-21070000D03*
+G04 #@! TD*
+D12*
+G04 #@! TO.C,*
+X7450000Y-125500000D03*
+G04 #@! TD*
+G04 #@! TO.C,*
+X7450000Y-3000000D03*
+G04 #@! TD*
+M02*

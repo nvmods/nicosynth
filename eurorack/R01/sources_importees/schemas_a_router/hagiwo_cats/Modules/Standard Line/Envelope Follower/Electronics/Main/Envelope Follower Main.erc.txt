@@ -1,0 +1,86 @@
+Rapport ERC (2026-12-07T09:49:15+0100, Encodage UTF8)
+
+***** Feuille /
+[power_pin_not_driven]: Pin entrée de puissance pilotée par aucune pin sortie de puissance
+    ; error
+    @(88,90 mm, 143,51 mm): Symbol U1 Pin 4 [V+, Power input, Line]
+[power_pin_not_driven]: Pin entrée de puissance pilotée par aucune pin sortie de puissance
+    ; error
+    @(88,90 mm, 158,75 mm): Symbol U1 Pin 11 [V-, Power input, Line]
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'Connector_Audio_QingPu'.
+    ; warning
+    @(27,94 mm, 57,15 mm): Symbole J1 [AudioJack2_SwitchT]
+[lib_symbol_issues]: Symbole 'AudioJack2_SwitchT' non trouvée en librairie de symboles 'Connector'
+    ; warning
+    @(27,94 mm, 57,15 mm): Symbole J1 [AudioJack2_SwitchT]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(35,56 mm, 62,23 mm): Symbole #PWR01 [GND]
+[lib_symbol_mismatch]: Le symbole '1N4148' ne correspond pas à la copie en librairie 'Diode'
+    ; warning
+    @(60,96 mm, 49,53 mm): Symbole D1 [1N4148]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(50,80 mm, 64,77 mm): Symbole #PWR02 [GND]
+[lib_symbol_mismatch]: Le symbole '1N4148' ne correspond pas à la copie en librairie 'Diode'
+    ; warning
+    @(77,47 mm, 59,69 mm): Symbole D2 [1N4148]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(96,52 mm, 67,31 mm): Symbole #PWR04 [GND]
+[lib_symbol_mismatch]: Le symbole '1N4148' ne correspond pas à la copie en librairie 'Diode'
+    ; warning
+    @(133,35 mm, 62,23 mm): Symbole D3 [1N4148]
+[lib_symbol_mismatch]: Le symbole '+12V' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(58,42 mm, 135,89 mm): Symbole #PWR010 [+12V]
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'CATs_Eurosynth_Specials'.
+    ; warning
+    @(34,29 mm, 151,13 mm): Symbole J3 [Power_2x5]
+[lib_symbol_issues]: La configuration actuelle n'inclut pas la librairie de symboles 'Eurorack_Synth'
+    ; warning
+    @(34,29 mm, 151,13 mm): Symbole J3 [Power_2x5]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(139,70 mm, 74,93 mm): Symbole #PWR05 [GND]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(149,86 mm, 74,93 mm): Symbole #PWR06 [GND]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(77,47 mm, 151,13 mm): Symbole #PWR011 [GND]
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'Potentiometer_THT_Additional'.
+    ; warning
+    @(160,02 mm, 62,23 mm): Symbole P1 [R_POT]
+[lib_symbol_issues]: La configuration actuelle n'inclut pas la librairie de symboles 'Device_Additional'
+    ; warning
+    @(160,02 mm, 62,23 mm): Symbole P1 [R_POT]
+[lib_symbol_mismatch]: Le symbole '-12V' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(58,42 mm, 166,37 mm): Symbole #PWR012 [-12V]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(176,53 mm, 74,93 mm): Symbole #PWR07 [GND]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(186,69 mm, 74,93 mm): Symbole #PWR08 [GND]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(217,17 mm, 64,77 mm): Symbole #PWR03 [GND]
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'Connector_Audio_QingPu'.
+    ; warning
+    @(224,79 mm, 59,69 mm): Symbole J2 [AudioJack2]
+[lib_symbol_issues]: Symbole 'AudioJack2' non trouvée en librairie de symboles 'Connector'
+    ; warning
+    @(224,79 mm, 59,69 mm): Symbole J2 [AudioJack2]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(219,71 mm, 99,06 mm): Symbole #PWR09 [GND]
+[lib_symbol_mismatch]: Le symbole '1N4148' ne correspond pas à la copie en librairie 'Diode'
+    ; warning
+    @(231,14 mm, 76,20 mm): Symbole D4 [1N4148]
+[lib_symbol_mismatch]: Le symbole 'LED' ne correspond pas à la copie en librairie 'Device'
+    ; warning
+    @(231,14 mm, 83,82 mm): Symbole D5 [LED]
+
+** messages ERC: 27  Erreurs 2  Avertissements 25

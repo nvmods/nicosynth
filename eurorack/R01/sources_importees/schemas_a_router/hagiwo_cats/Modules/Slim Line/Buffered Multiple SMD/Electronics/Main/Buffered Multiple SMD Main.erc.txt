@@ -1,0 +1,119 @@
+Rapport ERC (2026-12-07T09:49:07+0100, Encodage UTF8)
+
+***** Feuille /
+[power_pin_not_driven]: Pin entrée de puissance pilotée par aucune pin sortie de puissance
+    ; error
+    @(97,79 mm, 152,40 mm): Symbol U1 Pin 4 [V+, Power input, Line]
+[power_pin_not_driven]: Pin entrée de puissance pilotée par aucune pin sortie de puissance
+    ; error
+    @(97,79 mm, 167,64 mm): Symbol U1 Pin 11 [V-, Power input, Line]
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'Connector_Audio_QingPu'.
+    ; warning
+    @(27,94 mm, 36,83 mm): Symbole J1 [AudioJack2_SwitchT]
+[lib_symbol_issues]: Symbole 'AudioJack2_SwitchT' non trouvée en librairie de symboles 'Connector'
+    ; warning
+    @(27,94 mm, 36,83 mm): Symbole J1 [AudioJack2_SwitchT]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(35,56 mm, 41,91 mm): Symbole #PWR0101 [GND]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(48,26 mm, 44,45 mm): Symbole #PWR0102 [GND]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(81,28 mm, 46,99 mm): Symbole #PWR0105 [GND]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(81,28 mm, 81,28 mm): Symbole #PWR0103 [GND]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(114,30 mm, 46,99 mm): Symbole #PWR0106 [GND]
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'Connector_Audio_QingPu'.
+    ; warning
+    @(121,92 mm, 41,91 mm): Symbole J3 [AudioJack2]
+[lib_symbol_issues]: Symbole 'AudioJack2' non trouvée en librairie de symboles 'Connector'
+    ; warning
+    @(121,92 mm, 41,91 mm): Symbole J3 [AudioJack2]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(114,30 mm, 81,28 mm): Symbole #PWR0107 [GND]
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'Connector_Audio_QingPu'.
+    ; warning
+    @(121,92 mm, 76,20 mm): Symbole J5 [AudioJack2]
+[lib_symbol_issues]: Symbole 'AudioJack2' non trouvée en librairie de symboles 'Connector'
+    ; warning
+    @(121,92 mm, 76,20 mm): Symbole J5 [AudioJack2]
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'Connector_Audio_QingPu'.
+    ; warning
+    @(144,78 mm, 36,83 mm): Symbole J2 [AudioJack2_SwitchT]
+[lib_symbol_issues]: Symbole 'AudioJack2_SwitchT' non trouvée en librairie de symboles 'Connector'
+    ; warning
+    @(144,78 mm, 36,83 mm): Symbole J2 [AudioJack2_SwitchT]
+[lib_symbol_mismatch]: Le symbole '+12V' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(57,15 mm, 144,78 mm): Symbole #PWR0110 [+12V]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(152,40 mm, 41,91 mm): Symbole #PWR0117 [GND]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(114,30 mm, 114,30 mm): Symbole #PWR0104 [GND]
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'CATs_Eurosynth_Specials'.
+    ; warning
+    @(33,02 mm, 160,02 mm): Symbole J9 [Power_2x5]
+[lib_symbol_issues]: La configuration actuelle n'inclut pas la librairie de symboles 'Eurorack_Synth'
+    ; warning
+    @(33,02 mm, 160,02 mm): Symbole J9 [Power_2x5]
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'Connector_Audio_QingPu'.
+    ; warning
+    @(121,92 mm, 109,22 mm): Symbole J7 [AudioJack2]
+[lib_symbol_issues]: Symbole 'AudioJack2' non trouvée en librairie de symboles 'Connector'
+    ; warning
+    @(121,92 mm, 109,22 mm): Symbole J7 [AudioJack2]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(165,10 mm, 44,45 mm): Symbole #PWR0118 [GND]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(85,09 mm, 160,02 mm): Symbole #PWR0111 [GND]
+[lib_symbol_mismatch]: Le symbole '-12V' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(57,15 mm, 175,26 mm): Symbole #PWR0108 [-12V]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(198,12 mm, 46,99 mm): Symbole #PWR0119 [GND]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(198,12 mm, 81,28 mm): Symbole #PWR0114 [GND]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(198,12 mm, 114,30 mm): Symbole #PWR0116 [GND]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(231,14 mm, 46,99 mm): Symbole #PWR0112 [GND]
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'Connector_Audio_QingPu'.
+    ; warning
+    @(238,76 mm, 41,91 mm): Symbole J4 [AudioJack2]
+[lib_symbol_issues]: Symbole 'AudioJack2' non trouvée en librairie de symboles 'Connector'
+    ; warning
+    @(238,76 mm, 41,91 mm): Symbole J4 [AudioJack2]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(231,14 mm, 81,28 mm): Symbole #PWR0113 [GND]
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'Connector_Audio_QingPu'.
+    ; warning
+    @(238,76 mm, 76,20 mm): Symbole J6 [AudioJack2]
+[lib_symbol_issues]: Symbole 'AudioJack2' non trouvée en librairie de symboles 'Connector'
+    ; warning
+    @(238,76 mm, 76,20 mm): Symbole J6 [AudioJack2]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(231,14 mm, 114,30 mm): Symbole #PWR0115 [GND]
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'Connector_Audio_QingPu'.
+    ; warning
+    @(238,76 mm, 109,22 mm): Symbole J8 [AudioJack2]
+[lib_symbol_issues]: Symbole 'AudioJack2' non trouvée en librairie de symboles 'Connector'
+    ; warning
+    @(238,76 mm, 109,22 mm): Symbole J8 [AudioJack2]
+
+** messages ERC: 38  Erreurs 2  Avertissements 36

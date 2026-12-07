@@ -1,0 +1,57 @@
+G04 #@! TF.GenerationSoftware,KiCad,Pcbnew,(5.1.9)-1*
+G04 #@! TF.CreationDate,2021-07-27T12:04:31+02:00*
+G04 #@! TF.ProjectId,MFOS Noise Cornucopia Front,4d464f53-204e-46f6-9973-6520436f726e,rev?*
+G04 #@! TF.SameCoordinates,Original*
+G04 #@! TF.FileFunction,Soldermask,Top*
+G04 #@! TF.FilePolarity,Negative*
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW (5.1.9)-1) date 2021-07-27 12:04:31*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%ADD10C,6.100000*%
+%ADD11C,3.000000*%
+%ADD12C,9.200000*%
+%ADD13C,3.200000*%
+G04 APERTURE END LIST*
+D10*
+G04 #@! TO.C,*
+X20080000Y-105020000D03*
+G04 #@! TD*
+G04 #@! TO.C,*
+X9920000Y-105020000D03*
+G04 #@! TD*
+G04 #@! TO.C,*
+X20080000Y-88885000D03*
+G04 #@! TD*
+G04 #@! TO.C,*
+X9920000Y-88885000D03*
+G04 #@! TD*
+D11*
+G04 #@! TO.C,*
+X7380000Y-74280000D03*
+G04 #@! TD*
+D10*
+G04 #@! TO.C,*
+X15000000Y-74280000D03*
+G04 #@! TD*
+G04 #@! TO.C,*
+X15000000Y-38720000D03*
+G04 #@! TD*
+D12*
+G04 #@! TO.C,*
+X15000000Y-58720000D03*
+G04 #@! TD*
+G04 #@! TO.C,*
+X15000000Y-23450000D03*
+G04 #@! TD*
+D13*
+G04 #@! TO.C,*
+X7500000Y-125500000D03*
+G04 #@! TD*
+G04 #@! TO.C,*
+X7500000Y-3000000D03*
+G04 #@! TD*
+M02*

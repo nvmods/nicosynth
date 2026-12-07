@@ -1,0 +1,31 @@
+M48
+; DRILL file {KiCad (5.1.10)-1} date 06/11/22 08:03:25
+; FORMAT={-:-/ absolute / metric / decimal}
+; #@! TF.CreationDate,2022-06-11T08:03:25+02:00
+; #@! TF.GenerationSoftware,Kicad,Pcbnew,(5.1.10)-1
+; #@! TF.FileFunction,NonPlated,1,2,NPTH
+FMAT,2
+METRIC
+T1C3.000
+T2C3.200
+T3C6.100
+T4C7.200
+%
+G90
+G05
+T1
+X10.5Y-105.525
+T2
+X7.45Y-3.0
+X7.45Y-125.5
+T3
+X10.5Y-83.935
+X10.5Y-96.635
+X10.5Y-114.415
+T4
+X10.0Y-15.355
+X10.0Y-33.135
+X10.0Y-50.915
+X10.0Y-68.695
+T0
+M30

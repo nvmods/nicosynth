@@ -1,0 +1,380 @@
+Rapport ERC (2026-12-07T09:49:09+0100, Encodage UTF8)
+
+***** Feuille /
+[power_pin_not_driven]: Pin entrée de puissance pilotée par aucune pin sortie de puissance
+    ; error
+    @(113,03 mm, 130,81 mm): Symbol U1 Pin 8 [V+, Power input, Line]
+[power_pin_not_driven]: Pin entrée de puissance pilotée par aucune pin sortie de puissance
+    ; error
+    @(113,03 mm, 146,05 mm): Symbol U1 Pin 4 [V-, Power input, Line]
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(42,545 mm, 19,05 mm): Fil Horizontal, longueur 33,02 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(48,26 mm, 29,21 mm): Fil Horizontal, longueur 5,715 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(42,545 mm, 29,21 mm): Fil Vertical, longueur 10,16 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(42,545 mm, 29,21 mm): Fil Vertical, longueur 9,525 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(42,545 mm, 38,735 mm): Fil Horizontal, longueur 2,54 mm
+[lib_symbol_mismatch]: Le symbole '1N4148' ne correspond pas à la copie en librairie 'Diode'
+    ; warning
+    @(52,07 mm, 29,21 mm): Symbole D1 [1N4148]
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(42,545 mm, 43,815 mm): Fil Horizontal, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(42,545 mm, 43,815 mm): Fil Vertical, longueur 23,495 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(62,865 mm, 29,21 mm): Fil Vertical, longueur 12,065 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(62,865 mm, 29,21 mm): Fil Horizontal, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(55,88 mm, 29,21 mm): Fil Horizontal, longueur 6,985 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(60,325 mm, 41,275 mm): Symbol U1 Pin 1 [Output, Line]
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(62,865 mm, 41,275 mm): Fil Horizontal, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(62,865 mm, 41,275 mm): Fil Horizontal, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(55,245 mm, 52,07 mm): Fil Vertical, longueur 7,62 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(75,565 mm, 19,05 mm): Fil Vertical, longueur 10,16 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(75,565 mm, 19,05 mm): Fil Horizontal, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(73,025 mm, 29,21 mm): Symbol C1 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(42,545 mm, 67,31 mm): Fil Vertical, longueur 33,02 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(78,105 mm, 19,05 mm): Symbol R1 Pin 1 [Passive, Line]
+[lib_symbol_mismatch]: Le symbole '1N4148' ne correspond pas à la copie en librairie 'Diode'
+    ; warning
+    @(69,215 mm, 41,275 mm): Symbole D2 [1N4148]
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(61,595 mm, 52,07 mm): Fil Horizontal, longueur 6,35 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(61,595 mm, 52,07 mm): Symbol R5 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(45,085 mm, 67,31 mm): Fil Horizontal, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(45,085 mm, 67,31 mm): Symbol R6 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(55,245 mm, 59,69 mm): Fil Vertical, longueur 7,62 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(55,245 mm, 59,69 mm): Fil Horizontal, longueur 6,35 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(75,565 mm, 33,655 mm): Fil Horizontal, longueur 12,70 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(73,025 mm, 41,275 mm): Fil Horizontal, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(73,025 mm, 41,275 mm): Symbol D2 Pin 1 [K, Passive, Line]
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(52,705 mm, 67,31 mm): Fil Horizontal, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(75,565 mm, 41,275 mm): Fil Vertical, longueur 7,62 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(69,215 mm, 52,07 mm): Fil Horizontal, longueur 29,21 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(55,245 mm, 67,31 mm): Fil Horizontal, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(85,725 mm, 19,05 mm): Fil Horizontal, longueur 2,54 mm
+[lib_symbol_mismatch]: Le symbole '1N4148' ne correspond pas à la copie en librairie 'Diode'
+    ; warning
+    @(65,405 mm, 59,69 mm): Symbole D3 [1N4148]
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(88,265 mm, 19,05 mm): Fil Horizontal, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(88,265 mm, 19,05 mm): Fil Vertical, longueur 9,525 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(55,245 mm, 72,39 mm): Fil Vertical, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(69,215 mm, 59,69 mm): Fil Horizontal, longueur 6,35 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(69,215 mm, 59,69 mm): Symbol D3 Pin 1 [K, Passive, Line]
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(57,785 mm, 72,39 mm): Symbol U2 Pin 5 [+, Input, Line]
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(57,785 mm, 72,39 mm): Fil Horizontal, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(90,805 mm, 19,05 mm): Symbol R2 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(55,245 mm, 74,93 mm): Symbol #PWR03 Pin cachée 1 [GND, Power input, Line]]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(55,245 mm, 74,93 mm): Symbole #PWR03 [GND]
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(88,265 mm, 33,655 mm): Fil Vertical, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(90,805 mm, 28,575 mm): Fil Horizontal, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(75,565 mm, 59,69 mm): Fil Vertical, longueur 10,16 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(90,805 mm, 33,655 mm): Symbol U1 Pin 5 [+, Input, Line]
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(90,805 mm, 33,655 mm): Fil Horizontal, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(88,265 mm, 43,815 mm): Fil Vertical, longueur 1,905 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(88,265 mm, 43,815 mm): Symbol R4 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(88,265 mm, 45,72 mm): Symbol #PWR02 Pin cachée 1 [GND, Power input, Line]]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(88,265 mm, 45,72 mm): Symbole #PWR02 [GND]
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(98,425 mm, 19,05 mm): Fil Horizontal, longueur 20,32 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(73,025 mm, 69,85 mm): Fil Horizontal, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(75,565 mm, 69,85 mm): Fil Horizontal, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(37,465 mm, 97,79 mm): Fil Horizontal, longueur 2,54 mm
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'Connector_Audio_QingPu'.
+    ; warning
+    @(32,385 mm, 100,33 mm): Symbole J3 [AudioJack2_SwitchT]
+[lib_symbol_issues]: Symbole 'AudioJack2_SwitchT' non trouvée en librairie de symboles 'Connector'
+    ; warning
+    @(32,385 mm, 100,33 mm): Symbole J3 [AudioJack2_SwitchT]
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(40,005 mm, 97,79 mm): Fil Vertical, longueur 5,08 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(37,465 mm, 100,33 mm): Fil Horizontal, longueur 5,08 mm
+[lib_symbol_mismatch]: Le symbole '1N4148' ne correspond pas à la copie en librairie 'Diode'
+    ; warning
+    @(81,915 mm, 69,85 mm): Symbole D4 [1N4148]
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(42,545 mm, 100,33 mm): Fil Horizontal, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(37,465 mm, 102,87 mm): Symbol J3 Pin S [Passive, Line]
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(37,465 mm, 102,87 mm): Fil Horizontal, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(45,085 mm, 100,33 mm): Symbol R10 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(55,245 mm, 95,25 mm): Fil Vertical, longueur 5,08 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(40,005 mm, 102,87 mm): Fil Vertical, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(106,045 mm, 31,115 mm): Fil Horizontal, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(85,725 mm, 69,85 mm): Symbol D4 Pin 1 [K, Passive, Line]
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(88,265 mm, 69,85 mm): Fil Horizontal, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(88,265 mm, 69,85 mm): Symbol R7 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(40,005 mm, 105,41 mm): Symbol #PWR05 Pin cachée 1 [GND, Power input, Line]]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(40,005 mm, 105,41 mm): Symbole #PWR05 [GND]
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(108,585 mm, 31,115 mm): Symbol R3 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(52,705 mm, 100,33 mm): Fil Horizontal, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(61,595 mm, 95,25 mm): Fil Horizontal, longueur 6,35 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(61,595 mm, 95,25 mm): Symbol R9 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(55,245 mm, 100,33 mm): Fil Horizontal, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(69,215 mm, 95,25 mm): Fil Horizontal, longueur 6,35 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(95,885 mm, 69,85 mm): Fil Horizontal, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(55,245 mm, 105,41 mm): Fil Vertical, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(55,245 mm, 105,41 mm): Fil Horizontal, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(57,785 mm, 105,41 mm): Symbol U2 Pin 10 [+, Input, Line]
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(118,745 mm, 19,05 mm): Fil Vertical, longueur 12,065 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(98,425 mm, 69,85 mm): Fil Vertical, longueur 17,78 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(98,425 mm, 69,85 mm): Fil Horizontal, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(55,245 mm, 107,95 mm): Symbol #PWR06 Pin cachée 1 [GND, Power input, Line]]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(55,245 mm, 107,95 mm): Symbole #PWR06 [GND]
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(75,565 mm, 95,25 mm): Fil Vertical, longueur 7,62 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(98,425 mm, 72,39 mm): Fil Vertical, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(118,745 mm, 31,115 mm): Fil Horizontal, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(118,745 mm, 31,115 mm): Fil Horizontal, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(118,745 mm, 33,655 mm): Fil Vertical, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(98,425 mm, 74,93 mm): Symbol #PWR04 Pin cachée 1 [GND, Power input, Line]]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(98,425 mm, 74,93 mm): Symbole #PWR04 [GND]
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(118,745 mm, 36,195 mm): Symbol #PWR01 Pin cachée 1 [GND, Power input, Line]]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(118,745 mm, 36,195 mm): Symbole #PWR01 [GND]
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(100,965 mm, 72,39 mm): Symbol J2 Pin S [Passive, Line]
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(100,965 mm, 72,39 mm): Fil Horizontal, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(121,285 mm, 33,655 mm): Symbol J1 Pin S [Passive, Line]
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(121,285 mm, 33,655 mm): Fil Horizontal, longueur 2,54 mm
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'Connector_Audio_QingPu'.
+    ; warning
+    @(106,045 mm, 69,85 mm): Symbole J2 [AudioJack2]
+[lib_symbol_issues]: Symbole 'AudioJack2' non trouvée en librairie de symboles 'Connector'
+    ; warning
+    @(106,045 mm, 69,85 mm): Symbole J2 [AudioJack2]
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(75,565 mm, 102,87 mm): Fil Horizontal, longueur 2,54 mm
+[endpoint_off_grid]: Pin de symbole ou extrémité de fil hors grille de connexion
+    ; warning
+    @(75,565 mm, 102,87 mm): Fil Horizontal, longueur 3,175 mm
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'Connector_Audio_QingPu'.
+    ; warning
+    @(126,365 mm, 31,115 mm): Symbole J1 [AudioJack2]
+[lib_symbol_issues]: Symbole 'AudioJack2' non trouvée en librairie de symboles 'Connector'
+    ; warning
+    @(126,365 mm, 31,115 mm): Symbole J1 [AudioJack2]
+[lib_symbol_mismatch]: Le symbole '+12V' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(58,42 mm, 123,19 mm): Symbole #PWR09 [+12V]
+[lib_symbol_mismatch]: Le symbole '1N4148' ne correspond pas à la copie en librairie 'Diode'
+    ; warning
+    @(99,06 mm, 95,25 mm): Symbole D5 [1N4148]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(88,90 mm, 110,49 mm): Symbole #PWR07 [GND]
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'CATs_Eurosynth_Specials'.
+    ; warning
+    @(34,29 mm, 138,43 mm): Symbole J5 [Power_2x5]
+[lib_symbol_issues]: La configuration actuelle n'inclut pas la librairie de symboles 'Eurorack_Synth'
+    ; warning
+    @(34,29 mm, 138,43 mm): Symbole J5 [Power_2x5]
+[missing_input_pin]: Le symbole U2 a des broches d'entrée dans les unités [ D ] qui ne sont pas placées.
+    ; warning
+    @(99,06 mm, 105,41 mm): Symbole U2 [TL074]
+[missing_unit]: Le symbole U2 a des unités non placées [ D ]
+    ; warning
+    @(99,06 mm, 105,41 mm): Symbole U2 [TL074]
+[lib_symbol_mismatch]: Le symbole '1N4148' ne correspond pas à la copie en librairie 'Diode'
+    ; warning
+    @(115,57 mm, 105,41 mm): Symbole D6 [1N4148]
+[lib_symbol_mismatch]: Le symbole '-12V' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(58,42 mm, 153,67 mm): Symbole #PWR011 [-12V]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(88,90 mm, 138,43 mm): Symbole #PWR010 [GND]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(132,08 mm, 110,49 mm): Symbole #PWR08 [GND]
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'Connector_Audio_QingPu'.
+    ; warning
+    @(139,70 mm, 105,41 mm): Symbole J4 [AudioJack2]
+[lib_symbol_issues]: Symbole 'AudioJack2' non trouvée en librairie de symboles 'Connector'
+    ; warning
+    @(139,70 mm, 105,41 mm): Symbole J4 [AudioJack2]
+
+** messages ERC: 125  Erreurs 2  Avertissements 123

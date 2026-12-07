@@ -1,0 +1,32 @@
+[
+  {
+    "nom": "erica_legacy",
+    "url": "https://github.com/erica-synths/diy-eurorack.git",
+    "commit": "80b02d3aa1befde3715636128ab74219cc36f6c7"
+  },
+  {
+    "nom": "hagiwo_mod1",
+    "url": "https://github.com/modulove/MOD1.git",
+    "commit": "2bced9265703cc8558feba93c2370dec4484cc78"
+  },
+  {
+    "nom": "europi",
+    "url": "https://github.com/Allen-Synthesis/EuroPi.git",
+    "commit": "8a2f5ac00d8af576bf271ed0c9f0ffc25289b18c"
+  },
+  {
+    "nom": "hagiwo_vdco",
+    "url": "https://github.com/Metamorphart/HAGIWO-Arduino-VDCO.git",
+    "commit": "fcbea51c49a5fe23221b21532b37c4fb6d2f0ba5"
+  },
+  {
+    "nom": "hagiwo_cats",
+    "url": "https://github.com/mzuelch/CATs-Eurosynth.git",
+    "commit": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441"
+  },
+  {
+    "nom": "hagiwo_vco_smd",
+    "url": "https://github.com/crowselectromusic/HagiwoVCO.git",
+    "commit": "71c54a529fd0800c9dce5ce316cdde6ed6d5b9a1"
+  }
+]

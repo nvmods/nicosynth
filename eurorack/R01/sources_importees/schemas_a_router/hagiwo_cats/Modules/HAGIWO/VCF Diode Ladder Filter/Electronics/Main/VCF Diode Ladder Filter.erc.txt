@@ -1,0 +1,221 @@
+Rapport ERC (2026-12-07T09:49:03+0100, Encodage UTF8)
+
+***** Feuille /
+[pin_not_connected]: Pin non connectée
+    ; error
+    @(62,23 mm, 156,21 mm): Symbol U2 Pin 1 [VOS, Input, Line]
+[pin_not_driven]: Pin en entrée pilotée par aucune pin en sortie pour la piloter
+    ; error
+    @(62,23 mm, 156,21 mm): Symbol U2 Pin 1 [VOS, Input, Line]
+[pin_not_connected]: Pin non connectée
+    ; error
+    @(64,77 mm, 156,21 mm): Symbol U2 Pin 8 [VOS, Input, Line]
+[pin_not_driven]: Pin en entrée pilotée par aucune pin en sortie pour la piloter
+    ; error
+    @(64,77 mm, 156,21 mm): Symbol U2 Pin 8 [VOS, Input, Line]
+[power_pin_not_driven]: Pin entrée de puissance pilotée par aucune pin sortie de puissance
+    ; error
+    @(162,56 mm, 62,23 mm): Symbol U1 Pin 4 [V-, Power input, Line]
+[pin_not_connected]: Pin non connectée
+    ; error
+    @(165,10 mm, 62,23 mm): Symbol U1 Pin 1 [VOS, Input, Line]
+[pin_not_driven]: Pin en entrée pilotée par aucune pin en sortie pour la piloter
+    ; error
+    @(165,10 mm, 62,23 mm): Symbol U1 Pin 1 [VOS, Input, Line]
+[pin_not_connected]: Pin non connectée
+    ; error
+    @(167,64 mm, 62,23 mm): Symbol U1 Pin 8 [VOS, Input, Line]
+[pin_not_driven]: Pin en entrée pilotée par aucune pin en sortie pour la piloter
+    ; error
+    @(167,64 mm, 62,23 mm): Symbol U1 Pin 8 [VOS, Input, Line]
+[power_pin_not_driven]: Pin entrée de puissance pilotée par aucune pin sortie de puissance
+    ; error
+    @(162,56 mm, 77,47 mm): Symbol U1 Pin 7 [V+, Power input, Line]
+[power_pin_not_driven]: Pin entrée de puissance pilotée par aucune pin sortie de puissance
+    ; error
+    @(274,32 mm, 34,29 mm): Symbol #PWR03 Pin cachée 1 [+6V, Power input, Line]]
+[lib_symbol_mismatch]: Le symbole '1N4148' ne correspond pas à la copie en librairie 'Diode'
+    ; warning
+    @(107,95 mm, 38,10 mm): Symbole D2 [1N4148]
+[lib_symbol_mismatch]: Le symbole '1N4148' ne correspond pas à la copie en librairie 'Diode'
+    ; warning
+    @(107,95 mm, 48,26 mm): Symbole D4 [1N4148]
+[lib_symbol_mismatch]: Le symbole '+12V' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(120,65 mm, 19,05 mm): Symbole #PWR01 [+12V]
+[lib_symbol_mismatch]: Le symbole '1N4148' ne correspond pas à la copie en librairie 'Diode'
+    ; warning
+    @(107,95 mm, 58,42 mm): Symbole D7 [1N4148]
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'Connector_Audio_QingPu'.
+    ; warning
+    @(49,53 mm, 113,03 mm): Symbole J3 [AudioJack2_SwitchT]
+[lib_symbol_issues]: Symbole 'AudioJack2_SwitchT' non trouvée en librairie de symboles 'Connector'
+    ; warning
+    @(49,53 mm, 113,03 mm): Symbole J3 [AudioJack2_SwitchT]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(57,15 mm, 118,11 mm): Symbole #PWR017 [GND]
+[lib_symbol_mismatch]: Le symbole '1N4148' ne correspond pas à la copie en librairie 'Diode'
+    ; warning
+    @(107,95 mm, 80,01 mm): Symbole D9 [1N4148]
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'Connector_Audio_QingPu'.
+    ; warning
+    @(24,13 mm, 133,35 mm): Symbole J4 [AudioJack2_SwitchT]
+[lib_symbol_issues]: Symbole 'AudioJack2_SwitchT' non trouvée en librairie de symboles 'Connector'
+    ; warning
+    @(24,13 mm, 133,35 mm): Symbole J4 [AudioJack2_SwitchT]
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'Potentiometer_THT_Additional'.
+    ; warning
+    @(68,58 mm, 119,38 mm): Symbole P2 [R_POT]
+[lib_symbol_issues]: La configuration actuelle n'inclut pas la librairie de symboles 'Device_Additional'
+    ; warning
+    @(68,58 mm, 119,38 mm): Symbole P2 [R_POT]
+[lib_symbol_mismatch]: Le symbole '1N4148' ne correspond pas à la copie en librairie 'Diode'
+    ; warning
+    @(133,35 mm, 38,10 mm): Symbole D3 [1N4148]
+[lib_symbol_mismatch]: Le symbole '1N4148' ne correspond pas à la copie en librairie 'Diode'
+    ; warning
+    @(133,35 mm, 48,26 mm): Symbole D5 [1N4148]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(31,75 mm, 138,43 mm): Symbole #PWR022 [GND]
+[lib_symbol_mismatch]: Le symbole '1N4148' ne correspond pas à la copie en librairie 'Diode'
+    ; warning
+    @(107,95 mm, 92,71 mm): Symbole D11 [1N4148]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(68,58 mm, 125,73 mm): Symbole #PWR018 [GND]
+[lib_symbol_mismatch]: Le symbole '1N4148' ne correspond pas à la copie en librairie 'Diode'
+    ; warning
+    @(133,35 mm, 58,42 mm): Symbole D8 [1N4148]
+[lib_symbol_mismatch]: Le symbole '+12V' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(35,56 mm, 144,78 mm): Symbole #PWR023 [+12V]
+[lib_symbol_mismatch]: Le symbole '1N4148' ne correspond pas à la copie en librairie 'Diode'
+    ; warning
+    @(107,95 mm, 105,41 mm): Symbole D13 [1N4148]
+[lib_symbol_mismatch]: Le symbole '1N4148' ne correspond pas à la copie en librairie 'Diode'
+    ; warning
+    @(133,35 mm, 80,01 mm): Symbole D10 [1N4148]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(85,09 mm, 132,08 mm): Symbole #PWR019 [GND]
+[lib_symbol_mismatch]: Le symbole 'MMBT3904' ne correspond pas à la copie en librairie 'Transistor_BJT'
+    ; warning
+    @(105,41 mm, 119,38 mm): Symbole Q1 [MMBT3904]
+[lib_symbol_mismatch]: Le symbole '1N4148' ne correspond pas à la copie en librairie 'Diode'
+    ; warning
+    @(133,35 mm, 92,71 mm): Symbole D12 [1N4148]
+[lib_symbol_mismatch]: Le symbole '+6V' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(97,79 mm, 132,08 mm): Symbole #PWR020 [+6V]
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'Potentiometer_THT_Additional'.
+    ; warning
+    @(35,56 mm, 161,29 mm): Symbole P3 [R_POT]
+[lib_symbol_issues]: La configuration actuelle n'inclut pas la librairie de symboles 'Device_Additional'
+    ; warning
+    @(35,56 mm, 161,29 mm): Symbole P3 [R_POT]
+[lib_symbol_mismatch]: Le symbole '-12V' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(59,69 mm, 156,21 mm): Symbole #PWR025 [-12V]
+[lib_symbol_mismatch]: Le symbole '1N4148' ne correspond pas à la copie en librairie 'Diode'
+    ; warning
+    @(133,35 mm, 105,41 mm): Symbole D14 [1N4148]
+[lib_symbol_mismatch]: Le symbole '-12V' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(162,56 mm, 62,23 mm): Symbole #PWR08 [-12V]
+[lib_symbol_mismatch]: Le symbole '+12V' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(95,25 mm, 146,05 mm): Symbole #PWR024 [+12V]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(154,94 mm, 86,36 mm): Symbole #PWR012 [GND]
+[lib_symbol_mismatch]: Le symbole '+12V' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(162,56 mm, 77,47 mm): Symbole #PWR010 [+12V]
+[lib_symbol_mismatch]: Le symbole 'MMBT3904' ne correspond pas à la copie en librairie 'Transistor_BJT'
+    ; warning
+    @(135,89 mm, 119,38 mm): Symbole Q2 [MMBT3904]
+[lib_symbol_mismatch]: Le symbole '-12V' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(35,56 mm, 177,80 mm): Symbole #PWR029 [-12V]
+[lib_symbol_mismatch]: Le symbole '+12V' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(59,69 mm, 171,45 mm): Symbole #PWR027 [+12V]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(52,07 mm, 179,07 mm): Symbole #PWR030 [GND]
+[lib_symbol_mismatch]: Le symbole 'MMBT3904' ne correspond pas à la copie en librairie 'Transistor_BJT'
+    ; warning
+    @(92,71 mm, 163,83 mm): Symbole Q3 [MMBT3904]
+[lib_symbol_mismatch]: Le symbole '+6V' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(143,51 mm, 132,08 mm): Symbole #PWR021 [+6V]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(85,09 mm, 176,53 mm): Symbole #PWR028 [GND]
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'Potentiometer_THT_Additional'.
+    ; warning
+    @(175,26 mm, 97,79 mm): Symbole P1 [R_POT]
+[lib_symbol_issues]: La configuration actuelle n'inclut pas la librairie de symboles 'Device_Additional'
+    ; warning
+    @(175,26 mm, 97,79 mm): Symbole P1 [R_POT]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(168,91 mm, 110,49 mm): Symbole #PWR015 [GND]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(175,26 mm, 104,14 mm): Symbole #PWR014 [GND]
+[lib_symbol_mismatch]: Le symbole 'MMBT3904' ne correspond pas à la copie en librairie 'Transistor_BJT'
+    ; warning
+    @(123,19 mm, 163,83 mm): Symbole Q4 [MMBT3904]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(195,58 mm, 74,93 mm): Symbole #PWR09 [GND]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(130,81 mm, 166,37 mm): Symbole #PWR026 [GND]
+[lib_symbol_mismatch]: Le symbole '-12V' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(107,95 mm, 184,15 mm): Symbole #PWR031 [-12V]
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'Connector_Audio_QingPu'.
+    ; warning
+    @(203,20 mm, 69,85 mm): Symbole J2 [AudioJack2]
+[lib_symbol_issues]: Symbole 'AudioJack2' non trouvée en librairie de symboles 'Connector'
+    ; warning
+    @(203,20 mm, 69,85 mm): Symbole J2 [AudioJack2]
+[footprint_link_issues]: La configuration actuelle n'inclut pas la librairie d'empreintes 'CATs_Eurosynth_Specials'.
+    ; warning
+    @(228,60 mm, 36,83 mm): Symbole J1 [Power_2x5]
+[lib_symbol_issues]: La configuration actuelle n'inclut pas la librairie de symboles 'Eurorack_Synth'
+    ; warning
+    @(228,60 mm, 36,83 mm): Symbole J1 [Power_2x5]
+[lib_symbol_mismatch]: Le symbole '+12V' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(233,68 mm, 82,55 mm): Symbole #PWR011 [+12V]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(231,14 mm, 97,79 mm): Symbole #PWR013 [GND]
+[lib_symbol_mismatch]: Le symbole '+12V' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(252,73 mm, 21,59 mm): Symbole #PWR02 [+12V]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(255,27 mm, 36,83 mm): Symbole #PWR04 [GND]
+[lib_symbol_mismatch]: Le symbole '-12V' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(252,73 mm, 52,07 mm): Symbole #PWR07 [-12V]
+[lib_symbol_mismatch]: Le symbole '-12V' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(233,68 mm, 113,03 mm): Symbole #PWR016 [-12V]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(265,43 mm, 49,53 mm): Symbole #PWR05 [GND]
+[lib_symbol_mismatch]: Le symbole '+6V' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(274,32 mm, 34,29 mm): Symbole #PWR03 [+6V]
+[lib_symbol_mismatch]: Le symbole 'GND' ne correspond pas à la copie en librairie 'power'
+    ; warning
+    @(274,32 mm, 49,53 mm): Symbole #PWR06 [GND]
+
+** messages ERC: 72  Erreurs 11  Avertissements 61
