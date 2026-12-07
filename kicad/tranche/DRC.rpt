@@ -1,0 +1,2153 @@
+** Drc report for tranche.kicad_pcb **
+** Created on 2026-12-06T15:59:16 **
+** Report includes: Errors, Warnings **
+
+** Found 348 DRC violations **
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(59.6900 mm, 16.0020 mm): Via [MUX_COM] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(58.1660 mm, 26.9240 mm): Via [CTRL0] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(68.8340 mm, 21.8440 mm): Via [CTRL11] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(68.8340 mm, 19.3040 mm): Via [CTRL9] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(27.1780 mm, 18.5420 mm): Via [MUX_COM] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(25.9080 mm, 20.8280 mm): Via [ADC_CH1] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(25.9080 mm, 21.8440 mm): Via [ADC_CH2] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(25.9080 mm, 23.3680 mm): Via [ADC_CH3] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(25.9080 mm, 24.6380 mm): Via [ADC_CH4] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(34.0360 mm, 20.8280 mm): Via [+3V3_PATCH] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(22.0980 mm, 56.6420 mm): Via [SHIFT_PL_N] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(20.8280 mm, 61.4680 mm): Via [SW5] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(27.6860 mm, 67.3100 mm): Via [IN165_QH_OUT] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(27.6860 mm, 56.6420 mm): Via [+3V3_DIGI] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(57.1500 mm, 57.6580 mm): Via [LEDQ1] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(55.8800 mm, 63.5000 mm): Via [LEDQ5] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(55.8800 mm, 66.0400 mm): Via [LEDQ7] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(53.0860 mm, 79.7560 mm): Via [PATCH_GATE1] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(51.8160 mm, 83.3120 mm): Via [PATCH_GATE3] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(59.9440 mm, 86.8680 mm): Via [IO_SHIFT_CLK] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(59.9440 mm, 84.3280 mm): Via [PATCH_OE_N] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(59.9440 mm, 83.3120 mm): Via [PATCH595_IN] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(53.3400 mm, 53.8480 mm): Via [+3V3_PATCH] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(49.2760 mm, 56.3880 mm): Via [+3V3_PATCH] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(54.8640 mm, 42.1640 mm): Via [+3V3_PATCH] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(49.2760 mm, 43.6880 mm): Via [ADC_CH1] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(44.1960 mm, 56.3880 mm): Via [ADC_CH2] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(54.3560 mm, 56.3880 mm): Via [ADC_CH4] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(76.2000 mm, 10.6680 mm): Via [CTRL0] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(79.7560 mm, 10.6680 mm): Via [CTRL0] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(79.7560 mm, 13.2080 mm): Via [CTRL1] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(79.7560 mm, 15.7480 mm): Via [CTRL2] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(79.7560 mm, 18.2880 mm): Via [CTRL3] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(79.7560 mm, 20.8280 mm): Via [CTRL4] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(79.7560 mm, 23.3680 mm): Via [CTRL5] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(79.7560 mm, 25.9080 mm): Via [CTRL6] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(79.7560 mm, 28.4480 mm): Via [CTRL7] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(79.7560 mm, 30.9880 mm): Via [CTRL8] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(79.7560 mm, 33.5280 mm): Via [CTRL9] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(79.7560 mm, 36.0680 mm): Via [CTRL10] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(76.2000 mm, 38.6080 mm): Via [CTRL11] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(79.7560 mm, 38.6080 mm): Via [CTRL11] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(79.7560 mm, 41.1480 mm): Via [CTRL12] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(79.7560 mm, 43.6880 mm): Via [CTRL13] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(79.7560 mm, 46.2280 mm): Via [CTRL14] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(79.7560 mm, 48.7680 mm): Via [CTRL15] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(38.1000 mm, 64.0080 mm): Via [+3V3_DIGI] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(29.9720 mm, 60.1980 mm): Via [SW3] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(44.1960 mm, 58.9280 mm): Via [SW3] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(33.0200 mm, 64.0080 mm): Via [+3V3_DIGI] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(38.1000 mm, 66.5480 mm): Via [+3V3_DIGI] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(38.1000 mm, 56.3880 mm): Via [+3V3_DIGI] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(61.9760 mm, 71.6280 mm): Via [LEDQ1] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(61.9760 mm, 74.1680 mm): Via [LEDQ5] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(66.0400 mm, 74.1680 mm): Via [LED5] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(56.8960 mm, 74.1680 mm): Via [LEDQ7] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(60.9600 mm, 74.1680 mm): Via [LED7] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(71.3740 mm, 81.5340 mm): Via [SHIFT_PL_N] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(70.1040 mm, 83.8200 mm): Via [IO_SHIFT_CLK] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(70.1040 mm, 86.1060 mm): Via [+3V3_DIGI] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(70.1040 mm, 87.3760 mm): Via [+3V3_DIGI] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(70.1040 mm, 88.9000 mm): Via [+3V3_DIGI] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(76.9620 mm, 81.5340 mm): Via [+3V3_DIGI] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(63.5000 mm, 48.7680 mm): Via [+3V3_DIGI] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(44.1960 mm, 94.4880 mm): Via [PATCH_GATE0] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(49.0220 mm, 97.0280 mm): Via [SRC0_DRAIN] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(46.2280 mm, 89.4080 mm): Via [SRC0_DRAIN] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(74.6760 mm, 56.3880 mm): Via [DST0_TIP] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(74.6760 mm, 51.3080 mm): Via [DST0_LOGIC] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(81.7880 mm, 53.8480 mm): Via [DST0_LOGIC] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(54.3560 mm, 94.4880 mm): Via [PATCH_GATE1] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(59.1820 mm, 97.0280 mm): Via [SRC1_DRAIN] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(49.2760 mm, 93.4720 mm): Via [PATCH_GATE1] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(51.3080 mm, 94.4880 mm): Via [SRC1_DRAIN] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(83.8200 mm, 58.9280 mm): Via [DST1_LOGIC] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(84.8360 mm, 48.7680 mm): Via [DST1_LOGIC] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(86.8680 mm, 53.8480 mm): Via [DST1_LOGIC] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(61.9760 mm, 94.4880 mm): Via [PATCH_GATE2] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(66.8020 mm, 97.0280 mm): Via [SRC2_DRAIN] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(61.9760 mm, 88.3920 mm): Via [PATCH_GATE2] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(64.0080 mm, 89.4080 mm): Via [SRC2_DRAIN] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(89.9160 mm, 59.9440 mm): Via [+3V3_DIGI] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(91.9480 mm, 58.9280 mm): Via [DST2_LOGIC] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(72.1360 mm, 94.4880 mm): Via [PATCH_GATE3] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(76.9620 mm, 97.0280 mm): Via [SRC3_DRAIN] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(69.0880 mm, 94.4880 mm): Via [SRC3_DRAIN] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(94.9960 mm, 56.3880 mm): Via [DST3_TIP] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(98.0440 mm, 55.1180 mm): Via [DST3_LOGIC] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(89.9160 mm, 64.0080 mm): Via [DST3_LOGIC] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(94.9960 mm, 48.7680 mm): Via [DST3_LOGIC] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(97.0280 mm, 43.6880 mm): Via [DST3_LOGIC] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(59.4360 mm, 53.8480 mm): Via [+3V3_DIGI] on F.Cu - B.Cu
+[lib_footprint_mismatch]: L’empreinte 'PinHeader_1x06_P2.54mm_Vertical' ne correspond pas à la copie en librairie 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(19.0500 mm, 5.0800 mm): Footprint J2
+[lib_footprint_mismatch]: L’empreinte 'PinHeader_1x20_P2.54mm_Vertical' ne correspond pas à la copie en librairie 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(92.9640 mm, 5.0800 mm): Footprint J3
+[lib_footprint_mismatch]: L’empreinte 'PinHeader_1x10_P2.54mm_Vertical' ne correspond pas à la copie en librairie 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(5.0800 mm, 61.9760 mm): Footprint J4
+[lib_footprint_mismatch]: L’empreinte 'PinHeader_1x10_P2.54mm_Vertical' ne correspond pas à la copie en librairie 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(92.9640 mm, 67.0560 mm): Footprint J5
+[lib_footprint_mismatch]: L’empreinte 'PinHeader_1x06_P2.54mm_Vertical' ne correspond pas à la copie en librairie 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(14.9860 mm, 76.9620 mm): Footprint J6
+[lib_footprint_mismatch]: L’empreinte 'PinHeader_1x06_P2.54mm_Vertical' ne correspond pas à la copie en librairie 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(29.9720 mm, 76.9620 mm): Footprint J7
+[lib_footprint_mismatch]: L’empreinte 'PinHeader_1x10_P2.54mm_Vertical' ne correspond pas à la copie en librairie 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(81.0260 mm, 69.0880 mm): Footprint J8
+[lib_footprint_mismatch]: L’empreinte 'PinHeader_1x02_P2.54mm_Vertical' ne correspond pas à la copie en librairie 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(44.9580 mm, 82.0420 mm): Footprint J9
+[lib_footprint_mismatch]: L’empreinte 'SOIC-24W_7.5x15.4mm_P1.27mm' ne correspond pas à la copie en librairie 'Package_SO'
+    Local override; warning
+    @(65.0240 mm, 23.8760 mm): Footprint U1
+[lib_footprint_mismatch]: L’empreinte 'SOIC-16_3.9x9.9mm_P1.27mm' ne correspond pas à la copie en librairie 'Package_SO'
+    Local override; warning
+    @(29.9720 mm, 23.8760 mm): Footprint U2
+[lib_footprint_mismatch]: L’empreinte 'SOIC-16_3.9x9.9mm_P1.27mm' ne correspond pas à la copie en librairie 'Package_SO'
+    Local override; warning
+    @(24.8920 mm, 61.9760 mm): Footprint U3
+[lib_footprint_mismatch]: L’empreinte 'SOIC-16_3.9x9.9mm_P1.27mm' ne correspond pas à la copie en librairie 'Package_SO'
+    Local override; warning
+    @(59.9440 mm, 62.9920 mm): Footprint U4
+[lib_footprint_mismatch]: L’empreinte 'SOIC-16_3.9x9.9mm_P1.27mm' ne correspond pas à la copie en librairie 'Package_SO'
+    Local override; warning
+    @(55.8800 mm, 85.0900 mm): Footprint U5
+[lib_footprint_mismatch]: L’empreinte 'IDC-Header_2x17_P2.54mm_Vertical' ne correspond pas à la copie en librairie 'Connector_IDC'
+    Local override; warning
+    @(5.5880 mm, 8.1280 mm): Footprint J1
+[lib_footprint_mismatch]: L’empreinte 'L_0805_2012Metric' ne correspond pas à la copie en librairie 'Inductor_SMD'
+    Local override; warning
+    @(51.3080 mm, 51.3080 mm): Footprint FB1
+[lib_footprint_mismatch]: L’empreinte 'CP_Elec_5x5.8' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(46.2280 mm, 51.3080 mm): Footprint C1
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(51.3080 mm, 48.7680 mm): Footprint C2
+[lib_footprint_mismatch]: L’empreinte 'L_0805_2012Metric' ne correspond pas à la copie en librairie 'Inductor_SMD'
+    Local override; warning
+    @(51.3080 mm, 53.8480 mm): Footprint FB2
+[lib_footprint_mismatch]: L’empreinte 'CP_Elec_5x5.8' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(56.3880 mm, 51.3080 mm): Footprint C3
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(51.3080 mm, 46.2280 mm): Footprint C4
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(46.2280 mm, 46.2280 mm): Footprint C5
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(51.3080 mm, 56.3880 mm): Footprint C6
+[lib_footprint_mismatch]: L’empreinte 'CP_Elec_5x5.8' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(56.3880 mm, 43.6880 mm): Footprint C7
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(51.3080 mm, 43.6880 mm): Footprint R1
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(46.2280 mm, 56.3880 mm): Footprint R2
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(46.2280 mm, 43.6880 mm): Footprint R3
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(56.3880 mm, 56.3880 mm): Footprint R4
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(74.1680 mm, 10.6680 mm): Footprint R5
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(81.7880 mm, 10.6680 mm): Footprint C8
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(74.1680 mm, 13.2080 mm): Footprint R6
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(81.7880 mm, 13.2080 mm): Footprint C9
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(74.1680 mm, 15.7480 mm): Footprint R7
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(81.7880 mm, 15.7480 mm): Footprint C10
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(74.1680 mm, 18.2880 mm): Footprint R8
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(81.7880 mm, 18.2880 mm): Footprint C11
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(74.1680 mm, 20.8280 mm): Footprint R9
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(81.7880 mm, 20.8280 mm): Footprint C12
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(74.1680 mm, 23.3680 mm): Footprint R10
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(81.7880 mm, 23.3680 mm): Footprint C13
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(74.1680 mm, 25.9080 mm): Footprint R11
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(81.7880 mm, 25.9080 mm): Footprint C14
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(74.1680 mm, 28.4480 mm): Footprint R12
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(81.7880 mm, 28.4480 mm): Footprint C15
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(74.1680 mm, 30.9880 mm): Footprint R13
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(81.7880 mm, 30.9880 mm): Footprint C16
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(74.1680 mm, 33.5280 mm): Footprint R14
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(81.7880 mm, 33.5280 mm): Footprint C17
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(74.1680 mm, 36.0680 mm): Footprint R15
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(81.7880 mm, 36.0680 mm): Footprint C18
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(74.1680 mm, 38.6080 mm): Footprint R16
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(81.7880 mm, 38.6080 mm): Footprint C19
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(74.1680 mm, 41.1480 mm): Footprint R17
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(81.7880 mm, 41.1480 mm): Footprint C20
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(74.1680 mm, 43.6880 mm): Footprint R18
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(81.7880 mm, 43.6880 mm): Footprint C21
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(74.1680 mm, 46.2280 mm): Footprint R19
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(81.7880 mm, 46.2280 mm): Footprint C22
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(74.1680 mm, 48.7680 mm): Footprint R20
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(81.7880 mm, 48.7680 mm): Footprint C23
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(51.3080 mm, 58.9280 mm): Footprint C24
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(36.0680 mm, 61.4680 mm): Footprint R21
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(41.1480 mm, 51.3080 mm): Footprint C25
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(36.0680 mm, 64.0080 mm): Footprint R22
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(51.3080 mm, 41.1480 mm): Footprint C26
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(36.0680 mm, 58.9280 mm): Footprint R23
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(41.1480 mm, 48.7680 mm): Footprint C27
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(30.9880 mm, 61.4680 mm): Footprint R24
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(46.2280 mm, 58.9280 mm): Footprint C28
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(30.9880 mm, 64.0080 mm): Footprint R25
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(41.1480 mm, 53.8480 mm): Footprint C29
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(36.0680 mm, 66.5480 mm): Footprint R26
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(41.1480 mm, 46.2280 mm): Footprint C30
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(30.9880 mm, 58.9280 mm): Footprint R27
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(46.2280 mm, 41.1480 mm): Footprint C31
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(36.0680 mm, 56.3880 mm): Footprint R28
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(41.1480 mm, 56.3880 mm): Footprint C32
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(41.1480 mm, 43.6880 mm): Footprint C33
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(66.5480 mm, 69.0880 mm): Footprint R29
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(64.0080 mm, 71.6280 mm): Footprint R30
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(66.5480 mm, 66.5480 mm): Footprint R31
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(66.5480 mm, 64.0080 mm): Footprint R32
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(58.9280 mm, 71.6280 mm): Footprint R33
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(64.0080 mm, 74.1680 mm): Footprint R34
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(69.0880 mm, 71.6280 mm): Footprint R35
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(58.9280 mm, 74.1680 mm): Footprint R36
+[lib_footprint_mismatch]: L’empreinte 'SOIC-16_3.9x9.9mm_P1.27mm' ne correspond pas à la copie en librairie 'Package_SO'
+    Local override; warning
+    @(74.1680 mm, 86.8680 mm): Footprint U6
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(51.3080 mm, 61.4680 mm): Footprint R37
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(61.4680 mm, 51.3080 mm): Footprint R38
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(61.4680 mm, 48.7680 mm): Footprint R39
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(46.2280 mm, 94.4880 mm): Footprint R40
+[lib_footprint_mismatch]: L’empreinte 'R_1206_3216Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(46.2280 mm, 97.0280 mm): Footprint R41
+[lib_footprint_mismatch]: L’empreinte 'SOT-23' ne correspond pas à la copie en librairie 'Package_TO_SOT_SMD'
+    Local override; warning
+    @(46.2280 mm, 89.4080 mm): Footprint Q1
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(76.7080 mm, 56.3880 mm): Footprint R42
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(76.7080 mm, 58.9280 mm): Footprint R43
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(76.7080 mm, 51.3080 mm): Footprint C36
+[lib_footprint_mismatch]: L’empreinte 'SOT-23' ne correspond pas à la copie en librairie 'Package_TO_SOT_SMD'
+    Local override; warning
+    @(81.7880 mm, 53.8480 mm): Footprint D1
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(56.3880 mm, 94.4880 mm): Footprint R44
+[lib_footprint_mismatch]: L’empreinte 'R_1206_3216Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(56.3880 mm, 97.0280 mm): Footprint R45
+[lib_footprint_mismatch]: L’empreinte 'SOT-23' ne correspond pas à la copie en librairie 'Package_TO_SOT_SMD'
+    Local override; warning
+    @(51.3080 mm, 94.4880 mm): Footprint Q2
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(81.7880 mm, 58.9280 mm): Footprint R46
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(81.7880 mm, 61.4680 mm): Footprint R47
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(86.8680 mm, 48.7680 mm): Footprint C37
+[lib_footprint_mismatch]: L’empreinte 'SOT-23' ne correspond pas à la copie en librairie 'Package_TO_SOT_SMD'
+    Local override; warning
+    @(86.8680 mm, 53.8480 mm): Footprint D2
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(64.0080 mm, 94.4880 mm): Footprint R48
+[lib_footprint_mismatch]: L’empreinte 'R_1206_3216Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(64.0080 mm, 97.0280 mm): Footprint R49
+[lib_footprint_mismatch]: L’empreinte 'SOT-23' ne correspond pas à la copie en librairie 'Package_TO_SOT_SMD'
+    Local override; warning
+    @(64.0080 mm, 89.4080 mm): Footprint Q3
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(86.8680 mm, 58.9280 mm): Footprint R50
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(86.8680 mm, 61.4680 mm): Footprint R51
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(86.8680 mm, 46.2280 mm): Footprint C38
+[lib_footprint_mismatch]: L’empreinte 'SOT-23' ne correspond pas à la copie en librairie 'Package_TO_SOT_SMD'
+    Local override; warning
+    @(91.9480 mm, 58.9280 mm): Footprint D3
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(74.1680 mm, 94.4880 mm): Footprint R52
+[lib_footprint_mismatch]: L’empreinte 'R_1206_3216Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(74.1680 mm, 97.0280 mm): Footprint R53
+[lib_footprint_mismatch]: L’empreinte 'SOT-23' ne correspond pas à la copie en librairie 'Package_TO_SOT_SMD'
+    Local override; warning
+    @(69.0880 mm, 94.4880 mm): Footprint Q4
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(97.0280 mm, 56.3880 mm): Footprint R54
+[lib_footprint_mismatch]: L’empreinte 'R_0805_2012Metric' ne correspond pas à la copie en librairie 'Resistor_SMD'
+    Local override; warning
+    @(91.9480 mm, 64.0080 mm): Footprint R55
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(97.0280 mm, 48.7680 mm): Footprint C39
+[lib_footprint_mismatch]: L’empreinte 'SOT-23' ne correspond pas à la copie en librairie 'Package_TO_SOT_SMD'
+    Local override; warning
+    @(97.0280 mm, 43.6880 mm): Footprint D4
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(51.3080 mm, 38.6080 mm): Footprint C34
+[lib_footprint_mismatch]: L’empreinte 'C_0805_2012Metric' ne correspond pas à la copie en librairie 'Capacitor_SMD'
+    Local override; warning
+    @(61.4680 mm, 53.8480 mm): Footprint C35
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.1680 mm, 11.2080 mm): Reference field of R6
+    @(75.1180 mm, 10.6680 mm): Pad 2 [CTRL0] of R5 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(81.7880 mm, 11.2080 mm): Reference field of C9
+    @(80.8380 mm, 10.6680 mm): Pad 1 [CTRL0] of C8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(81.7880 mm, 11.2080 mm): Reference field of C9
+    @(82.7380 mm, 10.6680 mm): Pad 2 [GND] of C8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.1680 mm, 21.3680 mm): Reference field of R10
+    @(73.2180 mm, 20.8280 mm): Pad 1 [CTRL_RAW4] of R9 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.1680 mm, 18.8280 mm): Reference field of R9
+    @(73.2180 mm, 18.2880 mm): Pad 1 [CTRL_RAW3] of R8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.1680 mm, 21.3680 mm): Reference field of R10
+    @(75.1180 mm, 20.8280 mm): Pad 2 [CTRL4] of R9 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(81.7880 mm, 13.7480 mm): Reference field of C10
+    @(80.8380 mm, 13.2080 mm): Pad 1 [CTRL1] of C9 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(81.7880 mm, 13.7480 mm): Reference field of C10
+    @(82.7380 mm, 13.2080 mm): Pad 2 [GND] of C9 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.1680 mm, 11.2080 mm): Reference field of R6
+    @(73.2180 mm, 10.6680 mm): Pad 1 [CTRL_RAW0] of R5 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.1680 mm, 13.7480 mm): Reference field of R7
+    @(73.2180 mm, 13.2080 mm): Pad 1 [CTRL_RAW1] of R6 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.1680 mm, 13.7480 mm): Reference field of R7
+    @(75.1180 mm, 13.2080 mm): Pad 2 [CTRL1] of R6 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.1680 mm, 16.2880 mm): Reference field of R8
+    @(75.1180 mm, 15.7480 mm): Pad 2 [CTRL2] of R7 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(81.7880 mm, 18.8280 mm): Reference field of C12
+    @(82.7380 mm, 18.2880 mm): Pad 2 [GND] of C11 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(81.7880 mm, 18.8280 mm): Reference field of C12
+    @(80.8380 mm, 18.2880 mm): Pad 1 [CTRL3] of C11 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.1680 mm, 16.2880 mm): Reference field of R8
+    @(73.2180 mm, 15.7480 mm): Pad 1 [CTRL_RAW2] of R7 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.1680 mm, 18.8280 mm): Reference field of R9
+    @(75.1180 mm, 18.2880 mm): Pad 2 [CTRL3] of R8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(81.7880 mm, 21.3680 mm): Reference field of C13
+    @(80.8380 mm, 20.8280 mm): Pad 1 [CTRL4] of C12 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(81.7880 mm, 21.3680 mm): Reference field of C13
+    @(82.7380 mm, 20.8280 mm): Pad 2 [GND] of C12 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(81.7880 mm, 16.2880 mm): Reference field of C11
+    @(80.8380 mm, 15.7480 mm): Pad 1 [CTRL2] of C10 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(81.7880 mm, 16.2880 mm): Reference field of C11
+    @(82.7380 mm, 15.7480 mm): Pad 2 [GND] of C10 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.1680 mm, 26.4480 mm): Reference field of R12
+    @(75.1180 mm, 25.9080 mm): Pad 2 [CTRL6] of R11 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(81.7880 mm, 26.4480 mm): Reference field of C15
+    @(80.8380 mm, 25.9080 mm): Pad 1 [CTRL6] of C14 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(81.7880 mm, 26.4480 mm): Reference field of C15
+    @(82.7380 mm, 25.9080 mm): Pad 2 [GND] of C14 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(81.7880 mm, 28.9880 mm): Reference field of C16
+    @(82.7380 mm, 28.4480 mm): Pad 2 [GND] of C15 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(81.7880 mm, 28.9880 mm): Reference field of C16
+    @(80.8380 mm, 28.4480 mm): Pad 1 [CTRL7] of C15 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.1680 mm, 23.9080 mm): Reference field of R11
+    @(73.2180 mm, 23.3680 mm): Pad 1 [CTRL_RAW5] of R10 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.1680 mm, 23.9080 mm): Reference field of R11
+    @(75.1180 mm, 23.3680 mm): Pad 2 [CTRL5] of R10 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.1680 mm, 26.4480 mm): Reference field of R12
+    @(73.2180 mm, 25.9080 mm): Pad 1 [CTRL_RAW6] of R11 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.1680 mm, 28.9880 mm): Reference field of R13
+    @(73.2180 mm, 28.4480 mm): Pad 1 [CTRL_RAW7] of R12 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.1680 mm, 28.9880 mm): Reference field of R13
+    @(75.1180 mm, 28.4480 mm): Pad 2 [CTRL7] of R12 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.1680 mm, 31.5280 mm): Reference field of R14
+    @(73.2180 mm, 30.9880 mm): Pad 1 [CTRL_RAW8] of R13 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.1680 mm, 31.5280 mm): Reference field of R14
+    @(75.1180 mm, 30.9880 mm): Pad 2 [CTRL8] of R13 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(81.7880 mm, 23.9080 mm): Reference field of C14
+    @(80.8380 mm, 23.3680 mm): Pad 1 [CTRL5] of C13 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(81.7880 mm, 23.9080 mm): Reference field of C14
+    @(82.7380 mm, 23.3680 mm): Pad 2 [GND] of C13 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(81.7880 mm, 31.5280 mm): Reference field of C17
+    @(80.8380 mm, 30.9880 mm): Pad 1 [CTRL8] of C16 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(81.7880 mm, 34.0680 mm): Reference field of C18
+    @(80.8380 mm, 33.5280 mm): Pad 1 [CTRL9] of C17 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(81.7880 mm, 31.5280 mm): Reference field of C17
+    @(82.7380 mm, 30.9880 mm): Pad 2 [GND] of C16 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(81.7880 mm, 34.0680 mm): Reference field of C18
+    @(82.7380 mm, 33.5280 mm): Pad 2 [GND] of C17 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(81.7880 mm, 36.6080 mm): Reference field of C19
+    @(80.8380 mm, 36.0680 mm): Pad 1 [CTRL10] of C18 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(81.7880 mm, 36.6080 mm): Reference field of C19
+    @(82.7380 mm, 36.0680 mm): Pad 2 [GND] of C18 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(81.7880 mm, 39.1480 mm): Reference field of C20
+    @(80.8380 mm, 38.6080 mm): Pad 1 [CTRL11] of C19 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(81.7880 mm, 39.1480 mm): Reference field of C20
+    @(82.7380 mm, 38.6080 mm): Pad 2 [GND] of C19 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.1680 mm, 34.0680 mm): Reference field of R15
+    @(73.2180 mm, 33.5280 mm): Pad 1 [CTRL_RAW9] of R14 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.1680 mm, 34.0680 mm): Reference field of R15
+    @(75.1180 mm, 33.5280 mm): Pad 2 [CTRL9] of R14 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.1680 mm, 36.6080 mm): Reference field of R16
+    @(73.2180 mm, 36.0680 mm): Pad 1 [CTRL_RAW10] of R15 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.1680 mm, 36.6080 mm): Reference field of R16
+    @(75.1180 mm, 36.0680 mm): Pad 2 [CTRL10] of R15 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.1680 mm, 39.1480 mm): Reference field of R17
+    @(73.2180 mm, 38.6080 mm): Pad 1 [CTRL_RAW11] of R16 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.1680 mm, 39.1480 mm): Reference field of R17
+    @(75.1180 mm, 38.6080 mm): Pad 2 [CTRL11] of R16 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.1680 mm, 41.6880 mm): Reference field of R18
+    @(73.2180 mm, 41.1480 mm): Pad 1 [CTRL_RAW12] of R17 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.1680 mm, 41.6880 mm): Reference field of R18
+    @(75.1180 mm, 41.1480 mm): Pad 2 [CTRL12] of R17 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(81.7880 mm, 41.6880 mm): Reference field of C21
+    @(80.8380 mm, 41.1480 mm): Pad 1 [CTRL12] of C20 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(81.7880 mm, 41.6880 mm): Reference field of C21
+    @(82.7380 mm, 41.1480 mm): Pad 2 [GND] of C20 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(30.9880 mm, 59.4680 mm): Reference field of R24
+    @(31.9380 mm, 58.9280 mm): Pad 2 [+3V3_DIGI] of R27 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(36.0680 mm, 59.4680 mm): Reference field of R21
+    @(35.1180 mm, 58.9280 mm): Pad 1 [SW2] of R23 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(36.0680 mm, 62.0080 mm): Reference field of R22
+    @(35.1180 mm, 61.4680 mm): Pad 1 [SW0] of R21 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(30.9880 mm, 59.4680 mm): Reference field of R24
+    @(30.0380 mm, 58.9280 mm): Pad 1 [SW6] of R27 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(30.9880 mm, 62.0080 mm): Reference field of R25
+    @(30.0380 mm, 61.4680 mm): Pad 1 [SW3] of R24 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(30.9880 mm, 62.0080 mm): Reference field of R25
+    @(31.9380 mm, 61.4680 mm): Pad 2 [+3V3_DIGI] of R24 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(51.3080 mm, 49.3080 mm): Reference field of FB1
+    @(50.3580 mm, 48.7680 mm): Pad 1 [+3V3_DIGI] of C2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(51.3080 mm, 49.3080 mm): Reference field of FB1
+    @(52.2580 mm, 48.7680 mm): Pad 2 [GND] of C2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(46.2280 mm, 44.2280 mm): Reference field of C5
+    @(45.2780 mm, 43.6880 mm): Pad 1 [ADC_CH3] of R3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(46.2280 mm, 44.2280 mm): Reference field of C5
+    @(47.1780 mm, 43.6880 mm): Pad 2 [GND] of R3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(41.1480 mm, 49.3080 mm): Reference field of C25
+    @(42.0980 mm, 48.7680 mm): Pad 2 [GND] of C27 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(41.1480 mm, 46.7680 mm): Reference field of C27
+    @(42.0980 mm, 46.2280 mm): Pad 2 [GND] of C30 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(41.1480 mm, 44.2280 mm): Reference field of C30
+    @(42.0980 mm, 43.6880 mm): Pad 2 [GND] of C33 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(51.3080 mm, 56.9280 mm): Reference field of C24
+    @(50.3580 mm, 56.3880 mm): Pad 1 [+3V3_PATCH] of C6 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(51.3080 mm, 56.9280 mm): Reference field of C24
+    @(52.2580 mm, 56.3880 mm): Pad 2 [GND] of C6 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(36.0680 mm, 64.5480 mm): Reference field of R26
+    @(35.1180 mm, 64.0080 mm): Pad 1 [SW1] of R22 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(36.0680 mm, 64.5480 mm): Reference field of R26
+    @(37.0180 mm, 64.0080 mm): Pad 2 [+3V3_DIGI] of R22 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(46.2280 mm, 56.9280 mm): Reference field of C28
+    @(45.2780 mm, 56.3880 mm): Pad 1 [ADC_CH2] of R2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(46.2280 mm, 56.9280 mm): Reference field of C28
+    @(47.1780 mm, 56.3880 mm): Pad 2 [GND] of R2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(41.1480 mm, 54.3880 mm): Reference field of C32
+    @(40.1980 mm, 53.8480 mm): Pad 1 [SW4] of C29 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(41.1480 mm, 54.3880 mm): Reference field of C32
+    @(42.0980 mm, 53.8480 mm): Pad 2 [GND] of C29 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(36.0680 mm, 56.9280 mm): Reference field of R23
+    @(35.1180 mm, 56.3880 mm): Pad 1 [SW7] of R28 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(36.0680 mm, 62.0080 mm): Reference field of R22
+    @(37.0180 mm, 61.4680 mm): Pad 2 [+3V3_DIGI] of R21 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(36.0680 mm, 59.4680 mm): Reference field of R21
+    @(37.0180 mm, 58.9280 mm): Pad 2 [+3V3_DIGI] of R23 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(36.0680 mm, 56.9280 mm): Reference field of R23
+    @(37.0180 mm, 56.3880 mm): Pad 2 [+3V3_DIGI] of R28 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(46.2280 mm, 41.6880 mm): Reference field of R3
+    @(45.2780 mm, 41.1480 mm): Pad 1 [SW6] of C31 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(46.2280 mm, 41.6880 mm): Reference field of R3
+    @(47.1780 mm, 41.1480 mm): Pad 2 [GND] of C31 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(41.1480 mm, 49.3080 mm): Reference field of C25
+    @(40.1980 mm, 48.7680 mm): Pad 1 [SW2] of C27 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(41.1480 mm, 46.7680 mm): Reference field of C27
+    @(40.1980 mm, 46.2280 mm): Pad 1 [SW5] of C30 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(41.1480 mm, 51.8480 mm): Reference field of C29
+    @(40.1980 mm, 51.3080 mm): Pad 1 [SW0] of C25 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(41.1480 mm, 51.8480 mm): Reference field of C29
+    @(42.0980 mm, 51.3080 mm): Pad 2 [GND] of C25 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(41.1480 mm, 44.2280 mm): Reference field of C30
+    @(40.1980 mm, 43.6880 mm): Pad 1 [+3V3_DIGI] of C33 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(76.7080 mm, 56.9280 mm): Reference field of R43
+    @(77.6580 mm, 56.3880 mm): Pad 2 [DST0_LOGIC] of R42 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(81.7880 mm, 59.4680 mm): Reference field of R47
+    @(82.7380 mm, 58.9280 mm): Pad 2 [DST1_LOGIC] of R46 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(86.8680 mm, 59.4680 mm): Reference field of R51
+    @(85.9180 mm, 58.9280 mm): Pad 1 [DST2_TIP] of R50 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(76.7080 mm, 56.9280 mm): Reference field of R43
+    @(75.7580 mm, 56.3880 mm): Pad 1 [DST0_TIP] of R42 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(66.5480 mm, 64.5480 mm): Reference field of R31
+    @(67.4980 mm, 64.0080 mm): Pad 2 [LED3] of R32 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.1680 mm, 44.2280 mm): Reference field of R19
+    @(73.2180 mm, 43.6880 mm): Pad 1 [CTRL_RAW13] of R18 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.1680 mm, 44.2280 mm): Reference field of R19
+    @(75.1180 mm, 43.6880 mm): Pad 2 [CTRL13] of R18 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(81.7880 mm, 44.2280 mm): Reference field of C22
+    @(80.8380 mm, 43.6880 mm): Pad 1 [CTRL13] of C21 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(81.7880 mm, 46.7680 mm): Reference field of C23
+    @(80.8380 mm, 46.2280 mm): Pad 1 [CTRL14] of C22 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(81.7880 mm, 46.7680 mm): Reference field of C23
+    @(82.7380 mm, 46.2280 mm): Pad 2 [GND] of C22 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(51.3080 mm, 46.7680 mm): Reference field of C2
+    @(50.3580 mm, 46.2280 mm): Pad 1 [+3V3_PATCH] of C4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(51.3080 mm, 46.7680 mm): Reference field of C2
+    @(52.2580 mm, 46.2280 mm): Pad 2 [GND] of C4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(51.3080 mm, 44.2280 mm): Reference field of C4
+    @(52.2580 mm, 43.6880 mm): Pad 2 [GND] of R1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(51.3080 mm, 44.2280 mm): Reference field of C4
+    @(50.3580 mm, 43.6880 mm): Pad 1 [ADC_CH1] of R1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(51.3080 mm, 41.6880 mm): Reference field of R1
+    @(50.3580 mm, 41.1480 mm): Pad 1 [SW1] of C26 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(51.3080 mm, 41.6880 mm): Reference field of R1
+    @(52.2580 mm, 41.1480 mm): Pad 2 [GND] of C26 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(51.3080 mm, 39.1480 mm): Reference field of C26
+    @(52.2580 mm, 38.6080 mm): Pad 2 [GND] of C34 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(51.3080 mm, 39.1480 mm): Reference field of C26
+    @(50.3580 mm, 38.6080 mm): Pad 1 [+3V3_DIGI] of C34 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(61.4680 mm, 49.3080 mm): Reference field of R38
+    @(60.5180 mm, 48.7680 mm): Pad 1 [USB_OC_LOCAL] of R39 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.1680 mm, 46.7680 mm): Reference field of R20
+    @(75.1180 mm, 46.2280 mm): Pad 2 [CTRL14] of R19 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.1680 mm, 46.7680 mm): Reference field of R20
+    @(73.2180 mm, 46.2280 mm): Pad 1 [CTRL_RAW14] of R19 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(61.4680 mm, 49.3080 mm): Reference field of R38
+    @(62.4180 mm, 48.7680 mm): Pad 2 [+3V3_DIGI] of R39 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(81.7880 mm, 59.4680 mm): Reference field of R47
+    @(80.8380 mm, 58.9280 mm): Pad 1 [DST1_TIP] of R46 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(81.7880 mm, 44.2280 mm): Reference field of C22
+    @(82.7380 mm, 43.6880 mm): Pad 2 [GND] of C21 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(76.7080 mm, 49.3080 mm): Reference field of C36
+    @(75.1180 mm, 48.7680 mm): Pad 2 [CTRL15] of R20 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(86.8680 mm, 46.7680 mm): Reference field of C37
+    @(85.9180 mm, 46.2280 mm): Pad 1 [DST2_LOGIC] of C38 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(86.8680 mm, 46.7680 mm): Reference field of C37
+    @(87.8180 mm, 46.2280 mm): Pad 2 [GND] of C38 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(92.9640 mm, 65.0560 mm): Reference field of J5
+    @(92.8980 mm, 64.0080 mm): Pad 2 [+3V3_DIGI] of R55 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(86.8680 mm, 59.4680 mm): Reference field of R51
+    @(87.8180 mm, 58.9280 mm): Pad 2 [DST2_LOGIC] of R50 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(51.3080 mm, 51.8480 mm): Reference field of FB2
+    @(50.3580 mm, 51.3080 mm): Pad 1 [P3V3D_IN] of FB1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(51.3080 mm, 51.8480 mm): Reference field of FB2
+    @(52.2580 mm, 51.3080 mm): Pad 2 [+3V3_DIGI] of FB1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(51.3080 mm, 54.3880 mm): Reference field of C6
+    @(50.3580 mm, 53.8480 mm): Pad 1 [P3V3A_IN] of FB2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(51.3080 mm, 54.3880 mm): Reference field of C6
+    @(52.2580 mm, 53.8480 mm): Pad 2 [+3V3_PATCH] of FB2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(51.3080 mm, 59.4680 mm): Reference field of R37
+    @(50.3580 mm, 58.9280 mm): Pad 1 [+3V3_DIGI] of C24 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(51.3080 mm, 59.4680 mm): Reference field of R37
+    @(52.2580 mm, 58.9280 mm): Pad 2 [GND] of C24 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(61.4680 mm, 51.8480 mm): Reference field of C35
+    @(60.5180 mm, 51.3080 mm): Pad 1 [PATCH165_IN] of R38 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(61.4680 mm, 51.8480 mm): Reference field of C35
+    @(62.4180 mm, 51.3080 mm): Pad 2 [+3V3_DIGI] of R38 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(66.5480 mm, 64.5480 mm): Reference field of R31
+    @(65.5980 mm, 64.0080 mm): Pad 1 [LEDQ3] of R32 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(66.5480 mm, 67.0880 mm): Reference field of R29
+    @(67.4980 mm, 66.5480 mm): Pad 2 [LED2] of R31 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(66.5480 mm, 67.0880 mm): Reference field of R29
+    @(65.5980 mm, 66.5480 mm): Pad 1 [LEDQ2] of R31 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(64.0080 mm, 69.6280 mm): Reference field of R30
+    @(65.5980 mm, 69.0880 mm): Pad 1 [LEDQ0] of R29 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(64.0080 mm, 72.1680 mm): Reference field of R34
+    @(63.0580 mm, 71.6280 mm): Pad 1 [LEDQ1] of R30 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(64.0080 mm, 72.1680 mm): Reference field of R34
+    @(64.9580 mm, 71.6280 mm): Pad 2 [LED1] of R30 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(58.9280 mm, 72.1680 mm): Reference field of R36
+    @(57.9780 mm, 71.6280 mm): Pad 1 [LEDQ4] of R33 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(58.9280 mm, 72.1680 mm): Reference field of R36
+    @(59.8780 mm, 71.6280 mm): Pad 2 [LED4] of R33 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.1680 mm, 95.0280 mm): Reference field of R53
+    @(73.2180 mm, 94.4880 mm): Pad 1 [PATCH_GATE3] of R52 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(74.1680 mm, 95.0280 mm): Reference field of R53
+    @(75.1180 mm, 94.4880 mm): Pad 2 [GND] of R52 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(46.2280 mm, 95.0280 mm): Reference field of R41
+    @(45.2780 mm, 94.4880 mm): Pad 1 [PATCH_GATE0] of R40 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(46.2280 mm, 95.0280 mm): Reference field of R41
+    @(47.1780 mm, 94.4880 mm): Pad 2 [GND] of R40 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(56.3880 mm, 95.0280 mm): Reference field of R45
+    @(55.4380 mm, 94.4880 mm): Pad 1 [PATCH_GATE1] of R44 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(56.3880 mm, 95.0280 mm): Reference field of R45
+    @(57.3380 mm, 94.4880 mm): Pad 2 [GND] of R44 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(64.0080 mm, 95.0280 mm): Reference field of R49
+    @(63.0580 mm, 94.4880 mm): Pad 1 [PATCH_GATE2] of R48 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(64.0080 mm, 95.0280 mm): Reference field of R49
+    @(64.9580 mm, 94.4880 mm): Pad 2 [GND] of R48 on F.Cu
+
+** Found 0 unconnected pads **
+
+** Found 318 Footprint errors **
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur polarisé')
+    Local override; warning
+    @(46.2280 mm, 51.3080 mm): Footprint C1
+[net_conflict]: Le net (+3V3_DIGI) du pad ne correspond pas à celui donné par la schématique (/+3V3_DIGI)
+    Local override; warning
+    @(44.7280 mm, 51.3080 mm): Pad 1 [+3V3_DIGI] of C1 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(47.7280 mm, 51.3080 mm): Pad 2 [GND] of C1 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(51.3080 mm, 48.7680 mm): Footprint C2
+[net_conflict]: Le net (+3V3_DIGI) du pad ne correspond pas à celui donné par la schématique (/+3V3_DIGI)
+    Local override; warning
+    @(50.3580 mm, 48.7680 mm): Pad 1 [+3V3_DIGI] of C2 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(52.2580 mm, 48.7680 mm): Pad 2 [GND] of C2 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur polarisé')
+    Local override; warning
+    @(56.3880 mm, 51.3080 mm): Footprint C3
+[net_conflict]: Le net (+3V3_PATCH) du pad ne correspond pas à celui donné par la schématique (/+3V3_PATCH)
+    Local override; warning
+    @(54.8880 mm, 51.3080 mm): Pad 1 [+3V3_PATCH] of C3 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(57.8880 mm, 51.3080 mm): Pad 2 [GND] of C3 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(51.3080 mm, 46.2280 mm): Footprint C4
+[net_conflict]: Le net (+3V3_PATCH) du pad ne correspond pas à celui donné par la schématique (/+3V3_PATCH)
+    Local override; warning
+    @(50.3580 mm, 46.2280 mm): Pad 1 [+3V3_PATCH] of C4 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(52.2580 mm, 46.2280 mm): Pad 2 [GND] of C4 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(46.2280 mm, 46.2280 mm): Footprint C5
+[net_conflict]: Le net (+3V3_PATCH) du pad ne correspond pas à celui donné par la schématique (/+3V3_PATCH)
+    Local override; warning
+    @(45.2780 mm, 46.2280 mm): Pad 1 [+3V3_PATCH] of C5 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(47.1780 mm, 46.2280 mm): Pad 2 [GND] of C5 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(51.3080 mm, 56.3880 mm): Footprint C6
+[net_conflict]: Le net (+3V3_PATCH) du pad ne correspond pas à celui donné par la schématique (/+3V3_PATCH)
+    Local override; warning
+    @(50.3580 mm, 56.3880 mm): Pad 1 [+3V3_PATCH] of C6 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(52.2580 mm, 56.3880 mm): Pad 2 [GND] of C6 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur polarisé')
+    Local override; warning
+    @(56.3880 mm, 43.6880 mm): Footprint C7
+[net_conflict]: Le net (+3V3_PATCH) du pad ne correspond pas à celui donné par la schématique (/+3V3_PATCH)
+    Local override; warning
+    @(54.8880 mm, 43.6880 mm): Pad 1 [+3V3_PATCH] of C7 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(57.8880 mm, 43.6880 mm): Pad 2 [GND] of C7 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(81.7880 mm, 10.6680 mm): Footprint C8
+[net_conflict]: Le net (CTRL0) du pad ne correspond pas à celui donné par la schématique (/CTRL0)
+    Local override; warning
+    @(80.8380 mm, 10.6680 mm): Pad 1 [CTRL0] of C8 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(82.7380 mm, 10.6680 mm): Pad 2 [GND] of C8 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(81.7880 mm, 13.2080 mm): Footprint C9
+[net_conflict]: Le net (CTRL1) du pad ne correspond pas à celui donné par la schématique (/CTRL1)
+    Local override; warning
+    @(80.8380 mm, 13.2080 mm): Pad 1 [CTRL1] of C9 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(82.7380 mm, 13.2080 mm): Pad 2 [GND] of C9 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(81.7880 mm, 15.7480 mm): Footprint C10
+[net_conflict]: Le net (CTRL2) du pad ne correspond pas à celui donné par la schématique (/CTRL2)
+    Local override; warning
+    @(80.8380 mm, 15.7480 mm): Pad 1 [CTRL2] of C10 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(82.7380 mm, 15.7480 mm): Pad 2 [GND] of C10 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(81.7880 mm, 18.2880 mm): Footprint C11
+[net_conflict]: Le net (CTRL3) du pad ne correspond pas à celui donné par la schématique (/CTRL3)
+    Local override; warning
+    @(80.8380 mm, 18.2880 mm): Pad 1 [CTRL3] of C11 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(82.7380 mm, 18.2880 mm): Pad 2 [GND] of C11 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(81.7880 mm, 20.8280 mm): Footprint C12
+[net_conflict]: Le net (CTRL4) du pad ne correspond pas à celui donné par la schématique (/CTRL4)
+    Local override; warning
+    @(80.8380 mm, 20.8280 mm): Pad 1 [CTRL4] of C12 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(82.7380 mm, 20.8280 mm): Pad 2 [GND] of C12 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(81.7880 mm, 23.3680 mm): Footprint C13
+[net_conflict]: Le net (CTRL5) du pad ne correspond pas à celui donné par la schématique (/CTRL5)
+    Local override; warning
+    @(80.8380 mm, 23.3680 mm): Pad 1 [CTRL5] of C13 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(82.7380 mm, 23.3680 mm): Pad 2 [GND] of C13 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(81.7880 mm, 25.9080 mm): Footprint C14
+[net_conflict]: Le net (CTRL6) du pad ne correspond pas à celui donné par la schématique (/CTRL6)
+    Local override; warning
+    @(80.8380 mm, 25.9080 mm): Pad 1 [CTRL6] of C14 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(82.7380 mm, 25.9080 mm): Pad 2 [GND] of C14 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(81.7880 mm, 28.4480 mm): Footprint C15
+[net_conflict]: Le net (CTRL7) du pad ne correspond pas à celui donné par la schématique (/CTRL7)
+    Local override; warning
+    @(80.8380 mm, 28.4480 mm): Pad 1 [CTRL7] of C15 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(82.7380 mm, 28.4480 mm): Pad 2 [GND] of C15 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(81.7880 mm, 30.9880 mm): Footprint C16
+[net_conflict]: Le net (CTRL8) du pad ne correspond pas à celui donné par la schématique (/CTRL8)
+    Local override; warning
+    @(80.8380 mm, 30.9880 mm): Pad 1 [CTRL8] of C16 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(82.7380 mm, 30.9880 mm): Pad 2 [GND] of C16 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(81.7880 mm, 33.5280 mm): Footprint C17
+[net_conflict]: Le net (CTRL9) du pad ne correspond pas à celui donné par la schématique (/CTRL9)
+    Local override; warning
+    @(80.8380 mm, 33.5280 mm): Pad 1 [CTRL9] of C17 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(82.7380 mm, 33.5280 mm): Pad 2 [GND] of C17 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(81.7880 mm, 36.0680 mm): Footprint C18
+[net_conflict]: Le net (CTRL10) du pad ne correspond pas à celui donné par la schématique (/CTRL10)
+    Local override; warning
+    @(80.8380 mm, 36.0680 mm): Pad 1 [CTRL10] of C18 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(82.7380 mm, 36.0680 mm): Pad 2 [GND] of C18 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(81.7880 mm, 38.6080 mm): Footprint C19
+[net_conflict]: Le net (CTRL11) du pad ne correspond pas à celui donné par la schématique (/CTRL11)
+    Local override; warning
+    @(80.8380 mm, 38.6080 mm): Pad 1 [CTRL11] of C19 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(82.7380 mm, 38.6080 mm): Pad 2 [GND] of C19 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(81.7880 mm, 41.1480 mm): Footprint C20
+[net_conflict]: Le net (CTRL12) du pad ne correspond pas à celui donné par la schématique (/CTRL12)
+    Local override; warning
+    @(80.8380 mm, 41.1480 mm): Pad 1 [CTRL12] of C20 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(82.7380 mm, 41.1480 mm): Pad 2 [GND] of C20 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(81.7880 mm, 43.6880 mm): Footprint C21
+[net_conflict]: Le net (CTRL13) du pad ne correspond pas à celui donné par la schématique (/CTRL13)
+    Local override; warning
+    @(80.8380 mm, 43.6880 mm): Pad 1 [CTRL13] of C21 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(82.7380 mm, 43.6880 mm): Pad 2 [GND] of C21 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(81.7880 mm, 46.2280 mm): Footprint C22
+[net_conflict]: Le net (CTRL14) du pad ne correspond pas à celui donné par la schématique (/CTRL14)
+    Local override; warning
+    @(80.8380 mm, 46.2280 mm): Pad 1 [CTRL14] of C22 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(82.7380 mm, 46.2280 mm): Pad 2 [GND] of C22 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(81.7880 mm, 48.7680 mm): Footprint C23
+[net_conflict]: Le net (CTRL15) du pad ne correspond pas à celui donné par la schématique (/CTRL15)
+    Local override; warning
+    @(80.8380 mm, 48.7680 mm): Pad 1 [CTRL15] of C23 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(82.7380 mm, 48.7680 mm): Pad 2 [GND] of C23 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(51.3080 mm, 58.9280 mm): Footprint C24
+[net_conflict]: Le net (+3V3_DIGI) du pad ne correspond pas à celui donné par la schématique (/+3V3_DIGI)
+    Local override; warning
+    @(50.3580 mm, 58.9280 mm): Pad 1 [+3V3_DIGI] of C24 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(52.2580 mm, 58.9280 mm): Pad 2 [GND] of C24 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(41.1480 mm, 51.3080 mm): Footprint C25
+[net_conflict]: Le net (SW0) du pad ne correspond pas à celui donné par la schématique (/SW0)
+    Local override; warning
+    @(40.1980 mm, 51.3080 mm): Pad 1 [SW0] of C25 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(42.0980 mm, 51.3080 mm): Pad 2 [GND] of C25 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(51.3080 mm, 41.1480 mm): Footprint C26
+[net_conflict]: Le net (SW1) du pad ne correspond pas à celui donné par la schématique (/SW1)
+    Local override; warning
+    @(50.3580 mm, 41.1480 mm): Pad 1 [SW1] of C26 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(52.2580 mm, 41.1480 mm): Pad 2 [GND] of C26 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(41.1480 mm, 48.7680 mm): Footprint C27
+[net_conflict]: Le net (SW2) du pad ne correspond pas à celui donné par la schématique (/SW2)
+    Local override; warning
+    @(40.1980 mm, 48.7680 mm): Pad 1 [SW2] of C27 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(42.0980 mm, 48.7680 mm): Pad 2 [GND] of C27 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(46.2280 mm, 58.9280 mm): Footprint C28
+[net_conflict]: Le net (SW3) du pad ne correspond pas à celui donné par la schématique (/SW3)
+    Local override; warning
+    @(45.2780 mm, 58.9280 mm): Pad 1 [SW3] of C28 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(47.1780 mm, 58.9280 mm): Pad 2 [GND] of C28 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(41.1480 mm, 53.8480 mm): Footprint C29
+[net_conflict]: Le net (SW4) du pad ne correspond pas à celui donné par la schématique (/SW4)
+    Local override; warning
+    @(40.1980 mm, 53.8480 mm): Pad 1 [SW4] of C29 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(42.0980 mm, 53.8480 mm): Pad 2 [GND] of C29 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(41.1480 mm, 46.2280 mm): Footprint C30
+[net_conflict]: Le net (SW5) du pad ne correspond pas à celui donné par la schématique (/SW5)
+    Local override; warning
+    @(40.1980 mm, 46.2280 mm): Pad 1 [SW5] of C30 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(42.0980 mm, 46.2280 mm): Pad 2 [GND] of C30 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(46.2280 mm, 41.1480 mm): Footprint C31
+[net_conflict]: Le net (SW6) du pad ne correspond pas à celui donné par la schématique (/SW6)
+    Local override; warning
+    @(45.2780 mm, 41.1480 mm): Pad 1 [SW6] of C31 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(47.1780 mm, 41.1480 mm): Pad 2 [GND] of C31 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(41.1480 mm, 56.3880 mm): Footprint C32
+[net_conflict]: Le net (SW7) du pad ne correspond pas à celui donné par la schématique (/SW7)
+    Local override; warning
+    @(40.1980 mm, 56.3880 mm): Pad 1 [SW7] of C32 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(42.0980 mm, 56.3880 mm): Pad 2 [GND] of C32 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(41.1480 mm, 43.6880 mm): Footprint C33
+[net_conflict]: Le net (+3V3_DIGI) du pad ne correspond pas à celui donné par la schématique (/+3V3_DIGI)
+    Local override; warning
+    @(40.1980 mm, 43.6880 mm): Pad 1 [+3V3_DIGI] of C33 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(42.0980 mm, 43.6880 mm): Pad 2 [GND] of C33 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(51.3080 mm, 38.6080 mm): Footprint C34
+[net_conflict]: Le net (+3V3_DIGI) du pad ne correspond pas à celui donné par la schématique (/+3V3_DIGI)
+    Local override; warning
+    @(50.3580 mm, 38.6080 mm): Pad 1 [+3V3_DIGI] of C34 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(52.2580 mm, 38.6080 mm): Pad 2 [GND] of C34 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(61.4680 mm, 53.8480 mm): Footprint C35
+[net_conflict]: Le net (+3V3_DIGI) du pad ne correspond pas à celui donné par la schématique (/+3V3_DIGI)
+    Local override; warning
+    @(60.5180 mm, 53.8480 mm): Pad 1 [+3V3_DIGI] of C35 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(62.4180 mm, 53.8480 mm): Pad 2 [GND] of C35 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(76.7080 mm, 51.3080 mm): Footprint C36
+[net_conflict]: Le net (DST0_LOGIC) du pad ne correspond pas à celui donné par la schématique (/DST0_LOGIC)
+    Local override; warning
+    @(75.7580 mm, 51.3080 mm): Pad 1 [DST0_LOGIC] of C36 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(77.6580 mm, 51.3080 mm): Pad 2 [GND] of C36 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(86.8680 mm, 48.7680 mm): Footprint C37
+[net_conflict]: Le net (DST1_LOGIC) du pad ne correspond pas à celui donné par la schématique (/DST1_LOGIC)
+    Local override; warning
+    @(85.9180 mm, 48.7680 mm): Pad 1 [DST1_LOGIC] of C37 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(87.8180 mm, 48.7680 mm): Pad 2 [GND] of C37 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(86.8680 mm, 46.2280 mm): Footprint C38
+[net_conflict]: Le net (DST2_LOGIC) du pad ne correspond pas à celui donné par la schématique (/DST2_LOGIC)
+    Local override; warning
+    @(85.9180 mm, 46.2280 mm): Pad 1 [DST2_LOGIC] of C38 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(87.8180 mm, 46.2280 mm): Pad 2 [GND] of C38 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Condensateur')
+    Local override; warning
+    @(97.0280 mm, 48.7680 mm): Footprint C39
+[net_conflict]: Le net (DST3_LOGIC) du pad ne correspond pas à celui donné par la schématique (/DST3_LOGIC)
+    Local override; warning
+    @(96.0780 mm, 48.7680 mm): Pad 1 [DST3_LOGIC] of C39 on F.Cu
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(97.9780 mm, 48.7680 mm): Pad 2 [GND] of C39 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Double diode Schottky série de clamp')
+    Local override; warning
+    @(81.7880 mm, 53.8480 mm): Footprint D1
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(80.7880 mm, 52.8980 mm): Pad 1 [GND] of D1 on F.Cu
+[net_conflict]: Le net (+3V3_DIGI) du pad ne correspond pas à celui donné par la schématique (/+3V3_DIGI)
+    Local override; warning
+    @(80.7880 mm, 54.7980 mm): Pad 2 [+3V3_DIGI] of D1 on F.Cu
+[net_conflict]: Le net (DST0_LOGIC) du pad ne correspond pas à celui donné par la schématique (/DST0_LOGIC)
+    Local override; warning
+    @(82.7880 mm, 53.8480 mm): Pad 3 [DST0_LOGIC] of D1 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Double diode Schottky série de clamp')
+    Local override; warning
+    @(86.8680 mm, 53.8480 mm): Footprint D2
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(85.8680 mm, 52.8980 mm): Pad 1 [GND] of D2 on F.Cu
+[net_conflict]: Le net (+3V3_DIGI) du pad ne correspond pas à celui donné par la schématique (/+3V3_DIGI)
+    Local override; warning
+    @(85.8680 mm, 54.7980 mm): Pad 2 [+3V3_DIGI] of D2 on F.Cu
+[net_conflict]: Le net (DST1_LOGIC) du pad ne correspond pas à celui donné par la schématique (/DST1_LOGIC)
+    Local override; warning
+    @(87.8680 mm, 53.8480 mm): Pad 3 [DST1_LOGIC] of D2 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Double diode Schottky série de clamp')
+    Local override; warning
+    @(91.9480 mm, 58.9280 mm): Footprint D3
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(90.9480 mm, 57.9780 mm): Pad 1 [GND] of D3 on F.Cu
+[net_conflict]: Le net (+3V3_DIGI) du pad ne correspond pas à celui donné par la schématique (/+3V3_DIGI)
+    Local override; warning
+    @(90.9480 mm, 59.8780 mm): Pad 2 [+3V3_DIGI] of D3 on F.Cu
+[net_conflict]: Le net (DST2_LOGIC) du pad ne correspond pas à celui donné par la schématique (/DST2_LOGIC)
+    Local override; warning
+    @(92.9480 mm, 58.9280 mm): Pad 3 [DST2_LOGIC] of D3 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Double diode Schottky série de clamp')
+    Local override; warning
+    @(97.0280 mm, 43.6880 mm): Footprint D4
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(96.0280 mm, 42.7380 mm): Pad 1 [GND] of D4 on F.Cu
+[net_conflict]: Le net (+3V3_DIGI) du pad ne correspond pas à celui donné par la schématique (/+3V3_DIGI)
+    Local override; warning
+    @(96.0280 mm, 44.6380 mm): Pad 2 [+3V3_DIGI] of D4 on F.Cu
+[net_conflict]: Le net (DST3_LOGIC) du pad ne correspond pas à celui donné par la schématique (/DST3_LOGIC)
+    Local override; warning
+    @(98.0280 mm, 43.6880 mm): Pad 3 [DST3_LOGIC] of D4 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Perle de ferrite')
+    Local override; warning
+    @(51.3080 mm, 51.3080 mm): Footprint FB1
+[net_conflict]: Le net (P3V3D_IN) du pad ne correspond pas à celui donné par la schématique (/P3V3D_IN)
+    Local override; warning
+    @(50.3580 mm, 51.3080 mm): Pad 1 [P3V3D_IN] of FB1 on F.Cu
+[net_conflict]: Le net (+3V3_DIGI) du pad ne correspond pas à celui donné par la schématique (/+3V3_DIGI)
+    Local override; warning
+    @(52.2580 mm, 51.3080 mm): Pad 2 [+3V3_DIGI] of FB1 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Perle de ferrite')
+    Local override; warning
+    @(51.3080 mm, 53.8480 mm): Footprint FB2
+[net_conflict]: Le net (P3V3A_IN) du pad ne correspond pas à celui donné par la schématique (/P3V3A_IN)
+    Local override; warning
+    @(50.3580 mm, 53.8480 mm): Pad 1 [P3V3A_IN] of FB2 on F.Cu
+[net_conflict]: Le net (+3V3_PATCH) du pad ne correspond pas à celui donné par la schématique (/+3V3_PATCH)
+    Local override; warning
+    @(52.2580 mm, 53.8480 mm): Pad 2 [+3V3_PATCH] of FB2 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Connecteur 34 points')
+    Local override; warning
+    @(5.5880 mm, 8.1280 mm): Footprint J1
+[net_conflict]: Le pad a le net manquant donné par la schématique (unconnected-(J1-+5V-Pad1))
+    Local override; warning
+    @(5.5880 mm, 8.1280 mm): PTH pad 1 [<no net>] of J1
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(8.1280 mm, 8.1280 mm): PTH pad 2 [GND] of J1
+[net_conflict]: Le pad a le net manquant donné par la schématique (unconnected-(J1-+5V-Pad3))
+    Local override; warning
+    @(5.5880 mm, 10.6680 mm): PTH pad 3 [<no net>] of J1
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(8.1280 mm, 10.6680 mm): PTH pad 4 [GND] of J1
+[net_conflict]: Le net (SPI_SCLK) du pad ne correspond pas à celui donné par la schématique (/SPI_SCLK)
+    Local override; warning
+    @(5.5880 mm, 13.2080 mm): PTH pad 5 [SPI_SCLK] of J1
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(8.1280 mm, 13.2080 mm): PTH pad 6 [GND] of J1
+[net_conflict]: Le net (SPI_MOSI) du pad ne correspond pas à celui donné par la schématique (/SPI_MOSI)
+    Local override; warning
+    @(5.5880 mm, 15.7480 mm): PTH pad 7 [SPI_MOSI] of J1
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(8.1280 mm, 15.7480 mm): PTH pad 8 [GND] of J1
+[net_conflict]: Le net (SPI_MISO) du pad ne correspond pas à celui donné par la schématique (/SPI_MISO)
+    Local override; warning
+    @(5.5880 mm, 18.2880 mm): PTH pad 9 [SPI_MISO] of J1
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(8.1280 mm, 18.2880 mm): PTH pad 10 [GND] of J1
+[net_conflict]: Le net (ADC_CS_N) du pad ne correspond pas à celui donné par la schématique (/ADC_CS_N)
+    Local override; warning
+    @(5.5880 mm, 20.8280 mm): PTH pad 11 [ADC_CS_N] of J1
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(8.1280 mm, 20.8280 mm): PTH pad 12 [GND] of J1
+[net_conflict]: Le net (MUX_S0) du pad ne correspond pas à celui donné par la schématique (/MUX_S0)
+    Local override; warning
+    @(5.5880 mm, 23.3680 mm): PTH pad 13 [MUX_S0] of J1
+[net_conflict]: Le net (MUX_S1) du pad ne correspond pas à celui donné par la schématique (/MUX_S1)
+    Local override; warning
+    @(8.1280 mm, 23.3680 mm): PTH pad 14 [MUX_S1] of J1
+[net_conflict]: Le net (MUX_S2) du pad ne correspond pas à celui donné par la schématique (/MUX_S2)
+    Local override; warning
+    @(5.5880 mm, 25.9080 mm): PTH pad 15 [MUX_S2] of J1
+[net_conflict]: Le net (MUX_S3) du pad ne correspond pas à celui donné par la schématique (/MUX_S3)
+    Local override; warning
+    @(8.1280 mm, 25.9080 mm): PTH pad 16 [MUX_S3] of J1
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(5.5880 mm, 28.4480 mm): PTH pad 17 [GND] of J1
+[net_conflict]: Le net (RESERVE) du pad ne correspond pas à celui donné par la schématique (/RESERVE)
+    Local override; warning
+    @(8.1280 mm, 28.4480 mm): PTH pad 18 [RESERVE] of J1
+[net_conflict]: Le net (IO_SHIFT_CLK) du pad ne correspond pas à celui donné par la schématique (/IO_SHIFT_CLK)
+    Local override; warning
+    @(5.5880 mm, 30.9880 mm): PTH pad 19 [IO_SHIFT_CLK] of J1
+[net_conflict]: Le net (SHIFT_PL_N) du pad ne correspond pas à celui donné par la schématique (/SHIFT_PL_N)
+    Local override; warning
+    @(8.1280 mm, 30.9880 mm): PTH pad 20 [SHIFT_PL_N] of J1
+[net_conflict]: Le net (IN165_SER_IN) du pad ne correspond pas à celui donné par la schématique (/IN165_SER_IN)
+    Local override; warning
+    @(5.5880 mm, 33.5280 mm): PTH pad 21 [IN165_SER_IN] of J1
+[net_conflict]: Le net (IN165_QH_OUT) du pad ne correspond pas à celui donné par la schématique (/IN165_QH_OUT)
+    Local override; warning
+    @(8.1280 mm, 33.5280 mm): PTH pad 22 [IN165_QH_OUT] of J1
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(5.5880 mm, 36.0680 mm): PTH pad 23 [GND] of J1
+[net_conflict]: Le net (RESERVE) du pad ne correspond pas à celui donné par la schématique (/RESERVE)
+    Local override; warning
+    @(8.1280 mm, 36.0680 mm): PTH pad 24 [RESERVE] of J1
+[net_conflict]: Le net (SHIFT_LATCH) du pad ne correspond pas à celui donné par la schématique (/SHIFT_LATCH)
+    Local override; warning
+    @(5.5880 mm, 38.6080 mm): PTH pad 25 [SHIFT_LATCH] of J1
+[net_conflict]: Le net (OUT595_SER_IN) du pad ne correspond pas à celui donné par la schématique (/OUT595_SER_IN)
+    Local override; warning
+    @(8.1280 mm, 38.6080 mm): PTH pad 26 [OUT595_SER_IN] of J1
+[net_conflict]: Le net (OUT595_QH_OUT) du pad ne correspond pas à celui donné par la schématique (/OUT595_QH_OUT)
+    Local override; warning
+    @(5.5880 mm, 41.1480 mm): PTH pad 27 [OUT595_QH_OUT] of J1
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(8.1280 mm, 41.1480 mm): PTH pad 28 [GND] of J1
+[net_conflict]: Le net (P3V3D_IN) du pad ne correspond pas à celui donné par la schématique (/P3V3D_IN)
+    Local override; warning
+    @(5.5880 mm, 43.6880 mm): PTH pad 29 [P3V3D_IN] of J1
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(8.1280 mm, 43.6880 mm): PTH pad 30 [GND] of J1
+[net_conflict]: Le net (P3V3A_IN) du pad ne correspond pas à celui donné par la schématique (/P3V3A_IN)
+    Local override; warning
+    @(5.5880 mm, 46.2280 mm): PTH pad 31 [P3V3A_IN] of J1
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(8.1280 mm, 46.2280 mm): PTH pad 32 [GND] of J1
+[net_conflict]: Le net (P3V3A_IN) du pad ne correspond pas à celui donné par la schématique (/P3V3A_IN)
+    Local override; warning
+    @(5.5880 mm, 48.7680 mm): PTH pad 33 [P3V3A_IN] of J1
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(8.1280 mm, 48.7680 mm): PTH pad 34 [GND] of J1
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Connecteur 6 points')
+    Local override; warning
+    @(19.0500 mm, 5.0800 mm): Footprint J2
+[net_conflict]: Le net (ADC_CH1) du pad ne correspond pas à celui donné par la schématique (/ADC_CH1)
+    Local override; warning
+    @(19.0500 mm, 5.0800 mm): PTH pad 1 [ADC_CH1] of J2
+[net_conflict]: Le net (ADC_CH2) du pad ne correspond pas à celui donné par la schématique (/ADC_CH2)
+    Local override; warning
+    @(19.0500 mm, 7.6200 mm): PTH pad 2 [ADC_CH2] of J2
+[net_conflict]: Le net (ADC_CH3) du pad ne correspond pas à celui donné par la schématique (/ADC_CH3)
+    Local override; warning
+    @(19.0500 mm, 10.1600 mm): PTH pad 3 [ADC_CH3] of J2
+[net_conflict]: Le net (ADC_CH4) du pad ne correspond pas à celui donné par la schématique (/ADC_CH4)
+    Local override; warning
+    @(19.0500 mm, 12.7000 mm): PTH pad 4 [ADC_CH4] of J2
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(19.0500 mm, 15.2400 mm): PTH pad 5 [GND] of J2
+[net_conflict]: Le net (+3V3_PATCH) du pad ne correspond pas à celui donné par la schématique (/+3V3_PATCH)
+    Local override; warning
+    @(19.0500 mm, 17.7800 mm): PTH pad 6 [+3V3_PATCH] of J2
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Connecteur 20 points')
+    Local override; warning
+    @(92.9640 mm, 5.0800 mm): Footprint J3
+[net_conflict]: Le net (+3V3_PATCH) du pad ne correspond pas à celui donné par la schématique (/+3V3_PATCH)
+    Local override; warning
+    @(92.9640 mm, 5.0800 mm): PTH pad 1 [+3V3_PATCH] of J3
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(92.9640 mm, 7.6200 mm): PTH pad 2 [GND] of J3
+[net_conflict]: Le net (CTRL_RAW0) du pad ne correspond pas à celui donné par la schématique (/CTRL_RAW0)
+    Local override; warning
+    @(92.9640 mm, 10.1600 mm): PTH pad 3 [CTRL_RAW0] of J3
+[net_conflict]: Le net (CTRL_RAW1) du pad ne correspond pas à celui donné par la schématique (/CTRL_RAW1)
+    Local override; warning
+    @(92.9640 mm, 12.7000 mm): PTH pad 4 [CTRL_RAW1] of J3
+[net_conflict]: Le net (CTRL_RAW2) du pad ne correspond pas à celui donné par la schématique (/CTRL_RAW2)
+    Local override; warning
+    @(92.9640 mm, 15.2400 mm): PTH pad 5 [CTRL_RAW2] of J3
+[net_conflict]: Le net (CTRL_RAW3) du pad ne correspond pas à celui donné par la schématique (/CTRL_RAW3)
+    Local override; warning
+    @(92.9640 mm, 17.7800 mm): PTH pad 6 [CTRL_RAW3] of J3
+[net_conflict]: Le net (CTRL_RAW4) du pad ne correspond pas à celui donné par la schématique (/CTRL_RAW4)
+    Local override; warning
+    @(92.9640 mm, 20.3200 mm): PTH pad 7 [CTRL_RAW4] of J3
+[net_conflict]: Le net (CTRL_RAW5) du pad ne correspond pas à celui donné par la schématique (/CTRL_RAW5)
+    Local override; warning
+    @(92.9640 mm, 22.8600 mm): PTH pad 8 [CTRL_RAW5] of J3
+[net_conflict]: Le net (CTRL_RAW6) du pad ne correspond pas à celui donné par la schématique (/CTRL_RAW6)
+    Local override; warning
+    @(92.9640 mm, 25.4000 mm): PTH pad 9 [CTRL_RAW6] of J3
+[net_conflict]: Le net (CTRL_RAW7) du pad ne correspond pas à celui donné par la schématique (/CTRL_RAW7)
+    Local override; warning
+    @(92.9640 mm, 27.9400 mm): PTH pad 10 [CTRL_RAW7] of J3
+[net_conflict]: Le net (CTRL_RAW8) du pad ne correspond pas à celui donné par la schématique (/CTRL_RAW8)
+    Local override; warning
+    @(92.9640 mm, 30.4800 mm): PTH pad 11 [CTRL_RAW8] of J3
+[net_conflict]: Le net (CTRL_RAW9) du pad ne correspond pas à celui donné par la schématique (/CTRL_RAW9)
+    Local override; warning
+    @(92.9640 mm, 33.0200 mm): PTH pad 12 [CTRL_RAW9] of J3
+[net_conflict]: Le net (CTRL_RAW10) du pad ne correspond pas à celui donné par la schématique (/CTRL_RAW10)
+    Local override; warning
+    @(92.9640 mm, 35.5600 mm): PTH pad 13 [CTRL_RAW10] of J3
+[net_conflict]: Le net (CTRL_RAW11) du pad ne correspond pas à celui donné par la schématique (/CTRL_RAW11)
+    Local override; warning
+    @(92.9640 mm, 38.1000 mm): PTH pad 14 [CTRL_RAW11] of J3
+[net_conflict]: Le net (CTRL_RAW12) du pad ne correspond pas à celui donné par la schématique (/CTRL_RAW12)
+    Local override; warning
+    @(92.9640 mm, 40.6400 mm): PTH pad 15 [CTRL_RAW12] of J3
+[net_conflict]: Le net (CTRL_RAW13) du pad ne correspond pas à celui donné par la schématique (/CTRL_RAW13)
+    Local override; warning
+    @(92.9640 mm, 43.1800 mm): PTH pad 16 [CTRL_RAW13] of J3
+[net_conflict]: Le net (CTRL_RAW14) du pad ne correspond pas à celui donné par la schématique (/CTRL_RAW14)
+    Local override; warning
+    @(92.9640 mm, 45.7200 mm): PTH pad 17 [CTRL_RAW14] of J3
+[net_conflict]: Le net (CTRL_RAW15) du pad ne correspond pas à celui donné par la schématique (/CTRL_RAW15)
+    Local override; warning
+    @(92.9640 mm, 48.2600 mm): PTH pad 18 [CTRL_RAW15] of J3
+[net_conflict]: Le net (+3V3_PATCH) du pad ne correspond pas à celui donné par la schématique (/+3V3_PATCH)
+    Local override; warning
+    @(92.9640 mm, 50.8000 mm): PTH pad 19 [+3V3_PATCH] of J3
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(92.9640 mm, 53.3400 mm): PTH pad 20 [GND] of J3
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Connecteur 10 points')
+    Local override; warning
+    @(5.0800 mm, 61.9760 mm): Footprint J4
+[net_conflict]: Le net (SW0) du pad ne correspond pas à celui donné par la schématique (/SW0)
+    Local override; warning
+    @(5.0800 mm, 61.9760 mm): PTH pad 1 [SW0] of J4
+[net_conflict]: Le net (SW1) du pad ne correspond pas à celui donné par la schématique (/SW1)
+    Local override; warning
+    @(5.0800 mm, 64.5160 mm): PTH pad 2 [SW1] of J4
+[net_conflict]: Le net (SW2) du pad ne correspond pas à celui donné par la schématique (/SW2)
+    Local override; warning
+    @(5.0800 mm, 67.0560 mm): PTH pad 3 [SW2] of J4
+[net_conflict]: Le net (SW3) du pad ne correspond pas à celui donné par la schématique (/SW3)
+    Local override; warning
+    @(5.0800 mm, 69.5960 mm): PTH pad 4 [SW3] of J4
+[net_conflict]: Le net (SW4) du pad ne correspond pas à celui donné par la schématique (/SW4)
+    Local override; warning
+    @(5.0800 mm, 72.1360 mm): PTH pad 5 [SW4] of J4
+[net_conflict]: Le net (SW5) du pad ne correspond pas à celui donné par la schématique (/SW5)
+    Local override; warning
+    @(5.0800 mm, 74.6760 mm): PTH pad 6 [SW5] of J4
+[net_conflict]: Le net (SW6) du pad ne correspond pas à celui donné par la schématique (/SW6)
+    Local override; warning
+    @(5.0800 mm, 77.2160 mm): PTH pad 7 [SW6] of J4
+[net_conflict]: Le net (SW7) du pad ne correspond pas à celui donné par la schématique (/SW7)
+    Local override; warning
+    @(5.0800 mm, 79.7560 mm): PTH pad 8 [SW7] of J4
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(5.0800 mm, 82.2960 mm): PTH pad 9 [GND] of J4
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(5.0800 mm, 84.8360 mm): PTH pad 10 [GND] of J4
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Connecteur 10 points')
+    Local override; warning
+    @(92.9640 mm, 67.0560 mm): Footprint J5
+[net_conflict]: Le net (LED0) du pad ne correspond pas à celui donné par la schématique (/LED0)
+    Local override; warning
+    @(92.9640 mm, 67.0560 mm): PTH pad 1 [LED0] of J5
+[net_conflict]: Le net (LED1) du pad ne correspond pas à celui donné par la schématique (/LED1)
+    Local override; warning
+    @(92.9640 mm, 69.5960 mm): PTH pad 2 [LED1] of J5
+[net_conflict]: Le net (LED2) du pad ne correspond pas à celui donné par la schématique (/LED2)
+    Local override; warning
+    @(92.9640 mm, 72.1360 mm): PTH pad 3 [LED2] of J5
+[net_conflict]: Le net (LED3) du pad ne correspond pas à celui donné par la schématique (/LED3)
+    Local override; warning
+    @(92.9640 mm, 74.6760 mm): PTH pad 4 [LED3] of J5
+[net_conflict]: Le net (LED4) du pad ne correspond pas à celui donné par la schématique (/LED4)
+    Local override; warning
+    @(92.9640 mm, 77.2160 mm): PTH pad 5 [LED4] of J5
+[net_conflict]: Le net (LED5) du pad ne correspond pas à celui donné par la schématique (/LED5)
+    Local override; warning
+    @(92.9640 mm, 79.7560 mm): PTH pad 6 [LED5] of J5
+[net_conflict]: Le net (LED6) du pad ne correspond pas à celui donné par la schématique (/LED6)
+    Local override; warning
+    @(92.9640 mm, 82.2960 mm): PTH pad 7 [LED6] of J5
+[net_conflict]: Le net (LED7) du pad ne correspond pas à celui donné par la schématique (/LED7)
+    Local override; warning
+    @(92.9640 mm, 84.8360 mm): PTH pad 8 [LED7] of J5
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(92.9640 mm, 87.3760 mm): PTH pad 9 [GND] of J5
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(92.9640 mm, 89.9160 mm): PTH pad 10 [GND] of J5
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Connecteur 6 points')
+    Local override; warning
+    @(14.9860 mm, 76.9620 mm): Footprint J6
+[net_conflict]: Le net (PATCH595_IN) du pad ne correspond pas à celui donné par la schématique (/PATCH595_IN)
+    Local override; warning
+    @(14.9860 mm, 76.9620 mm): PTH pad 1 [PATCH595_IN] of J6
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(14.9860 mm, 79.5020 mm): PTH pad 2 [GND] of J6
+[net_conflict]: Le net (PATCH165_OUT) du pad ne correspond pas à celui donné par la schématique (/PATCH165_OUT)
+    Local override; warning
+    @(14.9860 mm, 82.0420 mm): PTH pad 3 [PATCH165_OUT] of J6
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(14.9860 mm, 84.5820 mm): PTH pad 4 [GND] of J6
+[net_conflict]: Le net (PATCH_OE_N) du pad ne correspond pas à celui donné par la schématique (/PATCH_OE_N)
+    Local override; warning
+    @(14.9860 mm, 87.1220 mm): PTH pad 5 [PATCH_OE_N] of J6
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(14.9860 mm, 89.6620 mm): PTH pad 6 [GND] of J6
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Connecteur 6 points')
+    Local override; warning
+    @(29.9720 mm, 76.9620 mm): Footprint J7
+[net_conflict]: Le net (PATCH595_OUT) du pad ne correspond pas à celui donné par la schématique (/PATCH595_OUT)
+    Local override; warning
+    @(29.9720 mm, 76.9620 mm): PTH pad 1 [PATCH595_OUT] of J7
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(29.9720 mm, 79.5020 mm): PTH pad 2 [GND] of J7
+[net_conflict]: Le net (PATCH165_IN) du pad ne correspond pas à celui donné par la schématique (/PATCH165_IN)
+    Local override; warning
+    @(29.9720 mm, 82.0420 mm): PTH pad 3 [PATCH165_IN] of J7
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(29.9720 mm, 84.5820 mm): PTH pad 4 [GND] of J7
+[net_conflict]: Le net (PATCH_OE_N) du pad ne correspond pas à celui donné par la schématique (/PATCH_OE_N)
+    Local override; warning
+    @(29.9720 mm, 87.1220 mm): PTH pad 5 [PATCH_OE_N] of J7
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(29.9720 mm, 89.6620 mm): PTH pad 6 [GND] of J7
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Connecteur 10 points')
+    Local override; warning
+    @(81.0260 mm, 69.0880 mm): Footprint J8
+[net_conflict]: Le net (DST0_TIP) du pad ne correspond pas à celui donné par la schématique (/DST0_TIP)
+    Local override; warning
+    @(81.0260 mm, 69.0880 mm): PTH pad 1 [DST0_TIP] of J8
+[net_conflict]: Le net (DST1_TIP) du pad ne correspond pas à celui donné par la schématique (/DST1_TIP)
+    Local override; warning
+    @(81.0260 mm, 71.6280 mm): PTH pad 2 [DST1_TIP] of J8
+[net_conflict]: Le net (DST2_TIP) du pad ne correspond pas à celui donné par la schématique (/DST2_TIP)
+    Local override; warning
+    @(81.0260 mm, 74.1680 mm): PTH pad 3 [DST2_TIP] of J8
+[net_conflict]: Le net (DST3_TIP) du pad ne correspond pas à celui donné par la schématique (/DST3_TIP)
+    Local override; warning
+    @(81.0260 mm, 76.7080 mm): PTH pad 4 [DST3_TIP] of J8
+[net_conflict]: Le net (SRC0_TIP) du pad ne correspond pas à celui donné par la schématique (/SRC0_TIP)
+    Local override; warning
+    @(81.0260 mm, 79.2480 mm): PTH pad 5 [SRC0_TIP] of J8
+[net_conflict]: Le net (SRC1_TIP) du pad ne correspond pas à celui donné par la schématique (/SRC1_TIP)
+    Local override; warning
+    @(81.0260 mm, 81.7880 mm): PTH pad 6 [SRC1_TIP] of J8
+[net_conflict]: Le net (SRC2_TIP) du pad ne correspond pas à celui donné par la schématique (/SRC2_TIP)
+    Local override; warning
+    @(81.0260 mm, 84.3280 mm): PTH pad 7 [SRC2_TIP] of J8
+[net_conflict]: Le net (SRC3_TIP) du pad ne correspond pas à celui donné par la schématique (/SRC3_TIP)
+    Local override; warning
+    @(81.0260 mm, 86.8680 mm): PTH pad 8 [SRC3_TIP] of J8
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(81.0260 mm, 89.4080 mm): PTH pad 9 [GND] of J8
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(81.0260 mm, 91.9480 mm): PTH pad 10 [GND] of J8
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Connecteur 2 points')
+    Local override; warning
+    @(44.9580 mm, 82.0420 mm): Footprint J9
+[net_conflict]: Le net (USB_OC_LOCAL) du pad ne correspond pas à celui donné par la schématique (/USB_OC_LOCAL)
+    Local override; warning
+    @(44.9580 mm, 82.0420 mm): PTH pad 1 [USB_OC_LOCAL] of J9
+[net_conflict]: Le net (GND) du pad ne correspond pas à celui donné par la schématique (/GND)
+    Local override; warning
+    @(44.9580 mm, 84.5820 mm): PTH pad 2 [GND] of J9
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'MOSFET canal N logique')
+    Local override; warning
+    @(46.2280 mm, 89.4080 mm): Footprint Q1
+[net_conflict]: Le net (PATCH_GATE0) du pad ne correspond pas à celui donné par la schématique (/PATCH_GATE0)
+    Local override; warning
+    @(45.2280 mm, 88.4580 mm): Pad 1 [PATCH_GATE0] of Q1 on F.Cu
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'MOSFET canal N logique')
+    Local override; warning
+    @(51.3080 mm, 94.4880 mm): Footprint Q2
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'MOSFET canal N logique')
+    Local override; warning
+    @(64.0080 mm, 89.4080 mm): Footprint Q3
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'MOSFET canal N logique')
+    Local override; warning
+    @(69.0880 mm, 94.4880 mm): Footprint Q4
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(51.3080 mm, 43.6880 mm): Footprint R1
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(46.2280 mm, 56.3880 mm): Footprint R2
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(46.2280 mm, 43.6880 mm): Footprint R3
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(56.3880 mm, 56.3880 mm): Footprint R4
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(74.1680 mm, 10.6680 mm): Footprint R5
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(74.1680 mm, 13.2080 mm): Footprint R6
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(74.1680 mm, 15.7480 mm): Footprint R7
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(74.1680 mm, 18.2880 mm): Footprint R8
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(74.1680 mm, 20.8280 mm): Footprint R9
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(74.1680 mm, 23.3680 mm): Footprint R10
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(74.1680 mm, 25.9080 mm): Footprint R11
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(74.1680 mm, 28.4480 mm): Footprint R12
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(74.1680 mm, 30.9880 mm): Footprint R13
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(74.1680 mm, 33.5280 mm): Footprint R14
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(74.1680 mm, 36.0680 mm): Footprint R15
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(74.1680 mm, 38.6080 mm): Footprint R16
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(74.1680 mm, 41.1480 mm): Footprint R17
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(74.1680 mm, 43.6880 mm): Footprint R18
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(74.1680 mm, 46.2280 mm): Footprint R19
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(74.1680 mm, 48.7680 mm): Footprint R20
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(36.0680 mm, 61.4680 mm): Footprint R21
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(36.0680 mm, 64.0080 mm): Footprint R22
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(36.0680 mm, 58.9280 mm): Footprint R23
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(30.9880 mm, 61.4680 mm): Footprint R24
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(30.9880 mm, 64.0080 mm): Footprint R25
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(36.0680 mm, 66.5480 mm): Footprint R26
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(30.9880 mm, 58.9280 mm): Footprint R27
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(36.0680 mm, 56.3880 mm): Footprint R28
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(66.5480 mm, 69.0880 mm): Footprint R29
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(64.0080 mm, 71.6280 mm): Footprint R30
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(66.5480 mm, 66.5480 mm): Footprint R31
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(66.5480 mm, 64.0080 mm): Footprint R32
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(58.9280 mm, 71.6280 mm): Footprint R33
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(64.0080 mm, 74.1680 mm): Footprint R34
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(69.0880 mm, 71.6280 mm): Footprint R35
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(58.9280 mm, 74.1680 mm): Footprint R36
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(51.3080 mm, 61.4680 mm): Footprint R37
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(61.4680 mm, 51.3080 mm): Footprint R38
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(61.4680 mm, 48.7680 mm): Footprint R39
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(46.2280 mm, 94.4880 mm): Footprint R40
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Resistance 0.25W')
+    Local override; warning
+    @(46.2280 mm, 97.0280 mm): Footprint R41
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(76.7080 mm, 56.3880 mm): Footprint R42
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(76.7080 mm, 58.9280 mm): Footprint R43
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(56.3880 mm, 94.4880 mm): Footprint R44
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Resistance 0.25W')
+    Local override; warning
+    @(56.3880 mm, 97.0280 mm): Footprint R45
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(81.7880 mm, 58.9280 mm): Footprint R46
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(81.7880 mm, 61.4680 mm): Footprint R47
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(64.0080 mm, 94.4880 mm): Footprint R48
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Resistance 0.25W')
+    Local override; warning
+    @(64.0080 mm, 97.0280 mm): Footprint R49
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(86.8680 mm, 58.9280 mm): Footprint R50
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(86.8680 mm, 61.4680 mm): Footprint R51
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(74.1680 mm, 94.4880 mm): Footprint R52
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Resistance 0.25W')
+    Local override; warning
+    @(74.1680 mm, 97.0280 mm): Footprint R53
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(97.0280 mm, 56.3880 mm): Footprint R54
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Résistance')
+    Local override; warning
+    @(91.9480 mm, 64.0080 mm): Footprint R55
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'MUX/DEMUX analogique 16 vers 1')
+    Local override; warning
+    @(65.0240 mm, 23.8760 mm): Footprint U1
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'ADC SPI 12 bits 8 canaux')
+    Local override; warning
+    @(29.9720 mm, 23.8760 mm): Footprint U2
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Registre à décalage parallèle -> série')
+    Local override; warning
+    @(24.8920 mm, 61.9760 mm): Footprint U3
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Registre à décalage série -> parallèle')
+    Local override; warning
+    @(59.9440 mm, 62.9920 mm): Footprint U4
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Registre à décalage série -> parallèle')
+    Local override; warning
+    @(55.8800 mm, 85.0900 mm): Footprint U5
+[footprint_symbol_field_mismatch]: Le champ 'Description' diffère (PCB: '', Schématique 'Registre parallèle -> série à entrées Schmitt')
+    Local override; warning
+    @(74.1680 mm, 86.8680 mm): Footprint U6
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

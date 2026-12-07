@@ -111,14 +111,22 @@
 
     <section class="rack-shell">
       <div class="rack-titlebar">
-        <span>RACK RC4 — deux rangées</span>
-        <label class="normal-mode">Connexions internes <select id="normalCableMode"><option value="core" selected>Chaîne principale</option><option value="all">Tous les chemins du guide</option><option value="off">Masquées</option></select></label><span class="legend"><i class="jack-dot in"></i> entrée <i class="jack-dot out"></i> sortie · <i class="normal-key audio"></i> audio <i class="normal-key cv"></i> CV <i class="normal-key gate"></i> gate</span>
+        <span>RACK RC4 — audio → commande</span>
+        <label>Connexions internes <select id="normalLinks"><option value="audio" selected>Audio</option><option value="all">Audio + modulation</option><option value="off">Masquer</option></select></label>
+        <span class="legend"><i class="jack-dot in"></i> entrée <i class="jack-dot out"></i> sortie</span>
       </div>
+      <details class="chain-guide" open><summary>Comprendre le chaînage et commencer à patcher</summary>
+      <p><b>Audio :</b> VCO 1 + VCO 2 + DRUM → MIX → VCF (couleur) → VCA (volume) → FX → MASTER. Les pointillés verts montrent ce trajet interne, sans câble à poser.</p>
+      <p><b>Commande :</b> clavier ou séquenceur → hauteur et gate ; ENV → évolution du filtre et du volume ; LFO → modulation périodique ; RHYTHM → déclenchement des percussions. Les pointillés gris montrent les principales modulations internes. Une liaison affichée ne garantit pas un niveau non nul.</p>
+      <p><b>Essai 1 :</b> chargez Clavier · basse ronde, jouez une note, puis tournez Cutoff. <b>Essai 2 :</b> connectez LFO 1 (sortie jaune) à VCF Cutoff (entrée bleue), augmentez Env Amt et ajustez L1 Rate. Le câble remplace la modulation d'enveloppe sur cette entrée, mais pas les autres contributions internes au filtre. Cliquez à nouveau sur l'entrée sans source sélectionnée pour débrancher et retrouver la normalisation.</p>
+      <p><b>Attention :</b> les sorties Saw/Pulse ne sont pas nécessairement l'onde sélectionnée par Wave. Le câble MIX A/B remplace cette onde ; le sub et les percussions restent sommés séparément. LOOPER : commandes simulées, audio RP2350 non émulé.</p>
+      <details><summary>Liste des liaisons internes audio et modulation</summary><ul id="normalRouteList"></ul></details>
+      </details>
       <div id="rackViewport" class="rack-viewport">
         <div id="rack" class="rack">
           <svg id="cableLayer" class="cable-layer" aria-hidden="true"></svg>
-          <div id="rowTop" class="rack-row top-row"></div>
-          <div id="rowBottom" class="rack-row bottom-row"></div>
+          <div class="rack-lane">1 · AUDIO — de la source vers la sortie</div><div id="rowTop" class="rack-row top-row"></div>
+          <div class="rack-lane">2 · COMMANDE / MODULATION</div><div id="rowBottom" class="rack-row bottom-row"></div><div class="rack-lane">3 · BOUCLES — périphérique indépendant</div><div id="rowAux" class="rack-row aux-row"></div>
         </div>
       </div>
     </section>

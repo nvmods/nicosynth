@@ -202,7 +202,10 @@ function handleWorkletMessage(m){
 }
 
 function createRack(){
-  for(const m of modules){
+  const top=['VCO 1','VCO 2','DRUM','MIX','VCF','VCA','FX','MASTER'];
+  const bottom=['SEQ A','SEQ B','RHYTHM','ENV','LFO','RANDOM','UTIL','CV I/O'];
+  for(const [row,names] of [['Top',top],['Bottom',bottom],['Aux',['LOOPER']]]) for(const name of names){
+    const m=modules.find(m=>m.name===name);
     const el=document.createElement('section'); el.className='module'; el.dataset.module=m.name; el.style.width=`${m.width}px`; el.style.setProperty('--cols',m.cols||3);
     el.innerHTML=`<h2>${m.name}</h2><div class="subtitle">${m.subtitle}</div>`;
     if(m.master) buildMaster(el); else {
@@ -218,7 +221,7 @@ function createRack(){
       if(m.outputs.length) io.append(buildJacks('OUT',m.outputs,m.name,true));
       el.append(io);
     }
-    $(`#row${m.row==='top'?'Top':'Bottom'}`).append(el);
+    $(`#row${row}`).append(el);
   }
 }
 
@@ -272,7 +275,7 @@ function formatParam(p,v){
 function buildSwitch(module,label){
   const b=document.createElement('button');b.className='switch';b.dataset.switch=`${module}:${label}`;
   b.innerHTML=`<span class="switch-lamp"></span><span>${label}</span>`;
-  b.addEventListener('click',()=>{const key=b.dataset.switch;state.switches[key]=!state.switches[key];b.classList.toggle('active',state.switches[key]);post({type:'switch',key,value:state.switches[key]});if(key==='VCO 1:Sub'||key==='VCA:Bypass')drawCables()});
+  b.addEventListener('click',()=>{const key=b.dataset.switch;state.switches[key]=!state.switches[key];b.classList.toggle('active',state.switches[key]);post({type:'switch',key,value:state.switches[key]});drawCables()});
   return b;
 }
 function buildStepModes(start){
@@ -337,319 +340,55 @@ function updateRoutes(){
   $$('.in-jack').forEach(j=>j.classList.toggle('connected',!!state.routes[j.dataset.dest]));
   $$('.out-jack').forEach(j=>j.classList.toggle('connected',Object.values(state.routes).includes(j.dataset.source)));
 }
-
-/* Read-only map of DSP fallback paths. These are not entries in state.routes. */
-const NORMAL_LINKS = [
-  {
-    "from": "VCO 1 · onde sélectionnée",
-    "to": "MIX · A",
-    "module": "VCO 1",
-    "dest": "MixInputA",
-    "type": "audio",
-    "group": "core",
-    "note": "Le sélecteur Wave détermine la forme ; niveau VCO 1 dans MIX."
-  },
-  {
-    "from": "VCO 2 · onde sélectionnée",
-    "to": "MIX · B",
-    "module": "VCO 2",
-    "dest": "MixInputB",
-    "type": "audio",
-    "group": "core",
-    "note": "Le sélecteur Wave détermine la forme ; niveau VCO 2 dans MIX."
-  },
-  {
-    "from": "MIX · Noise",
-    "to": "MIX · C",
-    "source": "Noise",
-    "dest": "MixInputC",
-    "type": "audio",
-    "group": "core",
-    "note": "Dosé par Noise."
-  },
-  {
-    "from": "VCO 1 · Sub",
-    "to": "MIX · Ext",
-    "source": "Vco1Sub",
-    "targetParam": "ExtLevel",
-    "type": "audio",
-    "group": "core",
-    "condition": "sub",
-    "note": "Sous-oscillateur activé par Sub ; dosé par Ext."
-  },
-  {
-    "from": "DRUM · somme des percussions",
-    "to": "MIX",
-    "module": "DRUM",
-    "targetModule": "MIX",
-    "type": "audio",
-    "group": "extra",
-    "note": "Les quatre percussions rejoignent le mix avant le filtre."
-  },
-  {
-    "from": "MIX · Mix",
-    "to": "VCF · Audio",
-    "source": "MixOut",
-    "dest": "VcfAudioIn",
-    "type": "audio",
-    "group": "core",
-    "note": "Entrée du filtre et de son drive."
-  },
-  {
-    "from": "VCF · sortie après filtre",
-    "to": "VCA · Audio",
-    "source": "VcfOut",
-    "dest": "VcaAudioIn",
-    "type": "audio",
-    "group": "core",
-    "note": "RC4 : signal filtré ; expérimental : mélange sec/filtré selon le modèle."
-  },
-  {
-    "from": "ENV · Env VCF",
-    "to": "VCF · Cutoff",
-    "source": "EnvVcf",
-    "dest": "VcfCutoffMod",
-    "type": "cv",
-    "group": "core",
-    "note": "Modulation dosée par Env Amt. Un patch ici remplace cette enveloppe."
-  },
-  {
-    "from": "ENV · enveloppe amplitude",
-    "to": "VCA · CV",
-    "source": "EnvVca",
-    "dest": "VcaCvIn",
-    "type": "cv",
-    "group": "core",
-    "condition": "amp",
-    "note": "Contrôle du volume ; en PARA, maximum des deux enveloppes d’amplitude."
-  },
-  {
-    "from": "VCA · VCA",
-    "to": "FX · Audio",
-    "source": "VcaOut",
-    "dest": "FxAudioIn",
-    "type": "audio",
-    "group": "core",
-    "note": "Signal envoyé au chorus et au delay."
-  },
-  {
-    "from": "FX · sortie",
-    "to": "MASTER",
-    "source": "FxOut",
-    "targetModule": "MASTER",
-    "type": "audio",
-    "group": "core",
-    "note": "Sortie audio finale, niveau Master."
-  },
-  {
-    "from": "SEQ A · Seq Gate",
-    "to": "ENV · Gate",
-    "source": "SeqGate",
-    "dest": "EnvGateIn",
-    "type": "gate",
-    "group": "core",
-    "condition": "seq",
-    "note": "En mode séquenceur. Le clavier et la note de test prennent priorité sur cette entrée."
-  },
-  {
-    "from": "SEQ · hauteur interne",
-    "to": "VCO 1 · hauteur",
-    "module": "SEQ A",
-    "targetParam": "Vco1Tune",
-    "type": "cv",
-    "group": "extra",
-    "condition": "seq",
-    "note": "Fréquence de base du séquenceur, distincte de l’entrée de modulation Pitch."
-  },
-  {
-    "from": "SEQ A · hauteur interne",
-    "to": "VCO 2 · hauteur",
-    "module": "SEQ A",
-    "targetParam": "Vco2Tune",
-    "type": "cv",
-    "group": "extra",
-    "condition": "seqShared",
-    "note": "Hors PARA, VCO 2 suit la même hauteur de base que VCO 1."
-  },
-  {
-    "from": "SEQ B · seconde hauteur",
-    "to": "VCO 2 · hauteur",
-    "module": "SEQ B",
-    "targetParam": "Vco2Tune",
-    "type": "cv",
-    "group": "extra",
-    "condition": "seqPara",
-    "note": "En PARA, VCO 2 reçoit la seconde ligne du séquenceur, même en mode clavier."
-  },
-  {
-    "from": "LFO 1",
-    "to": "VCO 1 · pitch",
-    "source": "Lfo1",
-    "targetParam": "Vco1Tune",
-    "type": "cv",
-    "group": "extra",
-    "note": "Dosé par L1 Pitch ; s’ajoute aux autres modulations des deux VCO."
-  },
-  {
-    "from": "LFO 1",
-    "to": "VCO 2 · pitch",
-    "source": "Lfo1",
-    "targetParam": "Vco2Tune",
-    "type": "cv",
-    "group": "extra",
-    "note": "Dosé par L1 Pitch ; s’ajoute aux autres modulations des deux VCO."
-  },
-  {
-    "from": "LFO 2",
-    "to": "VCO 1 · pitch",
-    "source": "Lfo2",
-    "targetParam": "Vco1Tune",
-    "type": "cv",
-    "group": "extra",
-    "note": "Dosé par L2 Pitch ; s’ajoute aux autres modulations des deux VCO."
-  },
-  {
-    "from": "LFO 2",
-    "to": "VCO 2 · pitch",
-    "source": "Lfo2",
-    "targetParam": "Vco2Tune",
-    "type": "cv",
-    "group": "extra",
-    "note": "Dosé par L2 Pitch ; s’ajoute aux autres modulations des deux VCO."
-  },
-  {
-    "from": "LFO 1",
-    "to": "VCF · cutoff",
-    "source": "Lfo1",
-    "targetParam": "Cutoff",
-    "type": "cv",
-    "group": "extra",
-    "note": "Dosé par L1 Filter, indépendant du câble Cutoff."
-  },
-  {
-    "from": "LFO 2",
-    "to": "VCF · cutoff",
-    "source": "Lfo2",
-    "targetParam": "Cutoff",
-    "type": "cv",
-    "group": "extra",
-    "note": "Dosé par L2 Filter, indépendant du câble Cutoff."
-  },
-  {
-    "from": "SEQ A · Clock",
-    "to": "RHYTHM · Clock",
-    "source": "ClockOut",
-    "dest": "EucClockIn",
-    "type": "gate",
-    "group": "extra",
-    "note": "Horloge interne, le rythme doit être lancé."
-  },
-  {
-    "from": "RHYTHM · Kick",
-    "to": "DRUM · Kick",
-    "module": "RHYTHM",
-    "dest": "DrumKickTrig",
-    "type": "gate",
-    "group": "extra",
-    "note": "Déclenchement euclidien."
-  },
-  {
-    "from": "RHYTHM · Snare",
-    "to": "DRUM · Snare",
-    "module": "RHYTHM",
-    "dest": "DrumSnareTrig",
-    "type": "gate",
-    "group": "extra",
-    "note": "Déclenchement euclidien."
-  },
-  {
-    "from": "RHYTHM · Hats",
-    "to": "DRUM · Hats",
-    "module": "RHYTHM",
-    "dest": "DrumHatTrig",
-    "type": "gate",
-    "group": "extra",
-    "note": "Déclenchement euclidien."
-  },
-  {
-    "from": "RHYTHM · Perc",
-    "to": "DRUM · Perc",
-    "module": "RHYTHM",
-    "dest": "DrumPercTrig",
-    "type": "gate",
-    "group": "extra",
-    "note": "Déclenchement euclidien."
-  },
-  {
-    "from": "RANDOM · S&H",
-    "to": "RANDOM · Slew In",
-    "source": "SampleHold",
-    "dest": "RndSlewIn",
-    "type": "cv",
-    "group": "extra",
-    "note": "Lissage du signal échantillonné."
-  }
+// Normalisations DSP : les sources internes ne sont pas des jacks physiques.
+const normalLinks=[
+ ['VCO 1','MIX','MixInputA','audio','Onde sélectionnée VCO 1'],
+ ['VCO 2','MIX','MixInputB','audio','Onde sélectionnée VCO 2'],
+ ['VCO 1','MIX',null,'audio','Sub indépendant si activé'],
+ ['DRUM','MIX',null,'audio','Somme des percussions'],
+ ['MIX','VCF','VcfAudioIn','audio','Mélange audio'],
+ ['VCF','VCA','VcaAudioIn','audio','Sortie filtre (strict) / dry-wet'],
+ ['VCA','FX','FxAudioIn','audio','Signal amplifié'],
+ ['FX','MASTER',null,'audio','Signal final'],
+ ['ENV','VCF','VcfCutoffMod','mod','Enveloppe filtre'],
+ ['ENV','VCA','VcaCvIn','mod','Enveloppe de voix'],
+ ['LFO','VCO 1',null,'mod','Modulation interne de hauteur'],
+ ['LFO','VCO 2',null,'mod','Modulation interne de hauteur'],
+ ['LFO','VCF',null,'mod','Modulation interne du filtre']
 ];
-function normalStatus(link,context){
-  if(link.condition==='seq'&&context.keys)return 'clavier';
-  if(link.condition==='seqShared'&&context.para)return 'PARA';
-  if(link.condition==='seqShared'&&context.keys)return 'clavier';
-  if(link.condition==='seqPara'&&!context.para)return 'inactif';
-  if(link.condition==='sub'&&!context.sub)return 'inactif';
-  if(link.condition==='amp'&&context.bypass)return 'bypass';
-  if(link.dest&&context.routes[link.dest])return 'remplacé';
-  return 'interne';
-}
-function normalContext(){
-  return {keys:!!keyboardState?.active,para:state.para,sub:!!state.switches['VCO 1:Sub'],bypass:!!state.switches['VCA:Bypass'],routes:state.routes};
-}
-const normalColors={audio:'#57c9f5',cv:'#f1ba55',gate:'#66e5a1'};
-function normalAnchor(link,output){
-  if(output){
-    if(link.source)return $(`.out-jack[data-source="${CSS.escape(link.source)}"]`);
-    return $(`.module[data-module="${CSS.escape(link.module)}"] h2`);
-  }
-  if(link.dest)return $(`.in-jack[data-dest="${CSS.escape(link.dest)}"]`);
-  if(link.targetParam)return $(`input[data-param="${CSS.escape(link.targetParam)}"]`)?.closest('.control')?.querySelector('label');
-  return $(`.module[data-module="${CSS.escape(link.targetModule)}"] h2`);
-}
-function renderNormalGuide(context){
-  const list=$('#normalRouteList');if(!list)return;
-  list.replaceChildren();
-  $('#normalNoteSource').textContent=context.keys
-    ? 'Clavier : hauteur et gate internes vers VCO 1 / ENV ; '+(context.para?'VCO 2 sur séquenceur (PARA).':'VCO 2 suit aussi le clavier.')
-    : 'Séquenceur : hauteur interne vers les VCO et gate vers ENV, sauf patch Gate. La note de test prend temporairement priorité.';
-  for(const link of NORMAL_LINKS){
-    const status=normalStatus(link,context);
-    const li=document.createElement('li');li.className='normal-route';li.dataset.status=status;
-    const type=document.createElement('span');type.className='signal-tag '+link.type;type.textContent={audio:'Audio',cv:'CV',gate:'Gate'}[link.type];
-    const label=document.createElement('span');label.textContent=link.from+' → '+link.to;
-    const badge=document.createElement('small');badge.textContent=status;
-    if(status==='remplacé'){const source=sourceMeta[context.routes[link.dest]];if(source)badge.textContent='remplacé par '+source.module+' · '+source.label;}
-    const note=document.createElement('small');note.className='normal-note';note.textContent=link.note;
-    li.append(type,label,badge,note);list.append(li);
-  }
-}
 function drawNormalLinks(svg,rr){
-  const context=normalContext();renderNormalGuide(context);
-  const mode=$('#normalCableMode')?.value||'core';if(mode==='off')return;
-  for(const link of NORMAL_LINKS){
-    if(mode==='core'&&link.group!=='core'||normalStatus(link,context)!=='interne')continue;
-    const a=normalAnchor(link,true),b=normalAnchor(link,false);if(!a||!b)continue;
+  const mode=$('#normalLinks').value;
+  if(mode==='off')return;
+  normalLinks.forEach(([from,to,dest,type,label],i)=>{
+    if(mode==='audio'&&type!=='audio'||dest&&state.routes[dest])return;
+    if(i===2&&!state.switches['VCO 1:Sub'])return;
+    const a=$('.module[data-module="'+from+'"] h2'),b=$('.module[data-module="'+to+'"] h2');
+    if(!a||!b)return;
     const ar=a.getBoundingClientRect(),br=b.getBoundingClientRect();
-    const x1=ar.left-rr.left+ar.width/2,y1=ar.top-rr.top+ar.height/2,x2=br.left-rr.left+br.width/2,y2=br.top-rr.top+br.height/2;
-    const mid=(x1+x2)/2, bend=Math.abs(y2-y1)<18?Math.min(y1,y2)-20:(y1+y2)/2;
+    const x=ar.right-rr.left-7,y=ar.bottom-rr.top+5,X=br.left-rr.left+7,Y=br.bottom-rr.top+5;
     const path=document.createElementNS('http://www.w3.org/2000/svg','path');
-    path.setAttribute('d',`M ${x1} ${y1} C ${mid} ${bend}, ${mid} ${bend}, ${x2} ${y2}`);
-    path.setAttribute('class','normal-cable');path.setAttribute('stroke',normalColors[link.type]);svg.append(path);
-    const dot=document.createElementNS('http://www.w3.org/2000/svg','circle');dot.setAttribute('cx',x2);dot.setAttribute('cy',y2);dot.setAttribute('r','3');dot.setAttribute('fill',normalColors[link.type]);dot.setAttribute('opacity','.8');svg.append(dot);
+    const bend=Math.max(y,Y)+16+(i%3)*7;
+    path.setAttribute('d','M '+x+' '+y+' C '+x+' '+bend+', '+X+' '+bend+', '+X+' '+Y);
+    path.setAttribute('class','normal-wire '+type);
+    path.setAttribute('marker-end','url(#normal-'+type+')');
+    svg.append(path);
+  });
+}
+function updateNormalGuide(){
+  const list=$('#normalRouteList');
+  list.replaceChildren();
+  for(const [from,to,dest,type,label] of normalLinks){
+    const li=document.createElement('li');
+    const patched=dest&&state.routes[dest], disabled=label.startsWith('Sub')&&!state.switches['VCO 1:Sub'];
+    li.textContent=from+' → '+to+' : '+label+(patched?' — remplacé par '+state.routes[dest]:disabled?' — désactivé':' — interne');
+    li.className=patched||disabled?'normal-replaced':type==='audio'?'normal-audio':'normal-mod';
+    list.append(li);
   }
 }
-
 function drawCables(){
   const svg=$('#cableLayer'),rack=$('#rack'),rr=rack.getBoundingClientRect();
-  const w=rack.scrollWidth,h=rack.scrollHeight;svg.setAttribute('width',w);svg.setAttribute('height',h);svg.setAttribute('viewBox',`0 0 ${w} ${h}`);svg.innerHTML='';
-  drawNormalLinks(svg,rr);
+  const w=rack.scrollWidth,h=rack.scrollHeight;svg.setAttribute('width',w);svg.setAttribute('height',h);svg.setAttribute('viewBox',`0 0 ${w} ${h}`);svg.innerHTML='<defs><marker id="normal-audio" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#34d399"/></marker><marker id="normal-mod" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#94a3b8"/></marker></defs>';
+  drawNormalLinks(svg,rr);updateNormalGuide();
   const palette=['#ff4e5b','#f4a900','#34d399','#22b8f0','#b072ff','#ff7bd5','#e5ec5b','#ff8b45'];
   for(const [dest,source] of Object.entries(state.routes)){
     const a=$(`.out-jack[data-source="${CSS.escape(source)}"]`),b=$(`.in-jack[data-dest="${CSS.escape(dest)}"]`);if(!a||!b)continue;
@@ -769,6 +508,7 @@ function init(){
   $('#saveState').addEventListener('click',exportState);$('#loadState').addEventListener('change',e=>e.target.files[0]&&importState(e.target.files[0]));$('#recordButton').addEventListener('click',toggleRecording);
   const gate=$('#testGate');const note=()=>+$('#testNote').value;let testHeld=false,testTimer=null;const down=()=>{if(keyboardState?.active)return;clearTimeout(testTimer);testHeld=true;gate.classList.add('active');startAudio().then(()=>{if(testHeld&&!keyboardState?.active)post({type:'manual',values:{active:true,gate:true,freq:note(),velocity:1}})}).catch(console.error)};const up=()=>{testHeld=false;post({type:'manual',values:{gate:false}});clearTimeout(testTimer);testTimer=setTimeout(()=>post({type:'manual',values:{active:false}}),500);gate.classList.remove('active')};gate.addEventListener('pointerdown',down);gate.addEventListener('pointerup',up);gate.addEventListener('pointercancel',up);gate.addEventListener('pointerleave',e=>{if(e.buttons)up()});window.addEventListener('blur',up);
   addEventListener('resize',drawCables);$('#rackViewport').addEventListener('scroll',drawCables,{passive:true});
+  $('#normalLinks').addEventListener('change',drawCables);
   applyPreset('Basse de démonstration RC4');setupKeyboard();setTimeout(drawCables,100);
 }
 
