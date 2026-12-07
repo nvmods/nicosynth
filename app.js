@@ -412,7 +412,7 @@ function masterAction(a){
   else if(a==='rec')toggleRecording();
   else if(a==='page')$('#masterScreen').textContent=['SYNTHÉ RC4','PATCH MATRIX','ANALYSEUR','SÉQUENCEUR'][Math.floor(Math.random()*4)];
 }
-function transport(action){post({type:'transport',action});if(action==='run')state.running=true;if(action==='stop')state.running=false;if(action==='para')state.para=!state.para;if(action==='reset')state.currentStep=0;updateStepLights();$('#paraButton').classList.toggle('active',state.para)}
+function transport(action){post({type:'transport',action});if(action==='run')state.running=true;if(action==='stop')state.running=false;if(action==='para')state.para=!state.para;if(action==='reset')state.currentStep=0;updateStepLights();$('#paraButton').classList.toggle('active',state.para);drawCables()}
 
 function applyPreset(name){
   const pr=PRESETS[name];if(!pr)return;
@@ -468,7 +468,8 @@ function setupKeyboard(){
   const names=['Do','Do♯','Ré','Ré♯','Mi','Fa','Fa♯','Sol','Sol♯','La','La♯','Si'];
   const noteName=n=>`${names[n%12]}${Math.floor(n/12)-1}`;
   const keyboard=new Keyboard(v=>{
-    keyboardState=v;post({type:'keyboard',values:v});
+    const sourceChanged=!!keyboardState?.active!==!!v.active;
+    keyboardState=v;post({type:'keyboard',values:v});if(sourceChanged)drawCables();
     $('#midiReadout').textContent=`${v.gate?noteName(v.note)+' · '+v.freq.toFixed(2)+' Hz · vélocité '+Math.round(v.velocity*127):'Aucune note active'} · ${v.held.length} touche(s) · Pitch ${v.expressive?(v.bend*2).toFixed(2)+' demi-tons':'RC4'} · Mod ${Math.round(v.mod*127)}${v.sustain?' · Sustain':''}`;
     for(const key of $$('.piano-key'))key.classList.toggle('playing',v.held.includes(+key.dataset.note));
   });
@@ -498,6 +499,7 @@ function setupKeyboard(){
 function init(){
   createRack();refreshModelWarnings();setupMeters();updateRoutes();updateStepLights();
   const sel=$('#presetSelect');Object.keys(PRESETS).forEach(n=>sel.add(new Option(n,n)));
+  $('#normalCableMode').addEventListener('change',drawCables);
   $('#audioStart').addEventListener('click',startAudioSafe);$('#loadPreset').addEventListener('click',()=>applyPreset(sel.value));$('#randomizePreset').addEventListener('click',varyPreset);
   $('#clearPatch').addEventListener('click',()=>{for(const d of Object.keys(state.routes))post({type:'route',dest:d,source:'None'});state.routes={};updateRoutes();drawCables()});
   $('#cancelCable').addEventListener('click',()=>{state.selectedSource=null;$$('.jack.selected').forEach(x=>x.classList.remove('selected'));$('#patchHint').textContent='Cliquez une sortie jaune, puis une entrée bleue.'});
