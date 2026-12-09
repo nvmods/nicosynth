@@ -49,7 +49,7 @@ CAT = "modules/importes/hagiwo_cats/Modules/"
 def cats(module, side, filename):
     return CAT + module + "/Electronics/" + side + "/" + filename + ".kicad_pcb"
 
-# Fronts are intentionally retained, even if they are mechanical only.
+# All module sources remain inventoried, but decorative fronts are panelized separately.
 SOURCES = [
     ("VCO1", "modules/OSC_AS3340/3340_vco.kicad_pcb"),
     ("VCO2", "modules/OSC_AS3340/3340_vco.kicad_pcb"),
@@ -75,6 +75,13 @@ SOURCES = [
     ("RING_MAIN", cats("HAGIWO/Ringfolder", "Main", "HAGIWO Ring Modulator Main")),
     ("RING_FRONT", cats("HAGIWO/Ringfolder", "Front", "HAGIWO Ringfolder Front")),
 ]
+# Verified upstream: these nine instances contain zero tracks and no named
+# electrical nets. ADSR1_FRONT and ADSR2_FRONT are NOT decorative fronts.
+MECHANICAL_IDS = frozenset({"VCF_FRONT","MIX_FRONT","LFO_FRONT","MULT_FRONT",
+                           "ATT1_FRONT","ATT2_FRONT","SEQ_FRONT","SCOPE_FRONT","RING_FRONT"})
+ELECTRONIC_SOURCES = [(i,p) for i,p in SOURCES if i not in MECHANICAL_IDS]
+FACADE_SOURCES = [(i,p) for i,p in SOURCES if i in MECHANICAL_IDS]
+assert len(ELECTRONIC_SOURCES)==16 and len(FACADE_SOURCES)==9
 M = 1000000
 def mm(x): return int(round(x * M))
 def point(x, y): return p.VECTOR2I(mm(x), mm(y))
@@ -314,13 +321,15 @@ def append_tabs(panel, shapes, outer, moat):
 def main():
     ap=argparse.ArgumentParser()
     ap.add_argument("--width",type=float,default=300,help="Maximum panel width in mm")
-    ap.add_argument("--out",type=Path,default=HERE/"build")
+    ap.add_argument("--out",type=Path,default=HERE/"build_electronique")
+    ap.add_argument("--facades",action="store_true",help="Generate ONLY the nine decorative fronts instead of electronic PCBs")
     ap.add_argument("--worker",action="store_true",help=argparse.SUPPRESS)
     ap.add_argument("--legacy-python",type=Path,help="Optional KiCad 9 bundled python.exe for legacy migration")
     args=ap.parse_args()
     out=args.out.resolve(); out.mkdir(parents=True,exist_ok=True)
     if args.width<100: raise RuntimeError("Width too small")
-    panelpath=out/"NicoSynth_R03_COMPLET_2L_MOUSEBITES_NON_QUALIFIE.kicad_pcb"
+    mode="FACADES" if args.facades else "ELECTRONIQUE"
+    panelpath=out/f"NicoSynth_R03_{mode}_2L_MOUSEBITES_NON_QUALIFIE.kicad_pcb"
     report=out/"rapport.json"
     if panelpath.exists() or report.exists():
         raise RuntimeError("Use a new empty --out directory (no stale or overwritten outputs)")
@@ -331,6 +340,7 @@ def main():
         with logfile.open("w",encoding="utf-8") as log:
             command=child_command("--worker","--width",args.width,"--out",out)
             if args.legacy_python: command+=["--legacy-python",str(args.legacy_python.resolve())]
+            if args.facades: command+=["--facades"]
             proc=subprocess.Popen(command,
                 stdout=subprocess.PIPE,stderr=subprocess.STDOUT,encoding="utf-8",errors="replace",bufsize=1)
             for row in proc.stdout:
@@ -357,16 +367,20 @@ def main():
     if tuple(map(int,re.findall(r"\d+",version)[:2])) < (1,8):
         raise RuntimeError("KiKit >= 1.8 requis pour KiCad 9/10. python -m pip install --upgrade kikit")
     probe_dir=out/"probes"; probe_dir.mkdir(exist_ok=True)
-    line=out/"NS03_LINE_CANDIDAT.kicad_pcb"
-    step("Generation NS03 isolee")
-    if not run_probe("--make-line",[line],probe_dir/"NS03_GENERATION.log"):
-        raise RuntimeError("NS03 generation failed")
+    step("Mode "+mode)
+    selected_sources=list(FACADE_SOURCES if args.facades else ELECTRONIC_SOURCES)
+    if not args.facades:
+        line=out/"NS03_LINE_CANDIDAT.kicad_pcb"
+        step("Generation NS03 isolee")
+        if not run_probe("--make-line",[line],probe_dir/"NS03_GENERATION.log"):
+            raise RuntimeError("NS03 generation failed")
+        selected_sources.append(("LINE",str(line)))
     items=[]; cache={}; failures=[]; migrations=[]; selection_failures=[]
     legacy_python=args.legacy_python
     if legacy_python is None:
         candidate=Path(r"C:\Program Files\KiCad\9.0\bin\python.exe")
         if candidate.is_file() and candidate.resolve()!=Path(sys.executable).resolve(): legacy_python=candidate
-    for ident,source in SOURCES+[("LINE",str(line))]:
+    for ident,source in selected_sources:
         path=(R02/source).resolve()
         step("PREFLIGHT "+ident+" : "+str(path))
         if not path.is_file(): raise FileNotFoundError(path)
@@ -393,7 +407,11 @@ def main():
                      f"; empreintes exclues {metadata['excluded_refs']}")
             selection_failures.append(message)
             step("REJET INTEGRITE "+message)
-        if not ident.endswith("_FRONT") and metadata["count"][1]==0:
+        if args.facades and (metadata["count"][1]!=0 or metadata["connected_pads"]!=0):
+            message=ident+": facade contenant des connexions electriques; classification a revoir"
+            selection_failures.append(message)
+            step("REJET CLASSIFICATION "+message)
+        if not args.facades and metadata["count"][1]==0:
             message=ident+": aucune piste/via sur une carte electronique"
             selection_failures.append(message)
             step("REJET ROUTAGE "+message)
@@ -404,7 +422,9 @@ def main():
         raise RuntimeError("Preflight integrite/routage: "+" | ".join(selection_failures))
     if failures:
         raise RuntimeError("PCB en echec de chargement : "+", ".join(failures))
-    step("PREFLIGHT OK : "+str(len(items))+" PCB")
+    if len(items)!=(9 if args.facades else 17):
+        raise RuntimeError("Unexpected panel inventory")
+    step("PREFLIGHT OK : "+str(len(items))+" PCB "+mode)
     rail,gap,moat=mm(7),mm(7),mm(2.5)
     w,h=pack(items,mm(args.width),rail,gap)
     step("Placement calcule : %.2f x %.2f mm"%(w/M,h/M))
@@ -437,7 +457,8 @@ def main():
     step("Sauvegarde panneau")
     panel.save()
     step("Panneau sauvegarde ; DRC")
-    info={"status":"NON_QUALIFIE","width_mm":w/M,"height_mm":h/M,"boards":len(items),
+    info={"status":"NON_QUALIFIE","mode":mode,"width_mm":w/M,"height_mm":h/M,"boards":len(items),
+          "excluded_by_design":[i for i,_ in (ELECTRONIC_SOURCES if args.facades else FACADE_SOURCES)],
           "migrations":migrations,"tabs":tabs,"hole_diameter_mm":0.5,"hole_pitch_target_mm":0.8,
           "items":[{"id":i["id"],"source":i["source"],"width_mm":i["w"]/M,
                     "height_mm":i["h"]/M,"x_mm":i["x"]/M,"y_mm":i["y"]/M} for i in items],
@@ -497,6 +518,7 @@ if __name__=="__main__":
             selected_zones=collectZones(b.Zones(),area)
             refs={fp.GetReference() for fp in selected_fp}
             result={"w":bb.GetWidth(),"h":bb.GetHeight(),"count":count(b),
+                    "connected_pads":sum(1 for fp in b.GetFootprints() for pad in fp.Pads() if pad.GetNetCode()>0),
                     "selected_count":[len(selected_fp),len(selected_tracks),len(selected_zones)],
                     "excluded_refs":[fp.GetReference() for fp in b.GetFootprints() if fp.GetReference() not in refs]}
             Path(sys.argv[3]).write_text(json.dumps(result),encoding="utf-8")
