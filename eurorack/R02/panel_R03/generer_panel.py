@@ -10,10 +10,38 @@ from pathlib import Path
 import shutil
 import subprocess
 import sys
-import pcbnew as p
-from kikit.panelize import Panel, Origin, findBoardBoundingBox
-from shapely.geometry import Polygon, LineString, box
-from shapely.ops import unary_union
+import faulthandler
+import importlib.metadata
+import re
+
+def native_init():
+    global p, Panel, Origin, findBoardBoundingBox, Polygon, LineString, box, unary_union
+    faulthandler.enable()
+    import pcbnew as p
+    from kikit.panelize import Panel, Origin, findBoardBoundingBox
+    from shapely.geometry import Polygon, LineString, box
+    from shapely.ops import unary_union
+
+def step(message):
+    print("[R03] " + message, flush=True)
+
+def exit_description(code):
+    return f"{code} (0x{code & 0xFFFFFFFF:08X})"
+
+def child_command(*args):
+    return [sys.executable, "-u", "-X", "faulthandler", str(Path(__file__).resolve()), *map(str,args)]
+
+def run_probe(mode, args, log):
+    with log.open("w", encoding="utf-8") as file:
+        result = subprocess.run(child_command(mode,*args),stdout=file,stderr=subprocess.STDOUT)
+    if result.returncode:
+        step("ECHEC " + str(log.name) + " : " + exit_description(result.returncode))
+        # Print the useful end of the isolated native crash/traceback.
+        lines=log.read_text(encoding="utf-8",errors="replace").splitlines()
+        for row in lines[-24:]:
+            print(row,flush=True)
+        return False
+    return True
 
 HERE = Path(__file__).resolve().parent
 R02 = HERE.parent
@@ -49,10 +77,12 @@ def mm(x): return int(round(x * M))
 def point(x, y): return p.VECTOR2I(mm(x), mm(y))
 
 def footprint_root():
-    candidates = [os.environ.get("KICAD9_FOOTPRINT_DIR"),
+    candidates = [os.environ.get("KICAD10_FOOTPRINT_DIR"),
+                  os.environ.get("KICAD9_FOOTPRINT_DIR"),
                   os.environ.get("KICAD_FOOTPRINT_DIR"),
                   str(Path(sys.executable).resolve().parent.parent / "share/kicad/footprints"),
                   str(Path(sys.executable).resolve().parent.parent.parent / "share/kicad/footprints"),
+                  r"C:\Program Files\KiCad\10.0\share\kicad\footprints",
                   r"C:\Program Files\KiCad\9.0\share\kicad\footprints",
                   "/usr/share/kicad/footprints"]
     for c in candidates:
@@ -195,6 +225,7 @@ def main():
     ap=argparse.ArgumentParser()
     ap.add_argument("--width",type=float,default=300,help="Maximum panel width in mm")
     ap.add_argument("--out",type=Path,default=HERE/"build")
+    ap.add_argument("--worker",action="store_true",help=argparse.SUPPRESS)
     args=ap.parse_args()
     out=args.out.resolve(); out.mkdir(parents=True,exist_ok=True)
     if args.width<100: raise RuntimeError("Width too small")
@@ -202,25 +233,72 @@ def main():
     report=out/"rapport.json"
     if panelpath.exists() or report.exists():
         raise RuntimeError("Use a new empty --out directory (no stale or overwritten outputs)")
+    if not args.worker:
+        logfile=out/"generation.log"
+        if logfile.exists():
+            raise RuntimeError("Use a new --out directory to preserve previous diagnostics")
+        with logfile.open("w",encoding="utf-8") as log:
+            proc=subprocess.Popen(child_command("--worker","--width",args.width,"--out",out),
+                stdout=subprocess.PIPE,stderr=subprocess.STDOUT,encoding="utf-8",errors="replace",bufsize=1)
+            for row in proc.stdout:
+                log.write(row); log.flush()
+                print(row.rstrip(),flush=True)
+            rc=proc.wait()
+            status="Processus termine : "+exit_description(rc)
+            log.write(status+"\n"); log.flush()
+        step(status)
+        step("Journal : "+str(logfile))
+        if rc not in (0,2):
+            step("Arret inattendu : consulter la derniere operation [R03] et les journaux probes.")
+            return 1
+        if not panelpath.is_file() or not report.is_file():
+            step("Sorties incompletes : panneau NON genere.")
+            return 1
+        return rc
+    step("Initialisation native")
+    native_init()
+    step("Python : "+sys.executable)
+    step("pcbnew : "+str(p.Version()))
+    version=importlib.metadata.version("kikit")
+    step("KiKit : "+version)
+    if tuple(map(int,re.findall(r"\d+",version)[:2])) < (1,8):
+        raise RuntimeError("KiKit >= 1.8 requis pour KiCad 9/10. python -m pip install --upgrade kikit")
+    probe_dir=out/"probes"; probe_dir.mkdir(exist_ok=True)
     line=out/"NS03_LINE_CANDIDAT.kicad_pcb"
-    make_line(line)
-    items=[]
+    step("Generation NS03 isolee")
+    if not run_probe("--make-line",[line],probe_dir/"NS03_GENERATION.log"):
+        raise RuntimeError("NS03 generation failed")
+    items=[]; cache={}; failures=[]
     for ident,source in SOURCES+[("LINE",str(line))]:
         path=(R02/source).resolve()
+        step("PREFLIGHT "+ident+" : "+str(path))
         if not path.is_file(): raise FileNotFoundError(path)
-        b=p.LoadBoard(str(path))
-        if b.GetCopperLayerCount()!=2 or abs(b.GetDesignSettings().GetBoardThickness()-mm(1.6))>mm(0.001):
-            raise RuntimeError("Stackup incompatible: "+ident)
-        bb=findBoardBoundingBox(b)
-        items.append({"id":ident,"source":source,"path":path,"w":bb.GetWidth(),"h":bb.GetHeight(),"count":count(b)})
+        if path not in cache:
+            result=probe_dir/(ident+".json")
+            ok=run_probe("--probe-board",[path,result],probe_dir/(ident+".log"))
+            if not ok or not result.is_file():
+                cache[path]=None
+            else:
+                cache[path]=json.loads(result.read_text(encoding="utf-8"))
+        metadata=cache[path]
+        if metadata is None:
+            failures.append(ident); continue
+        step(f"OK {ident} : {metadata['w']/M:.2f} x {metadata['h']/M:.2f} mm")
+        items.append({"id":ident,"source":source,"path":path,**metadata})
+    if failures:
+        raise RuntimeError("PCB en echec de chargement : "+", ".join(failures))
+    step("PREFLIGHT OK : "+str(len(items))+" PCB")
     rail,gap,moat=mm(7),mm(7),mm(2.5)
     w,h=pack(items,mm(args.width),rail,gap)
+    step("Placement calcule : %.2f x %.2f mm"%(w/M,h/M))
     panel=Panel(str(panelpath)); shapes=[]
-    for i in items:
+    for index,i in enumerate(items,1):
+        step(f"ASSEMBLAGE {index}/{len(items)} : {i['id']}")
         before=count(panel.board)
         panel.appendBoard(str(i["path"]),p.VECTOR2I(i["x"]+mm(20),i["y"]+mm(20)),
             origin=Origin.TopLeft,tolerance=mm(5),inheritDrc=True,
             interpretAnnotations=False,refRenamer=lambda n,r:f"{r}_{n+1}",bakeRef=True)
+        step("Import termine "+i["id"]+" ; controle integrite")
         after=count(panel.board)
         if tuple(a-b for a,b in zip(after,before))!=i["count"]:
             raise RuntimeError(f"Item count mismatch {i['id']}: {before}, {after}, {i['count']}")
@@ -235,9 +313,13 @@ def main():
         for t in shapes[:i]:
             if s.distance(t) < 2*moat+mm(0.5):
                 raise RuntimeError("Insufficient clearance between boards")
+    step("Creation des ponts et mousebites")
     tabs=append_tabs(panel,shapes,outer,moat)
+    step("Trous outillage")
     panel.addCornerTooling(4,mm(3.5),mm(3.5),mm(3))
+    step("Sauvegarde panneau")
     panel.save()
+    step("Panneau sauvegarde ; DRC")
     info={"status":"NON_QUALIFIE","width_mm":w/M,"height_mm":h/M,"boards":len(items),
           "tabs":tabs,"hole_diameter_mm":0.5,"hole_pitch_target_mm":0.8,
           "items":[{"id":i["id"],"source":i["source"],"width_mm":i["w"]/M,
@@ -258,4 +340,26 @@ def main():
     return 0 if info["drc"]=="PASS" else 2
 
 if __name__=="__main__":
+    if len(sys.argv)>1 and sys.argv[1] in ("--probe-board","--make-line"):
+        step("Initialisation du processus isole "+sys.argv[1])
+        native_init()
+        if sys.argv[1]=="--make-line":
+            make_line(Path(sys.argv[2]))
+            step("NS03 sauvegarde")
+        else:
+            path=Path(sys.argv[2])
+            step("LoadBoard "+str(path))
+            b=p.LoadBoard(str(path))
+            step("Controle stackup")
+            if b.GetCopperLayerCount()!=2 or abs(b.GetDesignSettings().GetBoardThickness()-mm(1.6))>mm(0.001):
+                raise RuntimeError("Stackup incompatible: "+str(path))
+            step("Contour")
+            bb=findBoardBoundingBox(b)
+            step("Inventaire")
+            result={"w":bb.GetWidth(),"h":bb.GetHeight(),"count":count(b)}
+            Path(sys.argv[3]).write_text(json.dumps(result),encoding="utf-8")
+            step("Sonde terminee")
+        # Child has finished all writes; avoid repeated native teardown of
+        # wx/pcbnew global state. Never suppress errors during board loading.
+        sys.stdout.flush(); sys.stderr.flush(); os._exit(0)
     sys.exit(main())
