@@ -20,10 +20,10 @@ Un seul panneau FR4 2 couches 1,6 mm, avec 25 cartes détachables, pas de V-cut.
 
 MIDI-to-CV du commerce, alimentation basse tension ±12 V (et +5 V si les modules l'exigent), bus d'alimentation et rails mécaniques hors panneau. Le Power Module CATs est une interface secteur pour PSU externe, pas un convertisseur ±12 V : volontairement exclu. Ne pas utiliser NS03 pour piloter directement un casque; il s'agit d'une atténuation passive 10k/1k vers une entrée ligne haute impédance avec jacks câblés sur headers.
 
-## Génération Windows KiCad 9
+## Génération Windows KiCad 9 ou 10
 Ouvrir **KiCad Command Prompt** (pas le Python ordinaire de Windows), puis:
 ```bat
-python -m pip install kikit
+python -m pip install --upgrade kikit
 cd /d "C:\chemin\vers\nicosynth\eurorack\R02\panel_R03"
 python generer_panel.py
 ```
@@ -41,3 +41,7 @@ Moat routé 2,5 mm; entraxe nominal des trous NPTH 0,8 mm, diamètre 0,5 mm; pon
 - NS03: vérifier la parité schéma/PCB et tester l'atténuation avec une charge ligne réelle.
 - Scope HAGIWO: documentation amont indique 5 Vpp; respecter la plage d'entrée, utiliser atténuation si nécessaire. Programmer les firmwares, calibrer les oscillateurs.
 - Vérifier le nombre de designs déclaré au fabricant et les conditions du détourage multi-design. Conserver les licences et notices de R02. Ne commander qu'après validation électrique, mécanique, DRC, inspection Gerber et accord fabricant.
+
+## Diagnostic des arrêts natifs Windows
+
+KiKit 1.8 minimum (prise en charge de KiCad 9/10). Fermer les éditeurs PCB avant le lancement. Vérifier `python -c "import pcbnew; print(pcbnew.Version()); print(pcbnew.__file__)"`. Exécuter `python generer_panel.py --out build_diag`. Chaque carte source distincte est sondée dans un processus indépendant; les copies identiques réutilisent les dimensions et l'inventaire. La création de NS03 est aussi isolée. Le superviseur conserve la sortie complète et le code retour natif dans generation.log, y compris si l'assemblage s'arrête brutalement. Les journaux individuels sont dans probes/. Le script s'arrête si une sonde échoue; il ne retire aucun PCB pour contourner l'erreur. Le fichier panneau reste non qualifié tant que tous les contrôles ne sont pas effectués. Les messages wxWidgets "Adding duplicate image handler" ne suffisent pas à déterminer la cause de l'arrêt. En cas d'échec transmettre generation.log (et le journal de la sonde en échec si applicable).
