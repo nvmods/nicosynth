@@ -53,7 +53,10 @@ def cats(module, side, filename):
 SOURCES = [
     ("VCO1", "modules/OSC_AS3340/3340_vco.kicad_pcb"),
     ("VCO2", "modules/OSC_AS3340/3340_vco.kicad_pcb"),
-    ("VCF", cats("HAGIWO/VCF Diode Ladder Filter", "Main", "VCF Diode Ladder Filter")),
+    # Diode Ladder upstream is unfinished: 65 footprints, zero tracks.
+    # Preserve it in R02, but use the routed Vactrol alternative for this panel.
+    ("VCF_MAIN", cats("Standard Line/Vactrol VCF", "Main", "Vactrol VCF - Main")),
+    ("VCF_FRONT", cats("Standard Line/Vactrol VCF", "Front", "Vactrol VCF - Front")),
     *[(f"ADSR{i}_{side.upper()}", f"modules/analog_rafaelmartins/modules/as3310-adsr/pcb/{side}/as3310-adsr_{side}.kicad_pcb")
       for i in (1, 2) for side in ("back", "front")],
     ("VCA", "modules/analog_rafaelmartins/modules/as3360-vca/pcb/as3360-vca.kicad_pcb"),
@@ -119,7 +122,7 @@ def migrate_legacy(source, ident, out, probe_dir, legacy_python):
     # Native CLI conversion avoids the Python SWIG loading path. Copy the
     # project alongside the board, preserving originals and old design rules.
     if cli:
-        for mode,project in (("cli_project",True),("cli_board_only",False)):
+        for mode,project in (("cli_board_only",False),("cli_project",True)):
             target=copy_source(mode,project)
             log=probe_dir/(ident+"_"+mode+"_upgrade.log")
             step("Tentative kicad-cli pcb upgrade : "+mode)
@@ -358,7 +361,7 @@ def main():
     step("Generation NS03 isolee")
     if not run_probe("--make-line",[line],probe_dir/"NS03_GENERATION.log"):
         raise RuntimeError("NS03 generation failed")
-    items=[]; cache={}; failures=[]; migrations=[]
+    items=[]; cache={}; failures=[]; migrations=[]; selection_failures=[]
     legacy_python=args.legacy_python
     if legacy_python is None:
         candidate=Path(r"C:\Program Files\KiCad\9.0\bin\python.exe")
@@ -385,9 +388,20 @@ def main():
         if entry is None:
             failures.append(ident); continue
         effective_path,metadata=entry
+        if metadata["count"]!=metadata["selected_count"]:
+            message=(f"{ident}: total {metadata['count']} vs selection KiKit {metadata['selected_count']}"
+                     f"; empreintes exclues {metadata['excluded_refs']}")
+            selection_failures.append(message)
+            step("REJET INTEGRITE "+message)
+        if not ident.endswith("_FRONT") and metadata["count"][1]==0:
+            message=ident+": aucune piste/via sur une carte electronique"
+            selection_failures.append(message)
+            step("REJET ROUTAGE "+message)
         step(f"OK {ident} : {metadata['w']/M:.2f} x {metadata['h']/M:.2f} mm")
         items.append({"id":ident,"source":source,"path":effective_path,**metadata})
-    (out/"migration.json").write_text(json.dumps({"migrations":migrations,"failures":failures},indent=2),encoding="utf-8")
+    (out/"migration.json").write_text(json.dumps({"migrations":migrations,"failures":failures,"selection_failures":selection_failures},indent=2),encoding="utf-8")
+    if selection_failures:
+        raise RuntimeError("Preflight integrite/routage: "+" | ".join(selection_failures))
     if failures:
         raise RuntimeError("PCB en echec de chargement : "+", ".join(failures))
     step("PREFLIGHT OK : "+str(len(items))+" PCB")
@@ -428,7 +442,7 @@ def main():
           "items":[{"id":i["id"],"source":i["source"],"width_mm":i["w"]/M,
                     "height_mm":i["h"]/M,"x_mm":i["x"]/M,"y_mm":i["y"]/M} for i in items],
           "drc":"NOT_RUN","release_blockers":["AS3340 footprint/schematic parity",
-            "source ERC/DRC and mechanical fit","legacy migration net, copper and design rule parity","NS03_LINE schematic parity and electrical test",
+            "source ERC/DRC and mechanical fit","Vactrol VCF functional and mechanical verification","legacy migration net, copper and design rule parity","NS03_LINE schematic parity and electrical test",
             "mousebite clearance and strength","firmware/calibration","manufacturer approval"]}
     cli=shutil.which("kicad-cli")
     if cli:
@@ -472,7 +486,19 @@ if __name__=="__main__":
             step("Contour")
             bb=findBoardBoundingBox(b)
             step("Inventaire")
-            result={"w":bb.GetWidth(),"h":bb.GetHeight(),"count":count(b)}
+            # Match KiKit 1.8.1 appendBoard selection BEFORE starting the assembly.
+            # Do not silently enlarge tolerance or omit any off-board objects.
+            from kikit.panelize import expandRect, collectEdges, collectFootprints, collectItems, collectZones
+            from kikit.defs import Layer
+            edge_width=max((e.GetWidth() for e in collectEdges(b,Layer.Edge_Cuts)),default=0)
+            area=expandRect(bb,mm(5)+edge_width)
+            selected_fp=collectFootprints(b.GetFootprints(),area)
+            selected_tracks=collectItems(b.GetTracks(),area)
+            selected_zones=collectZones(b.Zones(),area)
+            refs={fp.GetReference() for fp in selected_fp}
+            result={"w":bb.GetWidth(),"h":bb.GetHeight(),"count":count(b),
+                    "selected_count":[len(selected_fp),len(selected_tracks),len(selected_zones)],
+                    "excluded_refs":[fp.GetReference() for fp in b.GetFootprints() if fp.GetReference() not in refs]}
             Path(sys.argv[3]).write_text(json.dumps(result),encoding="utf-8")
             step("Sonde terminee")
         # Child has finished all writes; avoid repeated native teardown of
