@@ -1,0 +1,974 @@
+{
+  "base_commit": "55ed6eb13da52c21ed2a2a465777da2657423b5f",
+  "count": 93,
+  "matching_schematic_count": 54,
+  "source_groups": {
+    "modules/OSC_AS3340/": {
+      "repo": "mohoyt/as3340_vco",
+      "tree": "6a99a37a1d5c187e6c8ac0f35fed1b12cf958e5d"
+    },
+    "modules/analog_rafaelmartins/": {
+      "repo": "rafaelmartins/eurorack",
+      "tree": "0da3d7d3128ad855f97179a8e1185ff3641fa1fd"
+    },
+    "modules/importes/hagiwo_cats/": {
+      "repo": "mzuelch/CATs-Eurosynth",
+      "tree": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441"
+    },
+    "modules/importes/hagiwo_vdco/": {
+      "repo": "Metamorphart/HAGIWO-Arduino-VDCO",
+      "tree": "fcbea51c49a5fe23221b21532b37c4fb6d2f0ba5"
+    },
+    "modules/importes/hagiwo_vco_smd/": {
+      "repo": "crowselectromusic/HagiwoVCO",
+      "tree": "71c54a529fd0800c9dce5ce316cdde6ed6d5b9a1"
+    },
+    "modules/importes/europi/": {
+      "repo": "Allen-Synthesis/EuroPi",
+      "tree": "8a2f5ac00d8af576bf271ed0c9f0ffc25289b18c"
+    }
+  },
+  "pcb": [
+    {
+      "path": "modules/analog_rafaelmartins/modules/as3310-adsr/pcb/back/as3310-adsr_back.kicad_pcb",
+      "source_repo": "rafaelmartins/eurorack",
+      "source_ref": "0da3d7d3128ad855f97179a8e1185ff3641fa1fd",
+      "source_path": "modules/as3310-adsr/pcb/back/as3310-adsr_back.kicad_pcb",
+      "git_blob_sha": "92579f16538b7b4708d8dc495e0936896b06c9c0",
+      "bytes": 361360,
+      "schematic": "modules/analog_rafaelmartins/modules/as3310-adsr/pcb/back/as3310-adsr_back.kicad_sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/analog_rafaelmartins/modules/as3310-adsr/pcb/front/as3310-adsr_front.kicad_pcb",
+      "source_repo": "rafaelmartins/eurorack",
+      "source_ref": "0da3d7d3128ad855f97179a8e1185ff3641fa1fd",
+      "source_path": "modules/as3310-adsr/pcb/front/as3310-adsr_front.kicad_pcb",
+      "git_blob_sha": "dfb7d5eba937431b32df46aa8f96cb5cda4da10d",
+      "bytes": 297888,
+      "schematic": "modules/analog_rafaelmartins/modules/as3310-adsr/pcb/front/as3310-adsr_front.kicad_sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/analog_rafaelmartins/modules/as3360-vca/pcb/as3360-vca.kicad_pcb",
+      "source_repo": "rafaelmartins/eurorack",
+      "source_ref": "0da3d7d3128ad855f97179a8e1185ff3641fa1fd",
+      "source_path": "modules/as3360-vca/pcb/as3360-vca.kicad_pcb",
+      "git_blob_sha": "df387a8478c6a31b9dfa0d8121582628f932fa23",
+      "bytes": 607151,
+      "schematic": "modules/analog_rafaelmartins/modules/as3360-vca/pcb/as3360-vca.kicad_sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/europi/hardware/europi-panel.kicad_pcb",
+      "source_repo": "Allen-Synthesis/EuroPi",
+      "source_ref": "8a2f5ac00d8af576bf271ed0c9f0ffc25289b18c",
+      "source_path": "hardware/europi-panel.kicad_pcb",
+      "git_blob_sha": "b408f1e305589991fcb537712982c5d889af3093",
+      "bytes": 182111,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/europi/hardware/surface-mount/europi-surface-mount.kicad_pcb",
+      "source_repo": "Allen-Synthesis/EuroPi",
+      "source_ref": "8a2f5ac00d8af576bf271ed0c9f0ffc25289b18c",
+      "source_path": "hardware/surface-mount/europi-surface-mount.kicad_pcb",
+      "git_blob_sha": "4a0bf2d059210b05f79965caf0b4ef6cc1105dd7",
+      "bytes": 1159618,
+      "schematic": "modules/importes/europi/hardware/surface-mount/europi-surface-mount.kicad_sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/CGS/Analog Switch Matrix/Electronics/Control/CGS Analog Switch Matrix Control.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/CGS/Analog Switch Matrix/Electronics/Control/CGS Analog Switch Matrix Control.kicad_pcb",
+      "git_blob_sha": "8aa9d8972ea5fc0f52927541cd0f4c7a01a40d3c",
+      "bytes": 389849,
+      "schematic": "modules/importes/hagiwo_cats/Modules/CGS/Analog Switch Matrix/Electronics/Control/CGS Analog Switch Matrix Control.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/CGS/Analog Switch Matrix/Electronics/Front/CGS Analog Switch Matrix Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/CGS/Analog Switch Matrix/Electronics/Front/CGS Analog Switch Matrix Front.kicad_pcb",
+      "git_blob_sha": "9522994d2e1d8799eb4260f9564e354b0753c2dd",
+      "bytes": 139637,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/CGS/Analog Switch Matrix/Electronics/Main/CGS Analog Switch Matrix Main.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/CGS/Analog Switch Matrix/Electronics/Main/CGS Analog Switch Matrix Main.kicad_pcb",
+      "git_blob_sha": "17bbe6dd427c016322098489b6d72c2dcf5bdcf2",
+      "bytes": 446651,
+      "schematic": "modules/importes/hagiwo_cats/Modules/CGS/Analog Switch Matrix/Electronics/Main/CGS Analog Switch Matrix Main.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/HAGIWO/4Ch Sample Player/Electronics/Front/HAGIWO 4Ch Sampler Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/HAGIWO/4Ch Sample Player/Electronics/Front/HAGIWO 4Ch Sampler Front.kicad_pcb",
+      "git_blob_sha": "5aea1065c94a3909cfdbc58334ac0777a7758c03",
+      "bytes": 106799,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/HAGIWO/4Ch Sample Player/Electronics/Main/HAGIWO 4Ch Sampler.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/HAGIWO/4Ch Sample Player/Electronics/Main/HAGIWO 4Ch Sampler.kicad_pcb",
+      "git_blob_sha": "0c88db39640fb8f6fe37aaffec1c0e38395e2720",
+      "bytes": 323968,
+      "schematic": "modules/importes/hagiwo_cats/Modules/HAGIWO/4Ch Sample Player/Electronics/Main/HAGIWO 4Ch Sampler.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/HAGIWO/6Ch Trigger Sequencer/Electronics/Front/HAGIWO 6Ch Gate Sequencer Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/HAGIWO/6Ch Trigger Sequencer/Electronics/Front/HAGIWO 6Ch Gate Sequencer Front.kicad_pcb",
+      "git_blob_sha": "5f7260723e09c98f68cd5e7fa2afd4f3c725d2cb",
+      "bytes": 76777,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/HAGIWO/6Ch Trigger Sequencer/Electronics/Main/HAGIWO 6Ch Gate Sequencer Main.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/HAGIWO/6Ch Trigger Sequencer/Electronics/Main/HAGIWO 6Ch Gate Sequencer Main.kicad_pcb",
+      "git_blob_sha": "04dc5d8a391d2a17bda136375a75b575920a2056",
+      "bytes": 254045,
+      "schematic": "modules/importes/hagiwo_cats/Modules/HAGIWO/6Ch Trigger Sequencer/Electronics/Main/HAGIWO 6Ch Gate Sequencer Main.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/HAGIWO/Arduino VCO/Electronics/Fronts/HAGIWO Arduino VCO 2Op FM.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/HAGIWO/Arduino VCO/Electronics/Fronts/HAGIWO Arduino VCO 2Op FM.kicad_pcb",
+      "git_blob_sha": "6021ae23ac231df4cf0b0b81b085cb6a5b748950",
+      "bytes": 167361,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/HAGIWO/Arduino VCO/Electronics/Fronts/HAGIWO Arduino VCO Additive.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/HAGIWO/Arduino VCO/Electronics/Fronts/HAGIWO Arduino VCO Additive.kicad_pcb",
+      "git_blob_sha": "c3452a868e45d76a90031b8954cc1450e63daa1c",
+      "bytes": 173075,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/HAGIWO/Arduino VCO/Electronics/Fronts/HAGIWO Arduino VCO Chord.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/HAGIWO/Arduino VCO/Electronics/Fronts/HAGIWO Arduino VCO Chord.kicad_pcb",
+      "git_blob_sha": "c8b0b19b71a03154d6a558df28f99e68b0fac076",
+      "bytes": 162044,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/HAGIWO/Arduino VCO/Electronics/Main/Arduino VCO Main.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/HAGIWO/Arduino VCO/Electronics/Main/Arduino VCO Main.kicad_pcb",
+      "git_blob_sha": "c0af1a08eb0ea1c73f82034f770142eeb160a923",
+      "bytes": 274738,
+      "schematic": "modules/importes/hagiwo_cats/Modules/HAGIWO/Arduino VCO/Electronics/Main/Arduino VCO Main.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/HAGIWO/Display/Electronics/Front/HAGIWO Display Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/HAGIWO/Display/Electronics/Front/HAGIWO Display Front.kicad_pcb",
+      "git_blob_sha": "831cf5237b4b307bf97710b09b8bbda262b531fb",
+      "bytes": 89562,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/HAGIWO/Display/Electronics/Main/HAGIWO Display Main.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/HAGIWO/Display/Electronics/Main/HAGIWO Display Main.kicad_pcb",
+      "git_blob_sha": "84a6957ebaca805570f91f7f9be5c509df419a44",
+      "bytes": 232341,
+      "schematic": "modules/importes/hagiwo_cats/Modules/HAGIWO/Display/Electronics/Main/HAGIWO Display Main.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/HAGIWO/Multiout/Electronics/Control/HAGIWO MultiOut Control.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/HAGIWO/Multiout/Electronics/Control/HAGIWO MultiOut Control.kicad_pcb",
+      "git_blob_sha": "49e1bd209566568c7edad523cc7f678d4122985d",
+      "bytes": 161455,
+      "schematic": "modules/importes/hagiwo_cats/Modules/HAGIWO/Multiout/Electronics/Control/HAGIWO MultiOut Control.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/HAGIWO/Multiout/Electronics/Fronts/Quantizer/HAGIWO MultiOut Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/HAGIWO/Multiout/Electronics/Fronts/Quantizer/HAGIWO MultiOut Front.kicad_pcb",
+      "git_blob_sha": "1e7939acaa637dd5f7eb68bb59fdaf9282cf9751",
+      "bytes": 91434,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/HAGIWO/Multiout/Electronics/Main/HAGIWO MultiOut Main.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/HAGIWO/Multiout/Electronics/Main/HAGIWO MultiOut Main.kicad_pcb",
+      "git_blob_sha": "102154fd6f113879b48a042716a796568e44e810",
+      "bytes": 338721,
+      "schematic": "modules/importes/hagiwo_cats/Modules/HAGIWO/Multiout/Electronics/Main/HAGIWO MultiOut Main.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/HAGIWO/Ringfolder/Electronics/Front/HAGIWO Ringfolder Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/HAGIWO/Ringfolder/Electronics/Front/HAGIWO Ringfolder Front.kicad_pcb",
+      "git_blob_sha": "24b448796f967a3b6bd847a575cc03969b1367fc",
+      "bytes": 156777,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/HAGIWO/Ringfolder/Electronics/Main/HAGIWO Ring Modulator Main.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/HAGIWO/Ringfolder/Electronics/Main/HAGIWO Ring Modulator Main.kicad_pcb",
+      "git_blob_sha": "4f0ff897964eaa2588a30a29ad557f8b3d865f81",
+      "bytes": 284379,
+      "schematic": "modules/importes/hagiwo_cats/Modules/HAGIWO/Ringfolder/Electronics/Main/HAGIWO Ring Modulator Main.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/HAGIWO/Sync LFO/Electronics/Front/HAGIWO Sync LFO Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/HAGIWO/Sync LFO/Electronics/Front/HAGIWO Sync LFO Front.kicad_pcb",
+      "git_blob_sha": "600de57db780bdd8c02aac17c48cf29acbc00c8a",
+      "bytes": 88290,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/HAGIWO/Sync LFO/Electronics/Main/HAGIWO Sync LFO Main.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/HAGIWO/Sync LFO/Electronics/Main/HAGIWO Sync LFO Main.kicad_pcb",
+      "git_blob_sha": "0afdb1a72ce6db7ca263d1bce9cd9899571feaf9",
+      "bytes": 699848,
+      "schematic": "modules/importes/hagiwo_cats/Modules/HAGIWO/Sync LFO/Electronics/Main/HAGIWO Sync LFO Main.kicad_sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/HAGIWO/VCF Diode Ladder Filter/Electronics/Main/VCF Diode Ladder Filter.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/HAGIWO/VCF Diode Ladder Filter/Electronics/Main/VCF Diode Ladder Filter.kicad_pcb",
+      "git_blob_sha": "b872c442a250dbb6e4d6b9641ec5caf82efe0503",
+      "bytes": 489555,
+      "schematic": "modules/importes/hagiwo_cats/Modules/HAGIWO/VCF Diode Ladder Filter/Electronics/Main/VCF Diode Ladder Filter.kicad_sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Haraldswerk/NGF-E LFO/Electronics/Front/Haraldswerk NGF-E LFO Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Haraldswerk/NGF-E LFO/Electronics/Front/Haraldswerk NGF-E LFO Front.kicad_pcb",
+      "git_blob_sha": "598e6ff98e570e252331fe8b0a81d04eaff572a1",
+      "bytes": 69140,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Haraldswerk/NGF-E LFO/Electronics/Main/Haraldswerk NGF-E LFO Main.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Haraldswerk/NGF-E LFO/Electronics/Main/Haraldswerk NGF-E LFO Main.kicad_pcb",
+      "git_blob_sha": "ea09f2ecefaf3d65959aac85c0058055af365ffb",
+      "bytes": 320831,
+      "schematic": "modules/importes/hagiwo_cats/Modules/Haraldswerk/NGF-E LFO/Electronics/Main/Haraldswerk NGF-E LFO Main.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/MFOS/Dual VCA #2/Electronics/Control/Dual VCA #2 Control.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/MFOS/Dual VCA #2/Electronics/Control/Dual VCA #2 Control.kicad_pcb",
+      "git_blob_sha": "32ce6b85d07e4d1579800463d234db43c74ca0f0",
+      "bytes": 215723,
+      "schematic": "modules/importes/hagiwo_cats/Modules/MFOS/Dual VCA #2/Electronics/Control/Dual VCA #2 Control.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/MFOS/Dual VCA #2/Electronics/Front/Dual VCA #2 Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/MFOS/Dual VCA #2/Electronics/Front/Dual VCA #2 Front.kicad_pcb",
+      "git_blob_sha": "bfad47004d13670034d1af9192ce26e43d13dd4f",
+      "bytes": 256593,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/MFOS/Dual VCA #2/Electronics/Main/Dual VCA #2 Main.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/MFOS/Dual VCA #2/Electronics/Main/Dual VCA #2 Main.kicad_pcb",
+      "git_blob_sha": "6692c5125ac10a9db0fbb307f7d89a2c22a886b6",
+      "bytes": 487331,
+      "schematic": "modules/importes/hagiwo_cats/Modules/MFOS/Dual VCA #2/Electronics/Main/Dual VCA #2 Main.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/MFOS/Eight Stage Phase Shifter/Electronics/Control/MFOS Eight Stage Phase Shifter - Control.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/MFOS/Eight Stage Phase Shifter/Electronics/Control/MFOS Eight Stage Phase Shifter - Control.kicad_pcb",
+      "git_blob_sha": "ad535cd2a5b4ea25e43cbdfa3f6bc3ea6f9c43f6",
+      "bytes": 200361,
+      "schematic": "modules/importes/hagiwo_cats/Modules/MFOS/Eight Stage Phase Shifter/Electronics/Control/MFOS Eight Stage Phase Shifter - Control.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/MFOS/Eight Stage Phase Shifter/Electronics/Front/MFOS Eight Stage Phase Shifter - Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/MFOS/Eight Stage Phase Shifter/Electronics/Front/MFOS Eight Stage Phase Shifter - Front.kicad_pcb",
+      "git_blob_sha": "b2a9d2a2049ba747d63461c7be5ce72964d23aee",
+      "bytes": 226589,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/MFOS/Eight Stage Phase Shifter/Electronics/Main/MFOS Eight Stage Phase Shifter - Main.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/MFOS/Eight Stage Phase Shifter/Electronics/Main/MFOS Eight Stage Phase Shifter - Main.kicad_pcb",
+      "git_blob_sha": "e3327c9ffea0b7844be2400f251e99d4d65e50a2",
+      "bytes": 501453,
+      "schematic": "modules/importes/hagiwo_cats/Modules/MFOS/Eight Stage Phase Shifter/Electronics/Main/MFOS Eight Stage Phase Shifter - Main.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/MFOS/Noise Cornucopia/Electronics/Control/MFOS Noise Cornucopia Control.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/MFOS/Noise Cornucopia/Electronics/Control/MFOS Noise Cornucopia Control.kicad_pcb",
+      "git_blob_sha": "4f44af81f45033ee106c170ee76259dce36c4b64",
+      "bytes": 152031,
+      "schematic": "modules/importes/hagiwo_cats/Modules/MFOS/Noise Cornucopia/Electronics/Control/MFOS Noise Cornucopia Control.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/MFOS/Noise Cornucopia/Electronics/Front/MFOS Noise Cornucopia Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/MFOS/Noise Cornucopia/Electronics/Front/MFOS Noise Cornucopia Front.kicad_pcb",
+      "git_blob_sha": "c9822dc98f2d7ce022c56b92831088bd8992cc86",
+      "bytes": 148714,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/MFOS/Noise Cornucopia/Electronics/Main 1/MFOS Noise Cornucopia Main 1.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/MFOS/Noise Cornucopia/Electronics/Main 1/MFOS Noise Cornucopia Main 1.kicad_pcb",
+      "git_blob_sha": "57dd2623561431868a0b6430e34e12df6bbbb1d0",
+      "bytes": 266127,
+      "schematic": "modules/importes/hagiwo_cats/Modules/MFOS/Noise Cornucopia/Electronics/Main 1/MFOS Noise Cornucopia Main 1.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/MFOS/Noise Cornucopia/Electronics/Main 2/MFOS Noise Cornucopia Main 2.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/MFOS/Noise Cornucopia/Electronics/Main 2/MFOS Noise Cornucopia Main 2.kicad_pcb",
+      "git_blob_sha": "43e3ccd11d437dde53ecbbcc829bd9d005a041aa",
+      "bytes": 239073,
+      "schematic": "modules/importes/hagiwo_cats/Modules/MFOS/Noise Cornucopia/Electronics/Main 2/MFOS Noise Cornucopia Main 2.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Slim Line/Buffered Multiple SMD/Electronics/Front/Buffered Multiple Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Slim Line/Buffered Multiple SMD/Electronics/Front/Buffered Multiple Front.kicad_pcb",
+      "git_blob_sha": "9bb3a538572013bd9ebda56048fff3c080670618",
+      "bytes": 50079,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Slim Line/Buffered Multiple SMD/Electronics/Main/Buffered Multiple SMD Main.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Slim Line/Buffered Multiple SMD/Electronics/Main/Buffered Multiple SMD Main.kicad_pcb",
+      "git_blob_sha": "b9a56a38aa053ce8709f0d1311107dbb92330954",
+      "bytes": 646110,
+      "schematic": "modules/importes/hagiwo_cats/Modules/Slim Line/Buffered Multiple SMD/Electronics/Main/Buffered Multiple SMD Main.kicad_sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Slim Line/Buffered Multiple/Electronics/Front/Buffered Multiple Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Slim Line/Buffered Multiple/Electronics/Front/Buffered Multiple Front.kicad_pcb",
+      "git_blob_sha": "9bb3a538572013bd9ebda56048fff3c080670618",
+      "bytes": 50079,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Slim Line/Buffered Multiple/Electronics/Main/Buffered Multiple Main.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Slim Line/Buffered Multiple/Electronics/Main/Buffered Multiple Main.kicad_pcb",
+      "git_blob_sha": "7c0b35a20fa1ea052388998dfd40ae3f7ea2e25c",
+      "bytes": 292434,
+      "schematic": "modules/importes/hagiwo_cats/Modules/Slim Line/Buffered Multiple/Electronics/Main/Buffered Multiple Main.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Slim Line/Clock Divider/Electronics/Front/Slimline Clock Divider Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Slim Line/Clock Divider/Electronics/Front/Slimline Clock Divider Front.kicad_pcb",
+      "git_blob_sha": "fad6a7534ec7226161d698adff74572879a9c2cc",
+      "bytes": 85837,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Slim Line/Clock Divider/Electronics/Main/Slimline Clock Divider SMD Main.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Slim Line/Clock Divider/Electronics/Main/Slimline Clock Divider SMD Main.kicad_pcb",
+      "git_blob_sha": "5c738b6dda7b224696bea18ab6d4fd2429760798",
+      "bytes": 708076,
+      "schematic": "modules/importes/hagiwo_cats/Modules/Slim Line/Clock Divider/Electronics/Main/Slimline Clock Divider SMD Main.kicad_sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Slim Line/Precision Adder/Electronics/Front/Slimline Presicsion Adder Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Slim Line/Precision Adder/Electronics/Front/Slimline Presicsion Adder Front.kicad_pcb",
+      "git_blob_sha": "d98de3a91732f781433fe0cc9e1b4e24d0d1c917",
+      "bytes": 45507,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Slim Line/Precision Adder/Electronics/Main/Slim Precision Adder Main.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Slim Line/Precision Adder/Electronics/Main/Slim Precision Adder Main.kicad_pcb",
+      "git_blob_sha": "66a7cf67f0ddc73bcf7456a9c4de718b8e88fd2e",
+      "bytes": 330371,
+      "schematic": "modules/importes/hagiwo_cats/Modules/Slim Line/Precision Adder/Electronics/Main/Slim Precision Adder Main.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Slim Line/Rectifier SMD/Electronics/Front/Rectifier Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Slim Line/Rectifier SMD/Electronics/Front/Rectifier Front.kicad_pcb",
+      "git_blob_sha": "638de9d69d54a47757e81dd88c60b9979d2dbf0a",
+      "bytes": 70435,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Slim Line/Rectifier SMD/Electronics/Main/Rectifier Main.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Slim Line/Rectifier SMD/Electronics/Main/Rectifier Main.kicad_pcb",
+      "git_blob_sha": "8fe37e10d51ee5d39cc7b68709f946988a6ebad6",
+      "bytes": 476248,
+      "schematic": "modules/importes/hagiwo_cats/Modules/Slim Line/Rectifier SMD/Electronics/Main/Rectifier Main.kicad_sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Slim Line/Rectifier/Electronics/Front/Rectifier Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Slim Line/Rectifier/Electronics/Front/Rectifier Front.kicad_pcb",
+      "git_blob_sha": "638de9d69d54a47757e81dd88c60b9979d2dbf0a",
+      "bytes": 70435,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Slim Line/Rectifier/Electronics/Main/Rectifier Main.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Slim Line/Rectifier/Electronics/Main/Rectifier Main.kicad_pcb",
+      "git_blob_sha": "eca6d13eb369d34cfd2443c008fa4e8506d95bce",
+      "bytes": 751768,
+      "schematic": "modules/importes/hagiwo_cats/Modules/Slim Line/Rectifier/Electronics/Main/Rectifier Main.kicad_sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Slim Line/Sample&Hold SMD/Electronics/Front/Sample_and_Hold Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Slim Line/Sample&Hold SMD/Electronics/Front/Sample_and_Hold Front.kicad_pcb",
+      "git_blob_sha": "9d484e6e708f4099b520eeabee1ea9f7fbbcbdb6",
+      "bytes": 89420,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Slim Line/Sample&Hold SMD/Electronics/Main/Sample_and_Hold SMD Main.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Slim Line/Sample&Hold SMD/Electronics/Main/Sample_and_Hold SMD Main.kicad_pcb",
+      "git_blob_sha": "3b05391f0ead8db950a2f01f14758cebe1382f0e",
+      "bytes": 539372,
+      "schematic": "modules/importes/hagiwo_cats/Modules/Slim Line/Sample&Hold SMD/Electronics/Main/Sample_and_Hold SMD Main.kicad_sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Slim Line/Sample&Hold/Electronics/Front/Sample&Hold Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Slim Line/Sample&Hold/Electronics/Front/Sample&Hold Front.kicad_pcb",
+      "git_blob_sha": "de08c3c50ddf322174f01849a57e808ff9d6ed33",
+      "bytes": 50509,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Slim Line/Sample&Hold/Electronics/Main/S&H Main.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Slim Line/Sample&Hold/Electronics/Main/S&H Main.kicad_pcb",
+      "git_blob_sha": "8392cdbe6eace2e2ef3ab435810e4022245ced9c",
+      "bytes": 329477,
+      "schematic": "modules/importes/hagiwo_cats/Modules/Slim Line/Sample&Hold/Electronics/Main/S&H Main.kicad_sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Slim Line/Single Attenuator/Electronics/Front/Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Slim Line/Single Attenuator/Electronics/Front/Front.kicad_pcb",
+      "git_blob_sha": "5033b3471e565bb1751f7af646c8ebed83e00630",
+      "bytes": 44713,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Slim Line/Single Attenuator/Electronics/Main/Single Attenuator.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Slim Line/Single Attenuator/Electronics/Main/Single Attenuator.kicad_pcb",
+      "git_blob_sha": "76816e60b315becfdb45f9bac36c10cd7234af3d",
+      "bytes": 39228,
+      "schematic": "modules/importes/hagiwo_cats/Modules/Slim Line/Single Attenuator/Electronics/Main/Single Attenuator.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Slim Line/VCA/Electronics/Front/Slimline VCA Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Slim Line/VCA/Electronics/Front/Slimline VCA Front.kicad_pcb",
+      "git_blob_sha": "438a392702a58665b4c236da3156805884780e3a",
+      "bytes": 36424,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Slim Line/VCA/Electronics/Main/Slimline VCA Main.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Slim Line/VCA/Electronics/Main/Slimline VCA Main.kicad_pcb",
+      "git_blob_sha": "afd215bd275012a51bba8f1cf624fe7545b3f094",
+      "bytes": 365825,
+      "schematic": "modules/importes/hagiwo_cats/Modules/Slim Line/VCA/Electronics/Main/Slimline VCA Main.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Slim Line/Voltage Controlled Switch/Electronics/Front/Slimline Voltage Controlled Switch - Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Slim Line/Voltage Controlled Switch/Electronics/Front/Slimline Voltage Controlled Switch - Front.kicad_pcb",
+      "git_blob_sha": "890134e25fef7fc5c128257cc15225e417d0f211",
+      "bytes": 45688,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Slim Line/Voltage Controlled Switch/Electronics/Main/Slimline Voltage Controlled Switch - Main.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Slim Line/Voltage Controlled Switch/Electronics/Main/Slimline Voltage Controlled Switch - Main.kicad_pcb",
+      "git_blob_sha": "bcddc8f9221407954cd0ee0ac2aea564a8106f0d",
+      "bytes": 365252,
+      "schematic": "modules/importes/hagiwo_cats/Modules/Slim Line/Voltage Controlled Switch/Electronics/Main/Slimline Voltage Controlled Switch - Main.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Standard Line/4Ch Mixer/Electronics/Front/4CH Mixer Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Standard Line/4Ch Mixer/Electronics/Front/4CH Mixer Front.kicad_pcb",
+      "git_blob_sha": "4fb8f82407358bc67d16bd76f05eaf7d4f96cf3f",
+      "bytes": 117576,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Standard Line/4Ch Mixer/Electronics/Main/4CH Mixer.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Standard Line/4Ch Mixer/Electronics/Main/4CH Mixer.kicad_pcb",
+      "git_blob_sha": "a369e04b28898084797f6df5582c3094d199a8aa",
+      "bytes": 168269,
+      "schematic": "modules/importes/hagiwo_cats/Modules/Standard Line/4Ch Mixer/Electronics/Main/4CH Mixer.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Standard Line/Abakus/Electronics/Control/Abakus Control.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Standard Line/Abakus/Electronics/Control/Abakus Control.kicad_pcb",
+      "git_blob_sha": "1f5a46d53c3915b6b43b84825e5f534093f04d0f",
+      "bytes": 346718,
+      "schematic": "modules/importes/hagiwo_cats/Modules/Standard Line/Abakus/Electronics/Control/Abakus Control.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Standard Line/Abakus/Electronics/Front/Abakus Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Standard Line/Abakus/Electronics/Front/Abakus Front.kicad_pcb",
+      "git_blob_sha": "b62cc088ebe7c8c686b1b47f4c7fe3bd4e1cb7aa",
+      "bytes": 154194,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Standard Line/Abakus/Electronics/Main/Abakus Main.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Standard Line/Abakus/Electronics/Main/Abakus Main.kicad_pcb",
+      "git_blob_sha": "991b23ede3f396d77c741e65f0369d2ad5f3a8ba",
+      "bytes": 1352138,
+      "schematic": "modules/importes/hagiwo_cats/Modules/Standard Line/Abakus/Electronics/Main/Abakus Main.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Standard Line/Atari Punk Console/Electronics/Front/Atari Punk Console Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Standard Line/Atari Punk Console/Electronics/Front/Atari Punk Console Front.kicad_pcb",
+      "git_blob_sha": "ae7fcd4b67644db7c23bf9fe9ca7fcbd5068eaae",
+      "bytes": 141067,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Standard Line/Atari Punk Console/Electronics/Main/APC Eurorack Main.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Standard Line/Atari Punk Console/Electronics/Main/APC Eurorack Main.kicad_pcb",
+      "git_blob_sha": "2a6c243b5eda2627a1edbf6fc119dbfe1dd7dc9a",
+      "bytes": 211295,
+      "schematic": "modules/importes/hagiwo_cats/Modules/Standard Line/Atari Punk Console/Electronics/Main/APC Eurorack Main.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Standard Line/Baby8 Sequencer/Electronics/Front/Baby8 Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Standard Line/Baby8 Sequencer/Electronics/Front/Baby8 Front.kicad_pcb",
+      "git_blob_sha": "f811f3bef7a30b4926c534f953ba68610ca5a977",
+      "bytes": 254140,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Standard Line/Baby8 Sequencer/Electronics/Main/Baby 8.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Standard Line/Baby8 Sequencer/Electronics/Main/Baby 8.kicad_pcb",
+      "git_blob_sha": "bb216ad4bae520ecbf53e636d06aea2c7e6d3874",
+      "bytes": 534356,
+      "schematic": "modules/importes/hagiwo_cats/Modules/Standard Line/Baby8 Sequencer/Electronics/Main/Baby 8.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Standard Line/Classic ADSR/Electronics/Front/Classic ADSR Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Standard Line/Classic ADSR/Electronics/Front/Classic ADSR Front.kicad_pcb",
+      "git_blob_sha": "a7cf082a62296e0fb932d3b361733013192b6045",
+      "bytes": 82345,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Standard Line/Classic ADSR/Electronics/Main/Classic ADSR Main.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Standard Line/Classic ADSR/Electronics/Main/Classic ADSR Main.kicad_pcb",
+      "git_blob_sha": "f85947d1bbda53c29179aa22e5886ad065987a81",
+      "bytes": 329580,
+      "schematic": "modules/importes/hagiwo_cats/Modules/Standard Line/Classic ADSR/Electronics/Main/Classic ADSR Main.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Standard Line/Clock Divider/Electronics/Control/Clock Divider Control.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Standard Line/Clock Divider/Electronics/Control/Clock Divider Control.kicad_pcb",
+      "git_blob_sha": "4301811206ff5e588d1da7295b2612da259d841b",
+      "bytes": 272361,
+      "schematic": "modules/importes/hagiwo_cats/Modules/Standard Line/Clock Divider/Electronics/Control/Clock Divider Control.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Standard Line/Clock Divider/Electronics/Front/Clock Divider Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Standard Line/Clock Divider/Electronics/Front/Clock Divider Front.kicad_pcb",
+      "git_blob_sha": "e1c15bf69ab699039666ae591c1fe5ee3a1abc49",
+      "bytes": 173047,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Standard Line/Clock Divider/Electronics/Main/Clock Divider Main.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Standard Line/Clock Divider/Electronics/Main/Clock Divider Main.kicad_pcb",
+      "git_blob_sha": "4d23789cdab761ee44159007f8b9cf6f84ce86ae",
+      "bytes": 220001,
+      "schematic": "modules/importes/hagiwo_cats/Modules/Standard Line/Clock Divider/Electronics/Main/Clock Divider Main.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Standard Line/Envelope Follower/Electronics/Front/Envelope Follower Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Standard Line/Envelope Follower/Electronics/Front/Envelope Follower Front.kicad_pcb",
+      "git_blob_sha": "0511afca671e5ba3a5e442631d20ddfdcf050c77",
+      "bytes": 117826,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Standard Line/Envelope Follower/Electronics/Main/Envelope Follower Main.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Standard Line/Envelope Follower/Electronics/Main/Envelope Follower Main.kicad_pcb",
+      "git_blob_sha": "a25710a7ed6fb9842019d2438a1c24e9664fa7bc",
+      "bytes": 646689,
+      "schematic": "modules/importes/hagiwo_cats/Modules/Standard Line/Envelope Follower/Electronics/Main/Envelope Follower Main.kicad_sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Standard Line/LFO/Electronics/Front/Haraldswerk NGF-E LFO Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Standard Line/LFO/Electronics/Front/Haraldswerk NGF-E LFO Front.kicad_pcb",
+      "git_blob_sha": "598e6ff98e570e252331fe8b0a81d04eaff572a1",
+      "bytes": 69140,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Standard Line/LFO/Electronics/Main/LFO Main.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Standard Line/LFO/Electronics/Main/LFO Main.kicad_pcb",
+      "git_blob_sha": "5fdbd7af5fb99119d41df3cfdcc8e07a89aaea01",
+      "bytes": 274499,
+      "schematic": "modules/importes/hagiwo_cats/Modules/Standard Line/LFO/Electronics/Main/LFO Main.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Standard Line/Manual Gate/Electronics/Control/Manual Gate Control.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Standard Line/Manual Gate/Electronics/Control/Manual Gate Control.kicad_pcb",
+      "git_blob_sha": "993b480cfbab63960482b3814677330f916300c5",
+      "bytes": 182695,
+      "schematic": "modules/importes/hagiwo_cats/Modules/Standard Line/Manual Gate/Electronics/Control/Manual Gate Control.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Standard Line/Manual Gate/Electronics/Front/Manual Gate Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Standard Line/Manual Gate/Electronics/Front/Manual Gate Front.kicad_pcb",
+      "git_blob_sha": "834dc2b427afe8c88d1c2fdd1c7214e27f65647b",
+      "bytes": 48021,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Standard Line/Manual Gate/Electronics/Main/Manual Gate Main.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Standard Line/Manual Gate/Electronics/Main/Manual Gate Main.kicad_pcb",
+      "git_blob_sha": "9b7c1e4049f37e3076abdc9bc91562c3cee65f03",
+      "bytes": 302379,
+      "schematic": "modules/importes/hagiwo_cats/Modules/Standard Line/Manual Gate/Electronics/Main/Manual Gate Main.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Standard Line/Power Module/Electronics/Front/Power Module Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Standard Line/Power Module/Electronics/Front/Power Module Front.kicad_pcb",
+      "git_blob_sha": "23e6147225b0d411db575496e5b2aca9428221d2",
+      "bytes": 63834,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Standard Line/Power Module/Electronics/Main/Power Modul Main.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Standard Line/Power Module/Electronics/Main/Power Modul Main.kicad_pcb",
+      "git_blob_sha": "ea821d7626d371b64978d6d98c8b049cbcead3ed",
+      "bytes": 93735,
+      "schematic": "modules/importes/hagiwo_cats/Modules/Standard Line/Power Module/Electronics/Main/Power Modul Main.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Standard Line/Vactrol VCF/Electronics/Front/Vactrol VCF - Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Standard Line/Vactrol VCF/Electronics/Front/Vactrol VCF - Front.kicad_pcb",
+      "git_blob_sha": "84d818cc58845281a1ef09d1bc631057419ef03d",
+      "bytes": 112380,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/Standard Line/Vactrol VCF/Electronics/Main/Vactrol VCF - Main.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/Standard Line/Vactrol VCF/Electronics/Main/Vactrol VCF - Main.kicad_pcb",
+      "git_blob_sha": "c6ee9c96f2db89d289acb5a135e2de9cde708f32",
+      "bytes": 345684,
+      "schematic": "modules/importes/hagiwo_cats/Modules/Standard Line/Vactrol VCF/Electronics/Main/Vactrol VCF - Main.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/YuSynth/Balanced Modulator/Electronics/Front/YuSynth Dual Balanced Modulator Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/YuSynth/Balanced Modulator/Electronics/Front/YuSynth Dual Balanced Modulator Front.kicad_pcb",
+      "git_blob_sha": "b0d3546dee5a2bf45a16f6fe9dba9aa15f1c96ff",
+      "bytes": 37250,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/YuSynth/Balanced Modulator/Electronics/Main/YuSynth Dual Balanced Modulator Main.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/YuSynth/Balanced Modulator/Electronics/Main/YuSynth Dual Balanced Modulator Main.kicad_pcb",
+      "git_blob_sha": "eda7b3b2955982e25982c8f4d4c5356c057b7d47",
+      "bytes": 341203,
+      "schematic": "modules/importes/hagiwo_cats/Modules/YuSynth/Balanced Modulator/Electronics/Main/YuSynth Dual Balanced Modulator Main.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/YuSynth/Improved Steiner VCF/Electronics/Control/YuSynth Improved Steiner VCF Control.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/YuSynth/Improved Steiner VCF/Electronics/Control/YuSynth Improved Steiner VCF Control.kicad_pcb",
+      "git_blob_sha": "a7ef3f6481cf2b391cc030cb8a37226e0aa499bc",
+      "bytes": 221021,
+      "schematic": "modules/importes/hagiwo_cats/Modules/YuSynth/Improved Steiner VCF/Electronics/Control/YuSynth Improved Steiner VCF Control.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/YuSynth/Improved Steiner VCF/Electronics/Front/Improved Steiner VCF Front.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/YuSynth/Improved Steiner VCF/Electronics/Front/Improved Steiner VCF Front.kicad_pcb",
+      "git_blob_sha": "bfd4a5fad8ecb0740cc94cd3fdf26f38a33c9e85",
+      "bytes": 214924,
+      "schematic": null,
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_cats/Modules/YuSynth/Improved Steiner VCF/Electronics/Main/YuSynth Improved Steiner VCF Main.kicad_pcb",
+      "source_repo": "mzuelch/CATs-Eurosynth",
+      "source_ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "source_path": "Modules/YuSynth/Improved Steiner VCF/Electronics/Main/YuSynth Improved Steiner VCF Main.kicad_pcb",
+      "git_blob_sha": "26d20d722a1427ea699a5cefbc406cbeb4c5c2e5",
+      "bytes": 374794,
+      "schematic": "modules/importes/hagiwo_cats/Modules/YuSynth/Improved Steiner VCF/Electronics/Main/YuSynth Improved Steiner VCF Main.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_vco_smd/kicad/HagiwoVCO.kicad_pcb",
+      "source_repo": "crowselectromusic/HagiwoVCO",
+      "source_ref": "71c54a529fd0800c9dce5ce316cdde6ed6d5b9a1",
+      "source_path": "kicad/HagiwoVCO.kicad_pcb",
+      "git_blob_sha": "bf0153a2216eaeb83b2a652e2674d7611bc6e7ed",
+      "bytes": 1089795,
+      "schematic": "modules/importes/hagiwo_vco_smd/kicad/HagiwoVCO.kicad_sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/importes/hagiwo_vdco/hagiwo_osc.kicad_pcb",
+      "source_repo": "Metamorphart/HAGIWO-Arduino-VDCO",
+      "source_ref": "fcbea51c49a5fe23221b21532b37c4fb6d2f0ba5",
+      "source_path": "hagiwo_osc.kicad_pcb",
+      "git_blob_sha": "3a8898fcbbfba7d63ef35a28248282c523a2c418",
+      "bytes": 214506,
+      "schematic": "modules/importes/hagiwo_vdco/hagiwo_osc.sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    },
+    {
+      "path": "modules/OSC_AS3340/3340_vco.kicad_pcb",
+      "source_repo": "mohoyt/as3340_vco",
+      "source_ref": "6a99a37a1d5c187e6c8ac0f35fed1b12cf958e5d",
+      "source_path": "3340_vco.kicad_pcb",
+      "git_blob_sha": "3ccc4d3283bb59482e71eacc3996d235e4b9d892",
+      "bytes": 868292,
+      "schematic": "modules/OSC_AS3340/3340_vco.kicad_sch",
+      "status": "PCB_ORIGINAL_NON_QUALIFIE"
+    }
+  ],
+  "not_imported": [
+    {
+      "repo": "mzuelch/CATs-Eurosynth",
+      "ref": "ee70506817f1fb5fa16a87c3e2a54a6ded8ee441",
+      "path": "Modules/HAGIWO/Display/Electronics/Front by modulove/SCOPE-Panel.kicad_pcb",
+      "bytes": 14245562,
+      "sha": "a4235cab3d4c4b58beb0d87f5d7be19597f3dbe0",
+      "reason": "Echec de transfert HTTP/2; alternative standard HAGIWO Display Front incluse."
+    }
+  ],
+  "note": "PCB originaux a l'identique, pistes/vias/zones conserves; aucun DRC ni qualification fabrication. Archives de sauvegarde et panneaux aveugles hors scope."
+}
