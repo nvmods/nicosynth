@@ -115,7 +115,7 @@ def make_line(path):
             route("GND", p.B_Cu, [(x,yy),(x,y+5)])
         route("GND", p.B_Cu, [(5,y+5),(35,y+5)])
         grounds.append((5,y+5))
-    route("GND", p.B_Cu, grounds)
+    route("GND", p.B_Cu, [grounds[0], (2.5, grounds[0][1]), (2.5, grounds[1][1]), grounds[1]])
     for a,z in zip([(0,0),(40,0),(40,40),(0,40)], [(40,0),(40,40),(0,40),(0,0)]):
         edge = p.PCB_SHAPE(b)
         edge.SetShape(p.SHAPE_T_SEGMENT); edge.SetLayer(p.Edge_Cuts)
