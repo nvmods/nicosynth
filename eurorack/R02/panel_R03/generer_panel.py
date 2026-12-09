@@ -76,6 +76,93 @@ M = 1000000
 def mm(x): return int(round(x * M))
 def point(x, y): return p.VECTOR2I(mm(x), mm(y))
 
+def legacy_inventory(path):
+    # KiCad 5 files in the selected CATs import use two-space root indentation.
+    # Do not count footprint-local keepouts, pads or graphics as root objects.
+    src=path.read_text(encoding="utf-8-sig")
+    version=re.search(r"\(version\s+(\d+)\)",src)
+    if not version or int(version.group(1))!=20171130:
+        return None
+    tags=re.findall(r"(?m)^  \((module|segment|via|zone)\s",src)
+    return [tags.count("module"),tags.count("segment")+tags.count("via"),tags.count("zone")]
+
+def migrate_legacy(source, ident, out, probe_dir, legacy_python):
+    expected=legacy_inventory(source)
+    if expected is None:
+        return None
+    step("Migration KiCad 5 : "+ident+" ; inventaire original "+str(expected))
+    attempts=out/"migration"/ident
+    attempts.mkdir(parents=True,exist_ok=True)
+    cli=Path(sys.executable).parent/"kicad-cli.exe"
+    if not cli.is_file():
+        cli=shutil.which("kicad-cli")
+    def copy_source(mode, project):
+        folder=attempts/mode; folder.mkdir()
+        target=folder/source.name
+        shutil.copy2(source,target)
+        if project:
+            for ext in (".pro",".kicad_pro",".kicad_dru"):
+                side=source.with_suffix(ext)
+                if side.is_file(): shutil.copy2(side,target.with_suffix(ext))
+        return target
+    def validate(target, mode):
+        data=probe_dir/(ident+"_"+mode+".json")
+        if not run_probe("--probe-board",[target,data],probe_dir/(ident+"_"+mode+".log")):
+            return None
+        if not data.is_file(): return None
+        meta=json.loads(data.read_text(encoding="utf-8"))
+        if meta["count"]!=expected:
+            step("REJET migration : inventaire different "+str(meta["count"]))
+            return None
+        step("Migration chargeable "+ident+" ("+mode+") ; inventaire conserve")
+        return target,meta,mode
+    # Native CLI conversion avoids the Python SWIG loading path. Copy the
+    # project alongside the board, preserving originals and old design rules.
+    if cli:
+        for mode,project in (("cli_project",True),("cli_board_only",False)):
+            target=copy_source(mode,project)
+            log=probe_dir/(ident+"_"+mode+"_upgrade.log")
+            step("Tentative kicad-cli pcb upgrade : "+mode)
+            with log.open("w",encoding="utf-8") as file:
+                try:
+                    r=subprocess.run([str(cli),"pcb","upgrade","--force",str(target)],
+                       stdout=file,stderr=subprocess.STDOUT,timeout=120)
+                except subprocess.TimeoutExpired:
+                    step("Timeout migration CLI"); continue
+            if r.returncode:
+                step("CLI upgrade echec : "+exit_description(r.returncode)); continue
+            # A successful command must actually have rewritten the legacy format.
+            if legacy_inventory(target) is not None:
+                step("CLI n'a pas converti le format"); continue
+            result=validate(target,mode)
+            if result: return result
+    # Legacy project migration is another possible trigger. Try a copy
+    # containing ONLY the original PCB, retaining all copper and embedded nets.
+    target=copy_source("board_only",False)
+    result=validate(target,"board_only")
+    if result:
+        step("ATTENTION : ancien fichier projet non repris ; regles a verifier")
+        return result
+    # Optional older KiCad bridge, no KiKit required in that interpreter.
+    if legacy_python:
+        target=copy_source("kicad9",True)
+        log=probe_dir/(ident+"_kicad9_upgrade.log")
+        step("Tentative migration par KiCad 9")
+        with log.open("w",encoding="utf-8") as file:
+            try:
+                env=os.environ.copy()
+                env["PATH"]=str(Path(legacy_python).parent)+os.pathsep+env.get("PATH","")
+                env.pop("PYTHONHOME",None); env.pop("PYTHONPATH",None)
+                r=subprocess.run([str(legacy_python),"-u","-X","faulthandler",str(Path(__file__).resolve()),
+                    "--legacy-save",str(target)],env=env,stdout=file,stderr=subprocess.STDOUT,timeout=120)
+            except subprocess.TimeoutExpired:
+                return None
+        if not r.returncode and legacy_inventory(target) is None:
+            result=validate(target,"kicad9")
+            if result: return result
+        step("Migration KiCad 9 en echec ; voir "+str(log))
+    return None
+
 def footprint_root():
     candidates = [os.environ.get("KICAD10_FOOTPRINT_DIR"),
                   os.environ.get("KICAD9_FOOTPRINT_DIR"),
@@ -226,6 +313,7 @@ def main():
     ap.add_argument("--width",type=float,default=300,help="Maximum panel width in mm")
     ap.add_argument("--out",type=Path,default=HERE/"build")
     ap.add_argument("--worker",action="store_true",help=argparse.SUPPRESS)
+    ap.add_argument("--legacy-python",type=Path,help="Optional KiCad 9 bundled python.exe for legacy migration")
     args=ap.parse_args()
     out=args.out.resolve(); out.mkdir(parents=True,exist_ok=True)
     if args.width<100: raise RuntimeError("Width too small")
@@ -238,7 +326,9 @@ def main():
         if logfile.exists():
             raise RuntimeError("Use a new --out directory to preserve previous diagnostics")
         with logfile.open("w",encoding="utf-8") as log:
-            proc=subprocess.Popen(child_command("--worker","--width",args.width,"--out",out),
+            command=child_command("--worker","--width",args.width,"--out",out)
+            if args.legacy_python: command+=["--legacy-python",str(args.legacy_python.resolve())]
+            proc=subprocess.Popen(command,
                 stdout=subprocess.PIPE,stderr=subprocess.STDOUT,encoding="utf-8",errors="replace",bufsize=1)
             for row in proc.stdout:
                 log.write(row); log.flush()
@@ -268,7 +358,11 @@ def main():
     step("Generation NS03 isolee")
     if not run_probe("--make-line",[line],probe_dir/"NS03_GENERATION.log"):
         raise RuntimeError("NS03 generation failed")
-    items=[]; cache={}; failures=[]
+    items=[]; cache={}; failures=[]; migrations=[]
+    legacy_python=args.legacy_python
+    if legacy_python is None:
+        candidate=Path(r"C:\Program Files\KiCad\9.0\bin\python.exe")
+        if candidate.is_file() and candidate.resolve()!=Path(sys.executable).resolve(): legacy_python=candidate
     for ident,source in SOURCES+[("LINE",str(line))]:
         path=(R02/source).resolve()
         step("PREFLIGHT "+ident+" : "+str(path))
@@ -277,14 +371,23 @@ def main():
             result=probe_dir/(ident+".json")
             ok=run_probe("--probe-board",[path,result],probe_dir/(ident+".log"))
             if not ok or not result.is_file():
-                cache[path]=None
+                recovered=migrate_legacy(path,ident,out,probe_dir,legacy_python)
+                if recovered:
+                    migrated,metadata,mode=recovered
+                    cache[path]=(migrated,metadata)
+                    migrations.append({"id":ident,"source":source,"copy":str(migrated),"mode":mode,
+                      "project_rules_need_review":True})
+                else:
+                    cache[path]=None
             else:
-                cache[path]=json.loads(result.read_text(encoding="utf-8"))
-        metadata=cache[path]
-        if metadata is None:
+                cache[path]=(path,json.loads(result.read_text(encoding="utf-8")))
+        entry=cache[path]
+        if entry is None:
             failures.append(ident); continue
+        effective_path,metadata=entry
         step(f"OK {ident} : {metadata['w']/M:.2f} x {metadata['h']/M:.2f} mm")
-        items.append({"id":ident,"source":source,"path":path,**metadata})
+        items.append({"id":ident,"source":source,"path":effective_path,**metadata})
+    (out/"migration.json").write_text(json.dumps({"migrations":migrations,"failures":failures},indent=2),encoding="utf-8")
     if failures:
         raise RuntimeError("PCB en echec de chargement : "+", ".join(failures))
     step("PREFLIGHT OK : "+str(len(items))+" PCB")
@@ -321,11 +424,11 @@ def main():
     panel.save()
     step("Panneau sauvegarde ; DRC")
     info={"status":"NON_QUALIFIE","width_mm":w/M,"height_mm":h/M,"boards":len(items),
-          "tabs":tabs,"hole_diameter_mm":0.5,"hole_pitch_target_mm":0.8,
+          "migrations":migrations,"tabs":tabs,"hole_diameter_mm":0.5,"hole_pitch_target_mm":0.8,
           "items":[{"id":i["id"],"source":i["source"],"width_mm":i["w"]/M,
                     "height_mm":i["h"]/M,"x_mm":i["x"]/M,"y_mm":i["y"]/M} for i in items],
           "drc":"NOT_RUN","release_blockers":["AS3340 footprint/schematic parity",
-            "source ERC/DRC and mechanical fit","NS03_LINE schematic parity and electrical test",
+            "source ERC/DRC and mechanical fit","legacy migration net, copper and design rule parity","NS03_LINE schematic parity and electrical test",
             "mousebite clearance and strength","firmware/calibration","manufacturer approval"]}
     cli=shutil.which("kicad-cli")
     if cli:
@@ -340,6 +443,18 @@ def main():
     return 0 if info["drc"]=="PASS" else 2
 
 if __name__=="__main__":
+    if len(sys.argv)>1 and sys.argv[1]=="--legacy-save":
+        faulthandler.enable()
+        import pcbnew as old
+        step("Interpreteur de migration : "+str(old.Version()))
+        if not str(old.Version()).startswith("9."):
+            raise RuntimeError("Le pont doit utiliser KiCad 9")
+        target=Path(sys.argv[2])
+        board=old.LoadBoard(str(target))
+        if board is None: raise RuntimeError("Legacy LoadBoard failed")
+        if not old.SaveBoard(str(target),board): raise RuntimeError("Legacy SaveBoard failed")
+        step("Migration sauvegardee")
+        sys.stdout.flush(); sys.stderr.flush(); os._exit(0)
     if len(sys.argv)>1 and sys.argv[1] in ("--probe-board","--make-line"):
         step("Initialisation du processus isole "+sys.argv[1])
         native_init()
@@ -350,6 +465,7 @@ if __name__=="__main__":
             path=Path(sys.argv[2])
             step("LoadBoard "+str(path))
             b=p.LoadBoard(str(path))
+            if b is None: raise RuntimeError("LoadBoard returned no board")
             step("Controle stackup")
             if b.GetCopperLayerCount()!=2 or abs(b.GetDesignSettings().GetBoardThickness()-mm(1.6))>mm(0.001):
                 raise RuntimeError("Stackup incompatible: "+str(path))
