@@ -314,8 +314,11 @@ def append_tabs(panel, shapes, outer, moat):
     geom=panel.boardSubstrate.substrates
     if geom.geom_type!="Polygon" or not geom.is_valid:
         raise RuntimeError("Panel substrate not one valid connected polygon")
-    # Positive left offset is toward waste on both sides; no V-cuts.
-    panel.makeMouseBites(cuts,diameter=mm(0.5),spacing=mm(0.8),offset=mm(0.15),prolongation=0)
+    # DRC v2: 78 hole-clearance errors involving mousebites. Offset
+    # towards waste by 0.90 mm, leaving nominal 0.65 mm to the PCB
+    # outline from the drill edge. Retain the hole diameter and pitch.
+    # This leaves a small breakaway nub, to be filed after separation.
+    panel.makeMouseBites(cuts,diameter=mm(0.5),spacing=mm(0.8),offset=mm(0.9),prolongation=0)
     return len(cuts)
 
 def main():
@@ -390,9 +393,9 @@ def main():
             if not ok or not result.is_file():
                 recovered=migrate_legacy(path,ident,out,probe_dir,legacy_python)
                 if recovered:
-                    migrated,metadata,mode=recovered
+                    migrated,metadata,migration_mode=recovered
                     cache[path]=(migrated,metadata)
-                    migrations.append({"id":ident,"source":source,"copy":str(migrated),"mode":mode,
+                    migrations.append({"id":ident,"source":source,"copy":str(migrated),"mode":migration_mode,
                       "project_rules_need_review":True})
                 else:
                     cache[path]=None
@@ -476,7 +479,9 @@ def main():
         raise RuntimeError("Unexpected KiKit inherited project paths")
     step("Sauvegarde panneau : projet autonome, regles sources archivees")
     try:
-        panel.save()
+        # Refill all source copper zones with the current KiCad engine.
+        # KiKit first uses individual board outlines, not only the outer frame.
+        panel.save(refillAllZones=True)
     except Exception:
         if panelpath.exists():
             panelpath.rename(panelpath.with_name("INCOMPLET_"+panelpath.name))
@@ -485,6 +490,7 @@ def main():
     info={"status":"NON_QUALIFIE","mode":mode,"width_mm":w/M,"height_mm":h/M,"boards":len(items),
           "excluded_by_design":[i for i,_ in (ELECTRONIC_SOURCES if args.facades else FACADE_SOURCES)],
           "migrations":migrations,"tabs":tabs,"hole_diameter_mm":0.5,"hole_pitch_target_mm":0.8,
+          "mousebite_offset_toward_waste_mm":0.9,"refill_all_zones":True,
           "items":[{"id":i["id"],"source":i["source"],"width_mm":i["w"]/M,
                     "height_mm":i["h"]/M,"x_mm":i["x"]/M,"y_mm":i["y"]/M} for i in items],
           "project_rule_policy":"Independent panel project; full source project DRC rules not merged",
@@ -495,10 +501,43 @@ def main():
     bundled_cli=Path(sys.executable).parent/"kicad-cli.exe"
     cli=str(bundled_cli) if bundled_cli.is_file() else shutil.which("kicad-cli")
     if cli:
+        # Keep the original per-board comparison reports: these run on the
+        # effective sources, before panel-only geometry is added. Converted
+        # sources may lack original project settings; record that explicitly.
+        source_drc=out/"DRC_SOURCES"; source_drc.mkdir()
+        checked={}
+        for i in items:
+            source=i["path"]
+            if source not in checked:
+                dest=source_drc/(i["id"]+".txt")
+                step("DRC source "+i["id"])
+                try:
+                    sr=subprocess.run([cli,"pcb","drc","--exit-code-violations","-o",str(dest),str(source)],
+                        capture_output=True,text=True,errors="replace",timeout=180)
+                    (source_drc/(i["id"]+"_console.txt")).write_text(sr.stdout+"\n"+sr.stderr,encoding="utf-8")
+                    checked[source]={"exit_code":sr.returncode,"report":str(dest.relative_to(out)) if dest.is_file() else None,
+                      "effective_project_present":source.with_suffix(".kicad_pro").is_file()}
+                except subprocess.TimeoutExpired:
+                    checked[source]={"exit_code":None,"report":None,"error":"timeout"}
+            i["source_drc"]=checked[source]
+        info["source_drc"]=[{"id":i["id"],**i["source_drc"]} for i in items]
+        step("DRC panneau final")
         r=subprocess.run([cli,"pcb","drc","--exit-code-violations","-o",str(out/"DRC_PANEL.txt"),str(panelpath)],
                          capture_output=True,text=True,errors="replace")
         info["drc"]="PASS" if r.returncode==0 else "FAIL_OR_ERROR"
         info["drc_exit_code"]=r.returncode
+        drc_file=out/"DRC_PANEL.txt"
+        if drc_file.is_file():
+            from collections import Counter
+            raw=drc_file.read_text(encoding="utf-8-sig",errors="replace")
+            blocks=re.split(r"(?m)^\[([^\]]+)\]: ",raw)
+            types=Counter(); severities=Counter(); mousebites=Counter()
+            for kind,body in zip(blocks[1::2],blocks[2::2]):
+                types[kind]+=1
+                severity=re.search(r"; (error|warning)\b",body)
+                if severity: severities[severity.group(1)]+=1
+                if "KiKit_MB_" in body: mousebites[kind]+=1
+            info["drc_summary"]={"types":dict(types),"severity":dict(severities),"mousebite_related":dict(mousebites)}
         (out/"DRC_console.txt").write_text(r.stdout+"\n"+r.stderr,encoding="utf-8")
     report.write_text(json.dumps(info,indent=2,ensure_ascii=False),encoding="utf-8")
     print(json.dumps({k:v for k,v in info.items() if k!="items"},indent=2))
