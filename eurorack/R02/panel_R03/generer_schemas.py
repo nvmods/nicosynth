@@ -10,6 +10,7 @@ import re
 import shutil
 import subprocess
 import sys
+import traceback
 import uuid
 import xml.etree.ElementTree as ET
 from generer_panel import ELECTRONIC_SOURCES, R02
@@ -58,10 +59,22 @@ def cli_path():
     return shutil.which("kicad-cli") or sys.exit("kicad-cli not found")
 def run(cli, args, log, optional=False):
     log.parent.mkdir(parents=True,exist_ok=True)
+    command=[cli,*map(str,args)]
     with log.open("w",encoding="utf-8") as f:
-        p=subprocess.run([cli,*map(str,args)],stdout=f,stderr=subprocess.STDOUT)
-    if p.returncode and not optional: raise RuntimeError(f"CLI failure {p.returncode}: {log}")
-    return p.returncode==0
+        f.write("COMMAND: "+subprocess.list2cmdline(command)+"\n")
+        f.flush()
+        try:
+            p=subprocess.run(command,stdout=f,stderr=subprocess.STDOUT,timeout=180)
+            code=p.returncode
+        except subprocess.TimeoutExpired:
+            code=-1
+            f.write("\nTIMEOUT\n")
+        f.write(f"\nEXIT: {code} (0x{code & 0xFFFFFFFF:08X})\n")
+    if code:
+        tail="\n".join(log.read_text(encoding="utf-8",errors="replace").splitlines()[-12:])
+        print(f"[SCH] CLI echec {log.name}:\n{tail}",flush=True)
+        if not optional: raise RuntimeError(f"CLI failure {code}: {log}\n{tail}")
+    return code==0
 def netlist(cli,sch,dest,log,optional=False):
     return run(cli,["sch","export","netlist","--format","kicadxml","-o",dest,sch],log,optional) and dest.is_file()
 def netdata(path, suffix=""):
@@ -88,14 +101,15 @@ def copy_lib_table(src,dest):
     txt=re.sub(r'\(uri\s+"\$\{KIPRJMOD\}/([^"]+)"\)',uri,txt)
     (dest/"sym-lib-table").write_text(txt,encoding="utf-8")
 
-def stage(cli,source,folder):
+def stage_once(cli,source,folder,with_project):
     folder.mkdir(parents=True)
     sch=folder/source.name; shutil.copy2(source,sch)
     for p in source.parent.glob("*.lib"): shutil.copy2(p,folder/p.name)
     for p in source.parent.glob("*.kicad_sym"): shutil.copy2(p,folder/p.name)
-    for ext in (".kicad_pro",".pro"):
-        p=source.with_suffix(ext)
-        if p.is_file(): shutil.copy2(p,folder/p.name)
+    if with_project:
+        for ext in (".kicad_pro",".pro"):
+            p=source.with_suffix(ext)
+            if p.is_file(): shutil.copy2(p,folder/p.name)
     copy_lib_table(source,folder)
     before=folder/"original.xml"
     before_ok=netlist(cli,sch,before,folder/"original_netlist.log",True)
@@ -106,9 +120,38 @@ def stage(cli,source,folder):
     if not native.is_file(): raise RuntimeError("No upgraded .kicad_sch: "+str(source))
     after=folder/"native.xml"
     netlist(cli,native,after,folder/"native_netlist.log")
+    native_refs,native_groups=netdata(after)
+    if not native_refs or not native_groups:
+        raise RuntimeError("Empty component or net inventory: "+str(source))
     if before_ok and netdata(before)!=netdata(after):
         raise RuntimeError("Migration changed netlist: "+str(source))
+    if source.suffix.lower()==".sch":
+        # Legacy source explicitly records physical component references.
+        # Unit duplicates are normal; power symbols (#...) are not footprints.
+        raw=source.read_text(encoding="utf-8-sig")
+        legacy_refs={m.group(1) for m in re.finditer(r"(?m)^L\s+\S+\s+(\S+)\s*$",raw)
+                     if not m.group(1).startswith("#")}
+        if legacy_refs!=native_refs:
+            raise RuntimeError("Legacy reference inventory differs: missing "+
+                str(sorted(legacy_refs-native_refs))+"; extra "+str(sorted(native_refs-legacy_refs)))
     return native,after,before_ok
+
+def stage(cli,source,folder):
+    # The PCB logs demonstrated that the old .pro sidecar can affect
+    # native loading. Keep symbol tables/libraries in BOTH attempts.
+    folder.mkdir(parents=True)
+    order=(False,True) if source.suffix.lower()==".sch" else (True,False)
+    failures=[]
+    for with_project in order:
+        mode="with_project" if with_project else "schematic_only"
+        print(f"[SCH] Migration {source.name}: {mode}",flush=True)
+        try:
+            return stage_once(cli,source,folder/mode,with_project)
+        except Exception as e:
+            failures.append(mode+": "+str(e))
+            print("[SCH] ECHEC "+failures[-1],flush=True)
+            (folder/mode/"exception.txt").write_text(traceback.format_exc(),encoding="utf-8")
+    raise RuntimeError("\n".join(failures))
 
 def isolate(n,ident,rootid,sheetid,index):
     if children(n,"sheet"): raise RuntimeError("Nested source sheets require explicit migration")
@@ -180,12 +223,16 @@ def main():
             rows.append({"id":ident,"source":str(source),"native":str(native),"migration_parity":before_ok,
                          "components":len(refs),"nets":sum(groups.values()),"panel_ref_suffix":"_"+str(index)})
         except Exception as e:
-            failures.append({"id":ident,"error":str(e)})
+            print(f"[SCH] ECHEC {ident}: {e}",flush=True)
+            failures.append({"id":ident,"source":str(source),"error":str(e),"traceback":traceback.format_exc()})
     report={"status":"NON_QUALIFIE","sheets":rows,"failures":failures}
     rp=out/"rapport_schemas.json"
     def write_report(): rp.write_text(json.dumps(report,indent=2,ensure_ascii=False),encoding="utf-8")
     write_report()
-    if failures: raise RuntimeError("Incomplete source schematics; see "+str(rp))
+    print(f"[SCH] Bilan: {len(rows)}/17 feuilles preparees; {len(failures)} echecs",flush=True)
+    if failures:
+        for item in failures: print(f"[SCH] BLOQUANT {item['id']}: {item['error']}",flush=True)
+        raise RuntimeError("Incomplete source schematics; see "+str(rp))
     root=["kicad_sch",version,["generator",q("eeschema")],["uuid",q(rootid)],["paper",q("A4")],
           ["title_block",["title",q("NicoSynth R03 - cartes independantes")],
            ["comment","1",q("Revue uniquement - pas de mise a jour PCB")]],["lib_symbols"],*sheets,
@@ -193,8 +240,13 @@ def main():
     rootfile=review/(PROJECT+".kicad_sch")
     save(rootfile,root)
     globalxml=out/"schema_global.xml"
-    netlist(cli,rootfile,globalxml,out/"global_netlist.log")
-    refs,groups=netdata(globalxml)
+    try:
+        netlist(cli,rootfile,globalxml,out/"global_netlist.log")
+        refs,groups=netdata(globalxml)
+    except Exception as e:
+        report["global_netlist_error"]=str(e)
+        write_report()
+        raise
     report["hierarchy_parity"]=(refs==expected_refs and groups==expected_groups)
     report["missing_refs"]=sorted(expected_refs-refs); report["extra_refs"]=sorted(refs-expected_refs)
     report["missing_net_groups"]=len(expected_groups-groups)

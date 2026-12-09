@@ -90,3 +90,23 @@ python audit_eagle.py --kicad-board "build_schemas\conversion_eagle_NON_QUALIFIE
 ```
 
 Ce contrôle compare les références, pads et groupes de connexions (hors groupes de broches uniques), et donne les inventaires géométriques. Il ne valide pas les dimensions exactes, les formes de pads, les zones, l'isolement électrique, les contours, les mousebites, le perçage ou la compatibilité effective EAGLE 7.7. Contrôler séparément ERC/DRC, consistance schéma/PCB et comparer les Gerber + fichiers de perçage aux originaux. Ni les fichiers EAGLE ni le panneau converti ne sont produits ici; la passerelle graphique est nécessaire. Aucun export de fabrication validé.
+
+## Correctif sauvegarde KiKit 1.8.1 et diagnostics schématiques
+
+Le panneau électronique de 17 cartes a passé l'import, les ponts et trous d'outillage sur le poste utilisateur, mais KiKit échouait dans transferProjectSettings : "Merging of DRC rules of multiple boards is currently unsupported". La sauvegarde en deux phases n'était donc pas terminée. Ne pas utiliser le PCB intermédiaire de l'ancien build.
+
+Le générateur utilise désormais inheritDrc=False dans appendBoard pour ne pas demander à KiKit de fusionner les projets DRC complets. Le projet panneau est autonome; les règles source (.pro/.kicad_pro/.kicad_dru) présentes sont archivées sous regles_sources/ par carte. Les contrôles d'intégrité et le DRC final restent actifs. Un PASS de ce DRC n'est PAS une validation des règles d'origine; contrôler séparément chaque PCB et les contraintes de fabrication avant toute commande. En cas d'exception Python pendant save, le PCB partiel est renommé INCOMPLET_. Utiliser le nouveau dossier :
+
+```bat
+python generer_panel.py --out build_electronique_v2
+```
+
+Le rapport.json n'est écrit qu'après sauvegarde complète et tentative de DRC; sortie 2 signifie DRC non réussi ou absent (vérifier le rapport), pas un panneau certifié.
+
+Pour les schémas, le journal fourni ne donne que l'exception récapitulative. Le rapport existant build_schemas/rapport_schemas.json contient le détail. Le générateur corrigé affiche directement les erreurs par carte, les commandes CLI et codes de sortie, conserve les exceptions et réessaie la migration dans un dossier isolé avec ou sans ancien projet. Il vérifie aussi la présence des références des composants des schémas historiques et refuse les inventaires vides. Les tables de symboles sont conservées dans chaque tentative. Aucun symbole manquant n'est substitué au hasard. Les échecs de résolution des anciennes bibliothèques nécessiteront les journaux exacts et éventuellement les bibliothèques cache d'origine.
+
+```bat
+python generer_schemas.py --out build_schemas_v2 --panel "build_electronique_v2\NicoSynth_R03_ELECTRONIQUE_2L_MOUSEBITES_NON_QUALIFIE.kicad_pcb"
+```
+
+Si le schéma global échoue, transmettre rapport_schemas.json (ancien ou nouveau) et les logs indiqués. Pas de F8 sur le panneau. La conversion EAGLE reste à faire après validation. Correctifs non exécutés nativement dans notre environnement.

@@ -433,7 +433,7 @@ def main():
         step(f"ASSEMBLAGE {index}/{len(items)} : {i['id']}")
         before=count(panel.board)
         panel.appendBoard(str(i["path"]),p.VECTOR2I(i["x"]+mm(20),i["y"]+mm(20)),
-            origin=Origin.TopLeft,tolerance=mm(5),inheritDrc=True,
+            origin=Origin.TopLeft,tolerance=mm(5),inheritDrc=False,
             interpretAnnotations=False,refRenamer=lambda n,r:f"{r}_{n+1}",bakeRef=True)
         step("Import termine "+i["id"]+" ; controle integrite")
         after=count(panel.board)
@@ -454,18 +454,46 @@ def main():
     tabs=append_tabs(panel,shapes,outer,moat)
     step("Trous outillage")
     panel.addCornerTooling(4,mm(3.5),mm(3.5),mm(3))
-    step("Sauvegarde panneau")
-    panel.save()
+    # KiKit 1.8.1 transferProjectSettings rejects multiple distinct source
+    # projects. Do not select one arbitrarily or suppress DRC violations.
+    # Archive all source project files for subsequent independent review.
+    archive=out/"regles_sources"; archive.mkdir()
+    rule_inventory=[]
+    for i in items:
+        original=(R02/i["source"]).resolve()
+        folder=archive/i["id"]; folder.mkdir()
+        entry={"id":i["id"],"original":str(original),"effective":str(i["path"]),"files":[]}
+        for label,source in (("original",original),("effective",i["path"])):
+            for ext in (".pro",".kicad_pro",".kicad_dru"):
+                side=source.with_suffix(ext)
+                if side.is_file():
+                    dest=folder/(label+ext)
+                    shutil.copy2(side,dest)
+                    entry["files"].append(str(dest.relative_to(out)))
+        rule_inventory.append(entry)
+    (archive/"inventaire.json").write_text(json.dumps(rule_inventory,indent=2),encoding="utf-8")
+    if panel.sourcePaths:
+        raise RuntimeError("Unexpected KiKit inherited project paths")
+    step("Sauvegarde panneau : projet autonome, regles sources archivees")
+    try:
+        panel.save()
+    except Exception:
+        if panelpath.exists():
+            panelpath.rename(panelpath.with_name("INCOMPLET_"+panelpath.name))
+        raise
     step("Panneau sauvegarde ; DRC")
     info={"status":"NON_QUALIFIE","mode":mode,"width_mm":w/M,"height_mm":h/M,"boards":len(items),
           "excluded_by_design":[i for i,_ in (ELECTRONIC_SOURCES if args.facades else FACADE_SOURCES)],
           "migrations":migrations,"tabs":tabs,"hole_diameter_mm":0.5,"hole_pitch_target_mm":0.8,
           "items":[{"id":i["id"],"source":i["source"],"width_mm":i["w"]/M,
                     "height_mm":i["h"]/M,"x_mm":i["x"]/M,"y_mm":i["y"]/M} for i in items],
-          "drc":"NOT_RUN","release_blockers":["AS3340 footprint/schematic parity",
+          "project_rule_policy":"Independent panel project; full source project DRC rules not merged",
+          "source_rules_archive":"regles_sources/inventaire.json",
+          "drc":"NOT_RUN","release_blockers":["Review original DRC rules individually; panel defaults do not replace them","AS3340 footprint/schematic parity",
             "source ERC/DRC and mechanical fit","Vactrol VCF functional and mechanical verification","legacy migration net, copper and design rule parity","NS03_LINE schematic parity and electrical test",
             "mousebite clearance and strength","firmware/calibration","manufacturer approval"]}
-    cli=shutil.which("kicad-cli")
+    bundled_cli=Path(sys.executable).parent/"kicad-cli.exe"
+    cli=str(bundled_cli) if bundled_cli.is_file() else shutil.which("kicad-cli")
     if cli:
         r=subprocess.run([cli,"pcb","drc","--exit-code-violations","-o",str(out/"DRC_PANEL.txt"),str(panelpath)],
                          capture_output=True,text=True,errors="replace")
