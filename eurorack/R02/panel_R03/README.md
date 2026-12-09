@@ -1,0 +1,43 @@
+# NicoSynth — panneau complet R03 (candidat non qualifié)
+
+Un seul panneau FR4 2 couches 1,6 mm, avec 25 cartes détachables, pas de V-cut. Les sources R02 restent intactes. Les faces électriques/mécaniques importées sont incluses; les faces personnalisées restent à concevoir si désiré. Le panneau ne comporte aucune interconnexion électrique entre modules.
+
+| Module | Quantité | PCB |
+|---|---:|---:|
+| AS3340 VCO | 2 | 2 |
+| HAGIWO Diode Ladder VCF | 1 | 1 |
+| AS3310 ADSR | 2 | 4 |
+| AS3360 VCA | 1 | 1 |
+| CATs 4Ch Mixer | 1 | 2 |
+| HAGIWO Sync LFO | 1 | 2 |
+| CATs Buffered Multiple | 1 | 2 |
+| CATs Single Attenuator | 2 | 4 |
+| CATs Baby8 Sequencer | 1 | 2 |
+| HAGIWO Display / scope | 1 | 2 |
+| HAGIWO Ringfolder | 1 | 2 |
+| NS03 LINE stéréo passive | 1 | 1 |
+| **Total** | **15** | **25** |
+
+MIDI-to-CV du commerce, alimentation basse tension ±12 V (et +5 V si les modules l'exigent), bus d'alimentation et rails mécaniques hors panneau. Le Power Module CATs est une interface secteur pour PSU externe, pas un convertisseur ±12 V : volontairement exclu. Ne pas utiliser NS03 pour piloter directement un casque; il s'agit d'une atténuation passive 10k/1k vers une entrée ligne haute impédance avec jacks câblés sur headers.
+
+## Génération Windows KiCad 9
+Ouvrir **KiCad Command Prompt** (pas le Python ordinaire de Windows), puis:
+```bat
+python -m pip install kikit
+cd /d "C:\chemin\vers\nicosynth\eurorack\R02\panel_R03"
+python generer_panel.py
+```
+Si nécessaire, définir KICAD9_FOOTPRINT_DIR vers le dossier des empreintes officielles KiCad 9. Consulter https://yaqwsx.github.io/KiKit/latest/installation/windows/ pour l'installation. Pour réessayer après génération, choisir un nouveau dossier: python generer_panel.py --out build2. Ajuster --width 300 (mm) si nécessaire. Le script calcule la hauteur et le plan réel depuis les contours natifs, pas depuis une taille Eurorack supposée. Les routes du NS03 candidat sont générées depuis le BOM et le NETS.csv de R01. Les 24 autres PCB sont importés sans refaire leur routage; les références et nets sont rendus uniques par KiKit. Un contrôle de nombre d'empreintes/pistes/zones interrompt le processus si une carte est incomplète.
+
+Sorties: NS03_LINE_CANDIDAT.kicad_pcb, NicoSynth_R03_COMPLET_2L_MOUSEBITES_NON_QUALIFIE.kicad_pcb, rapport.json, DRC_PANEL.txt si kicad-cli présent. Le script retourne 2 en cas de DRC non réussi ou absent. Aucun Gerber ni ZIP de commande n'est exporté automatiquement.
+
+## Détourage
+Moat routé 2,5 mm; entraxe nominal des trous NPTH 0,8 mm, diamètre 0,5 mm; ponts 3 mm, 4 par carte si géométrie compatible; décalage 0,15 mm vers la chute; cadre de 7 mm et quatre trous d'outillage. Paramètres proposés, pas homologués PCBWay/AllPCB. Vérifier la proximité du cuivre, la solidité, les trous de façade et la largeur réelle des fraisages. Les contours internes sont conservés. Si un contour ou des ponts posent problème, le script s'arrête au lieu d'émettre un panneau incomplet.
+
+## Blocages avant fabrication
+- Ce script n'a pas été exécuté avec KiCad/KiKit dans l'environnement ChatGPT. Le fichier panneau n'est pas encore généré ni testé.
+- AS3340: corriger et vérifier la parité J1/SW1/SW2 entre PCB amont et schéma R02.
+- Contrôler ERC/DRC de chaque module, les PCB historiques, les empreintes, les faces appariées, les rails, le sens des connecteurs, et les niveaux CV/audio.
+- NS03: vérifier la parité schéma/PCB et tester l'atténuation avec une charge ligne réelle.
+- Scope HAGIWO: documentation amont indique 5 Vpp; respecter la plage d'entrée, utiliser atténuation si nécessaire. Programmer les firmwares, calibrer les oscillateurs.
+- Vérifier le nombre de designs déclaré au fabricant et les conditions du détourage multi-design. Conserver les licences et notices de R02. Ne commander qu'après validation électrique, mécanique, DRC, inspection Gerber et accord fabricant.
