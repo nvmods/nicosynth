@@ -124,3 +124,17 @@ Corrections :
 **Reste bloquant :** le VCO AS3340 présente une piste NEG HARD SYNC IN de 0,25 mm au bord droit, centre à x=243,075 mm dans la source, avec une piste d'un autre net parallèle à x=242,625 mm. Un déplacement direct vers l'intérieur n'est pas sûr. Revoir le routage local et la mécanique avec les DRC sources, sans modifier aveuglément le contour de 40 mm. Vérifier également la masse du Baby8 autour de RESET après recalcul, les freins thermiques et tous les autres défauts de contour. Les courtyards des modules superposés (Arduino, commandes, etc.) exigent une vérification d'assemblage; les warnings de librairies ne justifient pas de remplacer les empreintes existantes automatiquement.
 
 Relancer : `python generer_panel.py --out build_electronique_v3`. Comparer DRC_PANEL.txt, rapport.json et DRC_SOURCES/. Les modifications ne sont pas exécutées nativement ici. Ne pas commander sur la seule base de ce correctif; vérifier les règles d'origine, la parité schéma/PCB et les Gerbers après résolution des défauts.
+
+## Audit source V3 et nettoyage ciblé
+
+Le ZIP de diagnostic des 13 sources distinctes donne 181 erreurs et 673 avertissements avant recalcul des zones, zéro pad non connecté. VCA (38 avertissements) et LINE (aucun signalement) sont sans erreur avec leurs propres paramètres. Les contraintes source de cuivre/contour sont 0 mm (VCO) ou 0,025 mm (ADSR/VCA/LFO) contre 0,5 mm pour le panneau; les anciens projets ne sont pas un référentiel de fabrication.
+
+Le DRC individuel révèle aussi un croisement D10/-5VA sur le LFO, à 10,16 / 77,47 mm (segment nul). Le nettoyage supprime 113 segments de longueur nulle entièrement inclus dans le perçage d'un via traversant du même net : LFO 18, VCF 7, Mixer 11, Multiple 13, Baby8 37, Ringfolder 27. Les pistes de longueur non nulle, vias, zones, empreintes et contours restent inchangés. Trois segments LFO et un Ringfolder non couverts par un via correspondant sont conservés. Les 20 segments de Display relèvent de la PR14 séparée.
+
+Pour contrôler les cartes individuellement sans régénérer le panneau, depuis le KiCad Command Prompt 10 :
+```bat
+python audit_sources.py --build build_electronique_v3 --out audit_sources_v4
+```
+Le script prend les sources actuelles du dépôt et le NS03 du build précédent, travaille uniquement sur des copies, convertit les anciens PCB sans leur .pro (méthode validée sur ce poste), puis lance deux DRC avec recalcul des zones : paramètres du projet source disponible et paramètres communs du projet autonome du panneau. Les règles historiques non migrées restent un point de contrôle. Les exclusions explicites du projet commun sont retirées. Les rapports et leur synthèse sont regroupés dans audit_sources_v4/Diagnostic_sources.zip. Le code retour 0 du script signifie audit exécuté, pas conformité électrique. Aucune contrainte de contour n'est abaissée. La compatibilité de l'audit natif reste à tester.
+
+Reste à traiter : les pistes au bord du VCO (six violations à distance nulle sur deux exemplaires), les autres marges insuffisantes selon le fabricant choisi, les 41 thermiques du panneau V3 (notamment masse), et les collisions mécaniques réelles. Ne pas supprimer les erreurs par des exclusions générales, ne pas élargir les cartes sans vérifier leur encombrement Eurorack.
