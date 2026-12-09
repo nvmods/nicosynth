@@ -62,3 +62,31 @@ Relancer dans un nouveau dossier : `python generer_panel.py --out build_migratio
 ## Remplacement du VCF Diode Ladder (R03)
 
 Le journal du 9 décembre confirme la migration réussie des six sources historiques par cli_board_only, le chargement des 25 anciennes cartes et l'arrêt lors de l'import du Diode Ladder : 65 empreintes attendues, 14 importées, zéro piste dans le PCB source. Ce VCF est un travail en cours, non routé. Il reste intact dans R02 et est remplacé dans la sélection du panneau par CATs Vactrol VCF : carte principale (41 empreintes, 174 segments et 18 vias dans le fichier original), plus façade. C'est une alternative fonctionnelle, pas un filtre identique ; réponse et contrôle CV, approvisionnement des vactrols, assemblage mécanique et DRC à vérifier. Ce remplacement portait l'inventaire total à 26 PCB, désormais séparés en 17 électroniques et 9 façades optionnelles. Aucune carte des autres modules n'est retirée. Les sondes vérifient désormais la sélection réelle de KiKit (empreintes, pistes/vias, zones) avant l'assemblage et signalent les références exclues. Une carte électronique sans piste est refusée. Les règles de projet anciennes non reprises restent à contrôler. Les migrations sont tentées sans le projet historique en premier, méthode réussie sur le poste. Relancer selon les commandes actuelles ci-dessus. Le nouveau choix et le panneau ne sont pas encore validés nativement.
+
+## Schémas globaux et préparation EAGLE 7.7 (candidats)
+
+Les 17 PCB électroniques ont chacun un schéma source, soit 13 sources distinctes et 4 exemplaires supplémentaires (VCO, ADSR avant/arrière, atténuateur). Les façades mécaniques ne sont pas incluses. Depuis KiCad Command Prompt 10 :
+
+```bat
+python generer_schemas.py --out build_schemas --panel "build_electronique\NicoSynth_R03_ELECTRONIQUE_2L_MOUSEBITES_NON_QUALIFIE.kicad_pcb"
+```
+
+Le paramètre --panel est facultatif. Le générateur copie les sources dans des dossiers isolés, conserve leurs bibliothèques accessibles via les tables de symboles, utilise la migration native `kicad-cli sch upgrade --force`, exporte les netlists avant/après lorsque possible, puis construit une page d'index et 17 feuilles KiCad. Les références sont suffixées dans l'ordre de sélection du panneau; les labels globaux et symboles d'alimentation sont isolés par carte. Les partitions de broches connectées et les références sont comparées aux netlists des 17 sources indépendantes. La parité hiérarchique doit être exacte pour exporter le PDF global et préparer le dossier de conversion. Un échec de la netlist originale est signalé, pas assimilé à une migration vérifiée. Les anciennes bibliothèques cache peuvent manquer: ne pas remplacer un symbole inconnu au hasard. Voir rapport_schemas.json et les journaux sources/. Aucun fichier source n'est modifié. Le script n'a pas été testé sur KiCad 10 dans cet environnement.
+
+**Ne jamais lancer F8 / Update PCB from schematic sur le panneau existant** : les identifiants de chemins hiérarchiques ne sont pas appariés au PCB, les empreintes mécaniques et les règles peuvent différer et le panneau contient des nets indépendants. La parité entre schéma global et PCB physique n'est pas garantie par la seule parité des schémas. Le panneau reste un fichier de fabrication distinct.
+
+### Conversion EAGLE XML
+
+KiCad ne fournit pas d'export EAGLE .sch/.brd. DipTrace documente l'import KiCad et l'export EAGLE XML dans son aide : https://www.diptrace.com/support/tutorials/help_html/. Utiliser une version récente compatible avec les fichiers KiCad 10 (à vérifier) et une licence adaptée au nombre de broches. Faire d'abord un essai sur un petit module.
+
+1. DipTrace Schematic : File > Import > KiCAD Schematic, ouvrir le fichier racine NicoSynth_R03_SCHEMA.kicad_sch (avec les feuilles adjacentes). File > Export > Eagle XML/Eagle Schematic, enregistrer NicoSynth_R03.sch.
+2. DipTrace PCB Layout : File > Import > KiCAD board, ouvrir panel_source.kicad_pcb. File > Export > Eagle board, enregistrer NicoSynth_R03.brd. Ne pas recréer le routage à partir du schéma.
+3. Vérifier la version XML et ouvrir les deux fichiers sur EAGLE 7.7. Si la passerelle émet du XML plus récent, ne pas modifier simplement le numéro de version; utiliser une véritable exportation 7.x compatible. Les limites de licence EAGLE sur les dimensions et les feuilles peuvent interdire un panneau global; conserver aussi les modules individuels.
+
+Exemple de contrôle après export (adapter les chemins) :
+
+```bat
+python audit_eagle.py --kicad-board "build_schemas\conversion_eagle_NON_QUALIFIE\panel_source.kicad_pcb" --eagle-board "NicoSynth_R03.brd" --kicad-netlist "build_schemas\schema_global.xml" --eagle-schematic "NicoSynth_R03.sch" --out audit_eagle.json
+```
+
+Ce contrôle compare les références, pads et groupes de connexions (hors groupes de broches uniques), et donne les inventaires géométriques. Il ne valide pas les dimensions exactes, les formes de pads, les zones, l'isolement électrique, les contours, les mousebites, le perçage ou la compatibilité effective EAGLE 7.7. Contrôler séparément ERC/DRC, consistance schéma/PCB et comparer les Gerber + fichiers de perçage aux originaux. Ni les fichiers EAGLE ni le panneau converti ne sont produits ici; la passerelle graphique est nécessaire. Aucun export de fabrication validé.
