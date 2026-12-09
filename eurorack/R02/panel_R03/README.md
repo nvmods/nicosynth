@@ -1,35 +1,42 @@
-# NicoSynth — panneau complet R03 (candidat non qualifié)
+# NicoSynth — R03, panneaux séparés (candidats non qualifiés)
 
-Un seul panneau FR4 2 couches 1,6 mm, avec 26 cartes détachables, pas de V-cut. Les sources R02 restent intactes. Les faces électriques/mécaniques importées sont incluses; les faces personnalisées restent à concevoir si désiré. Le panneau ne comporte aucune interconnexion électrique entre modules.
+Le panneau de production par défaut contient uniquement les **17 PCB électroniques** nécessaires aux 15 modules DIY. Les 9 façades mécaniques CATs/HAGIWO sont conservées dans les sources, mais exclues du panneau électronique; elles peuvent être fabriquées séparément sur demande. Les 2 PCB avant électriques des ADSR AS3310 restent indispensables. Aucune source R02 modifiée.
 
-| Module | Quantité | PCB |
-|---|---:|---:|
-| AS3340 VCO | 2 | 2 |
-| CATs Vactrol VCF | 1 | 2 |
-| AS3310 ADSR | 2 | 4 |
-| AS3360 VCA | 1 | 1 |
-| CATs 4Ch Mixer | 1 | 2 |
-| HAGIWO Sync LFO | 1 | 2 |
-| CATs Buffered Multiple | 1 | 2 |
-| CATs Single Attenuator | 2 | 4 |
-| CATs Baby8 Sequencer | 1 | 2 |
-| HAGIWO Display / scope | 1 | 2 |
-| HAGIWO Ringfolder | 1 | 2 |
-| NS03 LINE stéréo passive | 1 | 1 |
-| **Total** | **15** | **26** |
+| Module | Quantité | PCB électroniques | Façades mécaniques optionnelles |
+|---|---:|---:|---:|
+| AS3340 VCO | 2 | 2 | 0 |
+| CATs Vactrol VCF | 1 | 1 | 1 |
+| AS3310 ADSR | 2 | 4 | 0 |
+| AS3360 VCA | 1 | 1 | 0 |
+| CATs 4Ch Mixer | 1 | 1 | 1 |
+| HAGIWO Sync LFO | 1 | 1 | 1 |
+| CATs Buffered Multiple | 1 | 1 | 1 |
+| CATs Single Attenuator | 2 | 2 | 2 |
+| CATs Baby8 | 1 | 1 | 1 |
+| HAGIWO Display | 1 | 1 | 1 |
+| HAGIWO Ringfolder | 1 | 1 | 1 |
+| NS03 LINE | 1 | 1 | 0 |
+| Total | 15 | 17 | 9 |
 
-MIDI-to-CV du commerce, alimentation basse tension ±12 V (et +5 V si les modules l'exigent), bus d'alimentation et rails mécaniques hors panneau. Le Power Module CATs est une interface secteur pour PSU externe, pas un convertisseur ±12 V : volontairement exclu. Ne pas utiliser NS03 pour piloter directement un casque; il s'agit d'une atténuation passive 10k/1k vers une entrée ligne haute impédance avec jacks câblés sur headers.
+MIDI-to-CV, alimentation basse tension ±12 V (et +5 V si nécessaire), bus d'alimentation et rails hors panneau. NS03 est une sortie passive vers une entrée ligne haute impédance, pas un amplificateur casque. Les neuf façades ont été vérifiées dans les sources : zéro piste/via, aucun net électrique connecté; leurs zones de cuivre et contours sont néanmoins conservés si elles sont générées séparément.
 
-## Génération Windows KiCad 9 ou 10
-Ouvrir **KiCad Command Prompt** (pas le Python ordinaire de Windows), puis:
+## Génération actuelle sous KiCad 10 / KiKit 1.8.1
+
+Depuis le KiCad Command Prompt, dans ce dossier :
+
 ```bat
-python -m pip install --upgrade kikit
-cd /d "C:\chemin\vers\nicosynth\eurorack\R02\panel_R03"
-python generer_panel.py
+python generer_panel.py --out build_electronique
 ```
-Si nécessaire, définir KICAD9_FOOTPRINT_DIR vers le dossier des empreintes officielles KiCad 9. Consulter https://yaqwsx.github.io/KiKit/latest/installation/windows/ pour l'installation. Pour réessayer après génération, choisir un nouveau dossier: python generer_panel.py --out build2. Ajuster --width 300 (mm) si nécessaire. Le script calcule la hauteur et le plan réel depuis les contours natifs, pas depuis une taille Eurorack supposée. Les routes du NS03 candidat sont générées depuis le BOM et le NETS.csv de R01. Les 25 autres PCB sont importés sans refaire leur routage; les références et nets sont rendus uniques par KiKit. Un contrôle de nombre d'empreintes/pistes/zones interrompt le processus si une carte est incomplète.
 
-Sorties: NS03_LINE_CANDIDAT.kicad_pcb, NicoSynth_R03_COMPLET_2L_MOUSEBITES_NON_QUALIFIE.kicad_pcb, rapport.json, DRC_PANEL.txt si kicad-cli présent. Le script retourne 2 en cas de DRC non réussi ou absent. Aucun Gerber ni ZIP de commande n'est exporté automatiquement.
+Sortie : `build_electronique/NicoSynth_R03_ELECTRONIQUE_2L_MOUSEBITES_NON_QUALIFIE.kicad_pcb`.
+
+Pour fabriquer les neuf façades séparément, uniquement si nécessaire :
+
+```bat
+python generer_panel.py --facades --out build_facades
+```
+
+Sortie : `build_facades/NicoSynth_R03_FACADES_2L_MOUSEBITES_NON_QUALIFIE.kicad_pcb`. Ce mode n'inclut ni NS03 ni les PCB avant électriques ADSR. La largeur maximale par défaut est 300 mm; ajuster avec `--width`. Le nouveau placement et ses dimensions réelles seront dans rapport.json. Utiliser un dossier neuf pour chaque essai.
 
 ## Détourage
 Moat routé 2,5 mm; entraxe nominal des trous NPTH 0,8 mm, diamètre 0,5 mm; ponts 3 mm, 4 par carte si géométrie compatible; décalage 0,15 mm vers la chute; cadre de 7 mm et quatre trous d'outillage. Paramètres proposés, pas homologués PCBWay/AllPCB. Vérifier la proximité du cuivre, la solidité, les trous de façade et la largeur réelle des fraisages. Les contours internes sont conservés. Si un contour ou des ponts posent problème, le script s'arrête au lieu d'émettre un panneau incomplet.
@@ -54,4 +61,4 @@ Relancer dans un nouveau dossier : `python generer_panel.py --out build_migratio
 
 ## Remplacement du VCF Diode Ladder (R03)
 
-Le journal du 9 décembre confirme la migration réussie des six sources historiques par cli_board_only, le chargement des 25 anciennes cartes et l'arrêt lors de l'import du Diode Ladder : 65 empreintes attendues, 14 importées, zéro piste dans le PCB source. Ce VCF est un travail en cours, non routé. Il reste intact dans R02 et est remplacé dans la sélection du panneau par CATs Vactrol VCF : carte principale (41 empreintes, 174 segments et 18 vias dans le fichier original), plus façade. C'est une alternative fonctionnelle, pas un filtre identique ; réponse et contrôle CV, approvisionnement des vactrols, assemblage mécanique et DRC à vérifier. Le panneau cible passe donc à 26 PCB pour 15 modules DIY. Aucune carte des autres modules n'est retirée. Les sondes vérifient désormais la sélection réelle de KiKit (empreintes, pistes/vias, zones) avant l'assemblage et signalent les références exclues. Une carte électronique sans piste est refusée. Les règles de projet anciennes non reprises restent à contrôler. Les migrations sont tentées sans le projet historique en premier, méthode réussie sur le poste. Relancer avec `python generer_panel.py --out build_vcf`. Le nouveau choix et le panneau ne sont pas encore validés nativement.
+Le journal du 9 décembre confirme la migration réussie des six sources historiques par cli_board_only, le chargement des 25 anciennes cartes et l'arrêt lors de l'import du Diode Ladder : 65 empreintes attendues, 14 importées, zéro piste dans le PCB source. Ce VCF est un travail en cours, non routé. Il reste intact dans R02 et est remplacé dans la sélection du panneau par CATs Vactrol VCF : carte principale (41 empreintes, 174 segments et 18 vias dans le fichier original), plus façade. C'est une alternative fonctionnelle, pas un filtre identique ; réponse et contrôle CV, approvisionnement des vactrols, assemblage mécanique et DRC à vérifier. Ce remplacement portait l'inventaire total à 26 PCB, désormais séparés en 17 électroniques et 9 façades optionnelles. Aucune carte des autres modules n'est retirée. Les sondes vérifient désormais la sélection réelle de KiKit (empreintes, pistes/vias, zones) avant l'assemblage et signalent les références exclues. Une carte électronique sans piste est refusée. Les règles de projet anciennes non reprises restent à contrôler. Les migrations sont tentées sans le projet historique en premier, méthode réussie sur le poste. Relancer selon les commandes actuelles ci-dessus. Le nouveau choix et le panneau ne sont pas encore validés nativement.
