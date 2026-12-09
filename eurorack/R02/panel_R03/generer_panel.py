@@ -300,7 +300,7 @@ def main():
             interpretAnnotations=False,refRenamer=lambda n,r:f"{r}_{n+1}",bakeRef=True)
         step("Import termine "+i["id"]+" ; controle integrite")
         after=count(panel.board)
-        if tuple(a-b for a,b in zip(after,before))!=i["count"]:
+        if tuple(a-b for a,b in zip(after,before))!=tuple(i["count"]):
             raise RuntimeError(f"Item count mismatch {i['id']}: {before}, {after}, {i['count']}")
         geom=panel.substrates[-1].substrates
         if geom.geom_type!="Polygon" or not geom.is_valid:
