@@ -29,7 +29,8 @@ def run(cli, args, log):
 
 def summarize(path):
     raw=path.read_text(encoding="utf-8-sig",errors="replace")
-    chunks=re.split(r"(?m)^\[([^\]]+)\]: ",raw)
+    violations=re.split(r"(?m)^\*\* Found \d+ unconnected pads",raw,maxsplit=1)[0]
+    chunks=re.split(r"(?m)^\[([^\]]+)\]: ",violations)
     by_type=Counter(); severity=Counter(); critical=[]
     for typ,body in zip(chunks[1::2],chunks[2::2]):
         by_type[typ]+=1
