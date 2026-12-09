@@ -110,3 +110,17 @@ python generer_schemas.py --out build_schemas_v2 --panel "build_electronique_v2\
 ```
 
 Si le schéma global échoue, transmettre rapport_schemas.json (ancien ou nouveau) et les logs indiqués. Pas de F8 sur le panneau. La conversion EAGLE reste à faire après validation. Correctifs non exécutés nativement dans notre environnement.
+
+## DRC v2 : corrections de panélisation et comparaison des cartes sources
+
+Le rapport utilisateur du 9 décembre 2026 contient 1209 violations (490 erreurs, 719 avertissements), 0 élément non connecté. Répartition : 112 cuivre/contour, 92 isolation électrique, 79 isolation perçages, 70 PTH dans courtyards, 61 NPTH dans courtyards, 42 chevauchements courtyards, 34 freins thermiques; avertissements : 297 bibliothèques, 414 sérigraphie/textes, 6 extrémités de piste et 2 pointes de cuivre. Parmi les 79 violations d'isolation des perçages, 78 impliquent KiKit_MB; parmi les 61 NPTH dans courtyards, 59 impliquent KiKit_MB. Parmi les 92 erreurs d'isolation électrique, 88 sont à moins de 1,5 micromètre de la règle de zone 0,508 mm. Les autres concernent RESET du Baby8 (trois distances nulles à GND et une distance 0,233 mm au +9V).
+
+Corrections :
+- Offset des mousebites de 0,15 à 0,90 mm vers les chutes; diamètre 0,5 mm et pitch cible 0,8 mm inchangés. Le bord du trou est nominalement à 0,65 mm du contour de la carte. Un petit ergot subsistera à ébavurer; contrôler résistance du pont, jeu mécanique et tolérances du fabricant.
+- Recalcul de toutes les zones par KiKit (refillAllZones=True). Les plans cuivre doivent être contrôlés de nouveau après génération, y compris au niveau des ponts.
+- DRC de chaque source effective distincte dans DRC_SOURCES/ et comptage des violations finales dans rapport.json. Les sources migrées peuvent ne pas avoir les règles projet historiques : ce sont des références de comparaison, pas des DRC certifiés avec les règles originales.
+- Corrige le champ mode du rapport. Aucune règle d'isolation abaissée; aucune violation ignorée.
+
+**Reste bloquant :** le VCO AS3340 présente une piste NEG HARD SYNC IN de 0,25 mm au bord droit, centre à x=243,075 mm dans la source, avec une piste d'un autre net parallèle à x=242,625 mm. Un déplacement direct vers l'intérieur n'est pas sûr. Revoir le routage local et la mécanique avec les DRC sources, sans modifier aveuglément le contour de 40 mm. Vérifier également la masse du Baby8 autour de RESET après recalcul, les freins thermiques et tous les autres défauts de contour. Les courtyards des modules superposés (Arduino, commandes, etc.) exigent une vérification d'assemblage; les warnings de librairies ne justifient pas de remplacer les empreintes existantes automatiquement.
+
+Relancer : `python generer_panel.py --out build_electronique_v3`. Comparer DRC_PANEL.txt, rapport.json et DRC_SOURCES/. Les modifications ne sont pas exécutées nativement ici. Ne pas commander sur la seule base de ce correctif; vérifier les règles d'origine, la parité schéma/PCB et les Gerbers après résolution des défauts.
