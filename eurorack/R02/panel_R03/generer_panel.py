@@ -82,6 +82,99 @@ MECHANICAL_IDS = frozenset({"VCF_FRONT","MIX_FRONT","LFO_FRONT","MULT_FRONT",
 ELECTRONIC_SOURCES = [(i,p) for i,p in SOURCES if i not in MECHANICAL_IDS]
 FACADE_SOURCES = [(i,p) for i,p in SOURCES if i in MECHANICAL_IDS]
 assert len(ELECTRONIC_SOURCES)==16 and len(FACADE_SOURCES)==9
+# Keep the historical IDs for compatibility with the V3 diagnostics.
+# Quantities are MODULES, not physical PCBs: ADSR always includes both halves.
+ORDER_QUANTITY = 5
+MODULES = {
+    "VCO": ("VCO1",),
+    "VCF": ("VCF_MAIN",),
+    "ADSR": ("ADSR1_BACK","ADSR1_FRONT"),
+    "VCA": ("VCA",),
+    "MIXER": ("MIX_MAIN",),
+    "LFO": ("LFO_MAIN",),
+    "MULTIPLE": ("MULT_MAIN",),
+    "ATTENUATEUR": ("ATT1_MAIN",),
+    "BABY8": ("SEQ_MAIN",),
+    "SCOPE": ("SCOPE_MAIN",),
+    "RINGFOLDER": ("RING_MAIN",),
+    "LINE": ("LINE",),
+}
+CORE = tuple(MODULES)[:8]
+SPECIAL = tuple(MODULES)[8:]
+PRESETS = {
+    "stock": dict.fromkeys(MODULES,1),
+    "essentiels": dict.fromkeys(CORE,1),
+    "specialises": dict.fromkeys(SPECIAL,1),
+    "historique": {**dict.fromkeys(MODULES,1),"VCO":2,"ADSR":2,"ATTENUATEUR":2},
+}
+SOURCE_MAP = dict(SOURCES)
+SOURCE_MAP["LINE"] = None  # Generated PCB, never an input path.
+def panel_selection(preset="stock",config=None,facades=False):
+    """Pure selection shared by PCB and schematic generation."""
+    if facades:
+        if config or preset!="stock":
+            raise ValueError("--facades is separate from electronic configurations")
+        return {"name":"FACADES","kind":"facades","modules":{},
+                "boards":[(i,p) for i,p in FACADE_SOURCES if i!="ATT2_FRONT"]}
+    if config:
+        if preset!="stock": raise ValueError("Choose --config OR --preset")
+        obj=json.loads(Path(config).read_text(encoding="utf-8-sig"))
+        if set(obj)!={"name","modules"}: raise ValueError("Config needs name and modules")
+        name=obj["name"]
+        if not isinstance(name,str) or not re.fullmatch(r"[A-Za-z0-9_-]{1,40}",name):
+            raise ValueError("Invalid configuration name")
+        quantities=obj["modules"]
+    else:
+        name={"stock":"P00_STOCK","essentiels":"P01_ESSENTIELS",
+              "specialises":"P02_SPECIALISES","historique":"ELECTRONIQUE"}[preset]
+        quantities=PRESETS[preset]
+    if not isinstance(quantities,dict) or not quantities or set(quantities)-set(MODULES):
+        raise ValueError("Unknown or empty module selection")
+    if any(type(q) is not int or not 1<=q<=20 for q in quantities.values()):
+        raise ValueError("Module quantities must be integers between 1 and 20")
+    boards=[]
+    normalized={}
+    for module,base_ids in MODULES.items():
+        qty=quantities.get(module,0)
+        if not qty: continue
+        normalized[module]=qty
+        for instance in range(1,qty+1):
+            for base in base_ids:
+                if module=="VCO": ident=f"VCO{instance}"
+                elif module=="ADSR": ident=f"ADSR{instance}_"+base.split("_",1)[1]
+                elif module=="ATTENUATEUR": ident=f"ATT{instance}_MAIN"
+                else: ident=base if instance==1 else f"{base}_{instance}"
+                boards.append((ident,SOURCE_MAP[base]))
+    if len(boards)>60 or len({i for i,_ in boards})!=len(boards):
+        raise ValueError("Too many boards or duplicate identifiers")
+    return {"name":name.upper(),"kind":"electronics","modules":normalized,"boards":boards}
+
+def order_inventory(selection):
+    modules=selection["modules"]
+    boards=selection["boards"]
+    return {"configuration":selection["name"],"kind":selection["kind"],
+            "order_quantity":ORDER_QUANTITY,"pcb_per_panel":len(boards),
+            "pcb_per_order":len(boards)*ORDER_QUANTITY,
+            "modules_per_panel":sum(modules.values()),
+            "modules_per_order":sum(modules.values())*ORDER_QUANTITY,
+            "modules":[{"module":m,"per_panel":q,"per_order":q*ORDER_QUANTITY,
+                        "pcb_per_panel":q*len(MODULES[m])} for m,q in modules.items()],
+            "boards":[{"id":i,"source":p,"ref_suffix":"_"+str(n),
+                       "per_order":ORDER_QUANTITY} for n,(i,p) in enumerate(boards,1)]}
+
+def write_order(out,selection):
+    import csv
+    info=order_inventory(selection)
+    (out/"commande.json").write_text(json.dumps(info,indent=2),encoding="utf-8")
+    with (out/"stock_modules.csv").open("w",encoding="utf-8-sig",newline="") as file:
+        w=csv.writer(file,delimiter=";")
+        w.writerow(["Module","Modules par panneau","Modules pour 5 panneaux","PCB par panneau","PCB pour 5 panneaux"])
+        for m in info["modules"]:
+            w.writerow([m["module"],m["per_panel"],m["per_order"],m["pcb_per_panel"],m["pcb_per_panel"]*ORDER_QUANTITY])
+        if selection["kind"]=="facades":
+            for b in info["boards"]: w.writerow([b["id"],0,0,1,ORDER_QUANTITY])
+        w.writerow(["TOTAL",info["modules_per_panel"],info["modules_per_order"],info["pcb_per_panel"],info["pcb_per_order"]])
+    return info
 M = 1000000
 def mm(x): return int(round(x * M))
 def point(x, y): return p.VECTOR2I(mm(x), mm(y))
@@ -324,14 +417,24 @@ def append_tabs(panel, shapes, outer, moat):
 def main():
     ap=argparse.ArgumentParser()
     ap.add_argument("--width",type=float,default=300,help="Maximum panel width in mm")
-    ap.add_argument("--out",type=Path,default=HERE/"build_electronique")
-    ap.add_argument("--facades",action="store_true",help="Generate ONLY the nine decorative fronts instead of electronic PCBs")
+    ap.add_argument("--out",type=Path,help="New output directory (default: build_<configuration>)")
+    ap.add_argument("--preset",choices=PRESETS,default="stock")
+    ap.add_argument("--config",type=Path,help="Custom module quantities JSON")
+    ap.add_argument("--plan-only",action="store_true",help="Print order inventory, no KiCad required")
+    ap.add_argument("--facades",action="store_true",help="Generate one of each of the eight distinct decorative fronts")
     ap.add_argument("--worker",action="store_true",help=argparse.SUPPRESS)
     ap.add_argument("--legacy-python",type=Path,help="Optional KiCad 9 bundled python.exe for legacy migration")
     args=ap.parse_args()
-    out=args.out.resolve(); out.mkdir(parents=True,exist_ok=True)
+    try:
+        selection=panel_selection(args.preset,args.config,args.facades)
+    except (ValueError,OSError) as exc: ap.error(str(exc))
+    if args.plan_only:
+        print(json.dumps(order_inventory(selection),indent=2))
+        return 0
+    mode=selection["name"]
+    out=(args.out or HERE/("build_"+mode.lower())).resolve()
+    out.mkdir(parents=True,exist_ok=True)
     if args.width<100: raise RuntimeError("Width too small")
-    mode="FACADES" if args.facades else "ELECTRONIQUE"
     panelpath=out/f"NicoSynth_R03_{mode}_2L_MOUSEBITES_NON_QUALIFIE.kicad_pcb"
     report=out/"rapport.json"
     if panelpath.exists() or report.exists():
@@ -344,6 +447,8 @@ def main():
             command=child_command("--worker","--width",args.width,"--out",out)
             if args.legacy_python: command+=["--legacy-python",str(args.legacy_python.resolve())]
             if args.facades: command+=["--facades"]
+            if args.config: command+=["--config",str(args.config.resolve())]
+            else: command+=["--preset",args.preset]
             proc=subprocess.Popen(command,
                 stdout=subprocess.PIPE,stderr=subprocess.STDOUT,encoding="utf-8",errors="replace",bufsize=1)
             for row in proc.stdout:
@@ -371,13 +476,14 @@ def main():
         raise RuntimeError("KiKit >= 1.8 requis pour KiCad 9/10. python -m pip install --upgrade kikit")
     probe_dir=out/"probes"; probe_dir.mkdir(exist_ok=True)
     step("Mode "+mode)
-    selected_sources=list(FACADE_SOURCES if args.facades else ELECTRONIC_SOURCES)
-    if not args.facades:
+    inventory=write_order(out,selection)
+    selected_sources=list(selection["boards"])
+    if any(source is None for _,source in selected_sources):
         line=out/"NS03_LINE_CANDIDAT.kicad_pcb"
         step("Generation NS03 isolee")
         if not run_probe("--make-line",[line],probe_dir/"NS03_GENERATION.log"):
             raise RuntimeError("NS03 generation failed")
-        selected_sources.append(("LINE",str(line)))
+        selected_sources=[(i,str(line) if source is None else source) for i,source in selected_sources]
     items=[]; cache={}; failures=[]; migrations=[]; selection_failures=[]
     legacy_python=args.legacy_python
     if legacy_python is None:
@@ -425,11 +531,24 @@ def main():
         raise RuntimeError("Preflight integrite/routage: "+" | ".join(selection_failures))
     if failures:
         raise RuntimeError("PCB en echec de chargement : "+", ".join(failures))
-    if len(items)!=(9 if args.facades else 17):
+    if len(items)!=len(selection["boards"]):
         raise RuntimeError("Unexpected panel inventory")
     step("PREFLIGHT OK : "+str(len(items))+" PCB "+mode)
     rail,gap,moat=mm(7),mm(7),mm(2.5)
-    w,h=pack(items,mm(args.width),rail,gap)
+    # Search deterministic shelf widths rather than wasting a third row on LINE.
+    # Preserve the already tested historical layout for explicit reproduction.
+    if args.preset=="historique" and not args.config:
+        w,h=pack(items,mm(args.width),rail,gap)
+    else:
+        min_width=max(100,(max(i["w"] for i in items)+2*rail+M-1)//M)
+        candidates=[]
+        for width in sorted(set([mm(args.width)]+[mm(x) for x in range(min_width,int(args.width)+1)])):
+            trial=[dict(i) for i in items]
+            try: tw,th=pack(trial,width,rail,gap)
+            except RuntimeError: continue
+            candidates.append((tw*th,max(tw,th),tw,th,trial))
+        if not candidates: raise RuntimeError("Panel width too small")
+        _,_,w,h,items=min(candidates,key=lambda x:x[:4])
     step("Placement calcule : %.2f x %.2f mm"%(w/M,h/M))
     panel=Panel(str(panelpath)); shapes=[]
     for index,i in enumerate(items,1):
@@ -488,11 +607,13 @@ def main():
         raise
     step("Panneau sauvegarde ; DRC")
     info={"status":"NON_QUALIFIE","mode":mode,"width_mm":w/M,"height_mm":h/M,"boards":len(items),
+          "order":inventory,
           "excluded_by_design":[i for i,_ in (ELECTRONIC_SOURCES if args.facades else FACADE_SOURCES)],
           "migrations":migrations,"tabs":tabs,"hole_diameter_mm":0.5,"hole_pitch_target_mm":0.8,
           "mousebite_offset_toward_waste_mm":0.9,"refill_all_zones":True,
           "items":[{"id":i["id"],"source":i["source"],"width_mm":i["w"]/M,
-                    "height_mm":i["h"]/M,"x_mm":i["x"]/M,"y_mm":i["y"]/M} for i in items],
+                    "height_mm":i["h"]/M,"x_mm":i["x"]/M,"y_mm":i["y"]/M,
+                    "ref_suffix":"_"+str(n)} for n,i in enumerate(items,1)],
           "project_rule_policy":"Independent panel project; full source project DRC rules not merged",
           "source_rules_archive":"regles_sources/inventaire.json",
           "drc":"NOT_RUN","release_blockers":["Review original DRC rules individually; panel defaults do not replace them","AS3340 footprint/schematic parity",
