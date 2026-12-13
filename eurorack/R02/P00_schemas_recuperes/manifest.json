@@ -1,0 +1,123 @@
+{
+  "status": "NON_QUALIFIE",
+  "fabrication_approved": false,
+  "boards": [
+    {
+      "id": "VCO1",
+      "status": "PARITE_CONNEXIONS",
+      "source_archive": "RECETTE_P00_V4.zip",
+      "files": {
+        "VCO1/3340_vco.kicad_sch": "0ecb6f0364cca3035d198e195829dc69590370d19981a54b6769fe2990830ccd",
+        "VCO1/candidate_netlist.xml": "647366ef5c5806743a922d467b0a1d89be27b3e6f72a3fbde37b6c498c233553"
+      }
+    },
+    {
+      "id": "VCF_MAIN",
+      "status": "REVUE_INVENTAIRE",
+      "source_archive": "RECETTE_P00_V4.zip",
+      "files": {
+        "VCF_MAIN/Vactrol VCF - Main.kicad_sch": "52fae3fb00012eac80e6e2297a071a3ae3353bd45026be6dc7c8fd4594adee29",
+        "VCF_MAIN/candidate_netlist.xml": "fe47c51236f385adbdfe49ed2e65dcf33a56c573611c25ac721fced49fdb1dcb"
+      }
+    },
+    {
+      "id": "ADSR1_BACK",
+      "status": "REVUE_INVENTAIRE",
+      "source_archive": "RECETTE_P00_V4.zip",
+      "files": {
+        "ADSR1_BACK/as3310-adsr_back.kicad_sch": "f25bd5ba574f2d46754747e8c68f92b936bafe279c3e181e50c89ef3927fb1f3",
+        "ADSR1_BACK/candidate_netlist.xml": "88c03c66f0cf48ef2ac0c884226fa38fb734f56a2505388d8fbe5cdcfaa79e29"
+      }
+    },
+    {
+      "id": "ADSR1_FRONT",
+      "status": "REVUE_INVENTAIRE",
+      "source_archive": "RECETTE_P00_V4.zip",
+      "files": {
+        "ADSR1_FRONT/as3310-adsr_front.kicad_sch": "bc6f0c96fb74dcdc34378852e21449b6326aa51f223fc20f9262bda1a9a659ac",
+        "ADSR1_FRONT/candidate_netlist.xml": "65530a834181f1b6e3c95b0353c827331b770ee79360a8f74e7dca4cf1f3eca0"
+      }
+    },
+    {
+      "id": "VCA",
+      "status": "PARITE_CONNEXIONS",
+      "source_archive": "RECETTE_P00_V4.zip",
+      "files": {
+        "VCA/as3360-vca.kicad_sch": "ef9e88bd0f763e3dcb90971b08b31e47d2aaf3c8694d4fcda6af7e2c981c18c4",
+        "VCA/candidate_netlist.xml": "a220ae8d77d5e1fd36e240b47e75533623ebcf10dba88fe8f7dcc4edb6815bf4"
+      }
+    },
+    {
+      "id": "MIX_MAIN",
+      "status": "PARITE_CONNEXIONS",
+      "source_archive": "RECETTE_P00_V4.zip",
+      "files": {
+        "MIX_MAIN/4CH Mixer.kicad_sch": "d04335b0ff868cca56ea856f2f0701d288ae5cdead45ffcc93cf64df4a97b4c0",
+        "MIX_MAIN/candidate_netlist.xml": "44ed85ee310d81f82b3c2479d138a111e9d90a82c3fa58d528938c5901dcc860"
+      }
+    },
+    {
+      "id": "LFO_MAIN",
+      "status": "REVUE_INVENTAIRE",
+      "source_archive": "RECETTE_P00_V4.zip",
+      "files": {
+        "LFO_MAIN/HAGIWO Sync LFO Main.kicad_sch": "6c70554a264977de6da915e2aa1c8dbd6726331b66ce177c48c1e708a507d4cd",
+        "LFO_MAIN/candidate_netlist.xml": "9229255dc8afca978f08f87793de2e00666375c7dc583322b07b22587cb99340"
+      }
+    },
+    {
+      "id": "MULT_MAIN",
+      "status": "REVUE_INVENTAIRE",
+      "source_archive": "RECETTE_P00_V4.zip",
+      "files": {
+        "MULT_MAIN/Buffered Multiple Main.kicad_sch": "fa6f2743e4acae56a0c24730d03afc215e3c044a449b3fe2b4860f16903bfa09",
+        "MULT_MAIN/candidate_netlist.xml": "d2bfe84ec855729fa1ae6cb150da69e8edc2168ea6e8c20e356efbeb07b3c0b9"
+      }
+    },
+    {
+      "id": "ATT1_MAIN",
+      "status": "REVUE_INVENTAIRE",
+      "source_archive": "RECETTE_P00_V4.zip",
+      "files": {
+        "ATT1_MAIN/Single Attenuator.kicad_sch": "95881c85cbe2e9e75c6fbaf91c4f3cd30764d5e656d85c04ade03f12c8f2ff79",
+        "ATT1_MAIN/candidate_netlist.xml": "ac7de13a894347c9ca99adcbf1c143075c9fc123c85b7a5a7920054f87586f3e"
+      }
+    },
+    {
+      "id": "SEQ_MAIN",
+      "status": "REVUE_INVENTAIRE",
+      "source_archive": "RECETTE_P00_V4.zip",
+      "files": {
+        "SEQ_MAIN/Baby 8.kicad_sch": "b3e9d8022a7d72b2c844b1bdf1b4aa98a7f857c6c260c9d892c5704eb70968a4",
+        "SEQ_MAIN/candidate_netlist.xml": "46bda35bb4b005c587e04ae572cfc76091bda5fd52564fbf9db7f2150f189144"
+      }
+    },
+    {
+      "id": "SCOPE_MAIN",
+      "status": "REVUE_MECANIQUE",
+      "source_archive": "RECETTE_P00_V4.zip",
+      "files": {
+        "SCOPE_MAIN/HAGIWO Display Main.kicad_sch": "e5e904db843a50ac644f4a5520c41460e5b1cff8b768154526bd9cc225a171bd",
+        "SCOPE_MAIN/candidate_netlist.xml": "9aa7ba1f4ed88f27e2876dc1a160f4ff35b7898721ed152b82930a8bbf58fdaa"
+      }
+    },
+    {
+      "id": "RING_MAIN",
+      "status": "REVUE_INVENTAIRE",
+      "source_archive": "RECETTE_P00_V5.zip",
+      "files": {
+        "RING_MAIN/HAGIWO Ring Modulator Main.kicad_sch": "0c647e0d5c857d972c60d0ab39ad1e4314ba434fd1e48c8188b452783bef3101",
+        "RING_MAIN/candidate_netlist.xml": "a940cb67ab090366676b6c5e8f8787f0cb0f413b12d8807a26714ed2943040be"
+      }
+    },
+    {
+      "id": "LINE",
+      "status": "PARITE_CONNEXIONS",
+      "source_archive": "RECETTE_P00_V4.zip",
+      "files": {
+        "LINE/NS03_LINE.kicad_sch": "218b8001b55cd677a74167d074b8f6205261ccf9d8635d12f6450de7697d8dbe",
+        "LINE/candidate_netlist.xml": "d0915241c63fe79cc58a1a6a3577321fd2335f6fff2100a4b3e6c497f47cb310"
+      }
+    }
+  ]
+}

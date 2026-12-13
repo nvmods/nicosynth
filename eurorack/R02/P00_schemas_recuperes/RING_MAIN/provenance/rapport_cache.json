@@ -1,0 +1,126 @@
+{
+  "status": "NON_QUALIFIE",
+  "cache_original": false,
+  "symbols": {
+    "AD633:AD633": {
+      "status": "candidat",
+      "path": "G:\\github_root\\nicosynth\\travail\\RECETTE_P00_V5\\RING_MAIN\\original\\AD633.lib",
+      "definition": "AD633",
+      "nom_recherche": "AD633",
+      "renomme": false
+    },
+    "Amplifier_Operational:TL074": {
+      "status": "candidat",
+      "path": "G:\\github_root\\nicosynth\\travail\\kicad-symbols-v5\\Amplifier_Operational.lib",
+      "definition": "LM2902",
+      "nom_recherche": "TL074",
+      "renomme": false
+    },
+    "Connector:AudioJack2": {
+      "status": "candidat",
+      "path": "G:\\github_root\\nicosynth\\travail\\kicad-symbols-v5\\Connector.lib",
+      "definition": "AudioJack2",
+      "nom_recherche": "AudioJack2",
+      "renomme": false
+    },
+    "Connector:AudioJack2_SwitchT": {
+      "status": "candidat",
+      "path": "G:\\github_root\\nicosynth\\travail\\kicad-symbols-v5\\Connector.lib",
+      "definition": "AudioJack2_SwitchT",
+      "nom_recherche": "AudioJack2_SwitchT",
+      "renomme": false
+    },
+    "Device:C": {
+      "status": "candidat",
+      "path": "G:\\github_root\\nicosynth\\travail\\kicad-symbols-v5\\Device.lib",
+      "definition": "C",
+      "nom_recherche": "C",
+      "renomme": false
+    },
+    "Device:CP": {
+      "status": "candidat",
+      "path": "G:\\github_root\\nicosynth\\travail\\kicad-symbols-v5\\Device.lib",
+      "definition": "C_Polarized",
+      "nom_recherche": "C_Polarized",
+      "renomme": true
+    },
+    "Device:R": {
+      "status": "candidat",
+      "path": "G:\\github_root\\nicosynth\\travail\\kicad-symbols-v5\\Device.lib",
+      "definition": "R",
+      "nom_recherche": "R",
+      "renomme": false
+    },
+    "Device:R_POT_TRIM": {
+      "status": "candidat",
+      "path": "G:\\github_root\\nicosynth\\travail\\kicad-symbols-v5\\Device.lib",
+      "definition": "R_Potentiometer_Trim",
+      "nom_recherche": "R_Potentiometer_Trim",
+      "renomme": true
+    },
+    "Device_Additional:R_POT": {
+      "status": "candidat",
+      "path": "G:\\github_root\\nicosynth\\travail\\RECETTE_P00_V5\\RING_MAIN\\original\\CATs_Device_Additional_reconstruction.lib",
+      "definition": "R_POT",
+      "nom_recherche": "R_POT",
+      "renomme": false
+    },
+    "Device_Additional:R_POT_Dual": {
+      "status": "candidat",
+      "path": "G:\\github_root\\nicosynth\\travail\\RECETTE_P00_V5\\RING_MAIN\\original\\CATs_Device_Additional_reconstruction.lib",
+      "definition": "R_POT_Dual",
+      "nom_recherche": "R_POT_Dual",
+      "renomme": false
+    },
+    "Diode:1N4148": {
+      "status": "candidat",
+      "path": "G:\\github_root\\nicosynth\\travail\\kicad-symbols-v5\\Diode.lib",
+      "definition": "1N4148",
+      "nom_recherche": "1N4148",
+      "renomme": false
+    },
+    "Diode:1N5817": {
+      "status": "candidat",
+      "path": "G:\\github_root\\nicosynth\\travail\\kicad-symbols-v5\\Diode.lib",
+      "definition": "SB120",
+      "nom_recherche": "1N5817",
+      "renomme": false
+    },
+    "Eurorack_Synth:Power_2x5": {
+      "status": "candidat",
+      "path": "G:\\github_root\\nicosynth\\eurorack\\R02\\modules\\importes\\hagiwo_cats\\Libraries\\Symbols\\CATs_Eurorack_Synth.lib",
+      "definition": "Power_2x5",
+      "nom_recherche": "Power_2x5",
+      "renomme": false
+    },
+    "Transistor_BJT:MMBT3904": {
+      "status": "candidat",
+      "path": "G:\\github_root\\nicosynth\\travail\\kicad-symbols-v5\\Transistor_BJT.lib",
+      "definition": "BC817",
+      "nom_recherche": "MMBT3904",
+      "renomme": false
+    },
+    "power:+12V": {
+      "status": "candidat",
+      "path": "G:\\github_root\\nicosynth\\travail\\kicad-symbols-v5\\power.lib",
+      "definition": "+12V",
+      "nom_recherche": "+12V",
+      "renomme": false
+    },
+    "power:-12V": {
+      "status": "candidat",
+      "path": "G:\\github_root\\nicosynth\\travail\\kicad-symbols-v5\\power.lib",
+      "definition": "-12V",
+      "nom_recherche": "-12V",
+      "renomme": false
+    },
+    "power:GND": {
+      "status": "candidat",
+      "path": "G:\\github_root\\nicosynth\\travail\\kicad-symbols-v5\\power.lib",
+      "definition": "GND",
+      "nom_recherche": "GND",
+      "renomme": false
+    }
+  },
+  "missing": []
+}

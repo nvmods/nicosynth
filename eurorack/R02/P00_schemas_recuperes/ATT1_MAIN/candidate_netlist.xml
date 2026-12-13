@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>G:\github_root\nicosynth\travail\RECETTE_P00_V4\ATT1_MAIN\original\Single Attenuator.kicad_sch</source>
+    <date>2026-12-13T16:06:23</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>Single Attenuator.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="J1">
+      <value>In</value>
+      <footprint>CATs_Connector_Audio_PJSeries:PJ-301-M-12</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">CATs_Connector_Audio_PJSeries:PJ-301-M-12</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="AudioJack2_SwitchT" description=""/>
+      <property name="Sheetname" value="Single Attenuator"/>
+      <property name="Sheetfile" value="Single Attenuator.kicad_sch"/>
+      <property name="ki_fp_filters" value="Jack*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000605044fb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="S"/>
+            <pin num="T"/>
+            <pin num="TN"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>Out</value>
+      <footprint>CATs_Connector_Audio_PJSeries:PJ-301-M-12</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">CATs_Connector_Audio_PJSeries:PJ-301-M-12</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="AudioJack2_SwitchT" description=""/>
+      <property name="Sheetname" value="Single Attenuator"/>
+      <property name="Sheetfile" value="Single Attenuator.kicad_sch"/>
+      <property name="ki_fp_filters" value="Jack*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000605053cf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="S"/>
+            <pin num="T"/>
+            <pin num="TN"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RV1">
+      <value>100kB</value>
+      <footprint>CATs_Potentiometer_Fader_THT:Potentiometer_Fader_Alps_RS__01_Dual</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">CATs_Potentiometer_Fader_THT:Potentiometer_Fader_Alps_RS__01_Dual</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R_POT_Dual_Separate" description=""/>
+      <property name="Sheetname" value="Single Attenuator"/>
+      <property name="Sheetfile" value="Single Attenuator.kicad_sch"/>
+      <property name="ki_fp_filters" value="Potentiometer*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000060504c6d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+        <unit name="B">
+          <pins>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Connector" part="AudioJack2_SwitchT">
+      <footprints>
+        <fp>Jack*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">AudioJack2_SwitchT</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="S" name="~" type="passive"/>
+        <pin num="T" name="~" type="passive"/>
+        <pin num="TN" name="~" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R_POT_Dual_Separate">
+      <footprints>
+        <fp>Potentiometer*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">RV</field>
+        <field name="Value">R_POT_Dual_Separate</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+        <pin num="6" name="6" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Connector">
+      <uri>${KIPRJMOD}/bibliotheques_reconstruites/Connector.lib</uri>
+    </library>
+    <library logical="Device">
+      <uri>${KIPRJMOD}/bibliotheques_reconstruites/Device.lib</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="GND" class="Default">
+      <node ref="J1" pin="S" pinfunction="~_S" pintype="passive"/>
+      <node ref="J1" pin="TN" pinfunction="~_TN" pintype="passive"/>
+      <node ref="J2" pin="S" pinfunction="~_S" pintype="passive"/>
+      <node ref="RV1" pin="3" pinfunction="3_3" pintype="passive"/>
+    </net>
+    <net code="2" name="Net-(J1-~-PadT)" class="Default">
+      <node ref="J1" pin="T" pinfunction="~_T" pintype="passive"/>
+      <node ref="RV1" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="3" name="Net-(J2-~-PadT)" class="Default">
+      <node ref="J2" pin="T" pinfunction="~_T" pintype="passive"/>
+      <node ref="RV1" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="4" name="unconnected-(J2-~-PadTN)" class="Default">
+      <node ref="J2" pin="TN" pinfunction="~_TN" pintype="passive"/>
+    </net>
+  </nets>
+</export>

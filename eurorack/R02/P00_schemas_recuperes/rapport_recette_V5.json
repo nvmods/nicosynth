@@ -1,0 +1,520 @@
+{
+  "status": "NON_QUALIFIE",
+  "fabrication_approved": false,
+  "panel": "G:\\github_root\\nicosynth\\travail\\P00_20261213-154411\\NicoSynth_R03_P00_STOCK_2L_MOUSEBITES_NON_QUALIFIE.kicad_pcb",
+  "boards": [
+    {
+      "id": "VCO1",
+      "suffix": "_1",
+      "status": "PARITE_CONNEXIONS",
+      "note": "Netlist V4 existante comparee au panneau actuel; pas de nouvelle exportation.",
+      "candidate": "G:\\github_root\\nicosynth\\travail\\RECETTE_P00_V4\\VCO1\\original\\3340_vco.kicad_sch",
+      "comparison": {
+        "schematic_refs": 68,
+        "pcb_numbered_refs": 68,
+        "schematic_multi_nets": 54,
+        "pcb_multi_nets": 54,
+        "refs_only_schematic": [],
+        "refs_only_pcb": [],
+        "schematic_pins_missing_pcb": [],
+        "pcb_pins_not_in_export": [],
+        "schematic_nets_only": [],
+        "pcb_nets_only": [],
+        "connectivity_equal": true,
+        "strict_inventory_equal": true
+      }
+    },
+    {
+      "id": "VCF_MAIN",
+      "suffix": "_2",
+      "status": "REVUE_INVENTAIRE",
+      "note": "Netlist V4 existante comparee au panneau actuel; pas de nouvelle exportation.",
+      "candidate": "G:\\github_root\\nicosynth\\travail\\RECETTE_P00_V4\\VCF_MAIN\\original\\Vactrol VCF - Main.kicad_sch",
+      "comparison": {
+        "schematic_refs": 40,
+        "pcb_numbered_refs": 40,
+        "schematic_multi_nets": 26,
+        "pcb_multi_nets": 26,
+        "refs_only_schematic": [],
+        "refs_only_pcb": [],
+        "schematic_pins_missing_pcb": [],
+        "pcb_pins_not_in_export": [
+          [
+            "J2",
+            "TN"
+          ]
+        ],
+        "schematic_nets_only": [],
+        "pcb_nets_only": [],
+        "connectivity_equal": true,
+        "strict_inventory_equal": false
+      }
+    },
+    {
+      "id": "ADSR1_BACK",
+      "suffix": "_3",
+      "status": "REVUE_INVENTAIRE",
+      "note": "Netlist V4 existante comparee au panneau actuel; pas de nouvelle exportation.",
+      "candidate": "G:\\github_root\\nicosynth\\travail\\RECETTE_P00_V4\\ADSR1_BACK\\original\\as3310-adsr_back.kicad_sch",
+      "comparison": {
+        "schematic_refs": 23,
+        "pcb_numbered_refs": 23,
+        "schematic_multi_nets": 17,
+        "pcb_multi_nets": 17,
+        "refs_only_schematic": [],
+        "refs_only_pcb": [],
+        "schematic_pins_missing_pcb": [],
+        "pcb_pins_not_in_export": [
+          [
+            "H1",
+            "1"
+          ],
+          [
+            "H2",
+            "1"
+          ],
+          [
+            "H3",
+            "1"
+          ],
+          [
+            "H4",
+            "1"
+          ]
+        ],
+        "schematic_nets_only": [],
+        "pcb_nets_only": [],
+        "connectivity_equal": true,
+        "strict_inventory_equal": false
+      }
+    },
+    {
+      "id": "ADSR1_FRONT",
+      "suffix": "_4",
+      "status": "REVUE_INVENTAIRE",
+      "note": "Netlist V4 existante comparee au panneau actuel; pas de nouvelle exportation.",
+      "candidate": "G:\\github_root\\nicosynth\\travail\\RECETTE_P00_V4\\ADSR1_FRONT\\original\\as3310-adsr_front.kicad_sch",
+      "comparison": {
+        "schematic_refs": 21,
+        "pcb_numbered_refs": 21,
+        "schematic_multi_nets": 15,
+        "pcb_multi_nets": 15,
+        "refs_only_schematic": [],
+        "refs_only_pcb": [],
+        "schematic_pins_missing_pcb": [],
+        "pcb_pins_not_in_export": [
+          [
+            "H1",
+            "1"
+          ],
+          [
+            "H2",
+            "1"
+          ],
+          [
+            "H3",
+            "1"
+          ],
+          [
+            "H4",
+            "1"
+          ]
+        ],
+        "schematic_nets_only": [],
+        "pcb_nets_only": [],
+        "connectivity_equal": true,
+        "strict_inventory_equal": false
+      }
+    },
+    {
+      "id": "VCA",
+      "suffix": "_5",
+      "status": "PARITE_CONNEXIONS",
+      "note": "Netlist V4 existante comparee au panneau actuel; pas de nouvelle exportation.",
+      "candidate": "G:\\github_root\\nicosynth\\travail\\RECETTE_P00_V4\\VCA\\original\\as3360-vca.kicad_sch",
+      "comparison": {
+        "schematic_refs": 34,
+        "pcb_numbered_refs": 34,
+        "schematic_multi_nets": 28,
+        "pcb_multi_nets": 28,
+        "refs_only_schematic": [],
+        "refs_only_pcb": [],
+        "schematic_pins_missing_pcb": [],
+        "pcb_pins_not_in_export": [],
+        "schematic_nets_only": [],
+        "pcb_nets_only": [],
+        "connectivity_equal": true,
+        "strict_inventory_equal": true
+      }
+    },
+    {
+      "id": "MIX_MAIN",
+      "suffix": "_6",
+      "status": "PARITE_CONNEXIONS",
+      "note": "Netlist V4 existante comparee au panneau actuel; pas de nouvelle exportation.",
+      "candidate": "G:\\github_root\\nicosynth\\travail\\RECETTE_P00_V4\\MIX_MAIN\\original\\4CH Mixer.kicad_sch",
+      "comparison": {
+        "schematic_refs": 25,
+        "pcb_numbered_refs": 25,
+        "schematic_multi_nets": 19,
+        "pcb_multi_nets": 19,
+        "refs_only_schematic": [],
+        "refs_only_pcb": [],
+        "schematic_pins_missing_pcb": [],
+        "pcb_pins_not_in_export": [],
+        "schematic_nets_only": [],
+        "pcb_nets_only": [],
+        "connectivity_equal": true,
+        "strict_inventory_equal": true
+      }
+    },
+    {
+      "id": "LFO_MAIN",
+      "suffix": "_7",
+      "status": "REVUE_INVENTAIRE",
+      "note": "Netlist V4 existante comparee au panneau actuel; pas de nouvelle exportation.",
+      "candidate": "G:\\github_root\\nicosynth\\travail\\RECETTE_P00_V4\\LFO_MAIN\\original\\HAGIWO Sync LFO Main.kicad_sch",
+      "comparison": {
+        "schematic_refs": 50,
+        "pcb_numbered_refs": 50,
+        "schematic_multi_nets": 31,
+        "pcb_multi_nets": 31,
+        "refs_only_schematic": [],
+        "refs_only_pcb": [],
+        "schematic_pins_missing_pcb": [],
+        "pcb_pins_not_in_export": [
+          [
+            "J1",
+            "TN"
+          ],
+          [
+            "J3",
+            "TN"
+          ],
+          [
+            "J4",
+            "TN"
+          ]
+        ],
+        "schematic_nets_only": [],
+        "pcb_nets_only": [],
+        "connectivity_equal": true,
+        "strict_inventory_equal": false
+      }
+    },
+    {
+      "id": "MULT_MAIN",
+      "suffix": "_8",
+      "status": "REVUE_INVENTAIRE",
+      "note": "Netlist V4 existante comparee au panneau actuel; pas de nouvelle exportation.",
+      "candidate": "G:\\github_root\\nicosynth\\travail\\RECETTE_P00_V4\\MULT_MAIN\\original\\Buffered Multiple Main.kicad_sch",
+      "comparison": {
+        "schematic_refs": 27,
+        "pcb_numbered_refs": 27,
+        "schematic_multi_nets": 19,
+        "pcb_multi_nets": 19,
+        "refs_only_schematic": [],
+        "refs_only_pcb": [],
+        "schematic_pins_missing_pcb": [],
+        "pcb_pins_not_in_export": [
+          [
+            "J1",
+            "R"
+          ],
+          [
+            "J1",
+            "RN"
+          ],
+          [
+            "J3",
+            "R"
+          ],
+          [
+            "J3",
+            "RN"
+          ],
+          [
+            "J4",
+            "R"
+          ],
+          [
+            "J4",
+            "RN"
+          ],
+          [
+            "J5",
+            "R"
+          ],
+          [
+            "J5",
+            "RN"
+          ],
+          [
+            "J6",
+            "R"
+          ],
+          [
+            "J6",
+            "RN"
+          ],
+          [
+            "J7",
+            "R"
+          ],
+          [
+            "J7",
+            "RN"
+          ],
+          [
+            "J8",
+            "R"
+          ],
+          [
+            "J8",
+            "RN"
+          ],
+          [
+            "J9",
+            "R"
+          ],
+          [
+            "J9",
+            "RN"
+          ],
+          [
+            "U1",
+            "12"
+          ],
+          [
+            "U1",
+            "13"
+          ],
+          [
+            "U1",
+            "14"
+          ],
+          [
+            "U2",
+            "12"
+          ],
+          [
+            "U2",
+            "13"
+          ],
+          [
+            "U2",
+            "14"
+          ]
+        ],
+        "schematic_nets_only": [],
+        "pcb_nets_only": [],
+        "connectivity_equal": true,
+        "strict_inventory_equal": false
+      }
+    },
+    {
+      "id": "ATT1_MAIN",
+      "suffix": "_9",
+      "status": "REVUE_INVENTAIRE",
+      "note": "Netlist V4 existante comparee au panneau actuel; pas de nouvelle exportation.",
+      "candidate": "G:\\github_root\\nicosynth\\travail\\RECETTE_P00_V4\\ATT1_MAIN\\original\\Single Attenuator.kicad_sch",
+      "comparison": {
+        "schematic_refs": 3,
+        "pcb_numbered_refs": 3,
+        "schematic_multi_nets": 3,
+        "pcb_multi_nets": 3,
+        "refs_only_schematic": [],
+        "refs_only_pcb": [],
+        "schematic_pins_missing_pcb": [],
+        "pcb_pins_not_in_export": [
+          [
+            "RV1",
+            "4"
+          ],
+          [
+            "RV1",
+            "5"
+          ],
+          [
+            "RV1",
+            "6"
+          ],
+          [
+            "RV1",
+            "GND"
+          ]
+        ],
+        "schematic_nets_only": [],
+        "pcb_nets_only": [],
+        "connectivity_equal": true,
+        "strict_inventory_equal": false
+      }
+    },
+    {
+      "id": "SEQ_MAIN",
+      "suffix": "_10",
+      "status": "REVUE_INVENTAIRE",
+      "note": "Netlist V4 existante comparee au panneau actuel; pas de nouvelle exportation.",
+      "candidate": "G:\\github_root\\nicosynth\\travail\\RECETTE_P00_V4\\SEQ_MAIN\\original\\Baby 8.kicad_sch",
+      "comparison": {
+        "schematic_refs": 62,
+        "pcb_numbered_refs": 62,
+        "schematic_multi_nets": 39,
+        "pcb_multi_nets": 39,
+        "refs_only_schematic": [],
+        "refs_only_pcb": [],
+        "schematic_pins_missing_pcb": [],
+        "pcb_pins_not_in_export": [
+          [
+            "SW1",
+            "3"
+          ],
+          [
+            "U2",
+            "10"
+          ],
+          [
+            "U2",
+            "11"
+          ],
+          [
+            "U2",
+            "12"
+          ],
+          [
+            "U2",
+            "13"
+          ],
+          [
+            "U2",
+            "4"
+          ],
+          [
+            "U2",
+            "5"
+          ],
+          [
+            "U2",
+            "6"
+          ],
+          [
+            "U2",
+            "8"
+          ],
+          [
+            "U2",
+            "9"
+          ]
+        ],
+        "schematic_nets_only": [],
+        "pcb_nets_only": [],
+        "connectivity_equal": true,
+        "strict_inventory_equal": false
+      }
+    },
+    {
+      "id": "SCOPE_MAIN",
+      "suffix": "_11",
+      "status": "REVUE_MECANIQUE",
+      "note": "Netlist V4 existante comparee au panneau actuel; pas de nouvelle exportation.",
+      "candidate": "G:\\github_root\\nicosynth\\travail\\RECETTE_P00_V4\\SCOPE_MAIN\\original\\HAGIWO Display Main.kicad_sch",
+      "comparison": {
+        "schematic_refs": 33,
+        "pcb_numbered_refs": 29,
+        "schematic_multi_nets": 26,
+        "pcb_multi_nets": 26,
+        "refs_only_schematic": [
+          "H1",
+          "H2",
+          "H3",
+          "H4"
+        ],
+        "refs_only_pcb": [],
+        "schematic_pins_missing_pcb": [],
+        "pcb_pins_not_in_export": [
+          [
+            "J4",
+            "TN"
+          ],
+          [
+            "SW2",
+            "MP"
+          ]
+        ],
+        "schematic_nets_only": [],
+        "pcb_nets_only": [],
+        "connectivity_equal": false,
+        "strict_inventory_equal": false
+      },
+      "mechanical_review": {
+        "statut": "REVUE_MECANIQUE",
+        "references": [
+          "H1",
+          "H2",
+          "H3",
+          "H4"
+        ],
+        "empreintes_physiquement_presentes": [
+          "H1",
+          "H2",
+          "H3",
+          "H4"
+        ],
+        "references_sans_empreinte_identifiee": [],
+        "note": "Parite des reseaux multiples; emplacement/perçages a verifier."
+      }
+    },
+    {
+      "id": "RING_MAIN",
+      "suffix": "_12",
+      "status": "REVUE_INVENTAIRE",
+      "symbol_origin": "Reconstruction candidate R_POT double, 2 unites, CW/CCW/W suffixes 1 et 2; validation P00 requise",
+      "candidate": "G:\\github_root\\nicosynth\\travail\\RECETTE_P00_V5\\RING_MAIN\\original\\HAGIWO Ring Modulator Main.kicad_sch",
+      "comparison": {
+        "schematic_refs": 46,
+        "pcb_numbered_refs": 46,
+        "schematic_multi_nets": 35,
+        "pcb_multi_nets": 35,
+        "refs_only_schematic": [],
+        "refs_only_pcb": [],
+        "schematic_pins_missing_pcb": [],
+        "pcb_pins_not_in_export": [
+          [
+            "J4",
+            "TN"
+          ]
+        ],
+        "schematic_nets_only": [],
+        "pcb_nets_only": [],
+        "connectivity_equal": true,
+        "strict_inventory_equal": false
+      }
+    },
+    {
+      "id": "LINE",
+      "suffix": "_13",
+      "status": "PARITE_CONNEXIONS",
+      "note": "Netlist V4 existante comparee au panneau actuel; pas de nouvelle exportation.",
+      "candidate": "G:\\github_root\\nicosynth\\travail\\RECETTE_P00_V4\\LINE\\original\\NS03_LINE.kicad_sch",
+      "comparison": {
+        "schematic_refs": 8,
+        "pcb_numbered_refs": 8,
+        "schematic_multi_nets": 5,
+        "pcb_multi_nets": 5,
+        "refs_only_schematic": [],
+        "refs_only_pcb": [],
+        "schematic_pins_missing_pcb": [],
+        "pcb_pins_not_in_export": [],
+        "schematic_nets_only": [],
+        "pcb_nets_only": [],
+        "connectivity_equal": true,
+        "strict_inventory_equal": true
+      }
+    }
+  ],
+  "summary": {
+    "PARITE_CONNEXIONS": 4,
+    "REVUE_INVENTAIRE": 8,
+    "REVUE_MECANIQUE": 1
+  }
+}

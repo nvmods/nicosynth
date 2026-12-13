@@ -1,0 +1,1406 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>G:\github_root\nicosynth\travail\RECETTE_P00_V4\SCOPE_MAIN\original\HAGIWO Display Main.kicad_sch</source>
+    <date>2026-12-13T16:06:42</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>HAGIWO Display Main.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="A1">
+      <value>Arduino_Nano_v3.x</value>
+      <footprint>Module:Arduino_Nano</footprint>
+      <datasheet>http://www.mouser.com/pdfdocs/Gravitech_Arduino_Nano3_0.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Module:Arduino_Nano</field>
+        <field name="Datasheet">http://www.mouser.com/pdfdocs/Gravitech_Arduino_Nano3_0.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="MCU_Module" part="Arduino_Nano_v3.x" description=""/>
+      <property name="Sheetname" value="HAGIWO Display Main"/>
+      <property name="Sheetfile" value="HAGIWO Display Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="Arduino*Nano*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000615aa0be</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="30"/>
+            <pin num="4"/>
+            <pin num="17"/>
+            <pin num="29"/>
+            <pin num="27"/>
+            <pin num="28"/>
+            <pin num="3"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="26"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C1">
+      <value>10µF/16V</value>
+      <footprint>Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="LCSC">C7171</field>
+        <field name="Footprint">Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="CP" description=""/>
+      <property name="LCSC" value="C7171"/>
+      <property name="Sheetname" value="HAGIWO Display Main"/>
+      <property name="Sheetfile" value="HAGIWO Display Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000615bfca2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>1µF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="LCSC">C15849</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description=""/>
+      <property name="LCSC" value="C15849"/>
+      <property name="Sheetname" value="HAGIWO Display Main"/>
+      <property name="Sheetfile" value="HAGIWO Display Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000615b095f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>4.7µF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="LCSC">C19666</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description=""/>
+      <property name="LCSC" value="C19666"/>
+      <property name="Sheetname" value="HAGIWO Display Main"/>
+      <property name="Sheetfile" value="HAGIWO Display Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000615dcef6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>22n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="LCSC">C21122</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description=""/>
+      <property name="LCSC" value="C21122"/>
+      <property name="Sheetname" value="HAGIWO Display Main"/>
+      <property name="Sheetfile" value="HAGIWO Display Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000616049bb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>22n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="LCSC">C21122</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description=""/>
+      <property name="LCSC" value="C21122"/>
+      <property name="Sheetname" value="HAGIWO Display Main"/>
+      <property name="Sheetfile" value="HAGIWO Display Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000061605146</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>470p</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="LCSC">C1620</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description=""/>
+      <property name="LCSC" value="C1620"/>
+      <property name="Sheetname" value="HAGIWO Display Main"/>
+      <property name="Sheetfile" value="HAGIWO Display Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006160541f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>10n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="LCSC">C21122</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description=""/>
+      <property name="LCSC" value="C21122"/>
+      <property name="Sheetname" value="HAGIWO Display Main"/>
+      <property name="Sheetfile" value="HAGIWO Display Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006163249c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>10n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="LCSC">C21122</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description=""/>
+      <property name="LCSC" value="C21122"/>
+      <property name="Sheetname" value="HAGIWO Display Main"/>
+      <property name="Sheetfile" value="HAGIWO Display Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000061632c2b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>B5817W</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <datasheet>http://www.vishay.com/docs/88525/1n5817.pdf</datasheet>
+      <fields>
+        <field name="LCSC">C8598</field>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet">http://www.vishay.com/docs/88525/1n5817.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Diode" part="1N5817" description=""/>
+      <property name="LCSC" value="C8598"/>
+      <property name="Sheetname" value="HAGIWO Display Main"/>
+      <property name="Sheetfile" value="HAGIWO Display Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="D*DO?41*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000615beb62</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>BAV99W</value>
+      <footprint>Package_TO_SOT_SMD:SOT-323_SC-70</footprint>
+      <datasheet>https://assets.nexperia.com/documents/data-sheet/BAV99_SER.pdf</datasheet>
+      <fields>
+        <field name="LCSC">C212725</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-323_SC-70</field>
+        <field name="Datasheet">https://assets.nexperia.com/documents/data-sheet/BAV99_SER.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Diode" part="BAV99" description=""/>
+      <property name="LCSC" value="C212725"/>
+      <property name="Sheetname" value="HAGIWO Display Main"/>
+      <property name="Sheetfile" value="HAGIWO Display Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000615cab87</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D3">
+      <value>BAV99W</value>
+      <footprint>Package_TO_SOT_SMD:SOT-323_SC-70</footprint>
+      <datasheet>https://assets.nexperia.com/documents/data-sheet/BAV99_SER.pdf</datasheet>
+      <fields>
+        <field name="LCSC">C212725</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-323_SC-70</field>
+        <field name="Datasheet">https://assets.nexperia.com/documents/data-sheet/BAV99_SER.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Diode" part="BAV99" description=""/>
+      <property name="LCSC" value="C212725"/>
+      <property name="Sheetname" value="HAGIWO Display Main"/>
+      <property name="Sheetfile" value="HAGIWO Display Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000615e3ea9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="DISP1">
+      <value>MSP096x</value>
+      <footprint>OLED:MSP096x</footprint>
+      <fields>
+        <field name="Footprint">OLED:MSP096x</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="OLED" part="MSP096x" description=""/>
+      <property name="Sheetname" value="HAGIWO Display Main"/>
+      <property name="Sheetfile" value="HAGIWO Display Main.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000616499b8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="DO"/>
+            <pin num="DI"/>
+            <pin num="RESET"/>
+            <pin num="DC"/>
+            <pin num="CS"/>
+            <pin num="VCC"/>
+            <pin num="GND"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H1">
+      <value>MountingHole</value>
+      <footprint>MountingHole:MountingHole_2.2mm_M2</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_2.2mm_M2</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mechanical" part="MountingHole" description=""/>
+      <property name="Sheetname" value="HAGIWO Display Main"/>
+      <property name="Sheetfile" value="HAGIWO Display Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="MountingHole*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000616f522b</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H2">
+      <value>MountingHole</value>
+      <footprint>MountingHole:MountingHole_2.2mm_M2</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_2.2mm_M2</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mechanical" part="MountingHole" description=""/>
+      <property name="Sheetname" value="HAGIWO Display Main"/>
+      <property name="Sheetfile" value="HAGIWO Display Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="MountingHole*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000616f5d37</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H3">
+      <value>MountingHole</value>
+      <footprint>MountingHole:MountingHole_2.2mm_M2</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_2.2mm_M2</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mechanical" part="MountingHole" description=""/>
+      <property name="Sheetname" value="HAGIWO Display Main"/>
+      <property name="Sheetfile" value="HAGIWO Display Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="MountingHole*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000616f945d</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H4">
+      <value>MountingHole</value>
+      <footprint>MountingHole:MountingHole_2.2mm_M2</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_2.2mm_M2</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Mechanical" part="MountingHole" description=""/>
+      <property name="Sheetname" value="HAGIWO Display Main"/>
+      <property name="Sheetfile" value="HAGIWO Display Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="MountingHole*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000616f9a53</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>Power</value>
+      <footprint>Eurorack_Synth:Power_2x5_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Eurorack_Synth:Power_2x5_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Eurorack_Synth" part="Power_2x5" description=""/>
+      <property name="Sheetname" value="HAGIWO Display Main"/>
+      <property name="Sheetfile" value="HAGIWO Display Main.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000615ba095</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="+12V"/>
+            <pin num="GND"/>
+            <pin num="-12V"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>Trigger</value>
+      <footprint>Connector_Audio_QingPu:Jack_3.5mm_QingPu_WQP-PJ301M-12</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Connector_Audio_QingPu:Jack_3.5mm_QingPu_WQP-PJ301M-12</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="AudioJack2_SwitchT" description=""/>
+      <property name="Sheetname" value="HAGIWO Display Main"/>
+      <property name="Sheetfile" value="HAGIWO Display Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="Jack*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000615c7386</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="S"/>
+            <pin num="T"/>
+            <pin num="TN"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>In</value>
+      <footprint>Connector_Audio_QingPu:Jack_3.5mm_QingPu_WQP-PJ301M-12</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Connector_Audio_QingPu:Jack_3.5mm_QingPu_WQP-PJ301M-12</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="AudioJack2_SwitchT" description=""/>
+      <property name="Sheetname" value="HAGIWO Display Main"/>
+      <property name="Sheetfile" value="HAGIWO Display Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="Jack*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000615d7083</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="S"/>
+            <pin num="T"/>
+            <pin num="TN"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>Out</value>
+      <footprint>Connector_Audio_QingPu:Jack_3.5mm_QingPu_WQP-PJ301M-12</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Connector_Audio_QingPu:Jack_3.5mm_QingPu_WQP-PJ301M-12</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="AudioJack2" description=""/>
+      <property name="Sheetname" value="HAGIWO Display Main"/>
+      <property name="Sheetfile" value="HAGIWO Display Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="Jack*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000615d7abd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="S"/>
+            <pin num="T"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="P1">
+      <value>B100k</value>
+      <footprint>Potentiometer_THT_Additional:Potentiometer_AlpsAlpine_RK09K1130</footprint>
+      <fields>
+        <field name="Footprint">Potentiometer_THT_Additional:Potentiometer_AlpsAlpine_RK09K1130</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device_Additional" part="R_POT" description=""/>
+      <property name="Sheetname" value="HAGIWO Display Main"/>
+      <property name="Sheetfile" value="HAGIWO Display Main.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000615fddbb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="CW"/>
+            <pin num="CCW"/>
+            <pin num="W"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="LCSC">C25819</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description=""/>
+      <property name="LCSC" value="C25819"/>
+      <property name="Sheetname" value="HAGIWO Display Main"/>
+      <property name="Sheetfile" value="HAGIWO Display Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000615b0413</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="LCSC">C21190</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description=""/>
+      <property name="LCSC" value="C21190"/>
+      <property name="Sheetname" value="HAGIWO Display Main"/>
+      <property name="Sheetfile" value="HAGIWO Display Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000615c9a07</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="LCSC">C25803</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description=""/>
+      <property name="LCSC" value="C25803"/>
+      <property name="Sheetname" value="HAGIWO Display Main"/>
+      <property name="Sheetfile" value="HAGIWO Display Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000615cf869</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="LCSC">C25804</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description=""/>
+      <property name="LCSC" value="C25804"/>
+      <property name="Sheetname" value="HAGIWO Display Main"/>
+      <property name="Sheetfile" value="HAGIWO Display Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000615e35c5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="LCSC">C25819</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description=""/>
+      <property name="LCSC" value="C25819"/>
+      <property name="Sheetname" value="HAGIWO Display Main"/>
+      <property name="Sheetfile" value="HAGIWO Display Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000615e04bb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="LCSC">C25804</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description=""/>
+      <property name="LCSC" value="C25804"/>
+      <property name="Sheetname" value="HAGIWO Display Main"/>
+      <property name="Sheetfile" value="HAGIWO Display Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000615f78eb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="LCSC">C21190</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description=""/>
+      <property name="LCSC" value="C21190"/>
+      <property name="Sheetname" value="HAGIWO Display Main"/>
+      <property name="Sheetfile" value="HAGIWO Display Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000615fcf8b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="LCSC">C21190</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description=""/>
+      <property name="LCSC" value="C21190"/>
+      <property name="Sheetname" value="HAGIWO Display Main"/>
+      <property name="Sheetfile" value="HAGIWO Display Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000615fd886</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW1">
+      <value>AC/DC</value>
+      <footprint>Switches_Toggle_Additional:SMTS-102-2xxx</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Switches_Toggle_Additional:SMTS-102-2xxx</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Switch" part="SW_SPDT" description=""/>
+      <property name="Sheetname" value="HAGIWO Display Main"/>
+      <property name="Sheetfile" value="HAGIWO Display Main.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000615db775</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW2">
+      <value>Encoder</value>
+      <footprint>Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="Rotary_Encoder_Switch" description=""/>
+      <property name="Sheetname" value="HAGIWO Display Main"/>
+      <property name="Sheetfile" value="HAGIWO Display Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="RotaryEncoder*Switch*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006161eb2d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="A"/>
+            <pin num="C"/>
+            <pin num="B"/>
+            <pin num="S1"/>
+            <pin num="S2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>MCP6002-xSN</value>
+      <footprint>Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <datasheet>http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf</datasheet>
+      <fields>
+        <field name="LCSC">C7377</field>
+        <field name="Footprint">Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Datasheet">http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Amplifier_Operational" part="MCP6002-xSN" description=""/>
+      <property name="LCSC" value="C7377"/>
+      <property name="Sheetname" value="HAGIWO Display Main"/>
+      <property name="Sheetfile" value="HAGIWO Display Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="SOIC*3.9x4.9mm*P1.27mm* DIP*W7.62mm* TO*99* OnSemi*Micro8* TSSOP*3x3mm*P0.65mm* TSSOP*4.4x3mm*P0.65mm* MSOP*3x3mm*P0.65mm* SSOP*3.9x4.9mm*P0.635mm* LFCSP*2x2mm*P0.5mm* *SIP* SOIC*5.3x6.2mm*P1.27mm*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000615b4c53 00000000-0000-0000-0000-0000615f301b 00000000-0000-0000-0000-0000615ad979</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+        <unit name="B">
+          <pins>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+        <unit name="C">
+          <pins>
+            <pin num="8"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Amplifier_Operational" part="MCP6002-xSN">
+      <footprints>
+        <fp>SOIC*3.9x4.9mm*P1.27mm*</fp>
+        <fp>DIP*W7.62mm*</fp>
+        <fp>TO*99*</fp>
+        <fp>OnSemi*Micro8*</fp>
+        <fp>TSSOP*3x3mm*P0.65mm*</fp>
+        <fp>TSSOP*4.4x3mm*P0.65mm*</fp>
+        <fp>MSOP*3x3mm*P0.65mm*</fp>
+        <fp>SSOP*3.9x4.9mm*P0.635mm*</fp>
+        <fp>LFCSP*2x2mm*P0.5mm*</fp>
+        <fp>*SIP*</fp>
+        <fp>SOIC*5.3x6.2mm*P1.27mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">MCP6002-xSN</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="~" type="output"/>
+        <pin num="2" name="-" type="input"/>
+        <pin num="3" name="+" type="input"/>
+        <pin num="4" name="V-" type="power_in"/>
+        <pin num="5" name="+" type="input"/>
+        <pin num="6" name="-" type="input"/>
+        <pin num="7" name="~" type="output"/>
+        <pin num="8" name="V+" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="AudioJack2">
+      <footprints>
+        <fp>Jack*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">AudioJack2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="S" name="~" type="passive"/>
+        <pin num="T" name="~" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="AudioJack2_SwitchT">
+      <footprints>
+        <fp>Jack*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">AudioJack2_SwitchT</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="S" name="~" type="passive"/>
+        <pin num="T" name="~" type="passive"/>
+        <pin num="TN" name="~" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C">
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="~" type="passive"/>
+        <pin num="2" name="~" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="CP">
+      <footprints>
+        <fp>CP_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">CP</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="~" type="passive"/>
+        <pin num="2" name="~" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R">
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="~" type="passive"/>
+        <pin num="2" name="~" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="Rotary_Encoder_Switch">
+      <footprints>
+        <fp>RotaryEncoder*Switch*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">Rotary_Encoder_Switch</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="A" name="A" type="passive"/>
+        <pin num="B" name="B" type="passive"/>
+        <pin num="C" name="C" type="passive"/>
+        <pin num="S1" name="S1" type="passive"/>
+        <pin num="S2" name="S2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device_Additional" part="R_POT">
+      <fields>
+        <field name="Reference">P</field>
+        <field name="Value">R_POT</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="CCW" name="CCW" type="passive"/>
+        <pin num="CW" name="CW" type="passive"/>
+        <pin num="W" name="W" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Diode" part="1N5817">
+      <footprints>
+        <fp>D*DO?41*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">1N5817</field>
+        <field name="Footprint">Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Diode" part="BAV99">
+      <footprints>
+        <fp>SOT?23*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">BAV99</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+        <pin num="3" name="K" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Eurorack_Synth" part="Power_2x5">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Power_2x5</field>
+        <field name="Footprint">Eurorack Synth:Power_2x5_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="+12V" name="+12V" type="power_out"/>
+        <pin num="-12V" name="-12V" type="power_out"/>
+        <pin num="GND" name="GND" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="MCU_Module" part="Arduino_Nano_v3.x">
+      <footprints>
+        <fp>Arduino*Nano*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">A</field>
+        <field name="Value">Arduino_Nano_v3.x</field>
+        <field name="Footprint">Module:Arduino_Nano</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="D1/TX" type="bidirectional"/>
+        <pin num="2" name="D0/RX" type="bidirectional"/>
+        <pin num="3" name="~{RESET}" type="input"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="D2" type="bidirectional"/>
+        <pin num="6" name="D3" type="bidirectional"/>
+        <pin num="7" name="D4" type="bidirectional"/>
+        <pin num="8" name="D5" type="bidirectional"/>
+        <pin num="9" name="D6" type="bidirectional"/>
+        <pin num="10" name="D7" type="bidirectional"/>
+        <pin num="11" name="D8" type="bidirectional"/>
+        <pin num="12" name="D9" type="bidirectional"/>
+        <pin num="13" name="D10" type="bidirectional"/>
+        <pin num="14" name="D11" type="bidirectional"/>
+        <pin num="15" name="D12" type="bidirectional"/>
+        <pin num="16" name="D13" type="bidirectional"/>
+        <pin num="17" name="3V3" type="power_out"/>
+        <pin num="18" name="AREF" type="input"/>
+        <pin num="19" name="A0" type="bidirectional"/>
+        <pin num="20" name="A1" type="bidirectional"/>
+        <pin num="21" name="A2" type="bidirectional"/>
+        <pin num="22" name="A3" type="bidirectional"/>
+        <pin num="23" name="A4" type="bidirectional"/>
+        <pin num="24" name="A5" type="bidirectional"/>
+        <pin num="25" name="A6" type="bidirectional"/>
+        <pin num="26" name="A7" type="bidirectional"/>
+        <pin num="27" name="+5V" type="power_out"/>
+        <pin num="28" name="~{RESET}" type="input"/>
+        <pin num="29" name="GND" type="power_in"/>
+        <pin num="30" name="VIN" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mechanical" part="MountingHole">
+      <footprints>
+        <fp>MountingHole*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">H</field>
+        <field name="Value">MountingHole</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+    </libpart>
+    <libpart lib="OLED" part="MSP096x">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">MSP096x</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="CS" name="CS" type="input"/>
+        <pin num="DC" name="DC" type="input"/>
+        <pin num="DI" name="DI" type="input"/>
+        <pin num="DO" name="DO" type="output"/>
+        <pin num="GND" name="GND" type="power_in"/>
+        <pin num="RESET" name="RESET" type="input"/>
+        <pin num="VCC" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Switch" part="SW_SPDT">
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">SW_SPDT</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="2" name="B" type="passive"/>
+        <pin num="3" name="C" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Amplifier_Operational">
+      <uri>${KIPRJMOD}/bibliotheques_reconstruites/Amplifier_Operational.lib</uri>
+    </library>
+    <library logical="Connector">
+      <uri>${KIPRJMOD}/bibliotheques_reconstruites/Connector.lib</uri>
+    </library>
+    <library logical="Device">
+      <uri>${KIPRJMOD}/bibliotheques_reconstruites/Device.lib</uri>
+    </library>
+    <library logical="Device_Additional">
+      <uri>${KIPRJMOD}/bibliotheques_reconstruites/Device_Additional.lib</uri>
+    </library>
+    <library logical="Diode">
+      <uri>${KIPRJMOD}/bibliotheques_reconstruites/Diode.lib</uri>
+    </library>
+    <library logical="Eurorack_Synth">
+      <uri>${KIPRJMOD}/bibliotheques_reconstruites/Eurorack_Synth.lib</uri>
+    </library>
+    <library logical="MCU_Module">
+      <uri>${KIPRJMOD}/bibliotheques_reconstruites/MCU_Module.lib</uri>
+    </library>
+    <library logical="Mechanical">
+      <uri>${KIPRJMOD}/bibliotheques_reconstruites/Mechanical.lib</uri>
+    </library>
+    <library logical="OLED">
+      <uri>${KIPRJMOD}/bibliotheques_reconstruites/OLED.lib</uri>
+    </library>
+    <library logical="Switch">
+      <uri>${KIPRJMOD}/bibliotheques_reconstruites/Switch.lib</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="+5V" class="Default">
+      <node ref="A1" pin="27" pinfunction="+5V_27" pintype="power_out"/>
+      <node ref="D2" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D3" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="DISP1" pin="VCC" pinfunction="VCC_VCC" pintype="power_in"/>
+      <node ref="U1" pin="8" pinfunction="V+_8" pintype="power_in"/>
+    </net>
+    <net code="2" name="+12V" class="Default">
+      <node ref="A1" pin="30" pinfunction="VIN_30" pintype="power_in"/>
+      <node ref="C1" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
+    </net>
+    <net code="3" name="+12VA" class="Default">
+      <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J1" pin="+12V" pinfunction="+12V_+12V" pintype="power_out"/>
+    </net>
+    <net code="4" name="-12VA" class="Default">
+      <node ref="J1" pin="-12V" pinfunction="-12V_-12V" pintype="power_out"/>
+    </net>
+    <net code="5" name="CS" class="Default">
+      <node ref="A1" pin="15" pinfunction="D12_15" pintype="bidirectional"/>
+      <node ref="DISP1" pin="CS" pinfunction="CS_CS" pintype="input"/>
+    </net>
+    <net code="6" name="DC" class="Default">
+      <node ref="A1" pin="14" pinfunction="D11_14" pintype="bidirectional"/>
+      <node ref="DISP1" pin="DC" pinfunction="DC_DC" pintype="input"/>
+    </net>
+    <net code="7" name="DI" class="Default">
+      <node ref="A1" pin="12" pinfunction="D9_12" pintype="bidirectional"/>
+      <node ref="DISP1" pin="DI" pinfunction="DI_DI" pintype="input"/>
+    </net>
+    <net code="8" name="DO" class="Default">
+      <node ref="A1" pin="13" pinfunction="D10_13" pintype="bidirectional"/>
+      <node ref="DISP1" pin="DO" pinfunction="DO_DO" pintype="output"/>
+    </net>
+    <net code="9" name="ENC_A" class="Default">
+      <node ref="A1" pin="5" pinfunction="D2_5" pintype="bidirectional"/>
+      <node ref="C7" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="SW2" pin="A" pinfunction="A_A" pintype="passive"/>
+    </net>
+    <net code="10" name="ENC_B" class="Default">
+      <node ref="A1" pin="7" pinfunction="D4_7" pintype="bidirectional"/>
+      <node ref="C8" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="SW2" pin="B" pinfunction="B_B" pintype="passive"/>
+    </net>
+    <net code="11" name="ENC_SW" class="Default">
+      <node ref="A1" pin="8" pinfunction="D5_8" pintype="bidirectional"/>
+      <node ref="SW2" pin="S1" pinfunction="S1_S1" pintype="passive"/>
+    </net>
+    <net code="12" name="Fast_PWM" class="Default">
+      <node ref="A1" pin="6" pinfunction="D3_6" pintype="bidirectional"/>
+      <node ref="R1" pin="2" pinfunction="~_2" pintype="passive"/>
+    </net>
+    <net code="13" name="GND" class="Default">
+      <node ref="A1" pin="29" pinfunction="GND_29" pintype="power_in"/>
+      <node ref="A1" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="C1" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C2" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C6" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C7" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C8" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="D2" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D3" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="DISP1" pin="GND" pinfunction="GND_GND" pintype="power_in"/>
+      <node ref="J1" pin="GND" pinfunction="GND_GND" pintype="power_out"/>
+      <node ref="J2" pin="S" pinfunction="~_S" pintype="passive"/>
+      <node ref="J2" pin="TN" pinfunction="~_TN" pintype="passive"/>
+      <node ref="J3" pin="S" pinfunction="~_S" pintype="passive"/>
+      <node ref="J3" pin="TN" pinfunction="~_TN" pintype="passive"/>
+      <node ref="J4" pin="S" pinfunction="~_S" pintype="passive"/>
+      <node ref="R3" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="SW2" pin="C" pinfunction="C_C" pintype="passive"/>
+      <node ref="SW2" pin="S2" pinfunction="S2_S2" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="V-_4" pintype="power_in"/>
+    </net>
+    <net code="14" name="In" class="Default">
+      <node ref="A1" pin="19" pinfunction="A0_19" pintype="bidirectional"/>
+      <node ref="C5" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="C6" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R8" pin="1" pinfunction="~_1" pintype="passive"/>
+    </net>
+    <net code="15" name="LPF_Enable" class="Default">
+      <node ref="A1" pin="9" pinfunction="D6_9" pintype="bidirectional"/>
+      <node ref="C4" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C5" pin="2" pinfunction="~_2" pintype="passive"/>
+    </net>
+    <net code="16" name="Net-(C4-~-Pad1)" class="Default">
+      <node ref="C4" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R7" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R8" pin="2" pinfunction="~_2" pintype="passive"/>
+    </net>
+    <net code="17" name="Net-(J2-~-PadT)" class="Default">
+      <node ref="J2" pin="T" pinfunction="~_T" pintype="passive"/>
+      <node ref="R2" pin="2" pinfunction="~_2" pintype="passive"/>
+    </net>
+    <net code="18" name="Net-(SW1-A)" class="Default">
+      <node ref="C3" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R5" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="SW1" pin="1" pinfunction="A_1" pintype="passive"/>
+    </net>
+    <net code="19" name="Net-(SW1-B)" class="Default">
+      <node ref="J3" pin="T" pinfunction="~_T" pintype="passive"/>
+      <node ref="J4" pin="T" pinfunction="~_T" pintype="passive"/>
+      <node ref="SW1" pin="2" pinfunction="B_2" pintype="passive"/>
+    </net>
+    <net code="20" name="Net-(SW1-C)" class="Default">
+      <node ref="C3" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="SW1" pin="3" pinfunction="C_3" pintype="passive"/>
+    </net>
+    <net code="21" name="Net-(U1A-+)" class="Default">
+      <node ref="C2" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R1" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="+_3" pintype="input"/>
+    </net>
+    <net code="22" name="Net-(U1B-+)" class="Default">
+      <node ref="D3" pin="3" pinfunction="K_3" pintype="passive"/>
+      <node ref="R4" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="R5" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="+_5" pintype="input"/>
+    </net>
+    <net code="23" name="Net-(U1B--)" class="Default">
+      <node ref="P1" pin="W" pinfunction="W_W" pintype="passive"/>
+      <node ref="R6" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="-_6" pintype="input"/>
+    </net>
+    <net code="24" name="Net-(U1B-~)" class="Default">
+      <node ref="P1" pin="CW" pinfunction="CW_CW" pintype="passive"/>
+      <node ref="R7" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="~_7" pintype="output"/>
+    </net>
+    <net code="25" name="Offset" class="Default">
+      <node ref="R4" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R6" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="~_1" pintype="output"/>
+      <node ref="U1" pin="2" pinfunction="-_2" pintype="input"/>
+    </net>
+    <net code="26" name="RST" class="Default">
+      <node ref="A1" pin="16" pinfunction="D13_16" pintype="bidirectional"/>
+      <node ref="DISP1" pin="RESET" pinfunction="RESET_RESET" pintype="input"/>
+    </net>
+    <net code="27" name="TriggerIn" class="Default">
+      <node ref="A1" pin="10" pinfunction="D7_10" pintype="bidirectional"/>
+      <node ref="D2" pin="3" pinfunction="K_3" pintype="passive"/>
+      <node ref="R2" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R3" pin="2" pinfunction="~_2" pintype="passive"/>
+    </net>
+    <net code="28" name="unconnected-(A1-3V3-Pad17)" class="Default">
+      <node ref="A1" pin="17" pinfunction="3V3_17" pintype="power_out"/>
+    </net>
+    <net code="29" name="unconnected-(A1-A1-Pad20)" class="Default">
+      <node ref="A1" pin="20" pinfunction="A1_20" pintype="bidirectional"/>
+    </net>
+    <net code="30" name="unconnected-(A1-A2-Pad21)" class="Default">
+      <node ref="A1" pin="21" pinfunction="A2_21" pintype="bidirectional"/>
+    </net>
+    <net code="31" name="unconnected-(A1-A3-Pad22)" class="Default">
+      <node ref="A1" pin="22" pinfunction="A3_22" pintype="bidirectional"/>
+    </net>
+    <net code="32" name="unconnected-(A1-A4-Pad23)" class="Default">
+      <node ref="A1" pin="23" pinfunction="A4_23" pintype="bidirectional"/>
+    </net>
+    <net code="33" name="unconnected-(A1-A5-Pad24)" class="Default">
+      <node ref="A1" pin="24" pinfunction="A5_24" pintype="bidirectional"/>
+    </net>
+    <net code="34" name="unconnected-(A1-A6-Pad25)" class="Default">
+      <node ref="A1" pin="25" pinfunction="A6_25" pintype="bidirectional"/>
+    </net>
+    <net code="35" name="unconnected-(A1-A7-Pad26)" class="Default">
+      <node ref="A1" pin="26" pinfunction="A7_26" pintype="bidirectional"/>
+    </net>
+    <net code="36" name="unconnected-(A1-AREF-Pad18)" class="Default">
+      <node ref="A1" pin="18" pinfunction="AREF_18" pintype="input"/>
+    </net>
+    <net code="37" name="unconnected-(A1-D0/RX-Pad2)" class="Default">
+      <node ref="A1" pin="2" pinfunction="D0/RX_2" pintype="bidirectional"/>
+    </net>
+    <net code="38" name="unconnected-(A1-D1/TX-Pad1)" class="Default">
+      <node ref="A1" pin="1" pinfunction="D1/TX_1" pintype="bidirectional"/>
+    </net>
+    <net code="39" name="unconnected-(A1-D8-Pad11)" class="Default">
+      <node ref="A1" pin="11" pinfunction="D8_11" pintype="bidirectional"/>
+    </net>
+    <net code="40" name="unconnected-(A1-~{RESET}-Pad3)" class="Default">
+      <node ref="A1" pin="3" pinfunction="~{RESET}_3" pintype="input"/>
+    </net>
+    <net code="41" name="unconnected-(A1-~{RESET}-Pad28)" class="Default">
+      <node ref="A1" pin="28" pinfunction="~{RESET}_28" pintype="input"/>
+    </net>
+    <net code="42" name="unconnected-(P1-PadCCW)" class="Default">
+      <node ref="P1" pin="CCW" pinfunction="CCW_CCW" pintype="passive"/>
+    </net>
+  </nets>
+</export>

@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>G:\github_root\nicosynth\travail\RECETTE_P00_V4\LINE\original\NS03_LINE.kicad_sch</source>
+    <date>2026-12-13T16:06:42</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>NS03 - Attenuateur stereo de sortie ligne</title>
+        <company>NicoSynth</company>
+        <rev>R01 - prototype non libere</rev>
+        <date/>
+        <source>NS03_LINE.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="J1">
+      <value>IN 1</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NicoSynth" part="Jack_TS_Header" description="NicoSynth local symbol; see README"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="NS03_LINE.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>517d712b-8992-48a7-a193-0835fc74e109</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>LINE 1</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NicoSynth" part="Jack_TS_Header" description="NicoSynth local symbol; see README"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="NS03_LINE.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a5dbd5e6-d50d-4bd7-bd55-e91485f3c94d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>IN 2</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NicoSynth" part="Jack_TS_Header" description="NicoSynth local symbol; see README"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="NS03_LINE.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>63bda593-d9c8-4dfe-9d26-c3372afd32a5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>LINE 2</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NicoSynth" part="Jack_TS_Header" description="NicoSynth local symbol; see README"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="NS03_LINE.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>392e6989-76de-42ba-878b-6fe75e49669d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>10k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NicoSynth" part="Resistor" description="NicoSynth local symbol; see README"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="NS03_LINE.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3e217ea3-a3b0-4096-844a-351bc38ede90</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>1k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NicoSynth" part="Resistor" description="NicoSynth local symbol; see README"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="NS03_LINE.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>17adc5e6-d922-4298-afa5-b2aec2005f6d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>10k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NicoSynth" part="Resistor" description="NicoSynth local symbol; see README"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="NS03_LINE.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>57476743-90f9-4a7c-8e54-74ec5393e5a8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>1k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="NicoSynth" part="Resistor" description="NicoSynth local symbol; see README"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="NS03_LINE.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7c961c8c-3ea8-4693-a617-f61b3174f27b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="NicoSynth" part="Jack_TS_Header">
+      <description>NicoSynth local symbol; see README</description>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Jack_TS_Header</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description">NicoSynth local symbol; see README</field>
+      </fields>
+      <pins>
+        <pin num="1" name="TIP" type="passive"/>
+        <pin num="2" name="SLEEVE" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="NicoSynth" part="Resistor">
+      <description>NicoSynth local symbol; see README</description>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">Resistor</field>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description">NicoSynth local symbol; see README</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="NicoSynth">
+      <uri>${KIPRJMOD}/NicoSynth.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/GND" class="Default">
+      <node ref="J1" pin="2" pinfunction="SLEEVE_2" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="SLEEVE_2" pintype="passive"/>
+      <node ref="J3" pin="2" pinfunction="SLEEVE_2" pintype="passive"/>
+      <node ref="J4" pin="2" pinfunction="SLEEVE_2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+    </net>
+    <net code="2" name="/IN1" class="Default">
+      <node ref="J1" pin="1" pinfunction="TIP_1" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+    </net>
+    <net code="3" name="/IN2" class="Default">
+      <node ref="J3" pin="1" pinfunction="TIP_1" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+    </net>
+    <net code="4" name="/LINE1" class="Default">
+      <node ref="J2" pin="1" pinfunction="TIP_1" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+    </net>
+    <net code="5" name="/LINE2" class="Default">
+      <node ref="J4" pin="1" pinfunction="TIP_1" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+    </net>
+  </nets>
+</export>

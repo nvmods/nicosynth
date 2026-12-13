@@ -16,3 +16,7 @@ Thumbs.db
 /eurorack/R02/panel_R03/audit_sources*/
 /eurorack/R02/power_R03/build*/
 /eurorack/R02/power_R03/audit*/
+
+# Historiques et fichiers temporaires CAO
+.history/
+*.tmp
