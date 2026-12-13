@@ -38,8 +38,14 @@ class PowerTests(unittest.TestCase):
                 sch=p.write_schematic(folder,d).read_text(encoding="utf-8")
                 # Structural sanity only, not a KiCad native parser.
                 self.assertEqual(sch.count("("),sch.count(")"))
-                expected_paper = "A1" if len(d["parts"]) > 16 else "A3"
+                expected_paper = "A2" if d["name"] == "NS_PSU90" else "A3"
                 self.assertIn(f'(paper "{expected_paper}")', sch)
+                self.assertGreater(sch.count("(wire "), len(d["parts"]))
+                if d["name"] == "NS_PSU90":
+                    for text in ("Entree DC et protection", "Inverseur -15,5 V", "Regulation lineaire +12 V", "Filtre LC amorti"):
+                        self.assertIn(text, sch)
+                    self.assertIn("(junction ", sch)
+                    self.assertIn("(polyline ", sch)
                 self.assertEqual(sch.count("(no_connect "),sum(v is None for c in d["parts"] for v in c["nets"].values()))
                 self.assertTrue((folder/"NicoPower.pretty/FuseHolder_5x20_P22.5.kicad_mod").is_file())
                 self.assertIn("${KIPRJMOD}",(folder/"fp-lib-table").read_text())
