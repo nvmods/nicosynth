@@ -183,7 +183,8 @@ def write_schematic(folder,d):
                 lx=round(xx-5.08,4)
                 placed.append(f'(wire (pts (xy {lx} {yy}) (xy {xx} {yy})) (stroke (width 0) (type default)) (uuid {uid()}))')
                 placed.append(f'(label {q(net)} (at {lx} {yy} 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid {uid()}))')
-    sch=f'(kicad_sch (version 20231120) (generator eeschema) (uuid {root}) (paper "{'A1' if len(d['parts'])>16 else 'A3'}") (title_block (title "{name} - NON QUALIFIE"))\n(lib_symbols\n'+"\n".join(libs)+")\n"+"\n".join(placed)+'\n(sheet_instances (path "/" (page "1"))))\n'
+    paper = "A1" if len(d["parts"]) > 16 else "A3"
+    sch=f'(kicad_sch (version 20231120) (generator eeschema) (uuid {root}) (paper "{paper}") (title_block (title "{name} - NON QUALIFIE"))\n(lib_symbols\n'+"\n".join(libs)+")\n"+"\n".join(placed)+'\n(sheet_instances (path "/" (page "1"))))\n'
     path=folder/(name+".kicad_sch");path.write_text(sch,encoding="utf-8")
     # Keep a project-local symbol library for editing; embedded definitions have qualified names.
     libtext='(kicad_symbol_lib (version 20231120) (generator kicad_symbol_editor)\n'+"\n".join(x.replace('"NicoPower:Part_','"Part_',1) for x in libs)+")\n"
