@@ -18,6 +18,7 @@ def main():
     ap.add_argument("--out",type=Path,default=HERE/"build_p03")
     a=ap.parse_args();src=a.build.resolve();out=a.out.resolve()
     data=json.loads((src/"rapport_power.json").read_text(encoding="utf-8"))
+    if data.get("revision")!="HYBRID_V2": raise RuntimeError("Regenerate the hybrid power project; obsolete Traco build rejected")
     by_name={r["name"]:r for r in data["boards"]}
     names=("NS_PSU90","NS_BUS12")
     # Do not silently panelize missing or non-parity schematics.
@@ -25,6 +26,10 @@ def main():
         r=by_name[name]
         if not r.get("pcb_generated") or not r.get("pcb_pad_parity") or not r.get("schematic_parity"):
             raise RuntimeError("Missing or non-parity design: "+name)
+    if by_name["NS_PSU90"].get("routing_status")!="ROUTED_REVIEWED":
+        raise RuntimeError("Hybrid PSU routing not reviewed; P03 blocked. Complete source routing and qualification first.")
+    if any(by_name[n].get("drc_exit")!=0 or by_name[n].get("erc_exit")!=0 for n in names):
+        raise RuntimeError("Source DRC/ERC must pass before P03 generation")
     out.mkdir(parents=True,exist_ok=False)
     g.native_init();p=g.p
     items=[]
