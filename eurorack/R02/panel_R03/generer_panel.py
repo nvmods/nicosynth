@@ -281,7 +281,7 @@ def footprint_root():
     raise RuntimeError("Set KICAD9_FOOTPRINT_DIR to the standard KiCad footprint directory")
 
 def make_line(path):
-    """New passive dual line attenuator, wired according to R01 NS03_LINE/NETS.csv.
+    """New passive dual line attenuator, wired according to R02/modules/NS03_LINE/NETS.csv.
     10k series and 1k shunt, 1x2 headers to external TS jacks. No headphone driver.
     Candidate only: check schematic parity and bench-test before release.
     """

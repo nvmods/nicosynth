@@ -1,43 +1,30 @@
-# NicoSynth / PATCHCORE — RC4.2 MIDI
+# NicoSynth — Eurorack
 
-Synthétiseur pseudo-analogique modulaire : conception électronique RC4 (13 modèles de PCB, 49 cartes pour la machine), firmware ESP32-S3, looper RP2350 et jumeau numérique RC4.2 jouable au clavier MIDI. Le matériel reste **candidat NON LIBÉRÉ POUR FABRICATION**.
+**Point d'entrée unique du projet actuel.** Synthétiseur modulaire compatible Eurorack, piloté par clavier MIDI via MIDI-to-CV externe. Les fichiers restent des **candidats NON QUALIFIÉS / NON LIBÉRÉS POUR FABRICATION**.
 
-## Jouer dès maintenant
+## Où travailler ?
 
-Python 3 et Chrome ou Edge. Brancher le clavier USB, lancer `LANCER_JUMEAU_WINDOWS.bat` (Windows), `bash LANCER_JUMEAU_MAC.command` (macOS) ou `sh lancer_jumeau_linux.sh` (Linux). Puis CONNECTER MIDI et charger un preset clavier. Le jumeau est local et ne nécessite aucun compte.
-
-- [Guide de démarrage MIDI](DEMARRAGE.md)
-- [Documentation et sources du jumeau](jumeau_numerique/README.md)
-- [Audit de fidélité RC4.1](docs/AUDIT_JUMEAU_RC4_1.md)
-
-Le mode DSP RC4 est la référence théorique ; le profil expressif anticipe des fonctionnalités non implémentées sur l'ESP32. Le clavier physique, le navigateur, le filtre SSI2164 et le looper réel restent à qualifier. Les fichiers web à la racine sont des miroirs pour les anciennes URL ; modifier `jumeau_numerique/` en priorité.
-
-## Projet électronique
-
-| Dossier | Contenu |
+| Besoin | Dossier / fichier à utiliser |
 |---|---|
-| `kicad/` | 13 designs actifs, schémas, routages candidats et bibliothèques |
-| `firmware/` | Firmware de production ESP32-S3, RC4 |
-| `looper_rp2350/` | Firmware looper |
-| `sunton_analyzer/` | Analyseur écran Sunton |
-| `bom/`, `docs/`, `csv/` | Nomenclatures, affectations et câblage |
-| `faces_avant/` | Références fonctionnelles de façade, pas gabarits définitifs |
-| `generateurs/`, `tests/`, `rapports/` | Génération et contrôles |
-| `PATCHCORE_BANC_RC4/` | Banc minimal de 15 PCB, firmware et profils spécifiques |
-| `PATCHCORE_RC4_PANELS/` | Panneaux 2 couches et 4 couches, attaches, contrôles et export |
-| `archive_rc3/`, `legacy_*`, `kicad_legacy_*` | Historique, non fabricable |
+| Démarrer, générer les panneaux, retrouver les résultats | [DEMARRAGE.md](DEMARRAGE.md) |
+| Sources électroniques du catalogue | [eurorack/R02/modules/](eurorack/R02/modules/) |
+| Panneaux P00/P01/P02 et schémas regroupés | [eurorack/R02/panel_R03/](eurorack/R02/panel_R03/) |
+| Alimentation hybride et bus NS-BUS12, futur P03 | [eurorack/R02/power_R03/](eurorack/R02/power_R03/) |
+| Import DipTrace puis export EAGLE 7.7 | [eurorack/R02/CONVERSION_DIPTRACE.md](eurorack/R02/CONVERSION_DIPTRACE.md) |
+| Documentation et état de qualification | [eurorack/R02/README.md](eurorack/R02/README.md) |
+| Archives et ressources tierces | [eurorack/references/](eurorack/references/) |
 
-- [Conception et réserves RC4](docs/README_CONCEPTION_RC4.md)
-- [Banc de qualification](PATCHCORE_BANC_RC4/README.md)
-- [Panneaux pour devis](PATCHCORE_RC4_PANELS/README.md)
+Les résultats locaux (panneaux, schémas, audits, conversions) doivent aller dans `travail/`, ignoré par Git. Ce ne sont pas des sources de conception. Les fichiers `build_*` antérieurs ne sont pas automatiquement supprimés.
 
-## Tests du jumeau (Node.js, g++, bash)
+## Commande prévue (après qualification)
 
-```sh
-node jumeau_numerique/test_dsp_node.js
-node jumeau_numerique/tests_host/keyboard.js
-node jumeau_numerique/tests_host/check_contract.js
-node jumeau_numerique/tests_host/compare.js
-```
+- P00 STOCK : 13 PCB distincts / 12 modules, 5 panneaux = 65 PCB.
+- P03 POWER : PSU hybride + busboard, 5 panneaux = 10 PCB ; **bloqué : routage PSU non terminé**.
+- P01 ESSENTIELS (9 PCB) et P02 SPÉCIALISÉS (4 PCB) : alternatives de réassort de P00, pas des achats obligatoires.
+- Façades mécaniques séparées ; les deux cartes de l'ADSR restent ensemble. Alimentation portable 19–20 V / 90 W et MIDI-to-CV externes.
 
-Les tests hôte ne sont ni une compilation cible, ni une validation électrique. Aucun Gerber libéré : ERC/DRC natifs KiCad, vérification des empreintes, zones de cuivre, mécanique et essais physiques restent nécessaires. Le firmware embarqué est RC4, non RC4.2 MIDI. Les deux panneaux doivent être régénérés si les PCB sources changent.
+## Historique conservé
+
+Le projet PatchCore RC4/RC5, son jumeau numérique et l'import massif R01 ne sont plus les sources actives de la conception Eurorack. Tous les fichiers d'avant le nettoyage sont conservés sans modification dans [archive/pre-nettoyage-2026-12-13](https://github.com/nvmods/nicosynth/tree/archive/pre-nettoyage-2026-12-13), commit `6edb46836024080b99023d4c755ea964812ea24d`. Aucun historique Git réécrit. [Documentation PatchCore et jumeau MIDI](https://github.com/nvmods/nicosynth/tree/archive/pre-nettoyage-2026-12-13/README.md). Le jumeau RC4 n'est pas un modèle validé du matériel Eurorack actuel.
+
+R01/NS03_LINE, encore utilisé, a été déplacé intact dans le catalogue actif R02. Les inventaires de provenance R01 sont conservés dans R02 ; les archives tierces complètes restent accessibles dans la branche archive avec leurs licences.

@@ -1,5 +1,7 @@
 # NicoSynth — R03 : stock modulaire, commandes de cinq panneaux
 
+> **Point de départ actuel : [DEMARRAGE.md](../../../DEMARRAGE.md).** Sorties à placer dans `travail/` à la racine. [Conversion DipTrace/EAGLE](../CONVERSION_DIPTRACE.md). Les sections historiques ci-dessous ne décrivent pas la commande actuelle.
+
 **Nouvelle stratégie : cinq exemplaires du panneau choisi par commande.** Le panneau par défaut P00 contient une seule occurrence de chaque modèle électronique distinct, soit 13 PCB pour 12 modules. L'ADSR comprend obligatoirement ses deux PCB avant/arrière. Les façades mécaniques sont exclues.
 
 | Module | P00 stock | P01 essentiels | P02 spécialisés | Stock P00 (5 panneaux) |
