@@ -80,9 +80,12 @@ Sans pcbnew, générer schémas et tables uniquement :
 python power_design.py --design-only --out build_hybrid_schemas
 ```
 
-Le code retour 2 est attendu (non qualifié). Les schémas représentent les
-composants et leurs connexions par labels, générés de la même table que
-les pads; ce ne sont pas des simulations. Les rapports permettent de
+Le code retour 2 est attendu (non qualifié). Les schémas sont organisés en sept étages fonctionnels (A2 pour le PSU,
+A3 pour le bus), avec symboles usuels, fils orthogonaux, jonctions et labels
+pour les rails distribués. Les broches viennent de la même table que les
+pads. Un audit géométrique des connexions précède l'export KiCad, puis la
+netlist native doit confirmer la parité électrique. Ce ne sont pas des
+simulations. Les rapports permettent de
 comparer l'inventaire des nets. Le bus est un routage candidat; le PSU
 n'a pas de pistes et son statut UNROUTED est explicite.
 
