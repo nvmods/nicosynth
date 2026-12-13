@@ -114,8 +114,8 @@ def write_schematic(folder,d):
         pins=sorted(c["nets"],key=int); top=(len(pins)-1)*1.27
         fields=(f'(property "Reference" {q(c["ref"].rstrip("0123456789"))} (at 0 {top+5.08} 0) {effects}) '
                 f'(property "Value" {q(c["value"])} (at 0 {-top-5.08} 0) {effects}) '
-                f'(property "Footprint" {q(c["fp"])} (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))')
-        body=[f'(symbol {q(libid)} (pin_names (offset 0.508)) (in_bom yes) (on_board yes) {fields}',
+                f'(property "Footprint" {q(c["fp"])} (at 0 0 0) (effects (font (size 1.27 1.27)) hide))')
+        body=[f'(symbol {q(libid)} (pin_names (offset 0.508)) (exclude_from_sim no) (in_bom yes) (on_board yes) {fields}',
           f'(symbol "{sym}_0_1" (rectangle (start -5.08 {top+2.54}) (end 10.16 {-top-2.54}) (stroke (width 0.254) (type default)) (fill (type background))))',
           f'(symbol "{sym}_1_1"']
         for j,n in enumerate(pins):
@@ -128,20 +128,20 @@ def write_schematic(folder,d):
         sid=uid()
         fields=(f'(property "Reference" {q(c["ref"])} (at {x} {y-top-5.08} 0) {effects}) '
                 f'(property "Value" {q(c["value"])} (at {x} {y+top+5.08} 0) {effects}) '
-                f'(property "Footprint" {q(c["fp"])} (at {x} {y} 0) (effects (font (size 1.27 1.27)) (hide yes)))')
-        placed.append(f'(symbol (lib_id {q(libid)}) (at {x} {y} 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "{sid}") {fields} '+
-                      " ".join(f'(pin {q(n)} (uuid "{uid()}"))' for n in pins)+
+                f'(property "Footprint" {q(c["fp"])} (at {x} {y} 0) (effects (font (size 1.27 1.27)) hide))')
+        placed.append(f'(symbol (lib_id {q(libid)}) (at {x} {y} 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid {sid}) {fields} '+
+                      " ".join(f'(pin {q(n)} (uuid {uid()}))' for n in pins)+
                       f' (instances (project {q(name)} (path "/{root}" (reference {q(c["ref"])}) (unit 1)))))')
         for j,n in enumerate(pins):
             yy=round(y-top+j*2.54,4); xx=round(x-10.16,4)
             net=c["nets"][n]
             if net is None:
-                placed.append(f'(no_connect (at {xx} {yy}) (uuid "{uid()}"))')
+                placed.append(f'(no_connect (at {xx} {yy}) (uuid {uid()}))')
             else:
                 lx=round(xx-5.08,4)
-                placed.append(f'(wire (pts (xy {lx} {yy}) (xy {xx} {yy})) (stroke (width 0) (type default)) (uuid "{uid()}"))')
-                placed.append(f'(label {q(net)} (at {lx} {yy} 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "{uid()}"))')
-    sch=f'(kicad_sch (version 20250114) (generator "eeschema") (uuid "{root}") (paper "A3") (title_block (title "{name} - NON QUALIFIE"))\n(lib_symbols\n'+"\n".join(libs)+")\n"+"\n".join(placed)+'\n(sheet_instances (path "/" (page "1"))))\n'
+                placed.append(f'(wire (pts (xy {lx} {yy}) (xy {xx} {yy})) (stroke (width 0) (type default)) (uuid {uid()}))')
+                placed.append(f'(label {q(net)} (at {lx} {yy} 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid {uid()}))')
+    sch=f'(kicad_sch (version 20231120) (generator eeschema) (uuid {root}) (paper "A3") (title_block (title "{name} - NON QUALIFIE"))\n(lib_symbols\n'+"\n".join(libs)+")\n"+"\n".join(placed)+'\n(sheet_instances (path "/" (page "1"))))\n'
     path=folder/(name+".kicad_sch");path.write_text(sch,encoding="utf-8")
     # Keep a project-local symbol library for editing; embedded definitions have qualified names.
     libtext='(kicad_symbol_lib (version 20231120) (generator kicad_symbol_editor)\n'+"\n".join(x.replace('"NicoPower:Part_','"Part_',1) for x in libs)+")\n"
@@ -172,6 +172,7 @@ class Layout:
         directory=(self.folder if lib=="NicoPower" else self.root)/(lib+".pretty")
         f=p.FootprintLoad(str(directory),name)
         if f is None: raise RuntimeError("Missing footprint: "+c["fp"])
+        f.SetFPID(p.LIB_ID(lib,name))
         f.SetReference(c["ref"]);f.SetValue(c["value"])
         f.SetOrientationDegrees(c["angle"]);f.SetPosition(self.pt(c["at"]))
         self.b.Add(f)
@@ -219,14 +220,14 @@ class Layout:
 def route_psu(l):
     # Input branches leave the input edge; no routing across DC/DC body.
     xy=l.xy;t=l.track
-    t("VIN","F",2.4,xy("J1",1,(8,12)),(8,8),(130,8),xy("C1",1,(130,12)))
-    t("GND","B",2.4,xy("J1",2,(13.08,12)),(13.08,17),(132.5,17),xy("C1",2,(132.5,12)))
+    t("VIN","F",2.4,xy("J1",1,(8,12)),(8,8),(32.46,8),(79.46,8),(115,8),(130,8),xy("C1",1,(130,12)))
+    t("GND","B",2.4,xy("J1",2,(13.08,12)),(13.08,17),(37.54,17),(84.54,17),(117.54,17),(132.5,17),xy("C1",2,(132.5,12)))
     for ref,x in (("U1",35),("U2",82)):
         t("VIN","F",1.8,(x-2.54,8),xy(ref,1,(x-2.54,27.84)))
         t("GND","B",1.8,(x+2.54,17),xy(ref,2,(x+2.54,27.84)))
     t("VIN","F",1.2,(115,8),xy("U3",1,(115,30)))
     t("GND","B",1.2,(117.54,17),xy("U3",2,(117.54,30)),(117.54,64))
-    t("GND","B",2.4,(27.34,64),(125.16,64))
+    t("GND","B",2.4,*[(x,64) for x in (27.34,29.92,45.16,71.84,87.08,89.66,117.54,122.58,125.16)])
     t("GND","B",1.8,xy("U1",5,(45.16,48.16)),(45.16,64))
     t("GND","B",1.8,xy("U2",3,(71.84,48.16)),(71.84,64))
     # Positive output rails and the negative output are on the top copper.
