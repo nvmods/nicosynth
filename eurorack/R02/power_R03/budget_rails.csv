@@ -1,0 +1,14 @@
+Module;Quantite_initiale;Courant_12V_mA_par_module;Courant_m12V_mA_par_module;Courant_5V_mA_par_module;Source_ou_mesure
+VCO AS3340;2;;;;
+VCF Vactrol;1;;;;
+ADSR AS3310 (ensemble avant/arriere);2;;;;
+VCA AS3360;1;;;;
+Mixer;1;;;;
+LFO;1;;;;
+Multiple actif;1;;;;
+Attenuateur;2;;;;
+Baby8;1;;;;
+Oscilloscope;1;;;;
+Ringfolder;1;;;;
+Line Out passif;1;0;0;0;Passif
+MIDI-to-CV;1;;;;
