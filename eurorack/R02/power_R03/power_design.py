@@ -146,51 +146,7 @@ def write_tables(folder,d):
         for c in d["parts"]:
             for n,net in c["nets"].items(): w.writerow([c["ref"],n,net or "NC"])
 
-def write_schematic(folder,d):
-    """Native embedded symbols; pin labels are the same source as PCB pad nets."""
-    root=uid(); name=d["name"]; libs=[]; placed=[]
-    effects='(effects (font (size 1.27 1.27)))'
-    for k,c in enumerate(d["parts"]):
-        sym="Part_"+c["ref"]; libid="NicoPower:"+sym
-        pins=sorted(c["nets"],key=int); top=(len(pins)-1)*1.27
-        fields=(f'(property "Reference" {q(c["ref"].rstrip("0123456789"))} (at 0 {top+5.08} 0) {effects}) '
-                f'(property "Value" {q(c["value"])} (at 0 {-top-5.08} 0) {effects}) '
-                f'(property "Footprint" {q(c["fp"])} (at 0 0 0) (effects (font (size 1.27 1.27)) hide))')
-        body=[f'(symbol {q(libid)} (pin_names (offset 0.508)) (exclude_from_sim no) (in_bom yes) (on_board yes) {fields}',
-          f'(symbol "{sym}_0_1" (rectangle (start -5.08 {top+2.54}) (end 10.16 {-top-2.54}) (stroke (width 0.254) (type default)) (fill (type background))))',
-          f'(symbol "{sym}_1_1"']
-        for j,n in enumerate(pins):
-            y=round(top-j*2.54,4)
-            pn=c["names"].get(n,n)
-            body.append(f'(pin passive line (at -10.16 {y} 0) (length 5.08) (name {q(pn)} {effects}) (number {q(n)} {effects}))')
-        body+=[')',')'];libs.append("\n".join(body))
-        # A3: four columns x four rows with space for 16-pin symbols.
-        cols=8 if len(d["parts"])>16 else 4
-        x=45.72+(k%cols)*96.52; y=38.1+(k//cols)*66.04
-        sid=uid()
-        fields=(f'(property "Reference" {q(c["ref"])} (at {x} {y-top-5.08} 0) {effects}) '
-                f'(property "Value" {q(c["value"])} (at {x} {y+top+5.08} 0) {effects}) '
-                f'(property "Footprint" {q(c["fp"])} (at {x} {y} 0) (effects (font (size 1.27 1.27)) hide))')
-        placed.append(f'(symbol (lib_id {q(libid)}) (at {x} {y} 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid {sid}) {fields} '+
-                      " ".join(f'(pin {q(n)} (uuid {uid()}))' for n in pins)+
-                      f' (instances (project {q(name)} (path "/{root}" (reference {q(c["ref"])}) (unit 1)))))')
-        for j,n in enumerate(pins):
-            yy=round(y-top+j*2.54,4); xx=round(x-10.16,4)
-            net=c["nets"][n]
-            if net is None:
-                placed.append(f'(no_connect (at {xx} {yy}) (uuid {uid()}))')
-            else:
-                lx=round(xx-5.08,4)
-                placed.append(f'(wire (pts (xy {lx} {yy}) (xy {xx} {yy})) (stroke (width 0) (type default)) (uuid {uid()}))')
-                placed.append(f'(label {q(net)} (at {lx} {yy} 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid {uid()}))')
-    paper = "A1" if len(d["parts"]) > 16 else "A3"
-    sch=f'(kicad_sch (version 20231120) (generator eeschema) (uuid {root}) (paper "{paper}") (title_block (title "{name} - NON QUALIFIE"))\n(lib_symbols\n'+"\n".join(libs)+")\n"+"\n".join(placed)+'\n(sheet_instances (path "/" (page "1"))))\n'
-    path=folder/(name+".kicad_sch");path.write_text(sch,encoding="utf-8")
-    # Keep a project-local symbol library for editing; embedded definitions have qualified names.
-    libtext='(kicad_symbol_lib (version 20231120) (generator kicad_symbol_editor)\n'+"\n".join(x.replace('"NicoPower:Part_','"Part_',1) for x in libs)+")\n"
-    (folder/"NicoPower.kicad_sym").write_text(libtext,encoding="utf-8")
-    (folder/"sym-lib-table").write_text('(sym_lib_table (version 7) (lib (name "NicoPower")(type "KiCad")(uri "${KIPRJMOD}/NicoPower.kicad_sym")(options "")(descr "NicoSynth power candidates")))\n',encoding="utf-8")
-    return path
+from power_schematic import write_schematic
 
 class Layout:
     def __init__(self,d,folder):
