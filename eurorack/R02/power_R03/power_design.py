@@ -94,7 +94,7 @@ def write_custom_footprints(folder):
         (lib/(name+".kicad_mod")).write_text("\n".join(body)+"\n",encoding="utf-8")
     create("THL30_1in",THL_PADS,(-12.7,-12.7,12.7,12.7),1.4,2.4)
     create("TSR2_SIP3",TSR_PADS,(-4.5,-3.89,9.5,3.61),.9,1.8)
-    (folder/"fp-lib-table").write_text('(fp_lib_table (version 7) (lib (name "NicoPower")(type "KiCad")(uri "\${KIPRJMOD}/NicoPower.pretty")(options "")(descr "NicoSynth power candidates")))\n'.replace("\\$","$"),encoding="utf-8")
+    (folder/"fp-lib-table").write_text('(fp_lib_table (version 7) (lib (name "NicoPower")(type "KiCad")(uri "${KIPRJMOD}/NicoPower.pretty")(options "")(descr "NicoSynth power candidates")))\n',encoding="utf-8")
 
 def write_tables(folder,d):
     with (folder/"BOM.csv").open("w",encoding="utf-8-sig",newline="") as f:
@@ -124,7 +124,7 @@ def write_schematic(folder,d):
             body.append(f'(pin passive line (at -10.16 {y} 0) (length 5.08) (name {q(pn)} {effects}) (number {q(n)} {effects}))')
         body+=[')',')'];libs.append("\n".join(body))
         # A3: four columns x four rows with space for 16-pin symbols.
-        x=45+(k%4)*98; y=37+(k//4)*65
+        x=45.72+(k%4)*96.52; y=38.1+(k//4)*66.04
         sid=uid()
         fields=(f'(property "Reference" {q(c["ref"])} (at {x} {y-top-5.08} 0) {effects}) '
                 f'(property "Value" {q(c["value"])} (at {x} {y+top+5.08} 0) {effects}) '
@@ -146,7 +146,7 @@ def write_schematic(folder,d):
     # Keep a project-local symbol library for editing; embedded definitions have qualified names.
     libtext='(kicad_symbol_lib (version 20231120) (generator kicad_symbol_editor)\n'+"\n".join(x.replace('"NicoPower:Part_','"Part_',1) for x in libs)+")\n"
     (folder/"NicoPower.kicad_sym").write_text(libtext,encoding="utf-8")
-    (folder/"sym-lib-table").write_text('(sym_lib_table (version 7) (lib (name "NicoPower")(type "KiCad")(uri "\${KIPRJMOD}/NicoPower.kicad_sym")(options "")(descr "NicoSynth power candidates")))\n'.replace("\\$","$"),encoding="utf-8")
+    (folder/"sym-lib-table").write_text('(sym_lib_table (version 7) (lib (name "NicoPower")(type "KiCad")(uri "${KIPRJMOD}/NicoPower.kicad_sym")(options "")(descr "NicoSynth power candidates")))\n',encoding="utf-8")
     return path
 
 class Layout:
@@ -200,6 +200,20 @@ class Layout:
     def save(self):
         path=self.folder/(self.d["name"]+".kicad_pcb")
         if not self.p.SaveBoard(str(path),self.b): raise RuntimeError("SaveBoard failed")
+        # Reload and compare actual serialized pad/net membership.
+        check=self.p.LoadBoard(str(path))
+        if check is None: raise RuntimeError("Reload failed")
+        actual=defaultdict(set)
+        refs=set()
+        for fp in check.GetFootprints():
+            ref=fp.GetReference()
+            if ref.startswith("H"): continue
+            refs.add(ref)
+            for pad in fp.Pads():
+                if pad.GetNetCode()>0:
+                    actual[pad.GetNetname()].add((ref,pad.GetNumber()))
+        if refs!={c["ref"] for c in self.d["parts"]} or Counter(frozenset(v) for v in actual.values())!=net_groups(self.d):
+            raise RuntimeError("Serialized PCB net membership differs")
         return path
 
 def route_psu(l):
@@ -299,7 +313,7 @@ def main():
             # Import existing panel utility from adjacent project directory.
             sys.path.insert(0,str(HERE.parent/"panel_R03"))
             layout=Layout(d,folder);router(layout);pcb=layout.save()
-            item["pcb_generated"]=True;write()
+            item["pcb_generated"]=True;item["pcb_pad_parity"]=True;write()
         if cli:
             xml=folder/"NETLIST.xml"
             rc=run(cli,["sch","export","netlist","--format","kicadxml","-o",xml,sch],folder/"netlist.log")
