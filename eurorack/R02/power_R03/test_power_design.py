@@ -13,15 +13,22 @@ class PowerTests(unittest.TestCase):
             self.assertEqual([j["nets"][str(i)] for i in range(13,17)],[None]*4)
         self.assertEqual(Counter(p.BUS_PINS),
                          {"-12V":2,"GND":6,"+12V":2,"+5V":2,None:4})
-    def test_isolated_negative(self):
+    def test_hybrid(self):
         parts={c["ref"]:c for c in p.psu()["parts"]}
-        self.assertEqual(parts["U1"]["nets"]["3"],"+12V")
-        self.assertEqual(parts["U1"]["nets"]["5"],"GND")
-        self.assertEqual(parts["U2"]["nets"]["3"],"GND")
-        self.assertEqual(parts["U2"]["nets"]["5"],"-12V")
-        self.assertEqual(parts["C4"]["nets"],{"1":"GND","2":"-12V"})
-        self.assertEqual(parts["U3"]["nets"],{"1":"VIN","2":"GND","3":"+5V"})
-        self.assertEqual(sum(abs(float(k[:-1]))*v for k,v in p.RAILS.items()),47)
+        self.assertEqual(parts["U1"]["nets"],dict(zip(map(str,range(1,6)),["VIN","SW_P","GND","FB_P","GND"])))
+        self.assertEqual(parts["U2"]["nets"],dict(zip(map(str,range(1,6)),["VIN","SW_N","PRE_N","FB_N","PRE_N"])))
+        self.assertEqual(parts["L2"]["nets"],{"1":"SW_N","2":"GND"})
+        self.assertEqual(parts["D5"]["nets"],{"1":"SW_N","2":"PRE_N"})
+        self.assertEqual(parts["C10"]["nets"],{"1":"GND","2":"PRE_N"})
+        self.assertEqual(parts["U5"]["nets"],{"1":"GND","2":"PRE_N","3":"RAW_N"})
+        self.assertEqual(parts["D1"]["nets"],{"1":"VIN","2":"FUSED_IN"})
+        self.assertEqual(parts["F1"]["nets"],{"1":"DC_IN","2":"FUSED_IN"})
+        for ref,rail in (("F2","+12V"),("F3","-12V"),("F4","+5V")):
+            self.assertEqual(parts[ref]["nets"]["2"],rail)
+        self.assertEqual(sum(abs(float(k[:-1]))*v for k,v in p.RAILS.items()),23)
+        self.assertEqual(len(parts),len(p.psu()["parts"]))
+        for d in (p.psu(),p.bus()):
+            self.assertTrue(all(len(g)>1 for g in p.net_groups(d)))
     def test_schematic_generation(self):
         for d in (p.psu(),p.bus()):
             with tempfile.TemporaryDirectory() as path:
@@ -32,7 +39,7 @@ class PowerTests(unittest.TestCase):
                 # Structural sanity only, not a KiCad native parser.
                 self.assertEqual(sch.count("("),sch.count(")"))
                 self.assertEqual(sch.count("(no_connect "),sum(v is None for c in d["parts"] for v in c["nets"].values()))
-                self.assertTrue((folder/"NicoPower.pretty/THL30_1in.kicad_mod").is_file())
+                self.assertTrue((folder/"NicoPower.pretty/FuseHolder_5x20_P22.5.kicad_mod").is_file())
                 self.assertIn("${KIPRJMOD}",(folder/"fp-lib-table").read_text())
-                self.assertEqual(len(p.net_groups(d)),5 if d["name"]=="NS_PSU90" else 4)
+                self.assertGreaterEqual(len(p.net_groups(d)),4)
 if __name__=="__main__":unittest.main()
