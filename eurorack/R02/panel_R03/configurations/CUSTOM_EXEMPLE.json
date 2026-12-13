@@ -1,0 +1,8 @@
+{
+  "name": "REASSORT_VCO_ADSR",
+  "modules": {
+    "VCO": 1,
+    "ADSR": 1,
+    "ATTENUATEUR": 1
+  }
+}
