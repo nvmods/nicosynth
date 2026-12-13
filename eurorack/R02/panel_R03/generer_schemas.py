@@ -13,7 +13,7 @@ import sys
 import traceback
 import uuid
 import xml.etree.ElementTree as ET
-from generer_panel import ELECTRONIC_SOURCES, R02
+from generer_panel import PRESETS, panel_selection, order_inventory, R02
 
 HERE=Path(__file__).resolve().parent
 PROJECT="NicoSynth_R03_SCHEMA"
@@ -183,8 +183,8 @@ def isolate(n,ident,rootid,sheetid,index):
     n[:]=[x for x in n if not (isinstance(x,list) and x and x[0] in ("sheet_instances","symbol_instances"))]
     return n
 
-def sheet(ident,file,rootid,sheetid,index):
-    x=20+((index-1)%4)*65; y=25+((index-1)//4)*30
+def sheet(ident,file,rootid,sheetid,index,columns=4):
+    x=20+((index-1)%columns)*65; y=25+((index-1)//columns)*30
     return ["sheet",["at",str(x),str(y)],["size","55","17"],["fields_autoplaced"],
        ["stroke",["width","0"],["type","default"]],["fill",["color","0","0","0","0"]],
        ["uuid",q(sheetid)],
@@ -196,17 +196,38 @@ def sheet(ident,file,rootid,sheetid,index):
 
 def main():
     ap=argparse.ArgumentParser()
-    ap.add_argument("--out",type=Path,default=HERE/"build_schemas")
+    ap.add_argument("--out",type=Path,help="New output directory")
+    ap.add_argument("--preset",choices=PRESETS,default="stock")
+    ap.add_argument("--config",type=Path,help="Same custom configuration as the panel")
     ap.add_argument("--panel",type=Path,help="Existing generated electronic panel; copy for conversion, never forward annotate")
-    args=ap.parse_args(); out=args.out.resolve()
+    args=ap.parse_args()
+    try: selection=panel_selection(args.preset,args.config)
+    except (ValueError,OSError) as exc: ap.error(str(exc))
+    inventory=order_inventory(selection)
+    if args.panel:
+        if not args.panel.is_file(): ap.error("Panel file not found")
+        report_path=args.panel.parent/"rapport.json"
+        if not report_path.is_file(): ap.error("Panel rapport.json required to verify configuration")
+        panel_report=json.loads(report_path.read_text(encoding="utf-8-sig"))
+        if [i["id"] for i in panel_report["items"]]!=[i for i,_ in selection["boards"]]:
+            ap.error("Panel and schematic selection/order differ; use the same preset or config")
+        if "order" in panel_report and panel_report["order"]!=inventory:
+            ap.error("Panel order inventory differs from schematic selection")
+        # Also compare actual source paths for reports produced before the new presets.
+        for item,(_,source) in zip(panel_report["items"],selection["boards"]):
+            if source is not None and item["source"]!=source:
+                ap.error("Panel source path differs: "+item["id"])
+    out=(args.out or HERE/("build_schemas_"+selection["name"].lower())).resolve()
     out.mkdir(parents=True,exist_ok=False)
     cli=cli_path(); stages=out/"sources"; stages.mkdir()
     review=out/"schema_global_NON_QUALIFIE"; review.mkdir()
     rootid=uid(); expected_refs=set(); expected_groups=Counter(); rows=[]; sheets=[]; cache={}; failures=[]; version=None
     line=R02.parent/"R01/modules_nicosynth/NS03_LINE/NS03_LINE.kicad_sch"
-    sources=[(i,source_sch(R02/p)) for i,p in ELECTRONIC_SOURCES]+[("LINE",line)]
+    sources=[(i,source_sch(R02/p) if p is not None else line) for i,p in selection["boards"]]
+    total=len(sources)
+    columns=4 if total<=20 else 8
     for index,(ident,source) in enumerate(sources,1):
-        print(f"[SCH] {index}/17 {ident}",flush=True)
+        print(f"[SCH] {index}/{total} {ident}",flush=True)
         try:
             if source not in cache: cache[source]=stage(cli,source,stages/ident)
             native,xml,before_ok=cache[source]
@@ -218,23 +239,23 @@ def main():
             elif v!=version: raise RuntimeError("Mixed native schematic versions after upgrade")
             sid=uid(); filename=ident+".kicad_sch"
             isolate(n,ident,rootid,sid,index)
-            save(review/filename,n); sheets.append(sheet(ident,filename,rootid,sid,index))
+            save(review/filename,n); sheets.append(sheet(ident,filename,rootid,sid,index,columns))
             expected_refs.update(refs); expected_groups.update(groups)
             rows.append({"id":ident,"source":str(source),"native":str(native),"migration_parity":before_ok,
                          "components":len(refs),"nets":sum(groups.values()),"panel_ref_suffix":"_"+str(index)})
         except Exception as e:
             print(f"[SCH] ECHEC {ident}: {e}",flush=True)
             failures.append({"id":ident,"source":str(source),"error":str(e),"traceback":traceback.format_exc()})
-    report={"status":"NON_QUALIFIE","sheets":rows,"failures":failures}
+    report={"status":"NON_QUALIFIE","order":inventory,"sheets":rows,"failures":failures}
     rp=out/"rapport_schemas.json"
     def write_report(): rp.write_text(json.dumps(report,indent=2,ensure_ascii=False),encoding="utf-8")
     write_report()
-    print(f"[SCH] Bilan: {len(rows)}/17 feuilles preparees; {len(failures)} echecs",flush=True)
+    print(f"[SCH] Bilan: {len(rows)}/{total} feuilles preparees; {len(failures)} echecs",flush=True)
     if failures:
         for item in failures: print(f"[SCH] BLOQUANT {item['id']}: {item['error']}",flush=True)
         raise RuntimeError("Incomplete source schematics; see "+str(rp))
-    root=["kicad_sch",version,["generator",q("eeschema")],["uuid",q(rootid)],["paper",q("A4")],
-          ["title_block",["title",q("NicoSynth R03 - cartes independantes")],
+    root=["kicad_sch",version,["generator",q("eeschema")],["uuid",q(rootid)],["paper",q("A4" if total<=20 else "A1")],
+          ["title_block",["title",q("NicoSynth R03 - "+selection["name"]+" - cartes independantes")],
            ["comment","1",q("Revue uniquement - pas de mise a jour PCB")]],["lib_symbols"],*sheets,
           ["sheet_instances",["path",q("/"),["page",q("1")]]]]
     rootfile=review/(PROJECT+".kicad_sch")
