@@ -1,45 +1,78 @@
-# NicoSynth — R03, panneaux séparés (candidats non qualifiés)
+# NicoSynth — R03 : stock modulaire, commandes de cinq panneaux
 
-Le panneau de production par défaut contient uniquement les **17 PCB électroniques** nécessaires aux 15 modules DIY. Les 9 façades mécaniques CATs/HAGIWO sont conservées dans les sources, mais exclues du panneau électronique; elles peuvent être fabriquées séparément sur demande. Les 2 PCB avant électriques des ADSR AS3310 restent indispensables. Aucune source R02 modifiée.
+**Nouvelle stratégie : cinq exemplaires du panneau choisi par commande.** Le panneau par défaut P00 contient une seule occurrence de chaque modèle électronique distinct, soit 13 PCB pour 12 modules. L'ADSR comprend obligatoirement ses deux PCB avant/arrière. Les façades mécaniques sont exclues.
 
-| Module | Quantité | PCB électroniques | Façades mécaniques optionnelles |
-|---|---:|---:|---:|
-| AS3340 VCO | 2 | 2 | 0 |
-| CATs Vactrol VCF | 1 | 1 | 1 |
-| AS3310 ADSR | 2 | 4 | 0 |
-| AS3360 VCA | 1 | 1 | 0 |
-| CATs 4Ch Mixer | 1 | 1 | 1 |
-| HAGIWO Sync LFO | 1 | 1 | 1 |
-| CATs Buffered Multiple | 1 | 1 | 1 |
-| CATs Single Attenuator | 2 | 2 | 2 |
-| CATs Baby8 | 1 | 1 | 1 |
-| HAGIWO Display | 1 | 1 | 1 |
-| HAGIWO Ringfolder | 1 | 1 | 1 |
-| NS03 LINE | 1 | 1 | 0 |
-| Total | 15 | 17 | 9 |
+| Module | P00 stock | P01 essentiels | P02 spécialisés | Stock P00 (5 panneaux) |
+|---|---:|---:|---:|---:|
+| VCO AS3340 | 1 | 1 | 0 | 5 |
+| VCF Vactrol | 1 | 1 | 0 | 5 |
+| ADSR AS3310 (2 PCB) | 1 | 1 | 0 | 5 |
+| VCA AS3360 | 1 | 1 | 0 | 5 |
+| Mixer | 1 | 1 | 0 | 5 |
+| LFO | 1 | 1 | 0 | 5 |
+| Multiple actif | 1 | 1 | 0 | 5 |
+| Atténuateur | 1 | 1 | 0 | 5 |
+| Baby8 | 1 | 0 | 1 | 5 |
+| Oscilloscope | 1 | 0 | 1 | 5 |
+| Ringfolder | 1 | 0 | 1 | 5 |
+| Line Out | 1 | 0 | 1 | 5 |
+| Modules par panneau | 12 | 8 | 4 | 60 |
+| PCB par panneau | 13 | 9 | 4 | 65 |
 
-MIDI-to-CV, alimentation basse tension ±12 V (et +5 V si nécessaire), bus d'alimentation et rails hors panneau. NS03 est une sortie passive vers une entrée ligne haute impédance, pas un amplificateur casque. Les neuf façades ont été vérifiées dans les sources : zéro piste/via, aucun net électrique connecté; leurs zones de cuivre et contours sont néanmoins conservés si elles sont générées séparément.
+P00 est la première commande proposée; P01/P02 sont des alternatives de réassort (ne pas commander les trois par défaut). Le nombre de designs distincts doit être déclaré au fabricant : cinq exemplaires d'un panneau multidesign ne garantissent pas le tarif d'un PCB monodesign. MIDI-to-CV, alimentation, bus et rails restent externes. NS03 est une sortie passive vers une entrée ligne, pas un amplificateur casque.
 
-## Génération actuelle sous KiCad 10 / KiKit 1.8.1
+## Commandes actuelles (KiCad 10 / KiKit 1.8.1)
 
-Depuis le KiCad Command Prompt, dans ce dossier :
-
-```bat
-python generer_panel.py --out build_electronique
-```
-
-Sortie : `build_electronique/NicoSynth_R03_ELECTRONIQUE_2L_MOUSEBITES_NON_QUALIFIE.kicad_pcb`.
-
-Pour fabriquer les neuf façades séparément, uniquement si nécessaire :
+Dans KiCad Command Prompt, depuis ce dossier. D'abord vérifier la sélection et les quantités, sans lancer KiCad :
 
 ```bat
-python generer_panel.py --facades --out build_facades
+python -m unittest test_panel_selection
+python generer_panel.py --plan-only
+python generer_panel.py --preset essentiels --plan-only
+python generer_panel.py --preset specialises --plan-only
 ```
 
-Sortie : `build_facades/NicoSynth_R03_FACADES_2L_MOUSEBITES_NON_QUALIFIE.kicad_pcb`. Ce mode n'inclut ni NS03 ni les PCB avant électriques ADSR. La largeur maximale par défaut est 300 mm; ajuster avec `--width`. Le nouveau placement et ses dimensions réelles seront dans rapport.json. Utiliser un dossier neuf pour chaque essai.
+Première commande (P00), générateur candidat :
+
+```bat
+python generer_panel.py --out build_p00_stock
+```
+
+Sortie : `build_p00_stock/NicoSynth_R03_P00_STOCK_2L_MOUSEBITES_NON_QUALIFIE.kicad_pcb`. Les fichiers commande.json et stock_modules.csv distinguent quantités par panneau et pour cinq panneaux, et rapport.json inclut la sélection et l'ordre des références. Ce sont des inventaires de cartes/modules, pas une nomenclature de composants.
+
+Réassort, uniquement selon besoin :
+
+```bat
+python generer_panel.py --preset essentiels --out build_p01
+python generer_panel.py --preset specialises --out build_p02
+python generer_panel.py --config configurations/CUSTOM_EXEMPLE.json --out build_reassort
+```
+
+Le JSON personnalisé contient name et modules (quantités entières positives par panneau); omettre les modules non souhaités. ADSR ajoute les deux cartes automatiquement. Quantité de commande fixée à 5. `--width` est une largeur maximale (300 mm par défaut). Recherche de placements par rangées pour réduire la surface, sans rotation des cartes; dimensions finales à vérifier dans rapport.json. Les ponts et les règles DRC restent inchangés.
+
+Façades optionnelles : `python generer_panel.py --facades --out build_facades` (8 modèles distincts, 40 façades pour 5 panneaux). Les PCB avant électriques ADSR sont uniquement dans l'électronique.
+
+## Schémas et audit associés au panneau
+
+```bat
+python generer_schemas.py --out build_schemas_p00 --panel "build_p00_stock\NicoSynth_R03_P00_STOCK_2L_MOUSEBITES_NON_QUALIFIE.kicad_pcb"
+python audit_sources.py --build build_p00_stock --out audit_sources_p00
+```
+
+P00 : 13 feuilles électroniques plus index. Pour un autre panneau, transmettre exactement le même --preset ou --config au générateur de schémas. La sélection, l'ordre et les chemins source sont comparés au rapport du panneau avant préparation de la conversion EAGLE. Pas de F8 sur le panneau; la parité électrique et la conversion EAGLE restent à valider. L'audit indépendant des 13 modèles accepte un build P00 ou historique disposant de NS03 et du projet panneau.
+
+Pour reproduire les diagnostics de l'ancien panneau de 17 PCB : `python generer_panel.py --preset historique --out build_historique`. Les anciens rapports et les commandes ci-dessous sont conservés à titre d'historique; pour reproduire une ancienne génération PCB ou schéma de 17 cartes, ajouter explicitement --preset historique et utiliser un dossier neuf.
+
+## Etat de qualification
+
+Le panneau 17 PCB V3 a été généré sous KiCad 10 mais reste non qualifié (DRC, notamment VCO au bord et freins thermiques). Les nouvelles sélections n'ont pas encore été exécutées dans KiCad; aucune correction DRC n'est masquée et aucune fabrication n'est autorisée par ce changement.
+
+---
+
+# Historique R03 (les quantités et commandes ci-dessous décrivent les anciennes versions)
 
 ## Détourage
-Moat routé 2,5 mm; entraxe nominal des trous NPTH 0,8 mm, diamètre 0,5 mm; ponts 3 mm, 4 par carte si géométrie compatible; décalage 0,15 mm vers la chute; cadre de 7 mm et quatre trous d'outillage. Paramètres proposés, pas homologués PCBWay/AllPCB. Vérifier la proximité du cuivre, la solidité, les trous de façade et la largeur réelle des fraisages. Les contours internes sont conservés. Si un contour ou des ponts posent problème, le script s'arrête au lieu d'émettre un panneau incomplet.
+Moat routé 2,5 mm; entraxe nominal des trous NPTH 0,8 mm, diamètre 0,5 mm; ponts 3 mm, 4 par carte si géométrie compatible; décalage initial 0,15 mm vers la chute (porté à 0,90 mm en V3); cadre de 7 mm et quatre trous d'outillage. Paramètres proposés, pas homologués PCBWay/AllPCB. Vérifier la proximité du cuivre, la solidité, les trous de façade et la largeur réelle des fraisages. Les contours internes sont conservés. Si un contour ou des ponts posent problème, le script s'arrête au lieu d'émettre un panneau incomplet.
 
 ## Blocages avant fabrication
 - Ce script n'a pas été exécuté avec KiCad/KiKit dans l'environnement ChatGPT. Le fichier panneau n'est pas encore généré ni testé.
