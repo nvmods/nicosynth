@@ -32,7 +32,7 @@ class Sheet:
         self.libs=[];self.objects=[];self.placed={};self.pins={}
         self.segments=defaultdict(set);self.labels=defaultdict(dict);self.nc=set()
     def title(self,text,p,size=2):
-        self.objects.append(f'(text {q(text)} (at {xy(p)} 0) (effects (font (size {size} {size}) bold) (justify left)) (uuid {uid()}))')
+        self.objects.append(f'(text {q(text)} (at {xy(p)} 0) (effects (font (size {size} {size})) (justify left)) (uuid {uid()}))')
     def wire(self,net,*pts):
         for a,b in zip(pts,pts[1:]):
             if a==b:continue
@@ -257,10 +257,10 @@ def post(s,x,y,neg):
     u,ci,ca,cb,d,f,r,led,j=("U5","C11","C12","C13","D6","F3","R7","D7","J3") if neg else ("U4","C5","C6","C7","D3","F2","R3","D4","J2")
     b.add(u,48,10,"linear",neg)
     b.add(ci,17,25,"v",neg);b.add(ca,78,25,"v",neg);b.add(cb,99,25,"v",neg)
-    b.add(d,48,-1,"h",neg);b.add(f,125,10);b.add(j,179,11,"conn",neg)
+    b.add(d,48,-7,"h",neg);b.add(f,125,10);b.add(j,179,11,"conn",neg)
     b.w(pre,(5,10),(36,10));b.l(pre,5,10)
-    b.w(pre,(17,10),(17,21));b.w(pre,(27,10),(27,-1),(44,-1))
-    b.w(raw,(60,10),(121,10));b.w(raw,(52,-1),(70,-1),(70,10))
+    b.w(pre,(17,10),(17,21));b.w(pre,(27,10),(27,-7),(44,-7))
+    b.w(raw,(60,10),(121,10));b.w(raw,(52,-7),(70,-7),(70,10))
     for xx in (78,99):b.w(raw,(xx,10),(xx,21))
     b.w(out,(129,10),(171,10));b.l(out,137,10)
     b.w("GND",(17,46),(163,46));b.l("GND",17,46)
