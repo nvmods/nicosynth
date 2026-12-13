@@ -11,7 +11,7 @@ import shutil
 import subprocess
 import sys
 import zipfile
-from generer_panel import ELECTRONIC_SOURCES, R02, legacy_inventory
+from generer_panel import panel_selection, R02, legacy_inventory
 
 HERE=Path(__file__).resolve().parent
 
@@ -53,9 +53,10 @@ def main():
     ap.add_argument("--out",type=Path,default=HERE/"audit_sources_v4")
     a=ap.parse_args(); build=a.build.resolve(); out=a.out.resolve()
     line=build/"NS03_LINE_CANDIDAT.kicad_pcb"
-    project=build/"NicoSynth_R03_ELECTRONIQUE_2L_MOUSEBITES_NON_QUALIFIE.kicad_pro"
-    if not line.is_file() or not project.is_file():
-        ap.error("Existing NS03 and panel project are required in --build")
+    projects=list(build.glob("NicoSynth_R03_*_2L_MOUSEBITES_NON_QUALIFIE.kicad_pro"))
+    if not line.is_file() or len(projects)!=1:
+        ap.error("Existing NS03 and exactly one panel project are required in --build; use a stock or historical build")
+    project=projects[0]
     bundled=Path(sys.executable).parent/"kicad-cli.exe"
     cli=str(bundled) if bundled.is_file() else shutil.which("kicad-cli")
     if not cli: ap.error("kicad-cli not found")
@@ -68,8 +69,8 @@ def main():
     ds["drc_exclusions"]=[]
     common_edge=ds["rules"]["min_copper_edge_clearance"]
     sources={}
-    for ident,source in ELECTRONIC_SOURCES+[("LINE",str(line))]:
-        p=(R02/source).resolve()
+    for ident,source in panel_selection()["boards"]:
+        p=(R02/source).resolve() if source is not None else line
         sources.setdefault(p,[]).append(ident)
     rows=[]; failures=[]
     for index,(source,ids) in enumerate(sources.items(),1):
