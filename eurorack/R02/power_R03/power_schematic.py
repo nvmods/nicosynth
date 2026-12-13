@@ -32,7 +32,7 @@ class Sheet:
         self.libs=[];self.objects=[];self.placed={};self.pins={}
         self.segments=defaultdict(set);self.labels=defaultdict(dict);self.nc=set()
     def title(self,text,p,size=2):
-        self.objects.append(f'(text {q(text)} (at {xy(p)} 0) (effects (font (size {size} {size}) (bold)) (justify left)) (uuid {uid()}))')
+        self.objects.append(f'(text {q(text)} (at {xy(p)} 0) (effects (font (size {size} {size}) bold) (justify left)) (uuid {uid()}))')
     def wire(self,net,*pts):
         for a,b in zip(pts,pts[1:]):
             if a==b:continue
@@ -80,7 +80,7 @@ class Sheet:
         else:
             # Standard IEC resistor/fuse, capacitor plates, diode and coil.
             vert=kind=="v"
-            def geom(x,y): return (-y,x) if vert else (x,y)
+            def geom(x,y): return (y,-x) if vert else (x,y)
             def gl(*pts): return line(*(geom(*z) for z in pts))
             def gr(a,b):
                 aa,bb=geom(*a),geom(*b)
@@ -117,7 +117,7 @@ class Sheet:
             if vert:
                 refpos=offset(p,3,-1);valpos=offset(p,3,1)
             else:
-                refpos=offset(p,0,-3);valpos=offset(p,0,-1.5)
+                refpos=offset(p,0,-3);valpos=offset(p,0,3)
         if set(spec)!=set(c["nets"]):raise ValueError("Pin inventory "+ref)
         pin_hide="" if kind in ("switch","linear","conn","conn_right","idc") else "(pin_numbers hide) "
         name_hide="" if kind in ("switch","linear") else "hide"
@@ -198,7 +198,7 @@ class Sheet:
         path=folder/(name+".kicad_sch");path.write_text(data,encoding="utf-8")
         lib='(kicad_symbol_lib (version 20231120) (generator kicad_symbol_editor)\n'+"\n".join(x.replace('"NicoPower:Part_','"Part_',1) for x in self.libs)+")\n"
         (folder/"NicoPower.kicad_sym").write_text(lib,encoding="utf-8")
-        (folder/"sym-lib-table").write_text('(sym_lib_table (version 7) (lib (name "NicoPower")(type "KiCad")(uri "${KIPRJMOD}/NicoPower.kicad_sym")(options "")(descr "NicoSynth power candidates")))\n'.replace("\\$","$"),encoding="utf-8")
+        (folder/"sym-lib-table").write_text('(sym_lib_table (version 7) (lib (name "NicoPower")(type "KiCad")(uri "${KIPRJMOD}/NicoPower.kicad_sym")(options "")(descr "NicoSynth power candidates")))\n',encoding="utf-8")
         return path
 
 class Block:
