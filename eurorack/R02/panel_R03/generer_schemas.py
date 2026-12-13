@@ -222,7 +222,7 @@ def main():
     cli=cli_path(); stages=out/"sources"; stages.mkdir()
     review=out/"schema_global_NON_QUALIFIE"; review.mkdir()
     rootid=uid(); expected_refs=set(); expected_groups=Counter(); rows=[]; sheets=[]; cache={}; failures=[]; version=None
-    line=R02.parent/"R01/modules_nicosynth/NS03_LINE/NS03_LINE.kicad_sch"
+    line=R02/"modules/NS03_LINE/NS03_LINE.kicad_sch"
     sources=[(i,source_sch(R02/p) if p is not None else line) for i,p in selection["boards"]]
     total=len(sources)
     columns=4 if total<=20 else 8

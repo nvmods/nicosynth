@@ -1,12 +1,73 @@
-# PATCHCORE RC4.2 — jeu au clavier MIDI
+# Démarrage NicoSynth — la procédure actuelle
 
-1. Extraire entièrement le ZIP. Brancher le clavier USB au PC.
-2. Dans `jumeau_numerique`, lancer `LANCER_JUMEAU_WINDOWS.bat` (Python 3 requis). Sous Linux : `sh lancer_jumeau_linux.sh`.
-3. Ouvrir l'adresse locale affichée dans Chrome ou Edge. Cliquer **CONNECTER MIDI**, autoriser l'accès et sélectionner le clavier si nécessaire.
-4. Charger **Clavier · basse ronde**, jouer, ajuster les paramètres et expérimenter les patchs. Les deux autres presets clavier sont lead vintage et texture évolutive mono.
-5. Tester le profil RC4 hauteur/gate puis le profil Prototype expressif. Le second ajoute des capacités qui restent à intégrer à l'ESP32. Le DSP RC4 est sélectionné par défaut.
-6. Enregistrer un WAV ou exporter un patch si un son est intéressant.
+Depuis PowerShell à la racine du dépôt. KiCad 10.0.8 et KiKit 1.8.1 sont les versions utilisées pour les essais précédents. Adapter le chemin KiCad si nécessaire.
 
-Sans clavier MIDI, utiliser les touches virtuelles à l'écran ou activer les touches PC. Plus d'informations dans `jumeau_numerique/README.md`.
+```powershell
+$env:Path = "C:\Program Files\KiCad\10.0\bin;" + $env:Path
+python -c "import pcbnew; print(pcbnew.Version())"
+python -m pip show kikit
+$root = (Get-Location).Path
+$work = Join-Path $root "travail"
+New-Item -ItemType Directory -Force $work | Out-Null
+$stamp = Get-Date -Format "yyyyMMdd-HHmmss"
+```
 
-Tests hôte : 10 tests MIDI/DSP, test DSP historique, 9 comparaisons du DSP C++ et JavaScript, 2052 combinaisons de patch. Le navigateur a été bloqué par la politique de navigation de l'environnement ; l'accès au clavier physique n'a pas été testé. Aucun PCB ni firmware embarqué n'a été modifié. Les fonctions analogiques et le looper non qualifiés restent hors prédiction.
+## 1. P00 : le panneau à utiliser en premier
+
+```powershell
+$panel = Join-Path $root "eurorack\R02\panel_R03"
+python "$panel\generer_panel.py" --plan-only
+python "$panel\generer_panel.py" --out "$work\P00_$stamp"
+```
+
+Ouvrir **`travail/P00_<date>/NicoSynth_R03_P00_STOCK_2L_MOUSEBITES_NON_QUALIFIE.kicad_pcb`**. Lire `rapport.json`, `generation.log`, `DRC_PANEL.txt` et les rapports des sources. Le code retour 2 signifie candidat non conforme / contrôle à examiner, même si le panneau existe. Ne pas commander avant recette.
+
+P01 et P02 sont facultatifs (réassort) :
+```powershell
+python "$panel\generer_panel.py" --preset essentiels --out "$work\P01_$stamp"
+python "$panel\generer_panel.py" --preset specialises --out "$work\P02_$stamp"
+```
+
+L'option `--preset historique` reproduit le panneau de 17 PCB : ne pas l'utiliser pour la première commande optimisée. `--facades` est indépendant.
+
+## 2. Schémas et conversion
+
+```powershell
+python "$panel\generer_schemas.py" --out "$work\SCHEMAS_P00_$stamp" --panel "$work\P00_$stamp\NicoSynth_R03_P00_STOCK_2L_MOUSEBITES_NON_QUALIFIE.kicad_pcb"
+```
+
+Si le schéma global échoue, lire `rapport_schemas.json` et les logs des sources. Ne pas lancer F8 sur le panneau. Le [guide DipTrace/EAGLE](eurorack/R02/CONVERSION_DIPTRACE.md) explique quelle carte ouvrir et comment vérifier la conversion.
+
+## 3. Alimentation
+
+```powershell
+$power = Join-Path $root "eurorack\R02\power_R03"
+python -m unittest discover -s "$power" -p test_power_design.py
+python "$power\power_design.py" --out "$work\POWER_$stamp"
+```
+
+Le PSU hybride est encore un placement non routé ; le busboard est candidat. Le panneau P03 est volontairement bloqué. Voir [power_R03/README.md](eurorack/R02/power_R03/README.md). Pour une revue uniquement des schémas, utiliser `--design-only` et un dossier neuf.
+
+## 4. Audit indépendant des cartes audio
+
+```powershell
+python "$panel\audit_sources.py" --build "$work\P00_$stamp" --out "$work\AUDIT_P00_$stamp"
+```
+
+Ce diagnostic ne régénère pas le panneau. Transmettre `Diagnostic_sources.zip` en cas de problème. Les sorties de chaque exécution doivent rester dans un dossier neuf.
+
+## Fichiers locaux existants
+
+Avant mise à jour : `git status --short`. Conserver ailleurs les modifications non commitées et les builds/conversions utiles. `git pull --ff-only` après fusion de la PR de nettoyage. Ne pas utiliser `git clean -fdx` ni `git reset --hard`. Le nettoyage de la branche n'efface pas automatiquement les fichiers non suivis.
+
+Pour ouvrir une copie de travail séparée sans modifier le dossier actuel, depuis le dépôt à jour :
+```powershell
+git worktree add --detach G:\github_root\nicosynth_propre origin/main
+```
+Pour retrouver l'ancien projet complet / jumeau (dossier séparé) :
+```powershell
+git fetch origin
+git worktree add --detach G:\github_root\nicosynth_archive origin/archive/pre-nettoyage-2026-12-13
+```
+
+Ces deux dossiers doivent être inexistants ou vides. Ils peuvent être volumineux si l'archive contient les imports historiques.

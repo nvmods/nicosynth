@@ -1,1 +1,0 @@
-BLOQUANT: kicad-cli absent. Installer KiCad 9 et relancer ce script.

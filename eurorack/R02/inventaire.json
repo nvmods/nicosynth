@@ -127,5 +127,7 @@
       "path": "eurorack/R01/sources_importees/archives_extraites/erica_legacy_011_VCO3 DIY/VCO3 DIY/DIYVCO3.pdf",
       "status": "TRANSCRIPTION_MANUELLE_NON_EFFECTUEE"
     }
-  ]
+  ],
+  "pdf_archive_commit": "6edb46836024080b99023d4c755ea964812ea24d",
+  "pdf_archive_note": "Les chemins PDF R01 sont relatifs à la branche archive/pre-nettoyage-2026-12-13, pas à la branche active."
 }

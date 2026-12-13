@@ -1,1 +1,0 @@
-BLOQUANT : kicad-cli absent ; installer KiCad 9.

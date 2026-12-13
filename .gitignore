@@ -9,3 +9,10 @@ build/
 *-backups/
 .DS_Store
 Thumbs.db
+
+# Sorties locales de conception (conserver les sources .kicad_pcb et .brd suivies)
+/travail/
+/eurorack/R02/panel_R03/build*/
+/eurorack/R02/panel_R03/audit_sources*/
+/eurorack/R02/power_R03/build*/
+/eurorack/R02/power_R03/audit*/
