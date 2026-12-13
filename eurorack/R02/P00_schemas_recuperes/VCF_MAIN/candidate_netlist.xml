@@ -1,0 +1,1413 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>G:\github_root\nicosynth\travail\RECETTE_P00_V4\VCF_MAIN\original\Vactrol VCF - Main.kicad_sch</source>
+    <date>2026-12-13T16:05:57</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>Vactrol VCF - Main.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>4.7n</value>
+      <footprint>Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006268657c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>4.7n</value>
+      <footprint>Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006268becb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>10µ</value>
+      <footprint>Capacitor_THT:CP_Radial_D5.0mm_P2.00mm</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Capacitor_THT:CP_Radial_D5.0mm_P2.00mm</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="CP" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000627024f0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>10µ</value>
+      <footprint>Capacitor_THT:CP_Radial_D5.0mm_P2.00mm</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Capacitor_THT:CP_Radial_D5.0mm_P2.00mm</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="CP" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000062703648</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>100n</value>
+      <footprint>Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000062717d6f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>100n</value>
+      <footprint>Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000062718e15</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>100n</value>
+      <footprint>Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000627198ce</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>100n</value>
+      <footprint>Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006271a062</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>LED</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">LED_THT:LED_D3.0mm</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="LED" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006269213d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>LED</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">LED_THT:LED_D3.0mm</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="LED" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000626925db</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D3">
+      <value>1N5817</value>
+      <footprint>Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal</footprint>
+      <datasheet>http://www.vishay.com/docs/88525/1n5817.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal</field>
+        <field name="Datasheet">http://www.vishay.com/docs/88525/1n5817.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Diode" part="1N5817" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="D*DO?41*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000626fda17</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D4">
+      <value>1N5817</value>
+      <footprint>Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal</footprint>
+      <datasheet>http://www.vishay.com/docs/88525/1n5817.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal</field>
+        <field name="Datasheet">http://www.vishay.com/docs/88525/1n5817.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Diode" part="1N5817" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="D*DO?41*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000626fe669</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>Audio In</value>
+      <footprint>Connector_Audio_QingPu:Jack_3.5mm_QingPu_WQP-PJ323M</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Connector_Audio_QingPu:Jack_3.5mm_QingPu_WQP-PJ323M</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="AudioJack2_SwitchT" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="Jack*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000062687096</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="S"/>
+            <pin num="T"/>
+            <pin num="TN"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>Audio Out</value>
+      <footprint>Connector_Audio_QingPu:Jack_3.5mm_QingPu_WQP-PJ323M</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Connector_Audio_QingPu:Jack_3.5mm_QingPu_WQP-PJ323M</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="AudioJack2" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="Jack*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000626a4c33</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="S"/>
+            <pin num="T"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>Power</value>
+      <footprint>CATs_Eurosynth_Specials:Power_2x5_Vertical</footprint>
+      <fields>
+        <field name="Footprint">CATs_Eurosynth_Specials:Power_2x5_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Eurorack_Synth" part="Power_2x5" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000626fc040</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="+12V"/>
+            <pin num="GND"/>
+            <pin num="-12V"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>CV In</value>
+      <footprint>Connector_Audio_QingPu:Jack_3.5mm_QingPu_WQP-PJ323M</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Connector_Audio_QingPu:Jack_3.5mm_QingPu_WQP-PJ323M</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="AudioJack2_SwitchT" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="Jack*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000626eab44</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="S"/>
+            <pin num="T"/>
+            <pin num="TN"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="P1">
+      <value>100k</value>
+      <footprint>Potentiometer_THT_Additional:Potentiometer_AlpsAlpine_RK0971110</footprint>
+      <fields>
+        <field name="Footprint">Potentiometer_THT_Additional:Potentiometer_AlpsAlpine_RK0971110</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device_Additional" part="R_POT" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000062698e52</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="CW"/>
+            <pin num="CCW"/>
+            <pin num="W"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="P2">
+      <value>100k</value>
+      <footprint>Potentiometer_THT_Additional:Potentiometer_AlpsAlpine_RK0971110</footprint>
+      <fields>
+        <field name="Footprint">Potentiometer_THT_Additional:Potentiometer_AlpsAlpine_RK0971110</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device_Additional" part="R_POT" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000626d20d6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="CW"/>
+            <pin num="CCW"/>
+            <pin num="W"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="P3">
+      <value>100k</value>
+      <footprint>Potentiometer_THT_Additional:Potentiometer_AlpsAlpine_RK0971110</footprint>
+      <fields>
+        <field name="Footprint">Potentiometer_THT_Additional:Potentiometer_AlpsAlpine_RK0971110</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device_Additional" part="R_POT" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000626dcce0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="CW"/>
+            <pin num="CCW"/>
+            <pin num="W"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>1k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000062686c3b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>47R</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000626867c1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>1k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000062683a91</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>1k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006268465a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>47k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000062695067</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>100k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000626afef4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>100k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-000062694d3e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>100k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000626b322d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>100k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000626b2eba</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>1.5k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006269dfad</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>10k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006269e5a1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>1k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000626a3afa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R13">
+      <value>100k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000626c97c2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R14">
+      <value>100k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000626d1deb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>100k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000626dc9e1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RV1">
+      <value>100k</value>
+      <footprint>Potentiometer_THT:Potentiometer_Bourns_3296Y_Vertical</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Potentiometer_THT:Potentiometer_Bourns_3296Y_Vertical</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R_POT_TRIM" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="Potentiometer*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000626b74d7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RV2">
+      <value>100k</value>
+      <footprint>Potentiometer_THT:Potentiometer_Bourns_3296Y_Vertical</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Potentiometer_THT:Potentiometer_Bourns_3296Y_Vertical</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R_POT_TRIM" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="Potentiometer*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000626b6a91</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>VTL5C</value>
+      <footprint>OptoDevice:PerkinElmer_VTL5C</footprint>
+      <datasheet>http://www.qsl.net/wa1ion/vactrol/vactrol.pdf</datasheet>
+      <fields>
+        <field name="Footprint">OptoDevice:PerkinElmer_VTL5C</field>
+        <field name="Datasheet">http://www.qsl.net/wa1ion/vactrol/vactrol.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Isolator" part="VTL5C" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="PerkinElmer*VTL5C*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006276e1b1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>VTL5C</value>
+      <footprint>OptoDevice:PerkinElmer_VTL5C</footprint>
+      <datasheet>http://www.qsl.net/wa1ion/vactrol/vactrol.pdf</datasheet>
+      <fields>
+        <field name="Footprint">OptoDevice:PerkinElmer_VTL5C</field>
+        <field name="Datasheet">http://www.qsl.net/wa1ion/vactrol/vactrol.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Isolator" part="VTL5C" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="PerkinElmer*VTL5C*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006276e5fb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>TL072</value>
+      <footprint>Package_DIP:DIP-8_W7.62mm_LongPads</footprint>
+      <datasheet>http://www.ti.com/lit/ds/symlink/tl071.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Package_DIP:DIP-8_W7.62mm_LongPads</field>
+        <field name="Datasheet">http://www.ti.com/lit/ds/symlink/tl071.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Amplifier_Operational" part="TL072" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="SOIC*3.9x4.9mm*P1.27mm* DIP*W7.62mm* TO*99* OnSemi*Micro8* TSSOP*3x3mm*P0.65mm* TSSOP*4.4x3mm*P0.65mm* MSOP*3x3mm*P0.65mm* SSOP*3.9x4.9mm*P0.635mm* LFCSP*2x2mm*P0.5mm* *SIP* SOIC*5.3x6.2mm*P1.27mm*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-0000626c453d 00000000-0000-0000-0000-0000626f355f 00000000-0000-0000-0000-0000626a840d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+        <unit name="B">
+          <pins>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+        <unit name="C">
+          <pins>
+            <pin num="8"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>TL072</value>
+      <footprint>Package_DIP:DIP-8_W7.62mm_LongPads</footprint>
+      <datasheet>http://www.ti.com/lit/ds/symlink/tl071.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Package_DIP:DIP-8_W7.62mm_LongPads</field>
+        <field name="Datasheet">http://www.ti.com/lit/ds/symlink/tl071.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Amplifier_Operational" part="TL072" description=""/>
+      <property name="Sheetname" value="Vactrol VCF - Main"/>
+      <property name="Sheetfile" value="Vactrol VCF - Main.kicad_sch"/>
+      <property name="ki_fp_filters" value="SOIC*3.9x4.9mm*P1.27mm* DIP*W7.62mm* TO*99* OnSemi*Micro8* TSSOP*3x3mm*P0.65mm* TSSOP*4.4x3mm*P0.65mm* MSOP*3x3mm*P0.65mm* SSOP*3.9x4.9mm*P0.635mm* LFCSP*2x2mm*P0.5mm* *SIP* SOIC*5.3x6.2mm*P1.27mm*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00000000-0000-0000-0000-00006269c5d5 00000000-0000-0000-0000-0000626fac8f 00000000-0000-0000-0000-00006268d2d1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+        <unit name="B">
+          <pins>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+        <unit name="C">
+          <pins>
+            <pin num="8"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Amplifier_Operational" part="TL072">
+      <footprints>
+        <fp>SOIC*3.9x4.9mm*P1.27mm*</fp>
+        <fp>DIP*W7.62mm*</fp>
+        <fp>TO*99*</fp>
+        <fp>OnSemi*Micro8*</fp>
+        <fp>TSSOP*3x3mm*P0.65mm*</fp>
+        <fp>TSSOP*4.4x3mm*P0.65mm*</fp>
+        <fp>MSOP*3x3mm*P0.65mm*</fp>
+        <fp>SSOP*3.9x4.9mm*P0.635mm*</fp>
+        <fp>LFCSP*2x2mm*P0.5mm*</fp>
+        <fp>*SIP*</fp>
+        <fp>SOIC*5.3x6.2mm*P1.27mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TL072</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="~" type="output"/>
+        <pin num="2" name="-" type="input"/>
+        <pin num="3" name="+" type="input"/>
+        <pin num="4" name="V-" type="power_in"/>
+        <pin num="5" name="+" type="input"/>
+        <pin num="6" name="-" type="input"/>
+        <pin num="7" name="~" type="output"/>
+        <pin num="8" name="V+" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="AudioJack2">
+      <footprints>
+        <fp>Jack*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">AudioJack2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="S" name="~" type="passive"/>
+        <pin num="T" name="~" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="AudioJack2_SwitchT">
+      <footprints>
+        <fp>Jack*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">AudioJack2_SwitchT</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="S" name="~" type="passive"/>
+        <pin num="T" name="~" type="passive"/>
+        <pin num="TN" name="~" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C">
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="~" type="passive"/>
+        <pin num="2" name="~" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="CP">
+      <footprints>
+        <fp>CP_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">CP</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="~" type="passive"/>
+        <pin num="2" name="~" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="LED">
+      <footprints>
+        <fp>LED*</fp>
+        <fp>LED_SMD:*</fp>
+        <fp>LED_THT:*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">LED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R">
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="~" type="passive"/>
+        <pin num="2" name="~" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R_POT_TRIM">
+      <footprints>
+        <fp>Potentiometer*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">RV</field>
+        <field name="Value">R_POT_TRIM</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device_Additional" part="R_POT">
+      <fields>
+        <field name="Reference">P</field>
+        <field name="Value">R_POT</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="CCW" name="CCW" type="passive"/>
+        <pin num="CW" name="CW" type="passive"/>
+        <pin num="W" name="W" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Diode" part="1N5817">
+      <footprints>
+        <fp>D*DO?41*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">1N5817</field>
+        <field name="Footprint">Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Eurorack_Synth" part="Power_2x5">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Power_2x5</field>
+        <field name="Footprint">Eurorack Synth:Power_2x5_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="+12V" name="+12V" type="power_out"/>
+        <pin num="-12V" name="-12V" type="power_out"/>
+        <pin num="GND" name="GND" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="Isolator" part="VTL5C">
+      <footprints>
+        <fp>PerkinElmer*VTL5C*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">VTL5C</field>
+        <field name="Footprint">OptoDevice:PerkinElmer_VTL5C</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="-" type="passive"/>
+        <pin num="2" name="+" type="passive"/>
+        <pin num="3" name="~" type="passive"/>
+        <pin num="4" name="~" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Amplifier_Operational">
+      <uri>${KIPRJMOD}/bibliotheques_reconstruites/Amplifier_Operational.lib</uri>
+    </library>
+    <library logical="Connector">
+      <uri>${KIPRJMOD}/bibliotheques_reconstruites/Connector.lib</uri>
+    </library>
+    <library logical="Device">
+      <uri>${KIPRJMOD}/bibliotheques_reconstruites/Device.lib</uri>
+    </library>
+    <library logical="Device_Additional">
+      <uri>${KIPRJMOD}/bibliotheques_reconstruites/Device_Additional.lib</uri>
+    </library>
+    <library logical="Diode">
+      <uri>${KIPRJMOD}/bibliotheques_reconstruites/Diode.lib</uri>
+    </library>
+    <library logical="Eurorack_Synth">
+      <uri>${KIPRJMOD}/bibliotheques_reconstruites/Eurorack_Synth.lib</uri>
+    </library>
+    <library logical="Isolator">
+      <uri>${KIPRJMOD}/bibliotheques_reconstruites/Isolator.lib</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="+12V" class="Default">
+      <node ref="C3" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="C5" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="C7" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="D3" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="P2" pin="CW" pinfunction="CW_CW" pintype="passive"/>
+      <node ref="U3" pin="8" pinfunction="V+_8" pintype="power_in"/>
+      <node ref="U4" pin="8" pinfunction="V+_8" pintype="power_in"/>
+    </net>
+    <net code="2" name="-12V" class="Default">
+      <node ref="C4" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C6" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C8" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="D4" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="RV1" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="U3" pin="4" pinfunction="V-_4" pintype="power_in"/>
+      <node ref="U4" pin="4" pinfunction="V-_4" pintype="power_in"/>
+    </net>
+    <net code="3" name="GND" class="Default">
+      <node ref="C2" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="C3" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C4" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="C5" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C6" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="C7" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="C8" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="J1" pin="S" pinfunction="~_S" pintype="passive"/>
+      <node ref="J1" pin="TN" pinfunction="~_TN" pintype="passive"/>
+      <node ref="J2" pin="S" pinfunction="~_S" pintype="passive"/>
+      <node ref="J3" pin="GND" pinfunction="GND_GND" pintype="power_out"/>
+      <node ref="J4" pin="S" pinfunction="~_S" pintype="passive"/>
+      <node ref="J4" pin="TN" pinfunction="~_TN" pintype="passive"/>
+      <node ref="P1" pin="CCW" pinfunction="CCW_CCW" pintype="passive"/>
+      <node ref="P2" pin="CCW" pinfunction="CCW_CCW" pintype="passive"/>
+      <node ref="P3" pin="CCW" pinfunction="CCW_CCW" pintype="passive"/>
+      <node ref="R10" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R2" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="R3" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R4" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R5" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="RV1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="RV2" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="U3" pin="3" pinfunction="+_3" pintype="input"/>
+      <node ref="U3" pin="5" pinfunction="+_5" pintype="input"/>
+    </net>
+    <net code="4" name="Net-(C1-~-Pad1)" class="Default">
+      <node ref="C1" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="P1" pin="W" pinfunction="W_W" pintype="passive"/>
+    </net>
+    <net code="5" name="Net-(C1-~-Pad2)" class="Default">
+      <node ref="C1" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="~_3" pintype="passive"/>
+      <node ref="U2" pin="4" pinfunction="~_4" pintype="passive"/>
+    </net>
+    <net code="6" name="Net-(D1-A)" class="Default">
+      <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D2" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="P1" pin="CW" pinfunction="CW_CW" pintype="passive"/>
+      <node ref="R7" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="U4" pin="3" pinfunction="+_3" pintype="input"/>
+      <node ref="U4" pin="7" pinfunction="~_7" pintype="output"/>
+    </net>
+    <net code="7" name="Net-(D1-K)" class="Default">
+      <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D2" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R5" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="R7" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="U4" pin="6" pinfunction="-_6" pintype="input"/>
+    </net>
+    <net code="8" name="Net-(D3-A)" class="Default">
+      <node ref="D3" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J3" pin="+12V" pinfunction="+12V_+12V" pintype="power_out"/>
+    </net>
+    <net code="9" name="Net-(D4-K)" class="Default">
+      <node ref="D4" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="J3" pin="-12V" pinfunction="-12V_-12V" pintype="power_out"/>
+    </net>
+    <net code="10" name="Net-(J1-~-PadT)" class="Default">
+      <node ref="J1" pin="T" pinfunction="~_T" pintype="passive"/>
+      <node ref="R1" pin="2" pinfunction="~_2" pintype="passive"/>
+    </net>
+    <net code="11" name="Net-(J2-~-PadT)" class="Default">
+      <node ref="J2" pin="T" pinfunction="~_T" pintype="passive"/>
+      <node ref="R12" pin="1" pinfunction="~_1" pintype="passive"/>
+    </net>
+    <net code="12" name="Net-(J4-~-PadT)" class="Default">
+      <node ref="J4" pin="T" pinfunction="~_T" pintype="passive"/>
+      <node ref="P3" pin="CW" pinfunction="CW_CW" pintype="passive"/>
+    </net>
+    <net code="13" name="Net-(P2-PadW)" class="Default">
+      <node ref="P2" pin="W" pinfunction="W_W" pintype="passive"/>
+      <node ref="R14" pin="1" pinfunction="~_1" pintype="passive"/>
+    </net>
+    <net code="14" name="Net-(P3-PadW)" class="Default">
+      <node ref="P3" pin="W" pinfunction="W_W" pintype="passive"/>
+      <node ref="R15" pin="1" pinfunction="~_1" pintype="passive"/>
+    </net>
+    <net code="15" name="Net-(R1-~-Pad1)" class="Default">
+      <node ref="R1" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R2" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="~_4" pintype="passive"/>
+    </net>
+    <net code="16" name="Net-(R8-~-Pad1)" class="Default">
+      <node ref="R8" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="RV1" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="17" name="Net-(R9-~-Pad1)" class="Default">
+      <node ref="R9" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="RV2" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="18" name="Net-(U1-+)" class="Default">
+      <node ref="R6" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="+_2" pintype="passive"/>
+      <node ref="U2" pin="2" pinfunction="+_2" pintype="passive"/>
+      <node ref="U3" pin="1" pinfunction="~_1" pintype="output"/>
+    </net>
+    <net code="19" name="Net-(U1--)" class="Default">
+      <node ref="R3" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="-_1" pintype="passive"/>
+    </net>
+    <net code="20" name="Net-(U2--)" class="Default">
+      <node ref="R4" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="-_1" pintype="passive"/>
+    </net>
+    <net code="21" name="Net-(U3A--)" class="Default">
+      <node ref="R6" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R8" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="R9" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="U3" pin="2" pinfunction="-_2" pintype="input"/>
+    </net>
+    <net code="22" name="Net-(U3B--)" class="Default">
+      <node ref="R13" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R14" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="R15" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="U3" pin="6" pinfunction="-_6" pintype="input"/>
+    </net>
+    <net code="23" name="Net-(U3B-~)" class="Default">
+      <node ref="R13" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="RV2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U3" pin="7" pinfunction="~_7" pintype="output"/>
+    </net>
+    <net code="24" name="Net-(U4A--)" class="Default">
+      <node ref="R10" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="R11" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="U4" pin="2" pinfunction="-_2" pintype="input"/>
+    </net>
+    <net code="25" name="Net-(U4A-~)" class="Default">
+      <node ref="R11" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="R12" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="U4" pin="1" pinfunction="~_1" pintype="output"/>
+    </net>
+    <net code="26" name="Net-(U4B-+)" class="Default">
+      <node ref="C2" pin="2" pinfunction="~_2" pintype="passive"/>
+      <node ref="U2" pin="3" pinfunction="~_3" pintype="passive"/>
+      <node ref="U4" pin="5" pinfunction="+_5" pintype="input"/>
+    </net>
+  </nets>
+</export>

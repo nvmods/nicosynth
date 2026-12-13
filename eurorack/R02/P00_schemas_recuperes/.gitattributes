@@ -1,0 +1,2 @@
+# Preserve audited V5 bytes and SHA-256 on all platforms.
+* -text

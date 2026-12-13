@@ -1,0 +1,6 @@
+# NicoSynth P00 — schémas récupérés V5 (NON QUALIFIÉ)
+13 schémas indépendants copiés sans modification des ZIP de recette V4 (12 cartes) et V5 (Ringfolder), avec les exports XML associés. Les nombres de références et de réseaux multiples des 13 XML ont été contrôlés par rapport au rapport V5. Les 317 réseaux multiples sont déclarés identiques au panneau P00 par ce rapport ; le panneau lui-même n'est pas inclus et n'a pas été réaudité ici.
+Les fichiers sont de versions KiCad différentes : ne pas forcer une migration des quatre schémas anciens déjà lisibles, ni effectuer de mise à jour PCB depuis ces copies.
+Les fichiers de projets, tables de bibliothèques et historiques locaux ne sont volontairement pas inclus : les schémas contiennent leurs symboles intégrés ; un projet complet et ses bibliothèques d'empreintes restent nécessaires pour certains travaux d'édition.
+Les sources amont restent conservées dans le dépôt original ; conserver leurs notices de licence et attribution. Le symbole double du Ringfolder est une reconstruction candidate, dont la provenance est incluse.
+Restent à vérifier : 8 inventaires, 1 revue mécanique, ERC, DRC, continuité physique, contraintes de fabrication et conversion DipTrace. Ce pack ne contient pas de fichiers de fabrication et ne constitue pas une autorisation de commander.

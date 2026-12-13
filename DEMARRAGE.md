@@ -32,11 +32,11 @@ L'option `--preset historique` reproduit le panneau de 17 PCB : ne pas l'utilise
 
 ## 2. Schémas et conversion
 
-```powershell
-python "$panel\generer_schemas.py" --out "$work\SCHEMAS_P00_$stamp" --panel "$work\P00_$stamp\NicoSynth_R03_P00_STOCK_2L_MOUSEBITES_NON_QUALIFIE.kicad_pcb"
-```
+Pour le panneau P00 stock de 13 PCB, utiliser les [schémas indépendants récupérés V5](eurorack/R02/P00_schemas_recuperes/README.md), accompagnés de leurs netlists XML et du rapport de recette. Ne pas relancer la migration forcée ni la génération hiérarchique pour P00 : ces copies sont les candidats de référence pour la revue et la conversion DipTrace, sans modification des sources amont.
 
-Si le schéma global échoue, lire `rapport_schemas.json` et les logs des sources. Ne pas lancer F8 sur le panneau. Le [guide DipTrace/EAGLE](eurorack/R02/CONVERSION_DIPTRACE.md) explique quelle carte ouvrir et comment vérifier la conversion.
+La recette V5 rapporte 317 réseaux multiples identiques au panneau P00, 4 parités complètes, 8 revues d'inventaire et 1 revue mécanique. Ce résultat n'est pas une qualification de fabrication. Le symbole double du Ringfolder est reconstruit. Les contrôles ERC/DRC, cuivre, perçages et conversion restent nécessaires. Ne pas lancer F8 sur le panneau.
+
+Le [guide DipTrace/EAGLE](eurorack/R02/CONVERSION_DIPTRACE.md) décrit les contrôles à effectuer. Le générateur `generer_schemas.py` est conservé à titre expérimental pour les autres configurations, sans obligation de réunir des cartes indépendantes dans un schéma global.
 
 ## 3. Alimentation
 
