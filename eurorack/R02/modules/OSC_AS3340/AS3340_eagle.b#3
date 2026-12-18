@@ -1,0 +1,2473 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE eagle SYSTEM "eagle.dtd">
+<eagle version="7.5.0">
+<drawing>
+<settings>
+<setting alwaysvectorfont="no"/>
+<setting verticaltext="up"/>
+</settings>
+<grid distance="0.1" unitdist="inch" unit="mil" style="lines" multiple="1" display="yes" altdistance="0.01" altunitdist="inch" altunit="inch"/>
+<layers>
+<layer number="1" name="F.Cu" color="4" fill="1" visible="yes" active="yes"/>
+<layer number="2" name="Route2" color="1" fill="3" visible="no" active="no"/>
+<layer number="3" name="Route3" color="4" fill="3" visible="no" active="no"/>
+<layer number="4" name="Route4" color="1" fill="4" visible="no" active="no"/>
+<layer number="5" name="Route5" color="4" fill="4" visible="no" active="no"/>
+<layer number="6" name="Route6" color="1" fill="8" visible="no" active="no"/>
+<layer number="7" name="Route7" color="4" fill="8" visible="no" active="no"/>
+<layer number="8" name="Route8" color="1" fill="2" visible="no" active="no"/>
+<layer number="9" name="Route9" color="4" fill="2" visible="no" active="no"/>
+<layer number="10" name="Route10" color="1" fill="7" visible="no" active="no"/>
+<layer number="11" name="Route11" color="4" fill="7" visible="no" active="no"/>
+<layer number="12" name="Route12" color="1" fill="5" visible="no" active="no"/>
+<layer number="13" name="Route13" color="4" fill="5" visible="no" active="no"/>
+<layer number="14" name="Route14" color="1" fill="6" visible="no" active="no"/>
+<layer number="15" name="Route15" color="4" fill="6" visible="no" active="no"/>
+<layer number="16" name="B.Cu" color="1" fill="1" visible="yes" active="yes"/>
+<layer number="17" name="Pads" color="2" fill="1" visible="yes" active="yes"/>
+<layer number="18" name="Vias" color="14" fill="1" visible="yes" active="yes"/>
+<layer number="19" name="Unrouted" color="6" fill="1" visible="yes" active="yes"/>
+<layer number="20" name="Dimension" color="24" fill="1" visible="yes" active="yes"/>
+<layer number="21" name="tPlace" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="22" name="bPlace" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="23" name="tOrigins" color="15" fill="1" visible="yes" active="yes"/>
+<layer number="24" name="bOrigins" color="15" fill="1" visible="yes" active="yes"/>
+<layer number="25" name="tNames" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="26" name="bNames" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="27" name="tValues" color="7" fill="1" visible="no" active="yes"/>
+<layer number="28" name="bValues" color="7" fill="1" visible="no" active="yes"/>
+<layer number="29" name="tStop" color="2" fill="3" visible="yes" active="yes"/>
+<layer number="30" name="bStop" color="5" fill="6" visible="yes" active="yes"/>
+<layer number="31" name="tCream" color="7" fill="4" visible="yes" active="yes"/>
+<layer number="32" name="bCream" color="7" fill="5" visible="yes" active="yes"/>
+<layer number="33" name="tFinish" color="6" fill="3" visible="no" active="yes"/>
+<layer number="34" name="bFinish" color="6" fill="6" visible="no" active="yes"/>
+<layer number="35" name="tGlue" color="7" fill="4" visible="no" active="yes"/>
+<layer number="36" name="bGlue" color="7" fill="5" visible="no" active="yes"/>
+<layer number="37" name="tTest" color="7" fill="1" visible="no" active="yes"/>
+<layer number="38" name="bTest" color="7" fill="1" visible="no" active="yes"/>
+<layer number="39" name="tKeepout" color="4" fill="11" visible="yes" active="yes"/>
+<layer number="40" name="bKeepout" color="1" fill="11" visible="yes" active="yes"/>
+<layer number="41" name="tRestrict" color="4" fill="10" visible="yes" active="yes"/>
+<layer number="42" name="bRestrict" color="1" fill="10" visible="yes" active="yes"/>
+<layer number="43" name="vRestrict" color="2" fill="10" visible="no" active="yes"/>
+<layer number="44" name="Drills" color="7" fill="1" visible="no" active="yes"/>
+<layer number="45" name="Holes" color="7" fill="1" visible="no" active="yes"/>
+<layer number="46" name="Milling" color="3" fill="1" visible="yes" active="yes"/>
+<layer number="47" name="Measures" color="7" fill="1" visible="no" active="yes"/>
+<layer number="48" name="Document" color="7" fill="1" visible="no" active="yes"/>
+<layer number="49" name="ReferenceLC" color="13" fill="1" visible="no" active="yes"/>
+<layer number="50" name="ReferenceLS" color="12" fill="1" visible="no" active="yes"/>
+<layer number="51" name="tDocu" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="52" name="bDocu" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="90" name="Modules" color="5" fill="1" visible="no" active="no"/>
+<layer number="91" name="Nets" color="2" fill="1" visible="no" active="no"/>
+<layer number="92" name="Busses" color="1" fill="1" visible="no" active="no"/>
+<layer number="93" name="Pins" color="2" fill="1" visible="no" active="no"/>
+<layer number="94" name="Symbols" color="4" fill="1" visible="no" active="no"/>
+<layer number="95" name="Names" color="7" fill="1" visible="no" active="no"/>
+<layer number="96" name="Values" color="7" fill="1" visible="no" active="no"/>
+<layer number="97" name="Info" color="7" fill="1" visible="no" active="no"/>
+<layer number="98" name="Guide" color="6" fill="1" visible="no" active="no"/>
+</layers>
+<board>
+<plain>
+<wire layer="20" width="0.127" x1="18.2" y1="-49.331" x2="18.2" y2="49.475"/>
+<wire layer="20" width="0.127" x1="18.2" y1="49.475" x2="-21.8" y2="49.475"/>
+<wire layer="20" width="0.127" x1="-21.8" y1="49.475" x2="-21.8" y2="-49.331"/>
+<wire layer="20" width="0.127" x1="-21.8" y1="-49.331" x2="18.2" y2="-49.331"/>
+<wire layer="21" width="0.15" x1="-7.543" y1="37.212" x2="-10" y2="38.875"/>
+<wire layer="21" width="0.15" x1="0" y1="-11.625" x2="-0.5" y2="-23.875"/>
+<wire layer="21" width="0.15" x1="-17.5" y1="39.375" x2="-19.128" y2="32.567"/>
+<wire layer="21" width="0.15" x1="4.905" y1="-16.655" x2="3.75" y2="-18.375"/>
+<wire layer="21" width="0.15" x1="6.258" y1="-8.996" x2="0" y2="-11.625"/>
+<text x="-2.087" y="-18.988" size="1.053" layer="22" font="vector" ratio="10" rot="MR360" align="bottom-left" distance="92">HARD SYNC</text>
+<text x="-2.25" y="-10.496" size="1.053" layer="22" font="vector" ratio="10" rot="MR360" align="bottom-left" distance="92">SOFT SYNC</text>
+<text x="-3" y="39.504" size="1.053" layer="22" font="vector" ratio="10" rot="MR360" align="bottom-left" distance="92">OCTAVES</text>
+<text x="-9.5" y="12.254" size="1.053" layer="22" font="vector" ratio="10" rot="MR360" align="bottom-left" distance="92">FM</text>
+<text x="17.75" y="-33.246" size="1.053" layer="22" font="vector" ratio="10" rot="MR360" align="bottom-left" distance="92">1V/O</text>
+<text x="-7.993" y="-47.641" size="1.053" layer="22" font="vector" ratio="10" rot="MR360" align="bottom-left" distance="92">TRI</text>
+<text x="-7.993" y="-33.239" size="1.053" layer="22" font="vector" ratio="10" rot="MR360" align="bottom-left" distance="92">CV2</text>
+<text x="17.25" y="34.754" size="1.053" layer="22" font="vector" ratio="10" rot="MR360" align="bottom-left" distance="92">FINE</text>
+<text x="5.5" y="39.504" size="1.053" layer="22" font="vector" ratio="10" rot="MR360" align="bottom-left" distance="92">OFF</text>
+<text x="1.913" y="-47.641" size="1.053" layer="22" font="vector" ratio="10" rot="MR360" align="bottom-left" distance="92">SQ</text>
+<text x="-10.5" y="34.754" size="1.053" layer="22" font="vector" ratio="10" rot="MR360" align="bottom-left" distance="92">COARSE</text>
+<text x="-18.001" y="-47.641" size="1.053" layer="22" font="vector" ratio="10" rot="MR360" align="bottom-left" distance="92">SAW</text>
+<text x="1.5" y="-33.246" size="1.053" layer="22" font="vector" ratio="10" rot="MR360" align="bottom-left" distance="92">PWM</text>
+<text x="17.75" y="12.254" size="1.053" layer="22" font="vector" ratio="10" rot="MR360" align="bottom-left" distance="92">CV2</text>
+<text x="17.75" y="-47.746" size="1.053" layer="22" font="vector" ratio="10" rot="MR360" align="bottom-left" distance="92">SYNC</text>
+<text x="1" y="14.254" size="1.053" layer="22" font="vector" ratio="10" rot="MR360" align="bottom-left" distance="92">PWM</text>
+<text x="-18.001" y="-33.239" size="1.053" layer="22" font="vector" ratio="10" rot="MR360" align="bottom-left" distance="92">FM</text>
+<text x="-19.75" y="-20.625" size="1.053" layer="21" font="vector" ratio="10" rot="R0" align="center" distance="92">-12V</text>
+<text x="-0.5" y="-25.625" size="1.053" layer="21" font="vector" ratio="10" rot="R0" align="center" distance="92">default hard sync is +
+cut trace and solder for -</text>
+<text x="-1.25" y="2.625" size="1.053" layer="21" font="vector" ratio="10" rot="R0" align="center" distance="92">JLCJLCJLCJLC</text>
+<text x="-3.25" y="-20.625" size="1.053" layer="21" font="vector" ratio="10" rot="R0" align="center" distance="92">+12V</text>
+<text x="-17.5" y="40.625" size="1.053" layer="21" font="vector" ratio="10" rot="R0" align="center" distance="92">TR2</text>
+<text x="2" y="-19.375" size="1.053" layer="21" font="vector" ratio="10" rot="R0" align="center" distance="92">TR3</text>
+<text x="5.25" y="-7.625" size="1.053" layer="21" font="vector" ratio="10" rot="R0" align="center" distance="92">+</text>
+<text x="-1.75" y="-40.125" size="1.053" layer="21" font="vector" ratio="10" rot="R0" align="center" distance="92">AS3340 VCO for Eurorack
+design by mohoyt</text>
+<text x="5.25" y="-10.625" size="1.053" layer="21" font="vector" ratio="10" rot="R0" align="center" distance="92">-</text>
+<text x="-21" y="-26.375" size="1.053" layer="21" font="vector" ratio="10" rot="R0" align="center-left" distance="92">POWER
+STRIPE
+THIS
+SIDE</text>
+<text x="-10.25" y="39.625" size="1.053" layer="21" font="vector" ratio="10" rot="R0" align="center" distance="92">TR1</text>
+</plain>
+<libraries>
+<library name="common">
+<packages>
+<package name="DIP-14_W7.62mm_Socket">
+<description>Sheetfile: 3340_vco.kicad_sch</description>
+<pad name="1" x="0" y="0" drill="0.8" shape="square" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="2" x="0" y="-2.54" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="3" x="0" y="-5.08" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="4" x="0" y="-7.62" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="5" x="0" y="-10.16" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="6" x="0" y="-12.7" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="7" x="0" y="-15.24" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="8" x="7.62" y="-15.24" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="9" x="7.62" y="-12.7" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="10" x="7.62" y="-10.16" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="11" x="7.62" y="-7.62" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="12" x="7.62" y="-5.08" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="13" x="7.62" y="-2.54" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="14" x="7.62" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<text x="3.81" y="-2.751" size="1.35" layer="21" font="vector" ratio="10" rot="R0" align="center" distance="50">>NAME</text>
+<wire layer="21" width="0.12" x1="-1.33" y1="1.39" x2="-1.33" y2="-16.63"/>
+<wire layer="21" width="0.12" x1="-1.33" y1="-16.63" x2="8.95" y2="-16.63"/>
+<wire layer="21" width="0.12" x1="1.16" y1="1.33" x2="1.16" y2="-16.57"/>
+<wire layer="21" width="0.12" x1="1.16" y1="-16.57" x2="6.46" y2="-16.57"/>
+<wire layer="21" width="0.12" x1="2.81" y1="1.33" x2="1.16" y2="1.33"/>
+<wire layer="21" width="0.12" x1="6.46" y1="1.33" x2="4.81" y2="1.33"/>
+<wire layer="21" width="0.12" x1="6.46" y1="-16.57" x2="6.46" y2="1.33"/>
+<wire layer="21" width="0.12" x1="8.95" y1="1.39" x2="-1.33" y2="1.39"/>
+<wire layer="21" width="0.12" x1="8.95" y1="-16.63" x2="8.95" y2="1.39"/>
+<wire layer="21" width="0.12" x1="2.81" y1="1.33" x2="4.81" y2="1.33" curve="180"/>
+<wire layer="51" width="0.1" x1="-1.27" y1="1.33" x2="-1.27" y2="-16.57"/>
+<wire layer="51" width="0.1" x1="-1.27" y1="-16.57" x2="8.89" y2="-16.57"/>
+<wire layer="51" width="0.1" x1="0.635" y1="0.27" x2="1.635" y2="1.27"/>
+<wire layer="51" width="0.1" x1="0.635" y1="-16.51" x2="0.635" y2="0.27"/>
+<wire layer="51" width="0.1" x1="1.635" y1="1.27" x2="6.985" y2="1.27"/>
+<wire layer="51" width="0.1" x1="6.985" y1="1.27" x2="6.985" y2="-16.51"/>
+<wire layer="51" width="0.1" x1="6.985" y1="-16.51" x2="0.635" y2="-16.51"/>
+<wire layer="51" width="0.1" x1="8.89" y1="1.33" x2="-1.27" y2="1.33"/>
+<wire layer="51" width="0.1" x1="8.89" y1="-16.57" x2="8.89" y2="1.33"/>
+</package>
+<package name="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical">
+<description>Sheetfile: 3340_vco.kicad_sch</description>
+<pad name="1" x="0" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="2" x="2.54" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<text x="1.284" y="-2.202" size="1.35" layer="21" font="vector" ratio="10" rot="R0" align="center" distance="50">>NAME</text>
+<wire layer="21" width="0.12" x1="1.37" y1="0" x2="1.44" y2="0"/>
+<circle layer="21" x="0" y="0" radius="1.37" width="0.12"/>
+<wire layer="51" width="0.1" x1="0" y1="0" x2="2.54" y2="0"/>
+<circle layer="51" x="0" y="0" radius="1.25" width="0.1"/>
+</package>
+<package name="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R29">
+<description>DipTrace pattern: R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+Sheetfile: 3340_vco.kicad_sch</description>
+<pad name="1" x="0" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="2" x="2.54" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<text x="2.331" y="-1.527" size="1.35" layer="21" font="vector" ratio="10" rot="R0" align="center" distance="50">>NAME</text>
+<wire layer="21" width="0.12" x1="1.37" y1="0" x2="1.44" y2="0"/>
+<circle layer="21" x="0" y="0" radius="1.37" width="0.12"/>
+<wire layer="51" width="0.1" x1="0" y1="0" x2="2.54" y2="0"/>
+<circle layer="51" x="0" y="0" radius="1.25" width="0.1"/>
+</package>
+<package name="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R10">
+<description>DipTrace pattern: R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+Sheetfile: 3340_vco.kicad_sch</description>
+<pad name="1" x="0" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="2" x="2.54" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<text x="3.988" y="0.04" size="1.35" layer="21" font="vector" ratio="10" rot="R90" align="center" distance="50">>NAME</text>
+<wire layer="21" width="0.12" x1="1.37" y1="0" x2="1.44" y2="0"/>
+<circle layer="21" x="0" y="0" radius="1.37" width="0.12"/>
+<wire layer="51" width="0.1" x1="0" y1="0" x2="2.54" y2="0"/>
+<circle layer="51" x="0" y="0" radius="1.25" width="0.1"/>
+</package>
+<package name="D_DO-41_SOD81_P7.62mm_Horizontal">
+<description>Sheetfile: 3340_vco.kicad_sch</description>
+<pad name="1" x="0" y="0" drill="1.1" shape="square" diameter="2.2" rot="R0" stop="yes" thermals="no"/>
+<pad name="2" x="7.62" y="0" drill="1.1" diameter="2.2" rot="R0" stop="yes" thermals="no"/>
+<text x="-0.332" y="2.1" size="1.053" layer="21" font="vector" ratio="10" rot="R0" align="center-left" distance="92">K</text>
+<text x="-0.332" y="2.1" size="1.053" layer="51" font="vector" ratio="10" rot="R0" align="center-left" distance="92">K</text>
+<wire layer="21" width="0.12" x1="1.09" y1="1.47" x2="6.53" y2="1.47"/>
+<wire layer="21" width="0.12" x1="1.09" y1="1.34" x2="1.09" y2="1.47"/>
+<wire layer="21" width="0.12" x1="1.09" y1="-1.34" x2="1.09" y2="-1.47"/>
+<wire layer="21" width="0.12" x1="1.09" y1="-1.47" x2="6.53" y2="-1.47"/>
+<wire layer="21" width="0.12" x1="1.87" y1="1.47" x2="1.87" y2="-1.47"/>
+<wire layer="21" width="0.12" x1="1.99" y1="1.47" x2="1.99" y2="-1.47"/>
+<wire layer="21" width="0.12" x1="2.11" y1="1.47" x2="2.11" y2="-1.47"/>
+<wire layer="21" width="0.12" x1="6.53" y1="1.47" x2="6.53" y2="1.34"/>
+<wire layer="21" width="0.12" x1="6.53" y1="-1.47" x2="6.53" y2="-1.34"/>
+<wire layer="51" width="0.1" x1="0" y1="0" x2="1.21" y2="0"/>
+<wire layer="51" width="0.1" x1="1.21" y1="1.35" x2="1.21" y2="-1.35"/>
+<wire layer="51" width="0.1" x1="1.21" y1="-1.35" x2="6.41" y2="-1.35"/>
+<wire layer="51" width="0.1" x1="1.89" y1="1.35" x2="1.89" y2="-1.35"/>
+<wire layer="51" width="0.1" x1="1.99" y1="1.35" x2="1.99" y2="-1.35"/>
+<wire layer="51" width="0.1" x1="2.09" y1="1.35" x2="2.09" y2="-1.35"/>
+<wire layer="51" width="0.1" x1="6.41" y1="1.35" x2="1.21" y2="1.35"/>
+<wire layer="51" width="0.1" x1="6.41" y1="-1.35" x2="6.41" y2="1.35"/>
+<wire layer="51" width="0.1" x1="7.62" y1="0" x2="6.41" y2="0"/>
+</package>
+<package name="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R27">
+<description>DipTrace pattern: R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+Sheetfile: 3340_vco.kicad_sch</description>
+<pad name="1" x="0" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="2" x="2.54" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<text x="-1.851" y="-0.118" size="1.35" layer="21" font="vector" ratio="10" rot="R270" align="center" distance="50">>NAME</text>
+<wire layer="21" width="0.12" x1="1.37" y1="0" x2="1.44" y2="0"/>
+<circle layer="21" x="0" y="0" radius="1.37" width="0.12"/>
+<wire layer="51" width="0.1" x1="0" y1="0" x2="2.54" y2="0"/>
+<circle layer="51" x="0" y="0" radius="1.25" width="0.1"/>
+</package>
+<package name="C_Disc_D6.0mm_W2.5mm_P5.00mm">
+<description>Sheetfile: 3340_vco.kicad_sch</description>
+<pad name="1" x="0" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="2" x="5" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<text x="2.5" y="0.057" size="1.35" layer="21" font="vector" ratio="10" rot="R0" align="center" distance="50">>NAME</text>
+<wire layer="21" width="0.12" x1="-0.62" y1="1.37" x2="-0.62" y2="0.925"/>
+<wire layer="21" width="0.12" x1="-0.62" y1="1.37" x2="5.62" y2="1.37"/>
+<wire layer="21" width="0.12" x1="-0.62" y1="-0.925" x2="-0.62" y2="-1.37"/>
+<wire layer="21" width="0.12" x1="-0.62" y1="-1.37" x2="5.62" y2="-1.37"/>
+<wire layer="21" width="0.12" x1="5.62" y1="1.37" x2="5.62" y2="0.925"/>
+<wire layer="21" width="0.12" x1="5.62" y1="-0.925" x2="5.62" y2="-1.37"/>
+<wire layer="51" width="0.1" x1="-0.5" y1="1.25" x2="-0.5" y2="-1.25"/>
+<wire layer="51" width="0.1" x1="-0.5" y1="-1.25" x2="5.5" y2="-1.25"/>
+<wire layer="51" width="0.1" x1="5.5" y1="1.25" x2="-0.5" y2="1.25"/>
+<wire layer="51" width="0.1" x1="5.5" y1="-1.25" x2="5.5" y2="1.25"/>
+</package>
+<package name="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R2">
+<description>DipTrace pattern: R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+Sheetfile: 3340_vco.kicad_sch</description>
+<pad name="1" x="0" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="2" x="2.54" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<text x="-0.373" y="-1.978" size="1.35" layer="21" font="vector" ratio="10" rot="R0" align="center" distance="50">>NAME</text>
+<wire layer="21" width="0.12" x1="1.37" y1="0" x2="1.44" y2="0"/>
+<circle layer="21" x="0" y="0" radius="1.37" width="0.12"/>
+<wire layer="51" width="0.1" x1="0" y1="0" x2="2.54" y2="0"/>
+<circle layer="51" x="0" y="0" radius="1.25" width="0.1"/>
+</package>
+<package name="DIP-16_W7.62mm_Socket">
+<description>Sheetfile: 3340_vco.kicad_sch</description>
+<pad name="1" x="0" y="0" drill="0.8" shape="square" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="2" x="0" y="-2.54" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="3" x="0" y="-5.08" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="4" x="0" y="-7.62" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="5" x="0" y="-10.16" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="6" x="0" y="-12.7" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="7" x="0" y="-15.24" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="8" x="0" y="-17.78" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="9" x="7.62" y="-17.78" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="10" x="7.62" y="-15.24" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="11" x="7.62" y="-12.7" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="12" x="7.62" y="-10.16" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="13" x="7.62" y="-7.62" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="14" x="7.62" y="-5.08" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="15" x="7.62" y="-2.54" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="16" x="7.62" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<text x="3.81" y="-0.811" size="1.35" layer="21" font="vector" ratio="10" rot="R0" align="center" distance="50">>NAME</text>
+<wire layer="21" width="0.12" x1="-1.33" y1="1.39" x2="-1.33" y2="-19.17"/>
+<wire layer="21" width="0.12" x1="-1.33" y1="-19.17" x2="8.95" y2="-19.17"/>
+<wire layer="21" width="0.12" x1="1.16" y1="1.33" x2="1.16" y2="-19.11"/>
+<wire layer="21" width="0.12" x1="1.16" y1="-19.11" x2="6.46" y2="-19.11"/>
+<wire layer="21" width="0.12" x1="2.81" y1="1.33" x2="1.16" y2="1.33"/>
+<wire layer="21" width="0.12" x1="6.46" y1="1.33" x2="4.81" y2="1.33"/>
+<wire layer="21" width="0.12" x1="6.46" y1="-19.11" x2="6.46" y2="1.33"/>
+<wire layer="21" width="0.12" x1="8.95" y1="1.39" x2="-1.33" y2="1.39"/>
+<wire layer="21" width="0.12" x1="8.95" y1="-19.17" x2="8.95" y2="1.39"/>
+<wire layer="21" width="0.12" x1="2.81" y1="1.33" x2="4.81" y2="1.33" curve="180"/>
+<wire layer="51" width="0.1" x1="-1.27" y1="1.33" x2="-1.27" y2="-19.11"/>
+<wire layer="51" width="0.1" x1="-1.27" y1="-19.11" x2="8.89" y2="-19.11"/>
+<wire layer="51" width="0.1" x1="0.635" y1="0.27" x2="1.635" y2="1.27"/>
+<wire layer="51" width="0.1" x1="0.635" y1="-19.05" x2="0.635" y2="0.27"/>
+<wire layer="51" width="0.1" x1="1.635" y1="1.27" x2="6.985" y2="1.27"/>
+<wire layer="51" width="0.1" x1="6.985" y1="1.27" x2="6.985" y2="-19.05"/>
+<wire layer="51" width="0.1" x1="6.985" y1="-19.05" x2="0.635" y2="-19.05"/>
+<wire layer="51" width="0.1" x1="8.89" y1="1.33" x2="-1.27" y2="1.33"/>
+<wire layer="51" width="0.1" x1="8.89" y1="-19.11" x2="8.89" y2="1.33"/>
+</package>
+<package name="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R23">
+<description>DipTrace pattern: R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+Sheetfile: 3340_vco.kicad_sch</description>
+<pad name="1" x="0" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="2" x="2.54" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<text x="2.545" y="-1.25" size="1.35" layer="21" font="vector" ratio="10" rot="R180" align="center" distance="50">>NAME</text>
+<wire layer="21" width="0.12" x1="1.37" y1="0" x2="1.44" y2="0"/>
+<circle layer="21" x="0" y="0" radius="1.37" width="0.12"/>
+<wire layer="51" width="0.1" x1="0" y1="0" x2="2.54" y2="0"/>
+<circle layer="51" x="0" y="0" radius="1.25" width="0.1"/>
+</package>
+<package name="Potentiometer_Bourns_3296W_Vertical">
+<description>Sheetfile: 3340_vco.kicad_sch</description>
+<pad name="1" x="0" y="0" drill="0.8" diameter="1.44" rot="R0" stop="yes" thermals="no"/>
+<pad name="2" x="-2.54" y="0" drill="0.8" diameter="1.44" rot="R0" stop="yes" thermals="no"/>
+<pad name="3" x="-5.08" y="0" drill="0.8" diameter="1.44" rot="R0" stop="yes" thermals="no"/>
+<text x="-2.75" y="-1.5" size="1.35" layer="21" font="vector" ratio="10" rot="R180" align="center" distance="50">>NAME</text>
+<wire layer="21" width="0.12" x1="-7.425" y1="2.53" x2="-7.425" y2="-2.54"/>
+<wire layer="21" width="0.12" x1="-7.425" y1="2.53" x2="2.345" y2="2.53"/>
+<wire layer="21" width="0.12" x1="-7.425" y1="-2.54" x2="2.345" y2="-2.54"/>
+<wire layer="21" width="0.1" x1="0.955" y1="-2.235" x2="0.956" y2="-0.066"/>
+<wire layer="21" width="0.12" x1="2.345" y1="2.53" x2="2.345" y2="-2.54"/>
+<circle layer="21" x="0.955" y="-1.15" radius="1.095" width="0.1"/>
+<wire layer="51" width="0.1" x1="-7.305" y1="2.41" x2="-7.305" y2="-2.42"/>
+<wire layer="51" width="0.1" x1="-7.305" y1="-2.42" x2="2.225" y2="-2.42"/>
+<wire layer="51" width="0.1" x1="0.955" y1="-2.235" x2="0.956" y2="-0.066"/>
+<wire layer="51" width="0.1" x1="2.225" y1="2.41" x2="-7.305" y2="2.41"/>
+<wire layer="51" width="0.1" x1="2.225" y1="-2.42" x2="2.225" y2="2.41"/>
+</package>
+<package name="CP_Radial_D4.0mm_P2.00mm">
+<description>Sheetfile: 3340_vco.kicad_sch</description>
+<pad name="1" x="0" y="0" drill="0.6" shape="square" diameter="1.2" rot="R0" stop="yes" thermals="no"/>
+<pad name="2" x="2" y="0" drill="0.6" diameter="1.2" rot="R0" stop="yes" thermals="no"/>
+<text x="-2.232" y="0.196" size="1.35" layer="21" font="vector" ratio="10" rot="R0" align="center" distance="50">>NAME</text>
+<wire layer="21" width="0.12" x1="-1.27" y1="1.195" x2="-0.87" y2="1.195"/>
+<wire layer="21" width="0.12" x1="-1.07" y1="1.395" x2="-1.07" y2="0.995"/>
+<wire layer="21" width="0.12" x1="1" y1="2.08" x2="1" y2="-2.08"/>
+<wire layer="21" width="0.12" x1="1.04" y1="2.08" x2="1.04" y2="-2.08"/>
+<wire layer="21" width="0.12" x1="1.08" y1="2.079" x2="1.08" y2="-2.079"/>
+<wire layer="21" width="0.12" x1="1.12" y1="2.077" x2="1.12" y2="-2.077"/>
+<wire layer="21" width="0.12" x1="1.16" y1="2.074" x2="1.16" y2="-2.074"/>
+<wire layer="21" width="0.12" x1="1.2" y1="2.071" x2="1.2" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.2" y1="-0.84" x2="1.2" y2="-2.071"/>
+<wire layer="21" width="0.12" x1="1.24" y1="2.067" x2="1.24" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.24" y1="-0.84" x2="1.24" y2="-2.067"/>
+<wire layer="21" width="0.12" x1="1.28" y1="2.062" x2="1.28" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.28" y1="-0.84" x2="1.28" y2="-2.062"/>
+<wire layer="21" width="0.12" x1="1.32" y1="2.056" x2="1.32" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.32" y1="-0.84" x2="1.32" y2="-2.056"/>
+<wire layer="21" width="0.12" x1="1.36" y1="2.05" x2="1.36" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.36" y1="-0.84" x2="1.36" y2="-2.05"/>
+<wire layer="21" width="0.12" x1="1.4" y1="2.042" x2="1.4" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.4" y1="-0.84" x2="1.4" y2="-2.042"/>
+<wire layer="21" width="0.12" x1="1.44" y1="2.034" x2="1.44" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.44" y1="-0.84" x2="1.44" y2="-2.034"/>
+<wire layer="21" width="0.12" x1="1.48" y1="2.025" x2="1.48" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.48" y1="-0.84" x2="1.48" y2="-2.025"/>
+<wire layer="21" width="0.12" x1="1.52" y1="2.016" x2="1.52" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.52" y1="-0.84" x2="1.52" y2="-2.016"/>
+<wire layer="21" width="0.12" x1="1.56" y1="2.005" x2="1.56" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.56" y1="-0.84" x2="1.56" y2="-2.005"/>
+<wire layer="21" width="0.12" x1="1.6" y1="1.994" x2="1.6" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.6" y1="-0.84" x2="1.6" y2="-1.994"/>
+<wire layer="21" width="0.12" x1="1.64" y1="1.982" x2="1.64" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.64" y1="-0.84" x2="1.64" y2="-1.982"/>
+<wire layer="21" width="0.12" x1="1.68" y1="1.968" x2="1.68" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.68" y1="-0.84" x2="1.68" y2="-1.968"/>
+<wire layer="21" width="0.12" x1="1.721" y1="1.954" x2="1.721" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.721" y1="-0.84" x2="1.721" y2="-1.954"/>
+<wire layer="21" width="0.12" x1="1.761" y1="1.94" x2="1.761" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.761" y1="-0.84" x2="1.761" y2="-1.94"/>
+<wire layer="21" width="0.12" x1="1.801" y1="1.924" x2="1.801" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.801" y1="-0.84" x2="1.801" y2="-1.924"/>
+<wire layer="21" width="0.12" x1="1.841" y1="1.907" x2="1.841" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.841" y1="-0.84" x2="1.841" y2="-1.907"/>
+<wire layer="21" width="0.12" x1="1.881" y1="1.889" x2="1.881" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.881" y1="-0.84" x2="1.881" y2="-1.889"/>
+<wire layer="21" width="0.12" x1="1.921" y1="1.87" x2="1.921" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.921" y1="-0.84" x2="1.921" y2="-1.87"/>
+<wire layer="21" width="0.12" x1="1.961" y1="1.851" x2="1.961" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.961" y1="-0.84" x2="1.961" y2="-1.851"/>
+<wire layer="21" width="0.12" x1="2.001" y1="1.83" x2="2.001" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.001" y1="-0.84" x2="2.001" y2="-1.83"/>
+<wire layer="21" width="0.12" x1="2.041" y1="1.808" x2="2.041" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.041" y1="-0.84" x2="2.041" y2="-1.808"/>
+<wire layer="21" width="0.12" x1="2.081" y1="1.785" x2="2.081" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.081" y1="-0.84" x2="2.081" y2="-1.785"/>
+<wire layer="21" width="0.12" x1="2.121" y1="1.76" x2="2.121" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.121" y1="-0.84" x2="2.121" y2="-1.76"/>
+<wire layer="21" width="0.12" x1="2.161" y1="1.735" x2="2.161" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.161" y1="-0.84" x2="2.161" y2="-1.735"/>
+<wire layer="21" width="0.12" x1="2.201" y1="1.708" x2="2.201" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.201" y1="-0.84" x2="2.201" y2="-1.708"/>
+<wire layer="21" width="0.12" x1="2.241" y1="1.68" x2="2.241" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.241" y1="-0.84" x2="2.241" y2="-1.68"/>
+<wire layer="21" width="0.12" x1="2.281" y1="1.65" x2="2.281" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.281" y1="-0.84" x2="2.281" y2="-1.65"/>
+<wire layer="21" width="0.12" x1="2.321" y1="1.619" x2="2.321" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.321" y1="-0.84" x2="2.321" y2="-1.619"/>
+<wire layer="21" width="0.12" x1="2.361" y1="1.587" x2="2.361" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.361" y1="-0.84" x2="2.361" y2="-1.587"/>
+<wire layer="21" width="0.12" x1="2.401" y1="1.552" x2="2.401" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.401" y1="-0.84" x2="2.401" y2="-1.552"/>
+<wire layer="21" width="0.12" x1="2.441" y1="1.516" x2="2.441" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.441" y1="-0.84" x2="2.441" y2="-1.516"/>
+<wire layer="21" width="0.12" x1="2.481" y1="1.478" x2="2.481" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.481" y1="-0.84" x2="2.481" y2="-1.478"/>
+<wire layer="21" width="0.12" x1="2.521" y1="1.438" x2="2.521" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.521" y1="-0.84" x2="2.521" y2="-1.438"/>
+<wire layer="21" width="0.12" x1="2.561" y1="1.396" x2="2.561" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.561" y1="-0.84" x2="2.561" y2="-1.396"/>
+<wire layer="21" width="0.12" x1="2.601" y1="1.351" x2="2.601" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.601" y1="-0.84" x2="2.601" y2="-1.351"/>
+<wire layer="21" width="0.12" x1="2.641" y1="1.304" x2="2.641" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.641" y1="-0.84" x2="2.641" y2="-1.304"/>
+<wire layer="21" width="0.12" x1="2.681" y1="1.254" x2="2.681" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.681" y1="-0.84" x2="2.681" y2="-1.254"/>
+<wire layer="21" width="0.12" x1="2.721" y1="1.2" x2="2.721" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.721" y1="-0.84" x2="2.721" y2="-1.2"/>
+<wire layer="21" width="0.12" x1="2.761" y1="1.142" x2="2.761" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.761" y1="-0.84" x2="2.761" y2="-1.142"/>
+<wire layer="21" width="0.12" x1="2.801" y1="1.08" x2="2.801" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.801" y1="-0.84" x2="2.801" y2="-1.08"/>
+<wire layer="21" width="0.12" x1="2.841" y1="1.013" x2="2.841" y2="-1.013"/>
+<wire layer="21" width="0.12" x1="2.881" y1="0.94" x2="2.881" y2="-0.94"/>
+<wire layer="21" width="0.12" x1="2.921" y1="0.859" x2="2.921" y2="-0.859"/>
+<wire layer="21" width="0.12" x1="2.961" y1="0.768" x2="2.961" y2="-0.768"/>
+<wire layer="21" width="0.12" x1="3.001" y1="0.664" x2="3.001" y2="-0.664"/>
+<wire layer="21" width="0.12" x1="3.041" y1="0.537" x2="3.041" y2="-0.537"/>
+<wire layer="21" width="0.12" x1="3.081" y1="0.37" x2="3.081" y2="-0.37"/>
+<circle layer="21" x="1" y="0" radius="2.12" width="0.12"/>
+<wire layer="51" width="0.1" x1="-0.703" y1="0.867" x2="-0.303" y2="0.867"/>
+<wire layer="51" width="0.1" x1="-0.503" y1="1.067" x2="-0.503" y2="0.668"/>
+<circle layer="51" x="1" y="0" radius="2" width="0.1"/>
+</package>
+<package name="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R1">
+<description>DipTrace pattern: R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+Sheetfile: 3340_vco.kicad_sch</description>
+<pad name="1" x="0" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="2" x="2.54" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<text x="-0.601" y="3.767" size="1.35" layer="21" font="vector" ratio="10" rot="R0" align="center" distance="50">>NAME</text>
+<wire layer="21" width="0.12" x1="1.37" y1="0" x2="1.44" y2="0"/>
+<circle layer="21" x="0" y="0" radius="1.37" width="0.12"/>
+<wire layer="51" width="0.1" x1="0" y1="0" x2="2.54" y2="0"/>
+<circle layer="51" x="0" y="0" radius="1.25" width="0.1"/>
+</package>
+<package name="D_DO-35_SOD27_P2.54mm_Vertical_KathodeUp">
+<description>Sheetfile: 3340_vco.kicad_sch
+Sim.Device: D
+Sim.Pins: 1=K 2=A</description>
+<pad name="1" x="0" y="0" drill="0.8" shape="square" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="2" x="2.54" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<text x="-2.132" y="0" size="1.053" layer="21" font="vector" ratio="10" rot="R0" align="center-left" distance="92">K</text>
+<text x="-2.132" y="0" size="1.053" layer="51" font="vector" ratio="10" rot="R0" align="center-left" distance="92">K</text>
+<text x="4" y="-1.5" size="1.35" layer="21" font="vector" ratio="10" rot="R180" align="center" distance="50">>NAME</text>
+<wire layer="21" width="0.12" x1="1.214" y1="0" x2="1.1" y2="0"/>
+<circle layer="21" x="2.54" y="0" radius="1.326" width="0.12"/>
+<wire layer="51" width="0.1" x1="0" y1="0" x2="2.54" y2="0"/>
+<circle layer="51" x="2.54" y="0" radius="1" width="0.1"/>
+</package>
+<package name="CP_Radial_D4.0mm_P2.00mm_C1">
+<description>DipTrace pattern: CP_Radial_D4.0mm_P2.00mm
+Sheetfile: 3340_vco.kicad_sch</description>
+<pad name="1" x="0" y="0" drill="0.6" shape="square" diameter="1.2" rot="R0" stop="yes" thermals="no"/>
+<pad name="2" x="2" y="0" drill="0.6" diameter="1.2" rot="R0" stop="yes" thermals="no"/>
+<text x="-1.283" y="2.095" size="1.35" layer="21" font="vector" ratio="10" rot="R0" align="center" distance="50">>NAME</text>
+<wire layer="21" width="0.12" x1="-1.27" y1="1.195" x2="-0.87" y2="1.195"/>
+<wire layer="21" width="0.12" x1="-1.07" y1="1.395" x2="-1.07" y2="0.995"/>
+<wire layer="21" width="0.12" x1="1" y1="2.08" x2="1" y2="-2.08"/>
+<wire layer="21" width="0.12" x1="1.04" y1="2.08" x2="1.04" y2="-2.08"/>
+<wire layer="21" width="0.12" x1="1.08" y1="2.079" x2="1.08" y2="-2.079"/>
+<wire layer="21" width="0.12" x1="1.12" y1="2.077" x2="1.12" y2="-2.077"/>
+<wire layer="21" width="0.12" x1="1.16" y1="2.074" x2="1.16" y2="-2.074"/>
+<wire layer="21" width="0.12" x1="1.2" y1="2.071" x2="1.2" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.2" y1="-0.84" x2="1.2" y2="-2.071"/>
+<wire layer="21" width="0.12" x1="1.24" y1="2.067" x2="1.24" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.24" y1="-0.84" x2="1.24" y2="-2.067"/>
+<wire layer="21" width="0.12" x1="1.28" y1="2.062" x2="1.28" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.28" y1="-0.84" x2="1.28" y2="-2.062"/>
+<wire layer="21" width="0.12" x1="1.32" y1="2.056" x2="1.32" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.32" y1="-0.84" x2="1.32" y2="-2.056"/>
+<wire layer="21" width="0.12" x1="1.36" y1="2.05" x2="1.36" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.36" y1="-0.84" x2="1.36" y2="-2.05"/>
+<wire layer="21" width="0.12" x1="1.4" y1="2.042" x2="1.4" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.4" y1="-0.84" x2="1.4" y2="-2.042"/>
+<wire layer="21" width="0.12" x1="1.44" y1="2.034" x2="1.44" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.44" y1="-0.84" x2="1.44" y2="-2.034"/>
+<wire layer="21" width="0.12" x1="1.48" y1="2.025" x2="1.48" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.48" y1="-0.84" x2="1.48" y2="-2.025"/>
+<wire layer="21" width="0.12" x1="1.52" y1="2.016" x2="1.52" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.52" y1="-0.84" x2="1.52" y2="-2.016"/>
+<wire layer="21" width="0.12" x1="1.56" y1="2.005" x2="1.56" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.56" y1="-0.84" x2="1.56" y2="-2.005"/>
+<wire layer="21" width="0.12" x1="1.6" y1="1.994" x2="1.6" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.6" y1="-0.84" x2="1.6" y2="-1.994"/>
+<wire layer="21" width="0.12" x1="1.64" y1="1.982" x2="1.64" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.64" y1="-0.84" x2="1.64" y2="-1.982"/>
+<wire layer="21" width="0.12" x1="1.68" y1="1.968" x2="1.68" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.68" y1="-0.84" x2="1.68" y2="-1.968"/>
+<wire layer="21" width="0.12" x1="1.721" y1="1.954" x2="1.721" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.721" y1="-0.84" x2="1.721" y2="-1.954"/>
+<wire layer="21" width="0.12" x1="1.761" y1="1.94" x2="1.761" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.761" y1="-0.84" x2="1.761" y2="-1.94"/>
+<wire layer="21" width="0.12" x1="1.801" y1="1.924" x2="1.801" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.801" y1="-0.84" x2="1.801" y2="-1.924"/>
+<wire layer="21" width="0.12" x1="1.841" y1="1.907" x2="1.841" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.841" y1="-0.84" x2="1.841" y2="-1.907"/>
+<wire layer="21" width="0.12" x1="1.881" y1="1.889" x2="1.881" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.881" y1="-0.84" x2="1.881" y2="-1.889"/>
+<wire layer="21" width="0.12" x1="1.921" y1="1.87" x2="1.921" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.921" y1="-0.84" x2="1.921" y2="-1.87"/>
+<wire layer="21" width="0.12" x1="1.961" y1="1.851" x2="1.961" y2="0.84"/>
+<wire layer="21" width="0.12" x1="1.961" y1="-0.84" x2="1.961" y2="-1.851"/>
+<wire layer="21" width="0.12" x1="2.001" y1="1.83" x2="2.001" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.001" y1="-0.84" x2="2.001" y2="-1.83"/>
+<wire layer="21" width="0.12" x1="2.041" y1="1.808" x2="2.041" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.041" y1="-0.84" x2="2.041" y2="-1.808"/>
+<wire layer="21" width="0.12" x1="2.081" y1="1.785" x2="2.081" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.081" y1="-0.84" x2="2.081" y2="-1.785"/>
+<wire layer="21" width="0.12" x1="2.121" y1="1.76" x2="2.121" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.121" y1="-0.84" x2="2.121" y2="-1.76"/>
+<wire layer="21" width="0.12" x1="2.161" y1="1.735" x2="2.161" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.161" y1="-0.84" x2="2.161" y2="-1.735"/>
+<wire layer="21" width="0.12" x1="2.201" y1="1.708" x2="2.201" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.201" y1="-0.84" x2="2.201" y2="-1.708"/>
+<wire layer="21" width="0.12" x1="2.241" y1="1.68" x2="2.241" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.241" y1="-0.84" x2="2.241" y2="-1.68"/>
+<wire layer="21" width="0.12" x1="2.281" y1="1.65" x2="2.281" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.281" y1="-0.84" x2="2.281" y2="-1.65"/>
+<wire layer="21" width="0.12" x1="2.321" y1="1.619" x2="2.321" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.321" y1="-0.84" x2="2.321" y2="-1.619"/>
+<wire layer="21" width="0.12" x1="2.361" y1="1.587" x2="2.361" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.361" y1="-0.84" x2="2.361" y2="-1.587"/>
+<wire layer="21" width="0.12" x1="2.401" y1="1.552" x2="2.401" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.401" y1="-0.84" x2="2.401" y2="-1.552"/>
+<wire layer="21" width="0.12" x1="2.441" y1="1.516" x2="2.441" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.441" y1="-0.84" x2="2.441" y2="-1.516"/>
+<wire layer="21" width="0.12" x1="2.481" y1="1.478" x2="2.481" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.481" y1="-0.84" x2="2.481" y2="-1.478"/>
+<wire layer="21" width="0.12" x1="2.521" y1="1.438" x2="2.521" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.521" y1="-0.84" x2="2.521" y2="-1.438"/>
+<wire layer="21" width="0.12" x1="2.561" y1="1.396" x2="2.561" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.561" y1="-0.84" x2="2.561" y2="-1.396"/>
+<wire layer="21" width="0.12" x1="2.601" y1="1.351" x2="2.601" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.601" y1="-0.84" x2="2.601" y2="-1.351"/>
+<wire layer="21" width="0.12" x1="2.641" y1="1.304" x2="2.641" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.641" y1="-0.84" x2="2.641" y2="-1.304"/>
+<wire layer="21" width="0.12" x1="2.681" y1="1.254" x2="2.681" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.681" y1="-0.84" x2="2.681" y2="-1.254"/>
+<wire layer="21" width="0.12" x1="2.721" y1="1.2" x2="2.721" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.721" y1="-0.84" x2="2.721" y2="-1.2"/>
+<wire layer="21" width="0.12" x1="2.761" y1="1.142" x2="2.761" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.761" y1="-0.84" x2="2.761" y2="-1.142"/>
+<wire layer="21" width="0.12" x1="2.801" y1="1.08" x2="2.801" y2="0.84"/>
+<wire layer="21" width="0.12" x1="2.801" y1="-0.84" x2="2.801" y2="-1.08"/>
+<wire layer="21" width="0.12" x1="2.841" y1="1.013" x2="2.841" y2="-1.013"/>
+<wire layer="21" width="0.12" x1="2.881" y1="0.94" x2="2.881" y2="-0.94"/>
+<wire layer="21" width="0.12" x1="2.921" y1="0.859" x2="2.921" y2="-0.859"/>
+<wire layer="21" width="0.12" x1="2.961" y1="0.768" x2="2.961" y2="-0.768"/>
+<wire layer="21" width="0.12" x1="3.001" y1="0.664" x2="3.001" y2="-0.664"/>
+<wire layer="21" width="0.12" x1="3.041" y1="0.537" x2="3.041" y2="-0.537"/>
+<wire layer="21" width="0.12" x1="3.081" y1="0.37" x2="3.081" y2="-0.37"/>
+<circle layer="21" x="1" y="0" radius="2.12" width="0.12"/>
+<wire layer="51" width="0.1" x1="-0.703" y1="0.867" x2="-0.303" y2="0.867"/>
+<wire layer="51" width="0.1" x1="-0.503" y1="1.067" x2="-0.503" y2="0.668"/>
+<circle layer="51" x="1" y="0" radius="2" width="0.1"/>
+</package>
+<package name="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R5">
+<description>DipTrace pattern: R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+Sheetfile: 3340_vco.kicad_sch</description>
+<pad name="1" x="0" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="2" x="2.54" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<text x="1.27" y="2.37" size="1.35" layer="21" font="vector" ratio="10" rot="R180" align="center" distance="50">>NAME</text>
+<wire layer="21" width="0.12" x1="1.37" y1="0" x2="1.44" y2="0"/>
+<circle layer="21" x="0" y="0" radius="1.37" width="0.12"/>
+<wire layer="51" width="0.1" x1="0" y1="0" x2="2.54" y2="0"/>
+<circle layer="51" x="0" y="0" radius="1.25" width="0.1"/>
+</package>
+<package name="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R16">
+<description>DipTrace pattern: R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+Sheetfile: 3340_vco.kicad_sch</description>
+<pad name="1" x="0" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="2" x="2.54" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<text x="2.389" y="1.431" size="1.35" layer="21" font="vector" ratio="10" rot="R0" align="center" distance="50">>NAME</text>
+<wire layer="21" width="0.12" x1="1.37" y1="0" x2="1.44" y2="0"/>
+<circle layer="21" x="0" y="0" radius="1.37" width="0.12"/>
+<wire layer="51" width="0.1" x1="0" y1="0" x2="2.54" y2="0"/>
+<circle layer="51" x="0" y="0" radius="1.25" width="0.1"/>
+</package>
+<package name="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R14">
+<description>DipTrace pattern: R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+Sheetfile: 3340_vco.kicad_sch</description>
+<pad name="1" x="0" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="2" x="2.54" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<text x="3.725" y="1.232" size="1.35" layer="21" font="vector" ratio="10" rot="R0" align="center" distance="50">>NAME</text>
+<wire layer="21" width="0.12" x1="1.37" y1="0" x2="1.44" y2="0"/>
+<circle layer="21" x="0" y="0" radius="1.37" width="0.12"/>
+<wire layer="51" width="0.1" x1="0" y1="0" x2="2.54" y2="0"/>
+<circle layer="51" x="0" y="0" radius="1.25" width="0.1"/>
+</package>
+<package name="Potentiometer_Bourns_3296W_Vertical_TR2">
+<description>DipTrace pattern: Potentiometer_Bourns_3296W_Vertical
+Sheetfile: 3340_vco.kicad_sch</description>
+<pad name="1" x="0" y="0" drill="0.8" diameter="1.44" rot="R0" stop="yes" thermals="no"/>
+<pad name="2" x="-2.54" y="0" drill="0.8" diameter="1.44" rot="R0" stop="yes" thermals="no"/>
+<pad name="3" x="-5.08" y="0" drill="0.8" diameter="1.44" rot="R0" stop="yes" thermals="no"/>
+<text x="-2.597" y="1.617" size="1.35" layer="21" font="vector" ratio="10" rot="R0" align="center" distance="50">>NAME</text>
+<wire layer="21" width="0.12" x1="-7.425" y1="2.53" x2="-7.425" y2="-2.54"/>
+<wire layer="21" width="0.12" x1="-7.425" y1="2.53" x2="2.345" y2="2.53"/>
+<wire layer="21" width="0.12" x1="-7.425" y1="-2.54" x2="2.345" y2="-2.54"/>
+<wire layer="21" width="0.1" x1="0.955" y1="-2.235" x2="0.956" y2="-0.066"/>
+<wire layer="21" width="0.12" x1="2.345" y1="2.53" x2="2.345" y2="-2.54"/>
+<circle layer="21" x="0.955" y="-1.15" radius="1.095" width="0.1"/>
+<wire layer="51" width="0.1" x1="-7.305" y1="2.41" x2="-7.305" y2="-2.42"/>
+<wire layer="51" width="0.1" x1="-7.305" y1="-2.42" x2="2.225" y2="-2.42"/>
+<wire layer="51" width="0.1" x1="0.955" y1="-2.235" x2="0.956" y2="-0.066"/>
+<wire layer="51" width="0.1" x1="2.225" y1="2.41" x2="-7.305" y2="2.41"/>
+<wire layer="51" width="0.1" x1="2.225" y1="-2.42" x2="2.225" y2="2.41"/>
+</package>
+<package name="D_DO-35_SOD27_P2.54mm_Vertical_KathodeUp_D1">
+<description>DipTrace pattern: D_DO-35_SOD27_P2.54mm_Vertical_KathodeUp
+Sheetfile: 3340_vco.kicad_sch
+Sim.Device: D
+Sim.Pins: 1=K 2=A</description>
+<pad name="1" x="0" y="0" drill="0.8" shape="square" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="2" x="2.54" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<text x="-2.132" y="0" size="1.053" layer="21" font="vector" ratio="10" rot="R0" align="center-left" distance="92">K</text>
+<text x="-2.132" y="0" size="1.053" layer="51" font="vector" ratio="10" rot="R0" align="center-left" distance="92">K</text>
+<text x="4.926" y="0.75" size="1.35" layer="21" font="vector" ratio="10" rot="R180" align="center" distance="50">>NAME</text>
+<wire layer="21" width="0.12" x1="1.214" y1="0" x2="1.1" y2="0"/>
+<circle layer="21" x="2.54" y="0" radius="1.326" width="0.12"/>
+<wire layer="51" width="0.1" x1="0" y1="0" x2="2.54" y2="0"/>
+<circle layer="51" x="2.54" y="0" radius="1" width="0.1"/>
+</package>
+<package name="D_DO-35_SOD27_P2.54mm_Vertical_KathodeUp_ZD1">
+<description>DipTrace pattern: D_DO-35_SOD27_P2.54mm_Vertical_KathodeUp
+Sheetfile: 3340_vco.kicad_sch</description>
+<pad name="1" x="0" y="0" drill="0.8" shape="square" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="2" x="2.54" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<text x="4.79" y="0.75" size="1.35" layer="21" font="vector" ratio="10" rot="R180" align="center" distance="50">>NAME</text>
+<text x="-2.132" y="0" size="1.053" layer="51" font="vector" ratio="10" rot="R0" align="center-left" distance="92">K</text>
+<wire layer="21" width="0.12" x1="1.214" y1="0" x2="1.1" y2="0"/>
+<circle layer="21" x="2.54" y="0" radius="1.326" width="0.12"/>
+<wire layer="51" width="0.1" x1="0" y1="0" x2="2.54" y2="0"/>
+<circle layer="51" x="2.54" y="0" radius="1" width="0.1"/>
+</package>
+<package name="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R21">
+<description>DipTrace pattern: R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+Sheetfile: 3340_vco.kicad_sch</description>
+<pad name="1" x="0" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="2" x="2.54" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<text x="1.888" y="1.365" size="1.35" layer="21" font="vector" ratio="10" rot="R180" align="center" distance="50">>NAME</text>
+<wire layer="21" width="0.12" x1="1.37" y1="0" x2="1.44" y2="0"/>
+<circle layer="21" x="0" y="0" radius="1.37" width="0.12"/>
+<wire layer="51" width="0.1" x1="0" y1="0" x2="2.54" y2="0"/>
+<circle layer="51" x="0" y="0" radius="1.25" width="0.1"/>
+</package>
+<package name="SolderJumper-3_P1.3mm_Bridged12_Pad1.0x1.5mm">
+<description>Sheetfile: 3340_vco.kicad_sch</description>
+<smd name="1" x="-1.3" y="0" layer="1" dx="1" dy="1.5" rot="R0" stop="yes" cream="no" thermals="no"/>
+<smd name="2" x="0" y="0" layer="1" dx="1" dy="1.5" rot="R0" stop="yes" cream="no" thermals="no"/>
+<smd name="3" x="1.3" y="0" layer="1" dx="1" dy="1.5" rot="R0" stop="yes" cream="no" thermals="no"/>
+<wire layer="1" width="0" x1="-0.9" y1="0.3" x2="-0.4" y2="0.3"/>
+<wire layer="1" width="0" x1="-0.4" y1="0.3" x2="-0.4" y2="-0.3"/>
+<wire layer="1" width="0" x1="-0.4" y1="-0.3" x2="-0.9" y2="-0.3"/>
+<wire layer="1" width="0" x1="-0.9" y1="-0.3" x2="-0.9" y2="0.3"/>
+<polygon layer="1" width="0.002">
+<vertex x="-0.9" y="0.3"/>
+<vertex x="-0.4" y="0.3"/>
+<vertex x="-0.4" y="-0.3"/>
+<vertex x="-0.9" y="-0.3"/>
+<vertex x="-0.9" y="0.3"/>
+</polygon>
+<wire layer="21" width="0.12" x1="-2.05" y1="1" x2="2.05" y2="1"/>
+<wire layer="21" width="0.12" x1="-2.05" y1="-1" x2="-2.05" y2="1"/>
+<wire layer="21" width="0.12" x1="-1.6" y1="-1.5" x2="-1" y2="-1.5"/>
+<wire layer="21" width="0.12" x1="-1.3" y1="-1.2" x2="-1.6" y2="-1.5"/>
+<wire layer="21" width="0.12" x1="-1.3" y1="-1.2" x2="-1" y2="-1.5"/>
+<wire layer="21" width="0.12" x1="2.05" y1="1" x2="2.05" y2="-1"/>
+<wire layer="21" width="0.12" x1="2.05" y1="-1" x2="-2.05" y2="-1"/>
+</package>
+<package name="PinHeader_2x05_P2.54mm_Vertical_Shroud">
+<description>Sheetfile: 3340_vco.kicad_sch</description>
+<pad name="1" x="0" y="0" drill="1" shape="square" diameter="1.7" rot="R0" stop="yes" thermals="no"/>
+<pad name="2" x="2.54" y="0" drill="1" diameter="1.7" rot="R0" stop="yes" thermals="no"/>
+<pad name="3" x="0" y="-2.54" drill="1" diameter="1.7" rot="R0" stop="yes" thermals="no"/>
+<pad name="4" x="2.54" y="-2.54" drill="1" diameter="1.7" rot="R0" stop="yes" thermals="no"/>
+<pad name="5" x="0" y="-5.08" drill="1" diameter="1.7" rot="R0" stop="yes" thermals="no"/>
+<pad name="6" x="2.54" y="-5.08" drill="1" diameter="1.7" rot="R0" stop="yes" thermals="no"/>
+<pad name="7" x="0" y="-7.62" drill="1" diameter="1.7" rot="R0" stop="yes" thermals="no"/>
+<pad name="8" x="2.54" y="-7.62" drill="1" diameter="1.7" rot="R0" stop="yes" thermals="no"/>
+<pad name="9" x="0" y="-10.16" drill="1" diameter="1.7" rot="R0" stop="yes" thermals="no"/>
+<pad name="10" x="2.54" y="-10.16" drill="1" diameter="1.7" rot="R0" stop="yes" thermals="no"/>
+<text x="1.27" y="2.33" size="1.35" layer="21" font="vector" ratio="10" rot="R0" align="center" distance="50">>NAME</text>
+<wire layer="21" width="0.1" x1="-3.81" y1="5.08" x2="-3.81" y2="-3.81"/>
+<wire layer="21" width="0.1" x1="-3.81" y1="-3.81" x2="-1.27" y2="-3.81"/>
+<wire layer="21" width="0.1" x1="-3.81" y1="-6.35" x2="-3.81" y2="-15.24"/>
+<wire layer="21" width="0.1" x1="-3.81" y1="-6.35" x2="-1.27" y2="-6.35"/>
+<wire layer="21" width="0.12" x1="-1.33" y1="1.33" x2="0" y2="1.33"/>
+<wire layer="21" width="0.12" x1="-1.33" y1="0" x2="-1.33" y2="1.33"/>
+<wire layer="21" width="0.12" x1="-1.33" y1="-1.27" x2="-1.33" y2="-11.49"/>
+<wire layer="21" width="0.12" x1="-1.33" y1="-1.27" x2="1.27" y2="-1.27"/>
+<wire layer="21" width="0.12" x1="-1.33" y1="-11.49" x2="3.87" y2="-11.49"/>
+<wire layer="21" width="0.12" x1="1.27" y1="1.33" x2="3.87" y2="1.33"/>
+<wire layer="21" width="0.12" x1="1.27" y1="-1.27" x2="1.27" y2="1.33"/>
+<wire layer="21" width="0.12" x1="3.87" y1="1.33" x2="3.87" y2="-11.49"/>
+<wire layer="21" width="0.1" x1="6.27" y1="5.08" x2="-3.73" y2="5.08"/>
+<wire layer="21" width="0.1" x1="6.27" y1="5.08" x2="6.27" y2="-15.24"/>
+<wire layer="21" width="0.1" x1="6.27" y1="-15.24" x2="-3.81" y2="-15.24"/>
+<wire layer="21" width="0.1" x1="-3.81" y1="1.27" x2="-1.27" y2="1.27"/>
+<wire layer="21" width="0.1" x1="-1.27" y1="1.27" x2="-1.27" y2="-1.27"/>
+<wire layer="21" width="0.1" x1="-1.27" y1="-1.27" x2="-3.81" y2="-1.27"/>
+<wire layer="21" width="0.1" x1="-3.81" y1="-1.27" x2="-3.81" y2="1.27"/>
+<rectangle x1="-3.81" y1="1.27" x2="-1.27" y2="-1.27" layer="21" rot="R0"/>
+<wire layer="21" width="0.1" x1="3.81" y1="1.3" x2="6.27" y2="1.3"/>
+<wire layer="21" width="0.1" x1="6.27" y1="1.3" x2="6.27" y2="-1.3"/>
+<wire layer="21" width="0.1" x1="6.27" y1="-1.3" x2="3.81" y2="-1.3"/>
+<wire layer="21" width="0.1" x1="3.81" y1="-1.3" x2="3.81" y2="1.3"/>
+<rectangle x1="3.81" y1="1.3" x2="6.27" y2="-1.3" layer="21" rot="R0"/>
+<wire layer="51" width="0.1" x1="-1.27" y1="0" x2="0" y2="1.27"/>
+<wire layer="51" width="0.1" x1="-1.27" y1="-11.43" x2="-1.27" y2="0"/>
+<wire layer="51" width="0.1" x1="0" y1="1.27" x2="3.81" y2="1.27"/>
+<wire layer="51" width="0.1" x1="3.81" y1="1.27" x2="3.81" y2="-11.43"/>
+<wire layer="51" width="0.1" x1="3.81" y1="-11.43" x2="-1.27" y2="-11.43"/>
+</package>
+<package name="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R6">
+<description>DipTrace pattern: R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+Sheetfile: 3340_vco.kicad_sch</description>
+<pad name="1" x="0" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="2" x="2.54" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<text x="2.042" y="1.561" size="1.35" layer="21" font="vector" ratio="10" rot="R0" align="center" distance="50">>NAME</text>
+<wire layer="21" width="0.12" x1="1.37" y1="0" x2="1.44" y2="0"/>
+<circle layer="21" x="0" y="0" radius="1.37" width="0.12"/>
+<wire layer="51" width="0.1" x1="0" y1="0" x2="2.54" y2="0"/>
+<circle layer="51" x="0" y="0" radius="1.25" width="0.1"/>
+</package>
+<package name="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R13">
+<description>DipTrace pattern: R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+Sheetfile: 3340_vco.kicad_sch</description>
+<pad name="1" x="0" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="2" x="2.54" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<text x="1.883" y="-1.903" size="1.35" layer="21" font="vector" ratio="10" rot="R180" align="center" distance="50">>NAME</text>
+<wire layer="21" width="0.12" x1="1.37" y1="0" x2="1.44" y2="0"/>
+<circle layer="21" x="0" y="0" radius="1.37" width="0.12"/>
+<wire layer="51" width="0.1" x1="0" y1="0" x2="2.54" y2="0"/>
+<circle layer="51" x="0" y="0" radius="1.25" width="0.1"/>
+</package>
+<package name="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R28">
+<description>DipTrace pattern: R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+Sheetfile: 3340_vco.kicad_sch</description>
+<pad name="1" x="0" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="2" x="2.54" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<text x="0.323" y="3.903" size="1.35" layer="21" font="vector" ratio="10" rot="R0" align="center" distance="50">>NAME</text>
+<wire layer="21" width="0.12" x1="1.37" y1="0" x2="1.44" y2="0"/>
+<circle layer="21" x="0" y="0" radius="1.37" width="0.12"/>
+<wire layer="51" width="0.1" x1="0" y1="0" x2="2.54" y2="0"/>
+<circle layer="51" x="0" y="0" radius="1.25" width="0.1"/>
+</package>
+<package name="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R9">
+<description>DipTrace pattern: R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+Sheetfile: 3340_vco.kicad_sch</description>
+<pad name="1" x="0" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="2" x="2.54" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<text x="1.372" y="1.184" size="1.35" layer="21" font="vector" ratio="10" rot="R0" align="center" distance="50">>NAME</text>
+<wire layer="21" width="0.12" x1="1.37" y1="0" x2="1.44" y2="0"/>
+<circle layer="21" x="0" y="0" radius="1.37" width="0.12"/>
+<wire layer="51" width="0.1" x1="0" y1="0" x2="2.54" y2="0"/>
+<circle layer="51" x="0" y="0" radius="1.25" width="0.1"/>
+</package>
+<package name="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R7">
+<description>DipTrace pattern: R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+Sheetfile: 3340_vco.kicad_sch</description>
+<pad name="1" x="0" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="2" x="2.54" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<text x="4.831" y="0.672" size="1.35" layer="21" font="vector" ratio="10" rot="R0" align="center" distance="50">>NAME</text>
+<wire layer="21" width="0.12" x1="1.37" y1="0" x2="1.44" y2="0"/>
+<circle layer="21" x="0" y="0" radius="1.37" width="0.12"/>
+<wire layer="51" width="0.1" x1="0" y1="0" x2="2.54" y2="0"/>
+<circle layer="51" x="0" y="0" radius="1.25" width="0.1"/>
+</package>
+<package name="Potentiometer_Alpha_RD901F-40-00D_Single_Vertical">
+<description>Sheetfile: 3340_vco.kicad_sch</description>
+<pad name="@1" x="-7.5" y="7.3" drill="1.3" diameter="2.72" rot="R90" stop="no" thermals="no"/>
+<polygon layer="1" width="0.002">
+<vertex x="-7.24" y="5.941"/>
+<vertex x="-7.027" y="5.958"/>
+<vertex x="-6.82" y="6.008"/>
+<vertex x="-6.623" y="6.089"/>
+<vertex x="-6.441" y="6.201"/>
+<vertex x="-6.279" y="6.339"/>
+<vertex x="-6.141" y="6.501"/>
+<vertex x="-6.029" y="6.683"/>
+<vertex x="-5.948" y="6.88"/>
+<vertex x="-5.898" y="7.087"/>
+<vertex x="-5.881" y="7.3"/>
+<vertex x="-5.898" y="7.513"/>
+<vertex x="-5.948" y="7.72"/>
+<vertex x="-6.029" y="7.917"/>
+<vertex x="-6.141" y="8.099"/>
+<vertex x="-6.279" y="8.261"/>
+<vertex x="-6.441" y="8.399"/>
+<vertex x="-6.623" y="8.511"/>
+<vertex x="-6.82" y="8.592"/>
+<vertex x="-7.027" y="8.642"/>
+<vertex x="-7.24" y="8.659"/>
+<vertex x="-7.76" y="8.659"/>
+<vertex x="-7.973" y="8.642"/>
+<vertex x="-8.18" y="8.592"/>
+<vertex x="-8.377" y="8.511"/>
+<vertex x="-8.559" y="8.399"/>
+<vertex x="-8.721" y="8.261"/>
+<vertex x="-8.859" y="8.099"/>
+<vertex x="-8.971" y="7.917"/>
+<vertex x="-9.052" y="7.72"/>
+<vertex x="-9.102" y="7.513"/>
+<vertex x="-9.119" y="7.3"/>
+<vertex x="-9.102" y="7.087"/>
+<vertex x="-9.052" y="6.88"/>
+<vertex x="-8.971" y="6.683"/>
+<vertex x="-8.859" y="6.501"/>
+<vertex x="-8.721" y="6.339"/>
+<vertex x="-8.559" y="6.201"/>
+<vertex x="-8.377" y="6.089"/>
+<vertex x="-8.18" y="6.008"/>
+<vertex x="-7.973" y="5.958"/>
+<vertex x="-7.76" y="5.941"/>
+</polygon>
+<polygon layer="16" width="0.002">
+<vertex x="-7.24" y="5.941"/>
+<vertex x="-7.027" y="5.958"/>
+<vertex x="-6.82" y="6.008"/>
+<vertex x="-6.623" y="6.089"/>
+<vertex x="-6.441" y="6.201"/>
+<vertex x="-6.279" y="6.339"/>
+<vertex x="-6.141" y="6.501"/>
+<vertex x="-6.029" y="6.683"/>
+<vertex x="-5.948" y="6.88"/>
+<vertex x="-5.898" y="7.087"/>
+<vertex x="-5.881" y="7.3"/>
+<vertex x="-5.898" y="7.513"/>
+<vertex x="-5.948" y="7.72"/>
+<vertex x="-6.029" y="7.917"/>
+<vertex x="-6.141" y="8.099"/>
+<vertex x="-6.279" y="8.261"/>
+<vertex x="-6.441" y="8.399"/>
+<vertex x="-6.623" y="8.511"/>
+<vertex x="-6.82" y="8.592"/>
+<vertex x="-7.027" y="8.642"/>
+<vertex x="-7.24" y="8.659"/>
+<vertex x="-7.76" y="8.659"/>
+<vertex x="-7.973" y="8.642"/>
+<vertex x="-8.18" y="8.592"/>
+<vertex x="-8.377" y="8.511"/>
+<vertex x="-8.559" y="8.399"/>
+<vertex x="-8.721" y="8.261"/>
+<vertex x="-8.859" y="8.099"/>
+<vertex x="-8.971" y="7.917"/>
+<vertex x="-9.052" y="7.72"/>
+<vertex x="-9.102" y="7.513"/>
+<vertex x="-9.119" y="7.3"/>
+<vertex x="-9.102" y="7.087"/>
+<vertex x="-9.052" y="6.88"/>
+<vertex x="-8.971" y="6.683"/>
+<vertex x="-8.859" y="6.501"/>
+<vertex x="-8.721" y="6.339"/>
+<vertex x="-8.559" y="6.201"/>
+<vertex x="-8.377" y="6.089"/>
+<vertex x="-8.18" y="6.008"/>
+<vertex x="-7.973" y="5.958"/>
+<vertex x="-7.76" y="5.941"/>
+</polygon>
+<polygon layer="30" width="0.002">
+<vertex x="-7.24" y="5.89"/>
+<vertex x="-7.019" y="5.907"/>
+<vertex x="-6.804" y="5.959"/>
+<vertex x="-6.6" y="6.044"/>
+<vertex x="-6.411" y="6.159"/>
+<vertex x="-6.243" y="6.303"/>
+<vertex x="-6.099" y="6.471"/>
+<vertex x="-5.984" y="6.66"/>
+<vertex x="-5.899" y="6.864"/>
+<vertex x="-5.847" y="7.079"/>
+<vertex x="-5.83" y="7.3"/>
+<vertex x="-5.847" y="7.521"/>
+<vertex x="-5.899" y="7.736"/>
+<vertex x="-5.984" y="7.94"/>
+<vertex x="-6.099" y="8.129"/>
+<vertex x="-6.243" y="8.297"/>
+<vertex x="-6.411" y="8.441"/>
+<vertex x="-6.6" y="8.556"/>
+<vertex x="-6.804" y="8.641"/>
+<vertex x="-7.019" y="8.693"/>
+<vertex x="-7.24" y="8.71"/>
+<vertex x="-7.76" y="8.71"/>
+<vertex x="-7.981" y="8.693"/>
+<vertex x="-8.196" y="8.641"/>
+<vertex x="-8.4" y="8.556"/>
+<vertex x="-8.589" y="8.441"/>
+<vertex x="-8.757" y="8.297"/>
+<vertex x="-8.901" y="8.129"/>
+<vertex x="-9.016" y="7.94"/>
+<vertex x="-9.101" y="7.736"/>
+<vertex x="-9.153" y="7.521"/>
+<vertex x="-9.17" y="7.3"/>
+<vertex x="-9.153" y="7.079"/>
+<vertex x="-9.101" y="6.864"/>
+<vertex x="-9.016" y="6.66"/>
+<vertex x="-8.901" y="6.471"/>
+<vertex x="-8.757" y="6.303"/>
+<vertex x="-8.589" y="6.159"/>
+<vertex x="-8.4" y="6.044"/>
+<vertex x="-8.196" y="5.959"/>
+<vertex x="-7.981" y="5.907"/>
+<vertex x="-7.76" y="5.89"/>
+</polygon>
+<polygon layer="29" width="0.002">
+<vertex x="-7.24" y="5.89"/>
+<vertex x="-7.019" y="5.907"/>
+<vertex x="-6.804" y="5.959"/>
+<vertex x="-6.6" y="6.044"/>
+<vertex x="-6.411" y="6.159"/>
+<vertex x="-6.243" y="6.303"/>
+<vertex x="-6.099" y="6.471"/>
+<vertex x="-5.984" y="6.66"/>
+<vertex x="-5.899" y="6.864"/>
+<vertex x="-5.847" y="7.079"/>
+<vertex x="-5.83" y="7.3"/>
+<vertex x="-5.847" y="7.521"/>
+<vertex x="-5.899" y="7.736"/>
+<vertex x="-5.984" y="7.94"/>
+<vertex x="-6.099" y="8.129"/>
+<vertex x="-6.243" y="8.297"/>
+<vertex x="-6.411" y="8.441"/>
+<vertex x="-6.6" y="8.556"/>
+<vertex x="-6.804" y="8.641"/>
+<vertex x="-7.019" y="8.693"/>
+<vertex x="-7.24" y="8.71"/>
+<vertex x="-7.76" y="8.71"/>
+<vertex x="-7.981" y="8.693"/>
+<vertex x="-8.196" y="8.641"/>
+<vertex x="-8.4" y="8.556"/>
+<vertex x="-8.589" y="8.441"/>
+<vertex x="-8.757" y="8.297"/>
+<vertex x="-8.901" y="8.129"/>
+<vertex x="-9.016" y="7.94"/>
+<vertex x="-9.101" y="7.736"/>
+<vertex x="-9.153" y="7.521"/>
+<vertex x="-9.17" y="7.3"/>
+<vertex x="-9.153" y="7.079"/>
+<vertex x="-9.101" y="6.864"/>
+<vertex x="-9.016" y="6.66"/>
+<vertex x="-8.901" y="6.471"/>
+<vertex x="-8.757" y="6.303"/>
+<vertex x="-8.589" y="6.159"/>
+<vertex x="-8.4" y="6.044"/>
+<vertex x="-8.196" y="5.959"/>
+<vertex x="-7.981" y="5.907"/>
+<vertex x="-7.76" y="5.89"/>
+</polygon>
+<pad name="@2" x="-7.5" y="-2.3" drill="1.3" diameter="2.72" rot="R90" stop="no" thermals="no"/>
+<polygon layer="1" width="0.002">
+<vertex x="-7.24" y="-3.659"/>
+<vertex x="-7.027" y="-3.642"/>
+<vertex x="-6.82" y="-3.592"/>
+<vertex x="-6.623" y="-3.511"/>
+<vertex x="-6.441" y="-3.399"/>
+<vertex x="-6.279" y="-3.261"/>
+<vertex x="-6.141" y="-3.099"/>
+<vertex x="-6.029" y="-2.917"/>
+<vertex x="-5.948" y="-2.72"/>
+<vertex x="-5.898" y="-2.513"/>
+<vertex x="-5.881" y="-2.3"/>
+<vertex x="-5.898" y="-2.087"/>
+<vertex x="-5.948" y="-1.88"/>
+<vertex x="-6.029" y="-1.683"/>
+<vertex x="-6.141" y="-1.501"/>
+<vertex x="-6.279" y="-1.339"/>
+<vertex x="-6.441" y="-1.201"/>
+<vertex x="-6.623" y="-1.089"/>
+<vertex x="-6.82" y="-1.008"/>
+<vertex x="-7.027" y="-0.958"/>
+<vertex x="-7.24" y="-0.941"/>
+<vertex x="-7.76" y="-0.941"/>
+<vertex x="-7.973" y="-0.958"/>
+<vertex x="-8.18" y="-1.008"/>
+<vertex x="-8.377" y="-1.089"/>
+<vertex x="-8.559" y="-1.201"/>
+<vertex x="-8.721" y="-1.339"/>
+<vertex x="-8.859" y="-1.501"/>
+<vertex x="-8.971" y="-1.683"/>
+<vertex x="-9.052" y="-1.88"/>
+<vertex x="-9.102" y="-2.087"/>
+<vertex x="-9.119" y="-2.3"/>
+<vertex x="-9.102" y="-2.513"/>
+<vertex x="-9.052" y="-2.72"/>
+<vertex x="-8.971" y="-2.917"/>
+<vertex x="-8.859" y="-3.099"/>
+<vertex x="-8.721" y="-3.261"/>
+<vertex x="-8.559" y="-3.399"/>
+<vertex x="-8.377" y="-3.511"/>
+<vertex x="-8.18" y="-3.592"/>
+<vertex x="-7.973" y="-3.642"/>
+<vertex x="-7.76" y="-3.659"/>
+</polygon>
+<polygon layer="16" width="0.002">
+<vertex x="-7.24" y="-3.659"/>
+<vertex x="-7.027" y="-3.642"/>
+<vertex x="-6.82" y="-3.592"/>
+<vertex x="-6.623" y="-3.511"/>
+<vertex x="-6.441" y="-3.399"/>
+<vertex x="-6.279" y="-3.261"/>
+<vertex x="-6.141" y="-3.099"/>
+<vertex x="-6.029" y="-2.917"/>
+<vertex x="-5.948" y="-2.72"/>
+<vertex x="-5.898" y="-2.513"/>
+<vertex x="-5.881" y="-2.3"/>
+<vertex x="-5.898" y="-2.087"/>
+<vertex x="-5.948" y="-1.88"/>
+<vertex x="-6.029" y="-1.683"/>
+<vertex x="-6.141" y="-1.501"/>
+<vertex x="-6.279" y="-1.339"/>
+<vertex x="-6.441" y="-1.201"/>
+<vertex x="-6.623" y="-1.089"/>
+<vertex x="-6.82" y="-1.008"/>
+<vertex x="-7.027" y="-0.958"/>
+<vertex x="-7.24" y="-0.941"/>
+<vertex x="-7.76" y="-0.941"/>
+<vertex x="-7.973" y="-0.958"/>
+<vertex x="-8.18" y="-1.008"/>
+<vertex x="-8.377" y="-1.089"/>
+<vertex x="-8.559" y="-1.201"/>
+<vertex x="-8.721" y="-1.339"/>
+<vertex x="-8.859" y="-1.501"/>
+<vertex x="-8.971" y="-1.683"/>
+<vertex x="-9.052" y="-1.88"/>
+<vertex x="-9.102" y="-2.087"/>
+<vertex x="-9.119" y="-2.3"/>
+<vertex x="-9.102" y="-2.513"/>
+<vertex x="-9.052" y="-2.72"/>
+<vertex x="-8.971" y="-2.917"/>
+<vertex x="-8.859" y="-3.099"/>
+<vertex x="-8.721" y="-3.261"/>
+<vertex x="-8.559" y="-3.399"/>
+<vertex x="-8.377" y="-3.511"/>
+<vertex x="-8.18" y="-3.592"/>
+<vertex x="-7.973" y="-3.642"/>
+<vertex x="-7.76" y="-3.659"/>
+</polygon>
+<polygon layer="30" width="0.002">
+<vertex x="-7.24" y="-3.71"/>
+<vertex x="-7.019" y="-3.693"/>
+<vertex x="-6.804" y="-3.641"/>
+<vertex x="-6.6" y="-3.556"/>
+<vertex x="-6.411" y="-3.441"/>
+<vertex x="-6.243" y="-3.297"/>
+<vertex x="-6.099" y="-3.129"/>
+<vertex x="-5.984" y="-2.94"/>
+<vertex x="-5.899" y="-2.736"/>
+<vertex x="-5.847" y="-2.521"/>
+<vertex x="-5.83" y="-2.3"/>
+<vertex x="-5.847" y="-2.079"/>
+<vertex x="-5.899" y="-1.864"/>
+<vertex x="-5.984" y="-1.66"/>
+<vertex x="-6.099" y="-1.471"/>
+<vertex x="-6.243" y="-1.303"/>
+<vertex x="-6.411" y="-1.159"/>
+<vertex x="-6.6" y="-1.044"/>
+<vertex x="-6.804" y="-0.959"/>
+<vertex x="-7.019" y="-0.907"/>
+<vertex x="-7.24" y="-0.89"/>
+<vertex x="-7.76" y="-0.89"/>
+<vertex x="-7.981" y="-0.907"/>
+<vertex x="-8.196" y="-0.959"/>
+<vertex x="-8.4" y="-1.044"/>
+<vertex x="-8.589" y="-1.159"/>
+<vertex x="-8.757" y="-1.303"/>
+<vertex x="-8.901" y="-1.471"/>
+<vertex x="-9.016" y="-1.66"/>
+<vertex x="-9.101" y="-1.864"/>
+<vertex x="-9.153" y="-2.079"/>
+<vertex x="-9.17" y="-2.3"/>
+<vertex x="-9.153" y="-2.521"/>
+<vertex x="-9.101" y="-2.736"/>
+<vertex x="-9.016" y="-2.94"/>
+<vertex x="-8.901" y="-3.129"/>
+<vertex x="-8.757" y="-3.297"/>
+<vertex x="-8.589" y="-3.441"/>
+<vertex x="-8.4" y="-3.556"/>
+<vertex x="-8.196" y="-3.641"/>
+<vertex x="-7.981" y="-3.693"/>
+<vertex x="-7.76" y="-3.71"/>
+</polygon>
+<polygon layer="29" width="0.002">
+<vertex x="-7.24" y="-3.71"/>
+<vertex x="-7.019" y="-3.693"/>
+<vertex x="-6.804" y="-3.641"/>
+<vertex x="-6.6" y="-3.556"/>
+<vertex x="-6.411" y="-3.441"/>
+<vertex x="-6.243" y="-3.297"/>
+<vertex x="-6.099" y="-3.129"/>
+<vertex x="-5.984" y="-2.94"/>
+<vertex x="-5.899" y="-2.736"/>
+<vertex x="-5.847" y="-2.521"/>
+<vertex x="-5.83" y="-2.3"/>
+<vertex x="-5.847" y="-2.079"/>
+<vertex x="-5.899" y="-1.864"/>
+<vertex x="-5.984" y="-1.66"/>
+<vertex x="-6.099" y="-1.471"/>
+<vertex x="-6.243" y="-1.303"/>
+<vertex x="-6.411" y="-1.159"/>
+<vertex x="-6.6" y="-1.044"/>
+<vertex x="-6.804" y="-0.959"/>
+<vertex x="-7.019" y="-0.907"/>
+<vertex x="-7.24" y="-0.89"/>
+<vertex x="-7.76" y="-0.89"/>
+<vertex x="-7.981" y="-0.907"/>
+<vertex x="-8.196" y="-0.959"/>
+<vertex x="-8.4" y="-1.044"/>
+<vertex x="-8.589" y="-1.159"/>
+<vertex x="-8.757" y="-1.303"/>
+<vertex x="-8.901" y="-1.471"/>
+<vertex x="-9.016" y="-1.66"/>
+<vertex x="-9.101" y="-1.864"/>
+<vertex x="-9.153" y="-2.079"/>
+<vertex x="-9.17" y="-2.3"/>
+<vertex x="-9.153" y="-2.521"/>
+<vertex x="-9.101" y="-2.736"/>
+<vertex x="-9.016" y="-2.94"/>
+<vertex x="-8.901" y="-3.129"/>
+<vertex x="-8.757" y="-3.297"/>
+<vertex x="-8.589" y="-3.441"/>
+<vertex x="-8.4" y="-3.556"/>
+<vertex x="-8.196" y="-3.641"/>
+<vertex x="-7.981" y="-3.693"/>
+<vertex x="-7.76" y="-3.71"/>
+</polygon>
+<pad name="1" x="0" y="0" drill="1" shape="square" diameter="1.8" rot="R90" stop="yes" thermals="no"/>
+<pad name="2" x="0" y="2.5" drill="1" diameter="1.8" rot="R90" stop="yes" thermals="no"/>
+<pad name="3" x="0" y="5" drill="1" diameter="1.8" rot="R90" stop="yes" thermals="no"/>
+<text x="-7.45" y="1.57" size="1.35" layer="21" font="vector" ratio="10" rot="R0" align="center" distance="50">>NAME</text>
+<wire layer="21" width="0.12" x1="-0.88" y1="7.37" x2="-0.88" y2="5.88"/>
+<wire layer="21" width="0.12" x1="-0.88" y1="7.37" x2="-5.6" y2="7.37"/>
+<wire layer="21" width="0.12" x1="-0.88" y1="4.16" x2="-0.88" y2="3.33"/>
+<wire layer="21" width="0.12" x1="-0.88" y1="1.71" x2="-0.88" y2="1.18"/>
+<wire layer="21" width="0.12" x1="-0.88" y1="-1.19" x2="-0.88" y2="-2.37"/>
+<wire layer="21" width="0.12" x1="-0.88" y1="-2.38" x2="-5.6" y2="-2.38"/>
+<wire layer="21" width="0.12" x1="-9.41" y1="7.37" x2="-12.47" y2="7.37"/>
+<wire layer="21" width="0.12" x1="-9.41" y1="-2.37" x2="-12.47" y2="-2.37"/>
+<wire layer="21" width="0.12" x1="-12.47" y1="7.37" x2="-12.47" y2="-2.37"/>
+<wire layer="51" width="0.1" x1="-1" y1="7.25" x2="-1" y2="-2.25"/>
+<wire layer="51" width="0.1" x1="-1" y1="7.25" x2="-12.35" y2="7.25"/>
+<wire layer="51" width="0.1" x1="-1" y1="-2.25" x2="-12.35" y2="-2.25"/>
+<wire layer="51" width="0.1" x1="-12.35" y1="7.25" x2="-12.35" y2="-2.25"/>
+<circle layer="51" x="-7.5" y="2.5" radius="3.5" width="0.1"/>
+</package>
+<package name="SW_SPST_SPDT">
+<description>Sheetfile: 3340_vco.kicad_sch</description>
+<pad name="1" x="4.115" y="0" drill="1" shape="long" diameter="1.5" rot="R90" stop="yes" thermals="no"/>
+<pad name="2" x="0.051" y="0" drill="1" shape="long" diameter="1.5" rot="R90" stop="yes" thermals="no"/>
+<pad name="3" x="-3.962" y="0" drill="1" shape="long" diameter="1.5" rot="R90" stop="yes" thermals="no"/>
+<wire layer="21" width="0.12" x1="6.553" y1="-3.553" x2="6.553" y2="-3.962"/>
+<wire layer="21" width="0.12" x1="6.553" y1="-3.962" x2="-6.401" y2="-3.962"/>
+<wire layer="21" width="0.12" x1="6.502" y1="3.965" x2="6.502" y2="3.655"/>
+<wire layer="21" width="0.12" x1="-6.401" y1="3.965" x2="-6.401" y2="3.655"/>
+<wire layer="21" width="0.12" x1="-6.401" y1="3.962" x2="6.502" y2="3.962"/>
+<wire layer="21" width="0.12" x1="-6.401" y1="-3.968" x2="-6.401" y2="-3.556"/>
+<wire layer="51" width="0.1" x1="6.502" y1="3.962" x2="6.502" y2="-3.928"/>
+<wire layer="51" width="0.1" x1="6.502" y1="-3.928" x2="-6.401" y2="-3.928"/>
+<wire layer="51" width="0.1" x1="-6.401" y1="3.962" x2="6.502" y2="3.962"/>
+<wire layer="51" width="0.1" x1="-6.401" y1="-3.928" x2="-6.401" y2="3.962"/>
+</package>
+<package name="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R19">
+<description>DipTrace pattern: R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+Sheetfile: 3340_vco.kicad_sch</description>
+<pad name="1" x="0" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="2" x="-2.54" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<text x="-1.27" y="-2.37" size="1.35" layer="21" font="vector" ratio="10" rot="R0" align="center" distance="50">>NAME</text>
+<wire layer="21" width="0.12" x1="-1.37" y1="0" x2="-1.44" y2="0"/>
+<circle layer="21" x="0" y="0" radius="1.37" width="0.12"/>
+<wire layer="51" width="0.1" x1="0" y1="0" x2="-2.54" y2="0"/>
+<circle layer="51" x="0" y="0" radius="1.25" width="0.1"/>
+</package>
+<package name="SW_SPST_SPDT_SW2">
+<description>DipTrace pattern: SW_SPST_SPDT
+Sheetfile: 3340_vco.kicad_sch</description>
+<pad name="1" x="4.115" y="0" drill="1" shape="long" diameter="1.5" rot="R90" stop="yes" thermals="no"/>
+<pad name="2" x="0.051" y="0" drill="1" shape="long" diameter="1.5" rot="R90" stop="yes" thermals="no"/>
+<pad name="3" x="-3.962" y="0" drill="1" shape="long" diameter="1.5" rot="R90" stop="yes" thermals="no"/>
+<wire layer="21" width="0.12" x1="6.553" y1="-3.553" x2="6.553" y2="-3.962"/>
+<wire layer="21" width="0.12" x1="6.553" y1="-3.962" x2="-6.401" y2="-3.962"/>
+<wire layer="21" width="0.12" x1="6.502" y1="3.965" x2="6.502" y2="3.655"/>
+<wire layer="21" width="0.12" x1="-6.401" y1="3.965" x2="-6.401" y2="3.655"/>
+<wire layer="21" width="0.12" x1="-6.401" y1="3.962" x2="6.502" y2="3.962"/>
+<wire layer="21" width="0.12" x1="-6.401" y1="-3.968" x2="-6.401" y2="-3.556"/>
+<wire layer="51" width="0.1" x1="6.502" y1="3.962" x2="6.502" y2="-3.928"/>
+<wire layer="51" width="0.1" x1="6.502" y1="-3.928" x2="-6.401" y2="-3.928"/>
+<wire layer="51" width="0.1" x1="-6.401" y1="3.962" x2="6.502" y2="3.962"/>
+<wire layer="51" width="0.1" x1="-6.401" y1="-3.928" x2="-6.401" y2="3.962"/>
+</package>
+<package name="Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles">
+<description>Sheetfile: 3340_vco.kicad_sch</description>
+<pad name="S" x="0" y="0" drill="1.22" shape="square" diameter="1.83" rot="R180" stop="no" thermals="no"/>
+<polygon layer="1" width="0.002">
+<vertex x="0.964" y="-0.914"/>
+<vertex x="-0.964" y="-0.914"/>
+<vertex x="-0.964" y="0.914"/>
+<vertex x="0.964" y="0.914"/>
+</polygon>
+<polygon layer="16" width="0.002">
+<vertex x="0.964" y="-0.914"/>
+<vertex x="-0.964" y="-0.914"/>
+<vertex x="-0.964" y="0.914"/>
+<vertex x="0.964" y="0.914"/>
+</polygon>
+<rectangle x1="-1.015" y1="0.965" x2="1.015" y2="-0.965" layer="30" rot="R180"/>
+<rectangle x1="-1.065" y1="1.015" x2="1.065" y2="-1.015" layer="29" rot="R180"/>
+<pad name="T" x="0" y="11.4" drill="1.43" diameter="2.13" rot="R180" stop="yes" thermals="no"/>
+<pad name="TN" x="0" y="3.1" drill="1.42" diameter="2.13" rot="R180" stop="yes" thermals="no"/>
+<text x="-1.235" y="6.48" size="0.421" layer="51" font="vector" ratio="10" rot="R0" align="center-left" distance="92">KEEPOUT</text>
+<text x="0" y="6.48" size="1.35" layer="21" font="vector" ratio="10" rot="R0" align="center" distance="50">>NAME</text>
+<wire layer="21" width="0.12" x1="4.5" y1="1.98" x2="4.5" y2="12.48"/>
+<wire layer="21" width="0.12" x1="1.23" y1="-1.17" x2="1.23" y2="-0.37"/>
+<wire layer="21" width="0.12" x1="1.23" y1="-1.17" x2="0.37" y2="-1.17"/>
+<wire layer="21" width="0.12" x1="0.8" y1="12.48" x2="4.5" y2="12.48"/>
+<wire layer="21" width="0.12" x1="0.72" y1="1.98" x2="4.5" y2="1.98"/>
+<wire layer="21" width="0.12" x1="-4.5" y1="12.48" x2="-0.8" y2="12.48"/>
+<wire layer="21" width="0.12" x1="-4.5" y1="1.98" x2="-0.72" y2="1.98"/>
+<wire layer="21" width="0.12" x1="-4.5" y1="1.98" x2="-4.5" y2="12.48"/>
+<circle layer="21" x="0" y="6.48" radius="1.8" width="0.12"/>
+<wire layer="51" width="0.1" x1="4.5" y1="12.48" x2="4.5" y2="2.08"/>
+<wire layer="51" width="0.1" x1="0" y1="0" x2="0" y2="2.03"/>
+<wire layer="51" width="0.1" x1="-4.5" y1="12.48" x2="4.5" y2="12.48"/>
+<wire layer="51" width="0.1" x1="-4.5" y1="12.48" x2="-4.5" y2="2.08"/>
+<wire layer="51" width="0.1" x1="-4.5" y1="2.03" x2="4.5" y2="2.03"/>
+<circle layer="51" x="0" y="6.48" radius="1.8" width="0.1"/>
+<wire layer="41" width="0" x1="-1.505" y1="6.48" x2="-1.485" y2="6.234"/>
+<wire layer="41" width="0" x1="-1.485" y1="6.234" x2="-1.425" y2="5.995"/>
+<wire layer="41" width="0" x1="-1.425" y1="5.995" x2="-1.327" y2="5.769"/>
+<wire layer="41" width="0" x1="-1.327" y1="5.769" x2="-1.192" y2="5.562"/>
+<wire layer="41" width="0" x1="-1.192" y1="5.562" x2="-1.027" y2="5.379"/>
+<wire layer="41" width="0" x1="-1.027" y1="5.379" x2="-0.833" y2="5.226"/>
+<wire layer="41" width="0" x1="-0.833" y1="5.226" x2="-0.617" y2="5.107"/>
+<wire layer="41" width="0" x1="-0.617" y1="5.107" x2="-0.384" y2="5.025"/>
+<wire layer="41" width="0" x1="-0.384" y1="5.025" x2="-0.142" y2="4.982"/>
+<wire layer="41" width="0" x1="-0.142" y1="4.982" x2="0.105" y2="4.979"/>
+<wire layer="41" width="0" x1="0.105" y1="4.979" x2="0.349" y2="5.016"/>
+<wire layer="41" width="0" x1="0.349" y1="5.016" x2="0.583" y2="5.092"/>
+<wire layer="41" width="0" x1="0.583" y1="5.092" x2="0.802" y2="5.206"/>
+<wire layer="41" width="0" x1="0.802" y1="5.206" x2="0.999" y2="5.354"/>
+<wire layer="41" width="0" x1="0.999" y1="5.354" x2="1.17" y2="5.533"/>
+<wire layer="41" width="0" x1="1.17" y1="5.533" x2="1.309" y2="5.737"/>
+<wire layer="41" width="0" x1="1.309" y1="5.737" x2="1.413" y2="5.96"/>
+<wire layer="41" width="0" x1="1.413" y1="5.96" x2="1.478" y2="6.198"/>
+<wire layer="41" width="0" x1="1.478" y1="6.198" x2="1.505" y2="6.443"/>
+<wire layer="41" width="0" x1="1.505" y1="6.443" x2="1.49" y2="6.689"/>
+<wire layer="41" width="0" x1="1.49" y1="6.689" x2="1.436" y2="6.93"/>
+<wire layer="41" width="0" x1="1.436" y1="6.93" x2="1.343" y2="7.159"/>
+<wire layer="41" width="0" x1="1.343" y1="7.159" x2="1.215" y2="7.369"/>
+<wire layer="41" width="0" x1="1.215" y1="7.369" x2="1.053" y2="7.555"/>
+<wire layer="41" width="0" x1="1.053" y1="7.555" x2="0.863" y2="7.713"/>
+<wire layer="41" width="0" x1="0.863" y1="7.713" x2="0.65" y2="7.837"/>
+<wire layer="41" width="0" x1="0.65" y1="7.837" x2="0.42" y2="7.925"/>
+<wire layer="41" width="0" x1="0.42" y1="7.925" x2="0.178" y2="7.975"/>
+<wire layer="41" width="0" x1="0.178" y1="7.975" x2="-0.068" y2="7.984"/>
+<wire layer="41" width="0" x1="-0.068" y1="7.984" x2="-0.313" y2="7.952"/>
+<wire layer="41" width="0" x1="-0.313" y1="7.952" x2="-0.549" y2="7.881"/>
+<wire layer="41" width="0" x1="-0.549" y1="7.881" x2="-0.771" y2="7.773"/>
+<wire layer="41" width="0" x1="-0.771" y1="7.773" x2="-0.971" y2="7.63"/>
+<wire layer="41" width="0" x1="-0.971" y1="7.63" x2="-1.146" y2="7.456"/>
+<wire layer="41" width="0" x1="-1.146" y1="7.456" x2="-1.29" y2="7.255"/>
+<wire layer="41" width="0" x1="-1.29" y1="7.255" x2="-1.399" y2="7.034"/>
+<wire layer="41" width="0" x1="-1.399" y1="7.034" x2="-1.471" y2="6.798"/>
+<wire layer="41" width="0" x1="-1.471" y1="6.798" x2="-1.503" y2="6.554"/>
+<wire layer="41" width="0" x1="-1.503" y1="6.554" x2="-1.505" y2="6.48"/>
+</package>
+<package name="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R17">
+<description>DipTrace pattern: R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+Sheetfile: 3340_vco.kicad_sch</description>
+<pad name="1" x="0" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="2" x="-2.54" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<text x="-2.261" y="-1.458" size="1.35" layer="21" font="vector" ratio="10" rot="R0" align="center" distance="50">>NAME</text>
+<wire layer="21" width="0.12" x1="-1.37" y1="0" x2="-1.44" y2="0"/>
+<circle layer="21" x="0" y="0" radius="1.37" width="0.12"/>
+<wire layer="51" width="0.1" x1="0" y1="0" x2="-2.54" y2="0"/>
+<circle layer="51" x="0" y="0" radius="1.25" width="0.1"/>
+</package>
+<package name="C_Disc_D6.0mm_W2.5mm_P5.00mm_C4">
+<description>DipTrace pattern: C_Disc_D6.0mm_W2.5mm_P5.00mm
+Sheetfile: 3340_vco.kicad_sch</description>
+<pad name="1" x="0" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<pad name="2" x="-5" y="0" drill="0.8" diameter="1.6" rot="R0" stop="yes" thermals="no"/>
+<text x="-2.513" y="0.048" size="1.35" layer="21" font="vector" ratio="10" rot="R0" align="center" distance="50">>NAME</text>
+<wire layer="21" width="0.12" x1="0.62" y1="1.37" x2="-5.62" y2="1.37"/>
+<wire layer="21" width="0.12" x1="0.62" y1="0.925" x2="0.62" y2="1.37"/>
+<wire layer="21" width="0.12" x1="0.62" y1="-1.37" x2="0.62" y2="-0.925"/>
+<wire layer="21" width="0.12" x1="0.62" y1="-1.37" x2="-5.62" y2="-1.37"/>
+<wire layer="21" width="0.12" x1="-5.62" y1="0.925" x2="-5.62" y2="1.37"/>
+<wire layer="21" width="0.12" x1="-5.62" y1="-1.37" x2="-5.62" y2="-0.925"/>
+<wire layer="51" width="0.1" x1="0.5" y1="1.25" x2="-5.5" y2="1.25"/>
+<wire layer="51" width="0.1" x1="0.5" y1="-1.25" x2="0.5" y2="1.25"/>
+<wire layer="51" width="0.1" x1="-5.5" y1="1.25" x2="-5.5" y2="-1.25"/>
+<wire layer="51" width="0.1" x1="-5.5" y1="-1.25" x2="0.5" y2="-1.25"/>
+</package>
+</packages>
+</library>
+</libraries>
+<attributes/>
+<variantdefs/>
+<classes>
+<class number="0" name="Default" width="0.317" drill="0">
+<clearance class="0" value="0.317"/>
+<clearance class="1" value="0.317"/>
+<clearance class="2" value="0.317"/>
+</class>
+<class number="1" name="Default KiCad" width="0.25" drill="0">
+<clearance class="1" value="0.2"/>
+<clearance class="0" value="0.2"/>
+<clearance class="2" value="0.2"/>
+</class>
+<class number="2" name="PWR" width="0.4" drill="0">
+<clearance class="2" value="0.2"/>
+<clearance class="0" value="0.2"/>
+<clearance class="1" value="0.2"/>
+</class>
+</classes>
+<designrules name="default *">
+<description language="en">EAGLE Design Rules</description>
+<param name="layerSetup" value="(1*16)"/>
+<param name="mtCopper" value="0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm"/>
+<param name="mtIsolate" value="1.5mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm"/>
+<param name="mdWireWire" value="8mil"/>
+<param name="mdWirePad" value="8mil"/>
+<param name="mdWireVia" value="8mil"/>
+<param name="mdPadPad" value="8mil"/>
+<param name="mdPadVia" value="8mil"/>
+<param name="mdViaVia" value="8mil"/>
+<param name="mdSmdPad" value="8mil"/>
+<param name="mdSmdVia" value="8mil"/>
+<param name="mdSmdSmd" value="8mil"/>
+<param name="mdViaViaSameLayer" value="8mil"/>
+<param name="mnLayersViaInSmd" value="2"/>
+<param name="mdCopperDimension" value="40mil"/>
+<param name="mdDrill" value="8mil"/>
+<param name="mdSmdStop" value="0mil"/>
+<param name="msWidth" value="10mil"/>
+<param name="msDrill" value="0.61mm"/>
+<param name="msMicroVia" value="9.99mm"/>
+<param name="msBlindViaRatio" value="0.5"/>
+<param name="rvPadTop" value="0.25"/>
+<param name="rvPadInner" value="0.25"/>
+<param name="rvPadBottom" value="0.25"/>
+<param name="rvViaOuter" value="0.5"/>
+<param name="rvViaInner" value="0.5"/>
+<param name="rvMicroViaOuter" value="0.5"/>
+<param name="rvMicroViaInner" value="0.5"/>
+<param name="rlMinPadTop" value="0mil"/>
+<param name="rlMaxPadTop" value="0mil"/>
+<param name="rlMinPadInner" value="10mil"/>
+<param name="rlMaxPadInner" value="20mil"/>
+<param name="rlMinPadBottom" value="0mil"/>
+<param name="rlMaxPadBottom" value="0mil"/>
+<param name="rlMinViaOuter" value="7mil"/>
+<param name="rlMaxViaOuter" value="11mil"/>
+<param name="rlMinViaInner" value="7mil"/>
+<param name="rlMaxViaInner" value="11mil"/>
+<param name="rlMinMicroViaOuter" value="7mil"/>
+<param name="rlMaxMicroViaOuter" value="11mil"/>
+<param name="rlMinMicroViaInner" value="7mil"/>
+<param name="rlMaxMicroViaInner" value="11mil"/>
+<param name="psTop" value="-1"/>
+<param name="psBottom" value="-1"/>
+<param name="psFirst" value="-1"/>
+<param name="psElongationLong" value="100"/>
+<param name="psElongationOffset" value="100"/>
+<param name="mvStopFrame" value="1"/>
+<param name="mvCreamFrame" value="0"/>
+<param name="mlMinStopFrame" value="2mil"/>
+<param name="mlMaxStopFrame" value="2mil"/>
+<param name="mlMinCreamFrame" value="2mil"/>
+<param name="mlMaxCreamFrame" value="2mil"/>
+<param name="mlViaStopLimit" value="19mil"/>
+<param name="srRoundness" value="0"/>
+<param name="srMinRoundness" value="0mil"/>
+<param name="srMaxRoundness" value="0mil"/>
+<param name="slThermalIsolate" value="10mil"/>
+<param name="slThermalsForVias" value="0"/>
+<param name="dpMaxLengthDifference" value="10mm"/>
+<param name="dpGapFactor" value="2.5"/>
+<param name="checkGrid" value="0"/>
+<param name="checkAngle" value="0"/>
+<param name="checkFont" value="1"/>
+<param name="checkRestrict" value="1"/>
+<param name="useDiameter" value="29"/>
+<param name="maxErrors" value="50"/>
+</designrules>
+<elements>
+<element name="U2" library="common" package="DIP-14_W7.62mm_Socket" value="TL074" x="5.9368" y="31.626" rot="R0">
+<attribute name="ORIGINAL_NAME" value="DIP-14_W7.62mm_Socket" x="5.9368" y="31.626" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="5.9368" y="31.626" size="1.778" layer="27" display="off"/>
+</element>
+<element name="R26" library="common" package="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical" value="10k" x="10.966" y="13.0768" rot="R0">
+<attribute name="ORIGINAL_NAME" value="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical" x="10.966" y="13.0768" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="10.966" y="13.0768" size="1.778" layer="27" display="off"/>
+</element>
+<element name="R29" library="common" package="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R29" value="10" x="-6.3314" y="-4.3476" rot="R0">
+<attribute name="ORIGINAL_NAME" value="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical" x="-6.3314" y="-4.3476" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="-6.3314" y="-4.3476" size="1.778" layer="27" display="off"/>
+</element>
+<element name="R10" library="common" package="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R10" value="1M" x="-0.5402" y="32.8634" rot="R-90">
+<attribute name="ORIGINAL_NAME" value="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical" x="-0.5402" y="32.8634" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="-0.5402" y="32.8634" size="1.778" layer="27" display="off"/>
+</element>
+<element name="R8" library="common" package="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R29" value="3M3" x="2.6602" y="29.8372" rot="R90">
+<attribute name="ORIGINAL_NAME" value="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical" x="2.6602" y="29.8372" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="2.6602" y="29.8372" size="1.778" layer="27" display="off"/>
+</element>
+<element name="D3" library="common" package="D_DO-41_SOD81_P7.62mm_Horizontal" value="1N5819" x="-9.6842" y="-7.8528" rot="R0">
+<attribute name="ORIGINAL_NAME" value="D_DO-41_SOD81_P7.62mm_Horizontal" x="-9.6842" y="-7.8528" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="-9.6842" y="-7.8528" size="1.778" layer="27" display="off"/>
+</element>
+<element name="R27" library="common" package="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R27" value="100k" x="-3.8676" y="13.2256" rot="R90">
+<attribute name="ORIGINAL_NAME" value="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical" x="-3.8676" y="13.2256" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="-3.8676" y="13.2256" size="1.778" layer="27" display="off"/>
+</element>
+<element name="R11" library="common" package="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R27" value="1M2" x="-3.7152" y="19.503" rot="R90">
+<attribute name="ORIGINAL_NAME" value="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical" x="-3.7152" y="19.503" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="-3.7152" y="19.503" size="1.778" layer="27" display="off"/>
+</element>
+<element name="C5" library="common" package="C_Disc_D6.0mm_W2.5mm_P5.00mm" value="10nF" x="-0.6926" y="11.9484" rot="R90">
+<attribute name="ORIGINAL_NAME" value="C_Disc_D6.0mm_W2.5mm_P5.00mm" x="-0.6926" y="11.9484" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="-0.6926" y="11.9484" size="1.778" layer="27" display="off"/>
+</element>
+<element name="R2" library="common" package="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R2" value="5k6" x="-20.1272" y="21.1032" rot="R0">
+<attribute name="ORIGINAL_NAME" value="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical" x="-20.1272" y="21.1032" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="-20.1272" y="21.1032" size="1.778" layer="27" display="off"/>
+</element>
+<element name="U1" library="common" package="DIP-16_W7.62mm_Socket" value="AS3340" x="-14.688" y="32.6856" rot="R0">
+<attribute name="ORIGINAL_NAME" value="DIP-16_W7.62mm_Socket" x="-14.688" y="32.6856" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="-14.688" y="32.6856" size="1.778" layer="27" display="off"/>
+</element>
+<element name="C11" library="common" package="C_Disc_D6.0mm_W2.5mm_P5.00mm" value="0.1uF" x="8.3644" y="-4.2206" rot="R0">
+<attribute name="ORIGINAL_NAME" value="C_Disc_D6.0mm_W2.5mm_P5.00mm" x="8.3644" y="-4.2206" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="8.3644" y="-4.2206" size="1.778" layer="27" display="off"/>
+</element>
+<element name="R23" library="common" package="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R23" value="680" x="13.25" y="-7.58" rot="R-90">
+<attribute name="ORIGINAL_NAME" value="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical" x="13.25" y="-7.58" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="13.25" y="-7.58" size="1.778" layer="27" display="off"/>
+</element>
+<element name="R25" library="common" package="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R10" value="1k" x="2.6348" y="15.9978" rot="R-90">
+<attribute name="ORIGINAL_NAME" value="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical" x="2.6348" y="15.9978" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="2.6348" y="15.9978" size="1.778" layer="27" display="off"/>
+</element>
+<element name="TR3" library="common" package="Potentiometer_Bourns_3296W_Vertical" value="10k" x="7.25" y="-14.125" rot="R180">
+<attribute name="ORIGINAL_NAME" value="Potentiometer_Bourns_3296W_Vertical" x="7.25" y="-14.125" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="7.25" y="-14.125" size="1.778" layer="27" display="off"/>
+</element>
+<element name="R18" library="common" package="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical" value="20k" x="5.73" y="13.026" rot="R0">
+<attribute name="ORIGINAL_NAME" value="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical" x="5.73" y="13.026" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="5.73" y="13.026" size="1.778" layer="27" display="off"/>
+</element>
+<element name="C7" library="common" package="C_Disc_D6.0mm_W2.5mm_P5.00mm" value="1nF (styrene)" x="16.5" y="-8.625" rot="R90">
+<attribute name="ORIGINAL_NAME" value="C_Disc_D6.0mm_W2.5mm_P5.00mm" x="16.5" y="-8.625" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="16.5" y="-8.625" size="1.778" layer="27" display="off"/>
+</element>
+<element name="C3" library="common" package="CP_Radial_D4.0mm_P2.00mm" value="47uF" x="0.1964" y="-5.643" rot="R90">
+<attribute name="ORIGINAL_NAME" value="CP_Radial_D4.0mm_P2.00mm" x="0.1964" y="-5.643" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="0.1964" y="-5.643" size="1.778" layer="27" display="off"/>
+</element>
+<element name="R1" library="common" package="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R1" value="24k" x="-20.149" y="34.108" rot="R0">
+<attribute name="ORIGINAL_NAME" value="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical" x="-20.149" y="34.108" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="-20.149" y="34.108" size="1.778" layer="27" display="off"/>
+</element>
+<element name="D2" library="common" package="D_DO-35_SOD27_P2.54mm_Vertical_KathodeUp" value="1N4148" x="16.5" y="-10.875" rot="R-90">
+<attribute name="ORIGINAL_NAME" value="D_DO-35_SOD27_P2.54mm_Vertical_KathodeUp" x="16.5" y="-10.875" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="16.5" y="-10.875" size="1.778" layer="27" display="off"/>
+<attribute name="SIM.DEVICE" value="D" x="16.5" y="-10.875" size="1.778" layer="27" display="off"/>
+<attribute name="SIM.PINS" value="1=K 2=A" x="16.5" y="-10.875" size="1.778" layer="27" display="off"/>
+</element>
+<element name="C1" library="common" package="CP_Radial_D4.0mm_P2.00mm_C1" value="47uF" x="4.8446" y="-5.5922" rot="R90">
+<attribute name="ORIGINAL_NAME" value="CP_Radial_D4.0mm_P2.00mm" x="4.8446" y="-5.5922" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="4.8446" y="-5.5922" size="1.778" layer="27" display="off"/>
+</element>
+<element name="R4" library="common" package="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R10" value="270k" x="-3.6644" y="32.8416" rot="R-90">
+<attribute name="ORIGINAL_NAME" value="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical" x="-3.6644" y="32.8416" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="-3.6644" y="32.8416" size="1.778" layer="27" display="off"/>
+</element>
+<element name="C6" library="common" package="C_Disc_D6.0mm_W2.5mm_P5.00mm" value="10nF" x="-8.5304" y="12.2386" rot="R180">
+<attribute name="ORIGINAL_NAME" value="C_Disc_D6.0mm_W2.5mm_P5.00mm" x="-8.5304" y="12.2386" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="-8.5304" y="12.2386" size="1.778" layer="27" display="off"/>
+</element>
+<element name="R5" library="common" package="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R5" value="100k" x="9.545" y="-33.125" rot="R180">
+<attribute name="ORIGINAL_NAME" value="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical" x="9.545" y="-33.125" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="9.545" y="-33.125" size="1.778" layer="27" display="off"/>
+</element>
+<element name="R16" library="common" package="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R16" value="1k" x="16.681" y="20.236" rot="R90">
+<attribute name="ORIGINAL_NAME" value="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical" x="16.681" y="20.236" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="16.681" y="20.236" size="1.778" layer="27" display="off"/>
+</element>
+<element name="R30" library="common" package="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R16" value="10" x="-9.6552" y="-4.2714" rot="R180">
+<attribute name="ORIGINAL_NAME" value="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical" x="-9.6552" y="-4.2714" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="-9.6552" y="-4.2714" size="1.778" layer="27" display="off"/>
+</element>
+<element name="R24" library="common" package="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R23" value="10k" x="10.25" y="-7.625" rot="R-90">
+<attribute name="ORIGINAL_NAME" value="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical" x="10.25" y="-7.625" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="10.25" y="-7.625" size="1.778" layer="27" display="off"/>
+</element>
+<element name="R14" library="common" package="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R14" value="100k" x="16.7318" y="30.65" rot="R90">
+<attribute name="ORIGINAL_NAME" value="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical" x="16.7318" y="30.65" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="16.7318" y="30.65" size="1.778" layer="27" display="off"/>
+</element>
+<element name="TR2" library="common" package="Potentiometer_Bourns_3296W_Vertical_TR2" value="10k" x="-19.133" y="30.2218" rot="R90">
+<attribute name="ORIGINAL_NAME" value="Potentiometer_Bourns_3296W_Vertical" x="-19.133" y="30.2218" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="-19.133" y="30.2218" size="1.778" layer="27" display="off"/>
+</element>
+<element name="D1" library="common" package="D_DO-35_SOD27_P2.54mm_Vertical_KathodeUp_D1" value="1N4148" x="16.5" y="-16.1993" rot="R-90">
+<attribute name="ORIGINAL_NAME" value="D_DO-35_SOD27_P2.54mm_Vertical_KathodeUp" x="16.5" y="-16.1993" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="16.5" y="-16.1993" size="1.778" layer="27" display="off"/>
+<attribute name="SIM.DEVICE" value="D" x="16.5" y="-16.1993" size="1.778" layer="27" display="off"/>
+<attribute name="SIM.PINS" value="1=K 2=A" x="16.5" y="-16.1993" size="1.778" layer="27" display="off"/>
+</element>
+<element name="ZD1" library="common" package="D_DO-35_SOD27_P2.54mm_Vertical_KathodeUp_ZD1" value="10V Zener Diode" x="16.75" y="17.165" rot="R-90">
+<attribute name="ORIGINAL_NAME" value="D_DO-35_SOD27_P2.54mm_Vertical_KathodeUp" x="16.75" y="17.165" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="16.75" y="17.165" size="1.778" layer="27" display="off"/>
+</element>
+<element name="R21" library="common" package="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R21" value="47k" x="2.6348" y="21.2628" rot="R-90">
+<attribute name="ORIGINAL_NAME" value="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical" x="2.6348" y="21.2628" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="2.6348" y="21.2628" size="1.778" layer="27" display="off"/>
+</element>
+<element name="C12" library="common" package="C_Disc_D6.0mm_W2.5mm_P5.00mm" value="0.1uF" x="-19.855" y="-4.2968" rot="R0">
+<attribute name="ORIGINAL_NAME" value="C_Disc_D6.0mm_W2.5mm_P5.00mm" x="-19.855" y="-4.2968" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="-19.855" y="-4.2968" size="1.778" layer="27" display="off"/>
+</element>
+<element name="JP1" library="common" package="SolderJumper-3_P1.3mm_Bridged12_Pad1.0x1.5mm" value="POS/NEG SYNC JUMPER" x="7.2576" y="-8.9958" rot="R-90">
+<attribute name="ORIGINAL_NAME" value="SolderJumper-3_P1.3mm_Bridged12_Pad1.0x1.5mm" x="7.2576" y="-8.9958" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="7.2576" y="-8.9958" size="1.778" layer="27" display="off"/>
+</element>
+<element name="J1" library="common" package="PinHeader_2x05_P2.54mm_Vertical_Shroud" value="Conn_01x10" x="-16.2374" y="-15.8538" rot="R90">
+<attribute name="ORIGINAL_NAME" value="PinHeader_2x05_P2.54mm_Vertical_Shroud" x="-16.2374" y="-15.8538" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="-16.2374" y="-15.8538" size="1.778" layer="27" display="off"/>
+</element>
+<element name="R22" library="common" package="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R21" value="2k" x="2.6094" y="26.6476" rot="R-90">
+<attribute name="ORIGINAL_NAME" value="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical" x="2.6094" y="26.6476" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="2.6094" y="26.6476" size="1.778" layer="27" display="off"/>
+</element>
+<element name="C10" library="common" package="C_Disc_D6.0mm_W2.5mm_P5.00mm" value="1nF" x="11.75" y="-18.625" rot="R180">
+<attribute name="ORIGINAL_NAME" value="C_Disc_D6.0mm_W2.5mm_P5.00mm" x="11.75" y="-18.625" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="11.75" y="-18.625" size="1.778" layer="27" display="off"/>
+</element>
+<element name="D4" library="common" package="D_DO-41_SOD81_P7.62mm_Horizontal" value="1N5819" x="-20.1236" y="-7.8528" rot="R0">
+<attribute name="ORIGINAL_NAME" value="D_DO-41_SOD81_P7.62mm_Horizontal" x="-20.1236" y="-7.8528" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="-20.1236" y="-7.8528" size="1.778" layer="27" display="off"/>
+</element>
+<element name="R6" library="common" package="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R6" value="100k" x="-0.4386" y="24.8334" rot="R90">
+<attribute name="ORIGINAL_NAME" value="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical" x="-0.4386" y="24.8334" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="-0.4386" y="24.8334" size="1.778" layer="27" display="off"/>
+</element>
+<element name="R13" library="common" package="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R13" value="470" x="-18.117" y="15.9724" rot="R180">
+<attribute name="ORIGINAL_NAME" value="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical" x="-18.117" y="15.9724" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="-18.117" y="15.9724" size="1.778" layer="27" display="off"/>
+</element>
+<element name="R3" library="common" package="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R16" value="1k8" x="-3.6898" y="24.808" rot="R90">
+<attribute name="ORIGINAL_NAME" value="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical" x="-3.6898" y="24.808" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="-3.6898" y="24.808" size="1.778" layer="27" display="off"/>
+</element>
+<element name="R28" library="common" package="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R28" value="120k" x="3.9266" y="34.9716" rot="R0">
+<attribute name="ORIGINAL_NAME" value="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical" x="3.9266" y="34.9716" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="3.9266" y="34.9716" size="1.778" layer="27" display="off"/>
+</element>
+<element name="C13" library="common" package="C_Disc_D6.0mm_W2.5mm_P5.00mm" value="100nF" x="-20.6062" y="-1.3612" rot="R90">
+<attribute name="ORIGINAL_NAME" value="C_Disc_D6.0mm_W2.5mm_P5.00mm" x="-20.6062" y="-1.3612" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="-20.6062" y="-1.3612" size="1.778" layer="27" display="off"/>
+</element>
+<element name="R15" library="common" package="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R16" value="120k" x="16.681" y="25.472" rot="R90">
+<attribute name="ORIGINAL_NAME" value="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical" x="16.681" y="25.472" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="16.681" y="25.472" size="1.778" layer="27" display="off"/>
+</element>
+<element name="TR1" library="common" package="Potentiometer_Bourns_3296W_Vertical" value="100k" x="-5.1984" y="37.2068" rot="R180">
+<attribute name="ORIGINAL_NAME" value="Potentiometer_Bourns_3296W_Vertical" x="-5.1984" y="37.2068" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="-5.1984" y="37.2068" size="1.778" layer="27" display="off"/>
+</element>
+<element name="R12" library="common" package="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R6" value="1M" x="-18.088" y="12.8736" rot="R180">
+<attribute name="ORIGINAL_NAME" value="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical" x="-18.088" y="12.8736" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="-18.088" y="12.8736" size="1.778" layer="27" display="off"/>
+</element>
+<element name="R9" library="common" package="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R9" value="470" x="-0.5656" y="19.503" rot="R90">
+<attribute name="ORIGINAL_NAME" value="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical" x="-0.5656" y="19.503" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="-0.5656" y="19.503" size="1.778" layer="27" display="off"/>
+</element>
+<element name="R7" library="common" package="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R7" value="300k" x="-6.081" y="41.7026" rot="R0">
+<attribute name="ORIGINAL_NAME" value="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical" x="-6.081" y="41.7026" size="1.778" layer="27" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="-6.081" y="41.7026" size="1.778" layer="27" display="off"/>
+</element>
+<element name="RV3" library="common" package="Potentiometer_Alpha_RD901F-40-00D_Single_Vertical" value="100k" x="-11.68" y="-1.325" rot="MR-90">
+<attribute name="ORIGINAL_NAME" value="Potentiometer_Alpha_RD901F-40-00D_Single_Vertical" x="-11.68" y="-1.325" size="1.778" layer="28" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="-11.68" y="-1.325" size="1.778" layer="28" display="off"/>
+</element>
+<element name="SW1" library="common" package="SW_SPST_SPDT" value="OCTAVES" x="-1.5231" y="45.4413" rot="MR-180">
+<attribute name="ORIGINAL_NAME" value="SW_SPST_SPDT" x="-1.5231" y="45.4413" size="1.778" layer="28" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="-1.5231" y="45.4413" size="1.778" layer="28" display="off"/>
+</element>
+<element name="R19" library="common" package="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R19" value="47k" x="-10.8018" y="16.0704" rot="MR-90">
+<attribute name="ORIGINAL_NAME" value="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical" x="-10.8018" y="16.0704" size="1.778" layer="28" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="-10.8018" y="16.0704" size="1.778" layer="28" display="off"/>
+</element>
+<element name="RV1" library="common" package="Potentiometer_Alpha_RD901F-40-00D_Single_Vertical" value="100k" x="-11.68" y="36.768" rot="MR-90">
+<attribute name="ORIGINAL_NAME" value="Potentiometer_Alpha_RD901F-40-00D_Single_Vertical" x="-11.68" y="36.768" size="1.778" layer="28" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="-11.68" y="36.768" size="1.778" layer="28" display="off"/>
+</element>
+<element name="SW2" library="common" package="SW_SPST_SPDT_SW2" value="SYNC_TYPE" x="1.8777" y="-12.8643" rot="MR-90">
+<attribute name="ORIGINAL_NAME" value="SW_SPST_SPDT" x="1.8777" y="-12.8643" size="1.778" layer="28" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="1.8777" y="-12.8643" size="1.778" layer="28" display="off"/>
+</element>
+<element name="J7" library="common" package="Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles" value="CV2 IN" x="-6.7632" y="-33.2482" rot="MR0">
+<attribute name="ORIGINAL_NAME" value="Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles" x="-6.7632" y="-33.2482" size="1.778" layer="28" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="-6.7632" y="-33.2482" size="1.778" layer="28" display="off"/>
+</element>
+<element name="RV4" library="common" package="Potentiometer_Alpha_RD901F-40-00D_Single_Vertical" value="100k" x="1.02" y="-1.325" rot="MR-90">
+<attribute name="ORIGINAL_NAME" value="Potentiometer_Alpha_RD901F-40-00D_Single_Vertical" x="1.02" y="-1.325" size="1.778" layer="28" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="1.02" y="-1.325" size="1.778" layer="28" display="off"/>
+</element>
+<element name="J6" library="common" package="Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles" value="1V/OCT IN" x="13.1504" y="-33.2482" rot="MR0">
+<attribute name="ORIGINAL_NAME" value="Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles" x="13.1504" y="-33.2482" size="1.778" layer="28" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="13.1504" y="-33.2482" size="1.778" layer="28" display="off"/>
+</element>
+<element name="R17" library="common" package="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R17" value="1k" x="9.2388" y="34.0826" rot="MR0">
+<attribute name="ORIGINAL_NAME" value="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical" x="9.2388" y="34.0826" size="1.778" layer="28" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="9.2388" y="34.0826" size="1.778" layer="28" display="off"/>
+</element>
+<element name="C4" library="common" package="C_Disc_D6.0mm_W2.5mm_P5.00mm_C4" value="0.1uF" x="9.7976" y="17.1118" rot="MR-90">
+<attribute name="ORIGINAL_NAME" value="C_Disc_D6.0mm_W2.5mm_P5.00mm" x="9.7976" y="17.1118" size="1.778" layer="28" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="9.7976" y="17.1118" size="1.778" layer="28" display="off"/>
+</element>
+<element name="J11" library="common" package="Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles" value="SAW OUT" x="-16.7708" y="-47.65" rot="MR0">
+<attribute name="ORIGINAL_NAME" value="Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles" x="-16.7708" y="-47.65" size="1.778" layer="28" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="-16.7708" y="-47.65" size="1.778" layer="28" display="off"/>
+</element>
+<element name="RV5" library="common" package="Potentiometer_Alpha_RD901F-40-00D_Single_Vertical" value="100k" x="13.72" y="-1.325" rot="MR-90">
+<attribute name="ORIGINAL_NAME" value="Potentiometer_Alpha_RD901F-40-00D_Single_Vertical" x="13.72" y="-1.325" size="1.778" layer="28" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="13.72" y="-1.325" size="1.778" layer="28" display="off"/>
+</element>
+<element name="R20" library="common" package="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical_R19" value="47k" x="-10.8018" y="22.2462" rot="MR-90">
+<attribute name="ORIGINAL_NAME" value="R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical" x="-10.8018" y="22.2462" size="1.778" layer="28" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="-10.8018" y="22.2462" size="1.778" layer="28" display="off"/>
+</element>
+<element name="RV2" library="common" package="Potentiometer_Alpha_RD901F-40-00D_Single_Vertical" value="100k" x="13.72" y="36.768" rot="MR-90">
+<attribute name="ORIGINAL_NAME" value="Potentiometer_Alpha_RD901F-40-00D_Single_Vertical" x="13.72" y="36.768" size="1.778" layer="28" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="13.72" y="36.768" size="1.778" layer="28" display="off"/>
+</element>
+<element name="J2" library="common" package="Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles" value="SYNC IN" x="13.1504" y="-47.65" rot="MR0">
+<attribute name="ORIGINAL_NAME" value="Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles" x="13.1504" y="-47.65" size="1.778" layer="28" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="13.1504" y="-47.65" size="1.778" layer="28" display="off"/>
+</element>
+<element name="J12" library="common" package="Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles" value="EXT PWM CONTROL IN" x="3.1428" y="-33.2482" rot="MR0">
+<attribute name="ORIGINAL_NAME" value="Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles" x="3.1428" y="-33.2482" size="1.778" layer="28" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="3.1428" y="-33.2482" size="1.778" layer="28" display="off"/>
+</element>
+<element name="C2" library="common" package="C_Disc_D6.0mm_W2.5mm_P5.00mm_C4" value="0.1uF" x="9.7468" y="25.8422" rot="MR-90">
+<attribute name="ORIGINAL_NAME" value="C_Disc_D6.0mm_W2.5mm_P5.00mm" x="9.7468" y="25.8422" size="1.778" layer="28" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="9.7468" y="25.8422" size="1.778" layer="28" display="off"/>
+</element>
+<element name="J9" library="common" package="Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles" value="SQ OUT" x="3.1428" y="-47.65" rot="MR0">
+<attribute name="ORIGINAL_NAME" value="Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles" x="3.1428" y="-47.65" size="1.778" layer="28" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="3.1428" y="-47.65" size="1.778" layer="28" display="off"/>
+</element>
+<element name="J5" library="common" package="Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles" value="FM IN" x="-16.7708" y="-33.2482" rot="MR0">
+<attribute name="ORIGINAL_NAME" value="Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles" x="-16.7708" y="-33.2482" size="1.778" layer="28" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="-16.7708" y="-33.2482" size="1.778" layer="28" display="off"/>
+</element>
+<element name="J10" library="common" package="Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles" value="TRI OUT" x="-6.7632" y="-47.65" rot="MR0">
+<attribute name="ORIGINAL_NAME" value="Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles" x="-6.7632" y="-47.65" size="1.778" layer="28" display="off"/>
+<attribute name="SHEETFILE" value="3340_vco.kicad_sch" x="-6.7632" y="-47.65" size="1.778" layer="28" display="off"/>
+</element>
+</elements>
+<signals>
+<signal name="+12v" class="2">
+<contactref element="U2" pad="4"/>
+<contactref element="R29" pad="2"/>
+<contactref element="R11" pad="1"/>
+<contactref element="U1" pad="16"/>
+<contactref element="C11" pad="1"/>
+<contactref element="R18" pad="2"/>
+<contactref element="C1" pad="1"/>
+<contactref element="TR1" pad="1"/>
+<contactref element="RV1" pad="3"/>
+<contactref element="RV2" pad="3"/>
+<contactref element="C2" pad="1"/>
+<wire layer="16" width="0.4" x1="8.27" y1="13.026" x2="8.63" y2="12.666"/>
+<wire layer="16" width="0.4" x1="8.63" y1="12.666" x2="8.63" y2="0.423467"/>
+<wire layer="16" width="0.4" x1="8.63" y1="0.423467" x2="7.42" y2="-0.786533"/>
+<wire layer="16" width="0.4" x1="7.42" y1="-0.786533" x2="7.42" y2="-3.2762"/>
+<wire layer="16" width="0.4" x1="7.42" y1="-3.2762" x2="8.3644" y2="-4.2206"/>
+<wire layer="16" width="0.4" x1="-5.1984" y1="37.2068" x2="-5.1984" y2="34.5552"/>
+<wire layer="16" width="0.4" x1="-5.1984" y1="34.5552" x2="-7.068" y2="32.6856"/>
+<wire layer="16" width="0.4" x1="8.27" y1="13.026" x2="7.47" y2="13.826"/>
+<wire layer="16" width="0.4" x1="7.47" y1="13.826" x2="7.47" y2="22.4728"/>
+<wire layer="16" width="0.4" x1="7.47" y1="22.4728" x2="5.9368" y2="24.006"/>
+<wire layer="16" width="0.4" x1="-7.068" y1="32.6856" x2="-11.936067" y2="32.6856"/>
+<wire layer="16" width="0.4" x1="-11.936067" y1="32.6856" x2="-16.018467" y2="36.768"/>
+<wire layer="16" width="0.4" x1="-16.018467" y1="36.768" x2="-16.68" y2="36.768"/>
+<wire layer="16" width="0.4" x1="-7.068" y1="32.6856" x2="-5.868" y2="31.4856"/>
+<wire layer="16" width="0.4" x1="-5.868" y1="31.4856" x2="-5.868" y2="21.6558"/>
+<wire layer="16" width="0.4" x1="-5.868" y1="21.6558" x2="-3.7152" y2="19.503"/>
+<wire layer="16" width="0.4" x1="5.9368" y1="24.006" x2="7.773" y2="25.8422"/>
+<wire layer="16" width="0.4" x1="7.773" y1="25.8422" x2="9.7468" y2="25.8422"/>
+<wire layer="1" width="0.4" x1="-3.7914" y1="-4.3476" x2="-3.496" y2="-4.643"/>
+<wire layer="1" width="0.4" x1="-3.496" y1="-4.643" x2="3.8954" y2="-4.643"/>
+<wire layer="1" width="0.4" x1="3.8954" y1="-4.643" x2="4.8446" y2="-5.5922"/>
+<wire layer="1" width="0.4" x1="8.72" y1="36.768" x2="10.4388" y2="35.0492"/>
+<wire layer="1" width="0.4" x1="10.4388" y1="35.0492" x2="10.4388" y2="32.4362"/>
+<wire layer="1" width="0.4" x1="10.4388" y1="32.4362" x2="10.9468" y2="31.9282"/>
+<wire layer="1" width="0.4" x1="10.9468" y1="31.9282" x2="10.9468" y2="27.0422"/>
+<wire layer="1" width="0.4" x1="10.9468" y1="27.0422" x2="9.7468" y2="25.8422"/>
+<wire layer="1" width="0.4" x1="5.9368" y1="24.006" x2="4.6352" y2="25.3076"/>
+<wire layer="1" width="0.4" x1="4.6352" y1="25.3076" x2="1.732667" y2="25.3076"/>
+<wire layer="1" width="0.4" x1="1.732667" y1="25.3076" x2="-0.331933" y2="23.243"/>
+<wire layer="1" width="0.4" x1="-0.331933" y1="23.243" x2="-1.132" y2="23.243"/>
+<wire layer="1" width="0.4" x1="-1.132" y1="23.243" x2="-2.5" y2="21.875"/>
+<wire layer="1" width="0.4" x1="-2.5" y1="21.875" x2="-2.5" y2="20.7182"/>
+<wire layer="1" width="0.4" x1="-2.5" y1="20.7182" x2="-3.7152" y2="19.503"/>
+<wire layer="1" width="0.4" x1="4.8446" y1="-5.5922" x2="6.9928" y2="-5.5922"/>
+<wire layer="1" width="0.4" x1="6.9928" y1="-5.5922" x2="8.3644" y2="-4.2206"/>
+</signal>
+<signal name="-12v" class="2">
+<contactref element="U2" pad="11"/>
+<contactref element="R23" pad="1"/>
+<contactref element="C3" pad="2"/>
+<contactref element="R30" pad="2"/>
+<contactref element="C12" pad="2"/>
+<contactref element="RV1" pad="1"/>
+<contactref element="C4" pad="2"/>
+<contactref element="RV2" pad="1"/>
+<via x="10.75" y="0.375" extent="1-16" drill="0.4" diameter="0.8" shape="round" alwaysstop="no"/>
+<wire layer="16" width="0.4" x1="10.75" y1="0.375" x2="11.5" y2="1.125"/>
+<wire layer="16" width="0.4" x1="11.5" y1="1.125" x2="11.5" y2="11.913733"/>
+<wire layer="16" width="0.4" x1="11.5" y1="11.913733" x2="12.166" y2="12.579733"/>
+<wire layer="16" width="0.4" x1="12.166" y1="12.579733" x2="12.166" y2="19.7434"/>
+<wire layer="16" width="0.4" x1="12.166" y1="19.7434" x2="9.7976" y2="22.1118"/>
+<wire layer="16" width="0.4" x1="13.5568" y1="24.006" x2="12.3568" y2="25.206"/>
+<wire layer="16" width="0.4" x1="12.3568" y1="25.206" x2="12.3568" y2="32.4818"/>
+<wire layer="16" width="0.4" x1="12.3568" y1="32.4818" x2="13.72" y2="33.845"/>
+<wire layer="16" width="0.4" x1="13.72" y1="33.845" x2="13.72" y2="36.768"/>
+<wire layer="16" width="0.4" x1="9.7976" y1="22.1118" x2="11.6918" y2="24.006"/>
+<wire layer="16" width="0.4" x1="11.6918" y1="24.006" x2="13.5568" y2="24.006"/>
+<wire layer="1" width="0.4" x1="-11.68" y1="36.768" x2="-10.073" y2="38.375"/>
+<wire layer="1" width="0.4" x1="-10.073" y1="38.375" x2="12.113" y2="38.375"/>
+<wire layer="1" width="0.4" x1="12.113" y1="38.375" x2="13.72" y2="36.768"/>
+<wire layer="1" width="0.4" x1="10.75" y1="0.375" x2="5.32" y2="0.375"/>
+<wire layer="1" width="0.4" x1="5.32" y1="0.375" x2="1.302" y2="-3.643"/>
+<wire layer="1" width="0.4" x1="1.302" y1="-3.643" x2="0.1964" y2="-3.643"/>
+<wire layer="1" width="0.4" x1="13.25" y1="-7.58" x2="13.25" y2="-7.409133"/>
+<wire layer="1" width="0.4" x1="13.25" y1="-7.409133" x2="8.861467" y2="-3.0206"/>
+<wire layer="1" width="0.4" x1="8.861467" y1="-3.0206" x2="8.1206" y2="-3.0206"/>
+<wire layer="1" width="0.4" x1="8.1206" y1="-3.0206" x2="5.32" y2="-0.22"/>
+<wire layer="1" width="0.4" x1="5.32" y1="-0.22" x2="5.32" y2="0.375"/>
+<wire layer="1" width="0.4" x1="-12.1952" y1="-4.2714" x2="-14.8296" y2="-4.2714"/>
+<wire layer="1" width="0.4" x1="-14.8296" y1="-4.2714" x2="-14.855" y2="-4.2968"/>
+<wire layer="1" width="0.4" x1="0.1964" y1="-3.643" x2="-0.3752" y2="-3.0714"/>
+<wire layer="1" width="0.4" x1="-0.3752" y1="-3.0714" x2="-13.6296" y2="-3.0714"/>
+<wire layer="1" width="0.4" x1="-13.6296" y1="-3.0714" x2="-14.855" y2="-4.2968"/>
+</signal>
+<signal name="1v{slash}oct_in" class="1">
+<contactref element="R5" pad="1"/>
+<contactref element="J6" pad="T"/>
+<wire layer="1" width="0.25" x1="9.545" y1="-33.125" x2="9.545" y2="-25.4536"/>
+<wire layer="1" width="0.25" x1="9.545" y1="-25.4536" x2="13.1504" y2="-21.8482"/>
+</signal>
+<signal name="cv2_in" class="1">
+<contactref element="J7" pad="T"/>
+<contactref element="RV5" pad="3"/>
+<via x="14" y="-12.375" extent="1-16" drill="0.4" diameter="0.8" shape="round" alwaysstop="no"/>
+<via x="14.25" y="-5.875" extent="1-16" drill="0.4" diameter="0.8" shape="round" alwaysstop="no"/>
+<wire layer="16" width="0.25" x1="14.25" y1="-5.875" x2="14.55" y2="-6.175"/>
+<wire layer="16" width="0.25" x1="14.55" y1="-6.175" x2="14.55" y2="-11.825"/>
+<wire layer="16" width="0.25" x1="14.55" y1="-11.825" x2="14" y2="-12.375"/>
+<wire layer="1" width="0.25" x1="-6.7632" y1="-21.8482" x2="-4.79" y2="-19.875"/>
+<wire layer="1" width="0.25" x1="-4.79" y1="-19.875" x2="7.091" y2="-19.875"/>
+<wire layer="1" width="0.25" x1="7.091" y1="-19.875" x2="10.835" y2="-16.131"/>
+<wire layer="1" width="0.25" x1="10.835" y1="-16.131" x2="10.835" y2="-14.126"/>
+<wire layer="1" width="0.25" x1="10.835" y1="-14.126" x2="12.586" y2="-12.375"/>
+<wire layer="1" width="0.25" x1="12.586" y1="-12.375" x2="14" y2="-12.375"/>
+<wire layer="1" width="0.25" x1="8.72" y1="-1.325" x2="8.72" y2="-1.459"/>
+<wire layer="1" width="0.25" x1="8.72" y1="-1.459" x2="13.136" y2="-5.875"/>
+<wire layer="1" width="0.25" x1="13.136" y1="-5.875" x2="14.25" y2="-5.875"/>
+</signal>
+<signal name="ext_pwm_control_in" class="1">
+<contactref element="U2" pad="10"/>
+<contactref element="J12" pad="T"/>
+<via x="9" y="-23.625" extent="1-16" drill="0.4" diameter="0.8" shape="round" alwaysstop="no"/>
+<wire layer="16" width="0.25" x1="13.5568" y1="21.466" x2="15.25" y2="19.7728"/>
+<wire layer="16" width="0.25" x1="15.25" y1="19.7728" x2="15.25" y2="19.4414"/>
+<wire layer="16" width="0.25" x1="15.25" y1="19.4414" x2="15.05" y2="19.2414"/>
+<wire layer="16" width="0.25" x1="15.05" y1="19.2414" x2="15.05" y2="8.484333"/>
+<wire layer="16" width="0.25" x1="15.05" y1="8.484333" x2="13.885" y2="7.319333"/>
+<wire layer="16" width="0.25" x1="13.885" y1="7.319333" x2="13.885" y2="0.99"/>
+<wire layer="16" width="0.25" x1="13.885" y1="0.99" x2="15" y2="-0.125"/>
+<wire layer="16" width="0.25" x1="15" y1="-0.125" x2="15" y2="-17.625"/>
+<wire layer="16" width="0.25" x1="15" y1="-17.625" x2="9" y2="-23.625"/>
+<wire layer="1" width="0.25" x1="9" y1="-23.625" x2="4.9196" y2="-23.625"/>
+<wire layer="1" width="0.25" x1="4.9196" y1="-23.625" x2="3.1428" y2="-21.8482"/>
+</signal>
+<signal name="fm_in" class="1">
+<contactref element="RV3" pad="3"/>
+<contactref element="J5" pad="T"/>
+<wire layer="16" width="0.25" x1="-16.68" y1="-1.325" x2="-16.68" y2="-8.055"/>
+<wire layer="16" width="0.25" x1="-16.68" y1="-8.055" x2="-19.75" y2="-11.125"/>
+<wire layer="16" width="0.25" x1="-19.75" y1="-11.125" x2="-19.75" y2="-18.869"/>
+<wire layer="16" width="0.25" x1="-19.75" y1="-18.869" x2="-16.7708" y2="-21.8482"/>
+</signal>
+<signal name="gnd" class="2">
+<contactref element="R26" pad="1"/>
+<contactref element="C5" pad="1"/>
+<contactref element="U1" pad="12"/>
+<contactref element="C11" pad="2"/>
+<contactref element="TR3" pad="3"/>
+<contactref element="C7" pad="1"/>
+<contactref element="C3" pad="1"/>
+<contactref element="C1" pad="2"/>
+<contactref element="C6" pad="1"/>
+<contactref element="R14" pad="2"/>
+<contactref element="ZD1" pad="2"/>
+<contactref element="R21" pad="2"/>
+<contactref element="C12" pad="1"/>
+<contactref element="J1" pad="3"/>
+<contactref element="J1" pad="4"/>
+<contactref element="J1" pad="5"/>
+<contactref element="J1" pad="6"/>
+<contactref element="J1" pad="7"/>
+<contactref element="J1" pad="8"/>
+<contactref element="R3" pad="1"/>
+<contactref element="RV3" pad="1"/>
+<contactref element="SW1" pad="1"/>
+<contactref element="J7" pad="S"/>
+<contactref element="J7" pad="TN"/>
+<contactref element="RV4" pad="1"/>
+<contactref element="J6" pad="S"/>
+<contactref element="J6" pad="TN"/>
+<contactref element="C4" pad="1"/>
+<contactref element="J11" pad="S"/>
+<contactref element="RV5" pad="1"/>
+<contactref element="R20" pad="2"/>
+<contactref element="J2" pad="S"/>
+<contactref element="J2" pad="TN"/>
+<contactref element="J12" pad="S"/>
+<contactref element="C2" pad="2"/>
+<contactref element="J9" pad="S"/>
+<contactref element="J5" pad="S"/>
+<contactref element="J5" pad="TN"/>
+<contactref element="J10" pad="S"/>
+<via x="13" y="3.625" extent="1-16" drill="0.4" diameter="0.8" shape="round" alwaysstop="no"/>
+<via x="-0.0123" y="3.3627" extent="1-16" drill="0.4" diameter="0.8" shape="round" alwaysstop="no"/>
+<via x="0.5" y="6.375" extent="1-16" drill="0.4" diameter="0.8" shape="round" alwaysstop="no"/>
+<via x="-5.0685" y="28.625" extent="1-16" drill="0.4" diameter="0.8" shape="round" alwaysstop="no"/>
+<via x="2" y="-6.875" extent="1-16" drill="0.4" diameter="0.8" shape="round" alwaysstop="no"/>
+<via x="3.75" y="3.625" extent="1-16" drill="0.4" diameter="0.8" shape="round" alwaysstop="no"/>
+<via x="4.25" y="20.125" extent="1-16" drill="0.4" diameter="0.8" shape="round" alwaysstop="no"/>
+<via x="2.75" y="37.125" extent="1-16" drill="0.4" diameter="0.8" shape="round" alwaysstop="no"/>
+<via x="-10" y="27.625" extent="1-16" drill="0.4" diameter="0.8" shape="round" alwaysstop="no"/>
+<wire layer="16" width="0.4" x1="-6.7632" y1="-33.2482" x2="-8.6174" y2="-31.394"/>
+<wire layer="16" width="0.4" x1="-8.6174" y1="-31.394" x2="-8.6174" y2="-15.8538"/>
+<wire layer="16" width="0.4" x1="-0.0123" y1="3.3627" x2="-0.0123" y2="-0.2927"/>
+<wire layer="16" width="0.4" x1="-0.0123" y1="-0.2927" x2="1.02" y2="-1.325"/>
+<wire layer="16" width="0.4" x1="-16.7708" y1="-33.2482" x2="-18.4755" y2="-34.9529"/>
+<wire layer="16" width="0.4" x1="-18.4755" y1="-34.9529" x2="-18.4755" y2="-45.9453"/>
+<wire layer="16" width="0.4" x1="-18.4755" y1="-45.9453" x2="-16.7708" y2="-47.65"/>
+<wire layer="16" width="0.4" x1="10.966" y1="13.0768" x2="10.966" y2="15.9434"/>
+<wire layer="16" width="0.4" x1="10.966" y1="15.9434" x2="9.7976" y2="17.1118"/>
+<wire layer="16" width="0.4" x1="-10" y1="27.625" x2="-10" y2="25.588"/>
+<wire layer="16" width="0.4" x1="-10" y1="25.588" x2="-10.8018" y2="24.7862"/>
+<wire layer="16" width="0.4" x1="4.8446" y1="-3.5922" x2="4.8446" y2="2.5304"/>
+<wire layer="16" width="0.4" x1="4.8446" y1="2.5304" x2="3.75" y2="3.625"/>
+<wire layer="16" width="0.4" x1="0.5" y1="6.375" x2="-0.6926" y2="7.5676"/>
+<wire layer="16" width="0.4" x1="-0.6926" y1="7.5676" x2="-0.6926" y2="11.9484"/>
+<wire layer="16" width="0.4" x1="13.1504" y1="-47.65" x2="13.1504" y2="-44.55"/>
+<wire layer="16" width="0.4" x1="-7.068" y1="22.5256" x2="-8.5304" y2="21.0632"/>
+<wire layer="16" width="0.4" x1="-8.5304" y1="21.0632" x2="-8.5304" y2="12.2386"/>
+<wire layer="16" width="0.4" x1="13.3644" y1="-4.2206" x2="13.72" y2="-3.865"/>
+<wire layer="16" width="0.4" x1="13.72" y1="-3.865" x2="13.72" y2="-1.325"/>
+<wire layer="16" width="0.4" x1="-3.6898" y1="24.808" x2="-5.0685" y2="26.1867"/>
+<wire layer="16" width="0.4" x1="-5.0685" y1="26.1867" x2="-5.0685" y2="28.625"/>
+<wire layer="16" width="0.4" x1="1.02" y1="-1.325" x2="2" y2="-2.305"/>
+<wire layer="16" width="0.4" x1="2" y1="-2.305" x2="2" y2="-6.875"/>
+<wire layer="16" width="0.4" x1="4.25" y1="20.125" x2="4.037" y2="20.125"/>
+<wire layer="16" width="0.4" x1="4.037" y1="20.125" x2="2.6348" y2="18.7228"/>
+<wire layer="16" width="0.4" x1="2.75" y1="37.125" x2="2.5917" y2="37.2833"/>
+<wire layer="16" width="0.4" x1="2.5917" y1="37.2833" x2="2.5917" y2="45.4413"/>
+<wire layer="16" width="0.4" x1="13.72" y1="-1.325" x2="13" y2="-0.605"/>
+<wire layer="16" width="0.4" x1="13" y1="-0.605" x2="13" y2="3.625"/>
+<wire layer="1" width="0.4" x1="9.7468" y1="30.8422" x2="8.898933" y2="30.8422"/>
+<wire layer="1" width="0.4" x1="8.898933" y1="30.8422" x2="5.2666" y2="34.474533"/>
+<wire layer="1" width="0.4" x1="5.2666" y1="34.474533" x2="5.2666" y2="35.328667"/>
+<wire layer="1" width="0.4" x1="5.2666" y1="35.328667" x2="3.470267" y2="37.125"/>
+<wire layer="1" width="0.4" x1="3.470267" y1="37.125" x2="2.75" y2="37.125"/>
+<wire layer="1" width="0.4" x1="-16.7708" y1="-33.2482" x2="-6.7632" y2="-33.2482"/>
+<wire layer="1" width="0.4" x1="-0.6926" y1="11.9484" x2="-8.2402" y2="11.9484"/>
+<wire layer="1" width="0.4" x1="-8.2402" y1="11.9484" x2="-8.5304" y2="12.2386"/>
+<wire layer="1" width="0.4" x1="-13.6974" y1="-15.8538" x2="-13.6974" y2="-13.3138"/>
+<wire layer="1" width="0.4" x1="1.02" y1="-1.325" x2="-0.28" y2="-0.025"/>
+<wire layer="1" width="0.4" x1="-0.28" y1="-0.025" x2="-2.35" y2="-0.025"/>
+<wire layer="1" width="0.4" x1="-2.35" y1="-0.025" x2="-2.589267" y2="0.214267"/>
+<wire layer="1" width="0.4" x1="-2.589267" y1="0.214267" x2="-2.589267" y2="3.285733"/>
+<wire layer="1" width="0.4" x1="-2.589267" y1="3.285733" x2="0.5" y2="6.375"/>
+<wire layer="1" width="0.4" x1="9.7976" y1="17.1118" x2="6.7844" y2="20.125"/>
+<wire layer="1" width="0.4" x1="6.7844" y1="20.125" x2="4.25" y2="20.125"/>
+<wire layer="1" width="0.4" x1="13.3644" y1="-4.2206" x2="14.495767" y2="-4.2206"/>
+<wire layer="1" width="0.4" x1="14.495767" y1="-4.2206" x2="16.5" y2="-6.224833"/>
+<wire layer="1" width="0.4" x1="16.5" y1="-6.224833" x2="16.5" y2="-8.625"/>
+<wire layer="1" width="0.4" x1="-16.7708" y1="-47.65" x2="13.1504" y2="-47.65"/>
+<wire layer="1" width="0.4" x1="-11.1574" y1="-13.3138" x2="-11.1574" y2="-15.8538"/>
+<wire layer="1" width="0.4" x1="13.1504" y1="-33.2482" x2="13.1504" y2="-30.1482"/>
+<wire layer="1" width="0.4" x1="3.1428" y1="-33.2482" x2="4.537133" y2="-34.642533"/>
+<wire layer="1" width="0.4" x1="4.537133" y1="-34.642533" x2="11.756067" y2="-34.642533"/>
+<wire layer="1" width="0.4" x1="11.756067" y1="-34.642533" x2="13.1504" y2="-33.2482"/>
+<wire layer="1" width="0.4" x1="-6.7632" y1="-33.2482" x2="3.1428" y2="-33.2482"/>
+<wire layer="1" width="0.4" x1="-11.1574" y1="-15.8538" x2="-13.6974" y2="-15.8538"/>
+<wire layer="1" width="0.4" x1="-8.6174" y1="-15.8538" x2="-11.1574" y2="-15.8538"/>
+<wire layer="1" width="0.4" x1="-8.6174" y1="-13.3138" x2="-8.6174" y2="-15.8538"/>
+<wire layer="1" width="0.4" x1="-13.6974" y1="-13.3138" x2="-8.6174" y2="-13.3138"/>
+<wire layer="1" width="0.4" x1="0.5" y1="6.375" x2="-0.0123" y2="5.8627"/>
+<wire layer="1" width="0.4" x1="-0.0123" y1="5.8627" x2="-0.0123" y2="3.3627"/>
+<wire layer="1" width="0.4" x1="3.75" y1="3.625" x2="3.121" y2="3.625"/>
+<wire layer="1" width="0.4" x1="3.121" y1="3.625" x2="0.5" y2="6.246"/>
+<wire layer="1" width="0.4" x1="0.5" y1="6.246" x2="0.5" y2="6.375"/>
+<wire layer="1" width="0.4" x1="13" y1="3.625" x2="12.75" y2="3.875"/>
+<wire layer="1" width="0.4" x1="12.75" y1="3.875" x2="4" y2="3.875"/>
+<wire layer="1" width="0.4" x1="4" y1="3.875" x2="3.75" y2="3.625"/>
+<wire layer="1" width="0.4" x1="-5.0685" y1="28.625" x2="-5.2491" y2="28.8056"/>
+<wire layer="1" width="0.4" x1="-5.2491" y1="28.8056" x2="-8.8194" y2="28.8056"/>
+<wire layer="1" width="0.4" x1="-8.8194" y1="28.8056" x2="-10" y2="27.625"/>
+<wire layer="1" width="0.4" x1="0.1964" y1="-5.643" x2="0.768" y2="-5.643"/>
+<wire layer="1" width="0.4" x1="0.768" y1="-5.643" x2="2" y2="-6.875"/>
+<polygon width="0.25" layer="1" spacing="1.27" isolate="0.5" thermals="no" rank="1">
+<vertex x="-23.375" y="-52.498663"/>
+<vertex x="23.371408" y="-52.001361"/>
+<vertex x="20.378629" y="52.496502"/>
+<vertex x="-23.375" y="51.253501"/>
+</polygon>
+<polygon width="0.25" layer="16" spacing="1.27" isolate="0.5" thermals="no" rank="1">
+<vertex x="-23.375" y="-52.498663"/>
+<vertex x="23.371408" y="-52.001361"/>
+<vertex x="20.378629" y="52.496502"/>
+<vertex x="-23.375" y="51.253501"/>
+</polygon>
+</signal>
+<signal name="neg_hard_sync_in" class="1">
+<contactref element="R26" pad="2"/>
+<contactref element="D2" pad="1"/>
+<contactref element="JP1" pad="3"/>
+<wire layer="1" width="0.25" x1="7.2576" y1="-10.2958" x2="8.5282" y2="-10.2958"/>
+<wire layer="1" width="0.25" x1="8.5282" y1="-10.2958" x2="9.829" y2="-8.995"/>
+<wire layer="1" width="0.25" x1="9.829" y1="-8.995" x2="14.62" y2="-8.995"/>
+<wire layer="1" width="0.25" x1="14.62" y1="-8.995" x2="16.5" y2="-10.875"/>
+<wire layer="1" width="0.25" x1="16.5" y1="-10.875" x2="15.375" y2="-12"/>
+<wire layer="1" width="0.25" x1="15.375" y1="-12" x2="15.375" y2="-13.881"/>
+<wire layer="1" width="0.25" x1="15.375" y1="-13.881" x2="16.034" y2="-14.54"/>
+<wire layer="1" width="0.25" x1="16.034" y1="-14.54" x2="16.966" y2="-14.54"/>
+<wire layer="1" width="0.25" x1="16.966" y1="-14.54" x2="18.075" y2="-13.431"/>
+<wire layer="1" width="0.25" x1="18.075" y1="-13.431" x2="18.075" y2="10.05"/>
+<wire layer="1" width="0.25" x1="18.075" y1="10.05" x2="15" y2="13.125"/>
+<wire layer="1" width="0.25" x1="15" y1="13.125" x2="13.5542" y2="13.125"/>
+<wire layer="1" width="0.25" x1="13.5542" y1="13.125" x2="13.506" y2="13.0768"/>
+</signal>
+<signal name="net-(c13-pad1)" class="1">
+<contactref element="C13" pad="1"/>
+<contactref element="RV3" pad="2"/>
+<wire layer="1" width="0.25" x1="-20.6062" y1="-1.3612" x2="-19.345" y2="-0.1"/>
+<wire layer="1" width="0.25" x1="-19.345" y1="-0.1" x2="-15.405" y2="-0.1"/>
+<wire layer="1" width="0.25" x1="-15.405" y1="-0.1" x2="-14.18" y2="-1.325"/>
+</signal>
+<signal name="net-(c13-pad2)" class="1">
+<contactref element="C13" pad="2"/>
+<contactref element="R12" pad="1"/>
+<wire layer="16" width="0.25" x1="-20.6062" y1="3.6388" x2="-21.4062" y2="4.4388"/>
+<wire layer="16" width="0.25" x1="-21.4062" y1="4.4388" x2="-21.4062" y2="9.5554"/>
+<wire layer="16" width="0.25" x1="-21.4062" y1="9.5554" x2="-18.088" y2="12.8736"/>
+</signal>
+<signal name="net-(c5-pad2)" class="1">
+<contactref element="C5" pad="2"/>
+<contactref element="R9" pad="1"/>
+<wire layer="16" width="0.25" x1="-0.5656" y1="19.503" x2="-0.5656" y2="17.0754"/>
+<wire layer="16" width="0.25" x1="-0.5656" y1="17.0754" x2="-0.6926" y2="16.9484"/>
+</signal>
+<signal name="net-(c6-pad2)" class="1">
+<contactref element="C6" pad="2"/>
+<contactref element="R13" pad="1"/>
+<wire layer="16" width="0.25" x1="-18.117" y1="15.9724" x2="-14.3832" y2="12.2386"/>
+<wire layer="16" width="0.25" x1="-14.3832" y1="12.2386" x2="-13.5304" y2="12.2386"/>
+</signal>
+<signal name="net-(d1-k)" class="1">
+<contactref element="U1" pad="6"/>
+<contactref element="D2" pad="2"/>
+<contactref element="D1" pad="1"/>
+<via x="-1.75" y="1.125" extent="1-16" drill="0.4" diameter="0.8" shape="round" alwaysstop="no"/>
+<wire layer="16" width="0.25" x1="-14.688" y1="19.9856" x2="-14.688" y2="19.0366"/>
+<wire layer="16" width="0.25" x1="-14.688" y1="19.0366" x2="-11.9268" y2="16.2754"/>
+<wire layer="16" width="0.25" x1="-11.9268" y1="16.2754" x2="-11.9268" y2="15.6044"/>
+<wire layer="16" width="0.25" x1="-11.9268" y1="15.6044" x2="-9.75" y2="13.4276"/>
+<wire layer="16" width="0.25" x1="-9.75" y1="13.4276" x2="-9.75" y2="11.8672"/>
+<wire layer="16" width="0.25" x1="-9.75" y1="11.8672" x2="-8.9964" y2="11.1136"/>
+<wire layer="16" width="0.25" x1="-8.9964" y1="11.1136" x2="-8.4886" y2="11.1136"/>
+<wire layer="16" width="0.25" x1="-8.4886" y1="11.1136" x2="-1.75" y2="4.375"/>
+<wire layer="16" width="0.25" x1="-1.75" y1="4.375" x2="-1.75" y2="1.125"/>
+<wire layer="16" width="0.25" x1="16.5" y1="-16.1993" x2="16.5" y2="-13.415"/>
+<wire layer="1" width="0.25" x1="-1.75" y1="1.125" x2="11.27" y2="1.125"/>
+<wire layer="1" width="0.25" x1="11.27" y1="1.125" x2="12.495" y2="-0.1"/>
+<wire layer="1" width="0.25" x1="12.495" y1="-0.1" x2="12.495" y2="-2.55"/>
+<wire layer="1" width="0.25" x1="12.495" y1="-2.55" x2="13.675" y2="-2.55"/>
+<wire layer="1" width="0.25" x1="13.675" y1="-2.55" x2="17.625" y2="-6.5"/>
+<wire layer="1" width="0.25" x1="17.625" y1="-6.5" x2="17.625" y2="-12.29"/>
+<wire layer="1" width="0.25" x1="17.625" y1="-12.29" x2="16.5" y2="-13.415"/>
+</signal>
+<signal name="net-(d3-a)" class="2">
+<contactref element="D3" pad="2"/>
+<contactref element="J1" pad="9"/>
+<contactref element="J1" pad="10"/>
+<wire layer="1" width="0.4" x1="-6.0774" y1="-15.8538" x2="-6.0774" y2="-13.3138"/>
+<wire layer="1" width="0.4" x1="-6.0774" y1="-13.3138" x2="-2.0642" y2="-9.3006"/>
+<wire layer="1" width="0.4" x1="-2.0642" y1="-9.3006" x2="-2.0642" y2="-7.8528"/>
+</signal>
+<signal name="net-(d3-k)" class="2">
+<contactref element="R29" pad="1"/>
+<contactref element="D3" pad="1"/>
+<wire layer="1" width="0.4" x1="-9.6842" y1="-7.8528" x2="-9.6842" y2="-7.7004"/>
+<wire layer="1" width="0.4" x1="-9.6842" y1="-7.7004" x2="-6.3314" y2="-4.3476"/>
+</signal>
+<signal name="net-(d4-a)" class="2">
+<contactref element="R30" pad="1"/>
+<contactref element="D4" pad="2"/>
+<wire layer="1" width="0.4" x1="-12.5036" y1="-7.8528" x2="-9.6552" y2="-5.0044"/>
+<wire layer="1" width="0.4" x1="-9.6552" y1="-5.0044" x2="-9.6552" y2="-4.2714"/>
+</signal>
+<signal name="net-(d4-k)" class="2">
+<contactref element="J1" pad="1"/>
+<contactref element="J1" pad="2"/>
+<contactref element="D4" pad="1"/>
+<wire layer="1" width="0.4" x1="-16.2374" y1="-15.8538" x2="-16.2374" y2="-13.3138"/>
+<wire layer="1" width="0.4" x1="-16.2374" y1="-13.3138" x2="-16.2374" y2="-11.739"/>
+<wire layer="1" width="0.4" x1="-16.2374" y1="-11.739" x2="-20.1236" y2="-7.8528"/>
+</signal>
+<signal name="net-(j12-padtn)" class="1">
+<contactref element="RV4" pad="2"/>
+<contactref element="J12" pad="TN"/>
+<wire layer="16" width="0.25" x1="-1.48" y1="-1.325" x2="-1.48" y2="-5.785333"/>
+<wire layer="16" width="0.25" x1="-1.48" y1="-5.785333" x2="0.0527" y2="-7.318033"/>
+<wire layer="16" width="0.25" x1="0.0527" y1="-7.318033" x2="0.0527" y2="-27.0581"/>
+<wire layer="16" width="0.25" x1="0.0527" y1="-27.0581" x2="3.1428" y2="-30.1482"/>
+</signal>
+<signal name="net-(jp1-c)" class="1">
+<contactref element="JP1" pad="2"/>
+<contactref element="SW2" pad="1"/>
+<via x="3.5" y="-10.375" extent="1-16" drill="0.4" diameter="0.8" shape="round" alwaysstop="no"/>
+<wire layer="16" width="0.25" x1="3.5" y1="-10.375" x2="3.7027" y2="-10.5777"/>
+<wire layer="16" width="0.25" x1="3.7027" y1="-10.5777" x2="3.7027" y2="-15.1541"/>
+<wire layer="16" width="0.25" x1="3.7027" y1="-15.1541" x2="1.8777" y2="-16.9791"/>
+<wire layer="1" width="0.25" x1="7.2576" y1="-8.9958" x2="4.8792" y2="-8.9958"/>
+<wire layer="1" width="0.25" x1="4.8792" y1="-8.9958" x2="3.5" y2="-10.375"/>
+</signal>
+<signal name="net-(r1-pad1)" class="1">
+<contactref element="R1" pad="1"/>
+<contactref element="TR2" pad="1"/>
+<wire layer="16" width="0.25" x1="-20.149" y1="34.108" x2="-20.149" y2="31.2378"/>
+<wire layer="16" width="0.25" x1="-20.149" y1="31.2378" x2="-19.133" y2="30.2218"/>
+</signal>
+<signal name="net-(r10-pad2)" class="1">
+<contactref element="R10" pad="2"/>
+<contactref element="TR3" pad="2"/>
+<via x="5" y="-12.375" extent="1-16" drill="0.4" diameter="0.8" shape="round" alwaysstop="no"/>
+<wire layer="16" width="0.25" x1="5" y1="-12.375" x2="5" y2="-7.5976"/>
+<wire layer="16" width="0.25" x1="5" y1="-7.5976" x2="3" y2="-5.5976"/>
+<wire layer="16" width="0.25" x1="3" y1="-5.5976" x2="3" y2="3.625"/>
+<wire layer="16" width="0.25" x1="3" y1="3.625" x2="1.45" y2="5.175"/>
+<wire layer="16" width="0.25" x1="1.45" y1="5.175" x2="1.45" y2="28.3332"/>
+<wire layer="16" width="0.25" x1="1.45" y1="28.3332" x2="-0.5402" y2="30.3234"/>
+<wire layer="1" width="0.25" x1="9.79" y1="-14.125" x2="8.04" y2="-12.375"/>
+<wire layer="1" width="0.25" x1="8.04" y1="-12.375" x2="5" y2="-12.375"/>
+</signal>
+<signal name="net-(r15-pad1)" class="1">
+<contactref element="U2" pad="14"/>
+<contactref element="R16" pad="2"/>
+<contactref element="R15" pad="1"/>
+<wire layer="16" width="0.25" x1="13.5568" y1="31.626" x2="14.6818" y2="30.501"/>
+<wire layer="16" width="0.25" x1="14.6818" y1="30.501" x2="14.6818" y2="27.4712"/>
+<wire layer="16" width="0.25" x1="14.6818" y1="27.4712" x2="16.681" y2="25.472"/>
+<wire layer="16" width="0.25" x1="16.681" y1="25.472" x2="16.681" y2="22.776"/>
+</signal>
+<signal name="net-(r17-pad1)" class="1">
+<contactref element="U2" pad="1"/>
+<contactref element="R28" pad="2"/>
+<contactref element="R17" pad="1"/>
+<wire layer="16" width="0.25" x1="5.9368" y1="31.626" x2="5.9368" y2="34.4418"/>
+<wire layer="16" width="0.25" x1="5.9368" y1="34.4418" x2="6.4666" y2="34.9716"/>
+<wire layer="1" width="0.25" x1="6.4666" y1="34.9716" x2="8.3498" y2="34.9716"/>
+<wire layer="1" width="0.25" x1="8.3498" y1="34.9716" x2="9.2388" y2="34.0826"/>
+</signal>
+<signal name="net-(r18-pad1)" class="1">
+<contactref element="R18" pad="1"/>
+<contactref element="RV4" pad="3"/>
+<wire layer="1" width="0.25" x1="5.73" y1="13.026" x2="-3.98" y2="3.316"/>
+<wire layer="1" width="0.25" x1="-3.98" y1="3.316" x2="-3.98" y2="-1.325"/>
+</signal>
+<signal name="net-(r4-pad1)" class="1">
+<contactref element="R4" pad="1"/>
+<contactref element="TR1" pad="2"/>
+<contactref element="TR1" pad="3"/>
+<wire layer="16" width="0.25" x1="-2.6584" y1="37.2068" x2="-2.6584" y2="33.8476"/>
+<wire layer="16" width="0.25" x1="-2.6584" y1="33.8476" x2="-3.6644" y2="32.8416"/>
+<wire layer="1" width="0.25" x1="-2.6584" y1="37.2068" x2="-0.1184" y2="37.2068"/>
+</signal>
+<signal name="net-(r6-pad1)" class="1">
+<contactref element="R6" pad="1"/>
+<contactref element="RV5" pad="2"/>
+<via x="0.5" y="14.625" extent="1-16" drill="0.4" diameter="0.8" shape="round" alwaysstop="no"/>
+<via x="13.5" y="10.125" extent="1-16" drill="0.4" diameter="0.8" shape="round" alwaysstop="no"/>
+<wire layer="16" width="0.25" x1="11.22" y1="-1.325" x2="12.025" y2="-0.52"/>
+<wire layer="16" width="0.25" x1="12.025" y1="-0.52" x2="12.025" y2="8.65"/>
+<wire layer="16" width="0.25" x1="12.025" y1="8.65" x2="13.5" y2="10.125"/>
+<wire layer="16" width="0.25" x1="-0.4386" y1="24.8334" x2="0.5594" y2="23.8354"/>
+<wire layer="16" width="0.25" x1="0.5594" y1="23.8354" x2="0.5594" y2="14.6844"/>
+<wire layer="16" width="0.25" x1="0.5594" y1="14.6844" x2="0.5" y2="14.625"/>
+<wire layer="1" width="0.25" x1="13.5" y1="10.125" x2="9.29" y2="10.125"/>
+<wire layer="1" width="0.25" x1="9.29" y1="10.125" x2="6.855" y2="12.56"/>
+<wire layer="1" width="0.25" x1="6.855" y1="12.56" x2="6.855" y2="13.492"/>
+<wire layer="1" width="0.25" x1="6.855" y1="13.492" x2="5.722" y2="14.625"/>
+<wire layer="1" width="0.25" x1="5.722" y1="14.625" x2="0.5" y2="14.625"/>
+</signal>
+<signal name="net-(r8-pad1)" class="1">
+<contactref element="R8" pad="1"/>
+<contactref element="RV2" pad="2"/>
+<wire layer="16" width="0.25" x1="11.22" y1="36.768" x2="9.6596" y2="35.2076"/>
+<wire layer="16" width="0.25" x1="9.6596" y1="35.2076" x2="8.7728" y2="35.2076"/>
+<wire layer="16" width="0.25" x1="8.7728" y1="35.2076" x2="7.0618" y2="33.4966"/>
+<wire layer="16" width="0.25" x1="7.0618" y1="33.4966" x2="7.0618" y2="28.62"/>
+<wire layer="16" width="0.25" x1="7.0618" y1="28.62" x2="6.4028" y2="27.961"/>
+<wire layer="16" width="0.25" x1="6.4028" y1="27.961" x2="4.5364" y2="27.961"/>
+<wire layer="16" width="0.25" x1="4.5364" y1="27.961" x2="2.6602" y2="29.8372"/>
+</signal>
+<signal name="net-(sw1-b)" class="1">
+<contactref element="R7" pad="1"/>
+<contactref element="SW1" pad="2"/>
+<wire layer="16" width="0.25" x1="-6.081" y1="41.7026" x2="-2.3423" y2="45.4413"/>
+<wire layer="16" width="0.25" x1="-2.3423" y1="45.4413" x2="-1.4723" y2="45.4413"/>
+</signal>
+<signal name="net-(sw1-c)" class="1">
+<contactref element="SW1" pad="3"/>
+<contactref element="RV1" pad="2"/>
+<wire layer="16" width="0.25" x1="-5.4855" y1="45.4413" x2="-14.18" y2="36.768"/>
+</signal>
+<signal name="net-(sw2-b)" class="1">
+<contactref element="C10" pad="2"/>
+<contactref element="SW2" pad="2"/>
+<wire layer="1" width="0.25" x1="6.75" y1="-18.625" x2="1.8777" y2="-13.7527"/>
+<wire layer="1" width="0.25" x1="1.8777" y1="-13.7527" x2="1.8777" y2="-12.9151"/>
+</signal>
+<signal name="net-(u1-cap)" class="1">
+<contactref element="U1" pad="11"/>
+<contactref element="C7" pad="2"/>
+<via x="1" y="2.375" extent="1-16" drill="0.4" diameter="0.8" shape="round" alwaysstop="no"/>
+<wire layer="16" width="0.25" x1="-7.068" y1="19.9856" x2="-4.9926" y2="17.9102"/>
+<wire layer="16" width="0.25" x1="-4.9926" y1="17.9102" x2="-4.9926" y2="9.3676"/>
+<wire layer="16" width="0.25" x1="-4.9926" y1="9.3676" x2="1" y2="3.375"/>
+<wire layer="16" width="0.25" x1="1" y1="3.375" x2="1" y2="2.375"/>
+<wire layer="1" width="0.25" x1="1" y1="2.375" x2="12.47" y2="2.375"/>
+<wire layer="1" width="0.25" x1="12.47" y1="2.375" x2="16.5" y2="-1.655"/>
+<wire layer="1" width="0.25" x1="16.5" y1="-1.655" x2="16.5" y2="-3.625"/>
+</signal>
+<signal name="net-(u1-scale1)" class="1">
+<contactref element="U1" pad="1"/>
+<contactref element="R1" pad="2"/>
+<wire layer="1" width="0.25" x1="-14.688" y1="32.6856" x2="-16.1866" y2="32.6856"/>
+<wire layer="1" width="0.25" x1="-16.1866" y1="32.6856" x2="-17.609" y2="34.108"/>
+</signal>
+<signal name="net-(u1-scale2)" class="1">
+<contactref element="R2" pad="2"/>
+<contactref element="U1" pad="2"/>
+<wire layer="16" width="0.25" x1="-14.688" y1="30.1456" x2="-17.5872" y2="27.2464"/>
+<wire layer="16" width="0.25" x1="-17.5872" y1="27.2464" x2="-17.5872" y2="21.1032"/>
+</signal>
+<signal name="net-(u1-vee)" class="1">
+<contactref element="R2" pad="1"/>
+<contactref element="U1" pad="3"/>
+<contactref element="R23" pad="2"/>
+<contactref element="R24" pad="2"/>
+<contactref element="TR2" pad="2"/>
+<contactref element="TR2" pad="3"/>
+<via x="-2.25" y="-11.125" extent="1-16" drill="0.4" diameter="0.8" shape="round" alwaysstop="no"/>
+<wire layer="16" width="0.25" x1="-2.25" y1="-11.125" x2="-2.25" y2="-10.125"/>
+<wire layer="16" width="0.25" x1="-2.25" y1="-10.125" x2="-7.4564" y2="-4.9186"/>
+<wire layer="16" width="0.25" x1="-7.4564" y1="-4.9186" x2="-7.4564" y2="-2.5636"/>
+<wire layer="16" width="0.25" x1="-7.4564" y1="-2.5636" x2="-11.515" y2="1.495"/>
+<wire layer="16" width="0.25" x1="-11.515" y1="1.495" x2="-11.515" y2="13.3236"/>
+<wire layer="16" width="0.25" x1="-11.515" y1="13.3236" x2="-14.222" y2="16.0306"/>
+<wire layer="16" width="0.25" x1="-14.222" y1="16.0306" x2="-15.0546" y2="16.0306"/>
+<wire layer="16" width="0.25" x1="-15.0546" y1="16.0306" x2="-20.1272" y2="21.1032"/>
+<wire layer="16" width="0.25" x1="-19.133" y1="25.1418" x2="-19.133" y2="27.6818"/>
+<wire layer="16" width="0.25" x1="-20.1272" y1="21.1032" x2="-19.133" y2="22.0974"/>
+<wire layer="16" width="0.25" x1="-19.133" y1="22.0974" x2="-19.133" y2="25.1418"/>
+<wire layer="1" width="0.25" x1="-19.133" y1="27.6818" x2="-14.7642" y2="27.6818"/>
+<wire layer="1" width="0.25" x1="-14.7642" y1="27.6818" x2="-14.688" y2="27.6056"/>
+<wire layer="1" width="0.25" x1="10.25" y1="-10.165" x2="13.205" y2="-10.165"/>
+<wire layer="1" width="0.25" x1="13.205" y1="-10.165" x2="13.25" y2="-10.12"/>
+<wire layer="1" width="0.25" x1="-2.25" y1="-11.125" x2="9.29" y2="-11.125"/>
+<wire layer="1" width="0.25" x1="9.29" y1="-11.125" x2="10.25" y2="-10.165"/>
+</signal>
+<signal name="net-(u1-vfci)" class="1">
+<contactref element="R10" pad="1"/>
+<contactref element="R8" pad="2"/>
+<contactref element="U1" pad="15"/>
+<contactref element="R4" pad="2"/>
+<contactref element="R5" pad="2"/>
+<contactref element="R6" pad="2"/>
+<contactref element="R9" pad="2"/>
+<contactref element="R7" pad="2"/>
+<wire layer="16" width="0.25" x1="7.005" y1="-33.125" x2="4.5328" y2="-30.6528"/>
+<wire layer="16" width="0.25" x1="4.5328" y1="-30.6528" x2="4.772933" y2="-30.412667"/>
+<wire layer="16" width="0.25" x1="4.772933" y1="-30.412667" x2="4.772933" y2="-21.512567"/>
+<wire layer="16" width="0.25" x1="4.772933" y1="-21.512567" x2="4.25" y2="-20.989633"/>
+<wire layer="16" width="0.25" x1="4.25" y1="-20.989633" x2="4.25" y2="-7.875"/>
+<wire layer="16" width="0.25" x1="4.25" y1="-7.875" x2="2.55" y2="-6.175"/>
+<wire layer="16" width="0.25" x1="2.55" y1="-6.175" x2="2.55" y2="2.4614"/>
+<wire layer="16" width="0.25" x1="2.55" y1="2.4614" x2="-1.8176" y2="6.829"/>
+<wire layer="16" width="0.25" x1="-1.8176" y1="6.829" x2="-1.8176" y2="17.4144"/>
+<wire layer="16" width="0.25" x1="-1.8176" y1="17.4144" x2="-1.75" y2="17.482"/>
+<wire layer="16" width="0.25" x1="-1.75" y1="17.482" x2="-1.75" y2="20.8586"/>
+<wire layer="16" width="0.25" x1="-1.75" y1="20.8586" x2="-0.5656" y2="22.043"/>
+<wire layer="16" width="0.25" x1="-3.541" y1="41.7026" x2="-1.6134" y2="39.775"/>
+<wire layer="16" width="0.25" x1="-1.6134" y1="39.775" x2="-1.6134" y2="33.9366"/>
+<wire layer="16" width="0.25" x1="-1.6134" y1="33.9366" x2="-0.5402" y2="32.8634"/>
+<wire layer="16" width="0.25" x1="-0.4386" y1="27.3734" x2="-3.3668" y2="30.3016"/>
+<wire layer="16" width="0.25" x1="-3.3668" y1="30.3016" x2="-3.6644" y2="30.3016"/>
+<wire layer="16" width="0.25" x1="-0.5656" y1="22.043" x2="-1.5636" y2="23.041"/>
+<wire layer="16" width="0.25" x1="-1.5636" y1="23.041" x2="-1.5636" y2="26.2484"/>
+<wire layer="16" width="0.25" x1="-1.5636" y1="26.2484" x2="-0.4386" y2="27.3734"/>
+<wire layer="1" width="0.25" x1="-0.5402" y1="32.8634" x2="2.174" y2="32.8634"/>
+<wire layer="1" width="0.25" x1="2.174" y1="32.8634" x2="2.6602" y2="32.3772"/>
+<wire layer="1" width="0.25" x1="-7.068" y1="30.1456" x2="-3.8204" y2="30.1456"/>
+<wire layer="1" width="0.25" x1="-3.8204" y1="30.1456" x2="-3.6644" y2="30.3016"/>
+<wire layer="1" width="0.25" x1="-3.6644" y1="30.3016" x2="-1.1026" y2="32.8634"/>
+<wire layer="1" width="0.25" x1="-1.1026" y1="32.8634" x2="-0.5402" y2="32.8634"/>
+</signal>
+<signal name="net-(u1-vhft)" class="1">
+<contactref element="U1" pad="7"/>
+<contactref element="TR3" pad="1"/>
+<via x="-1.25" y="-14.625" extent="1-16" drill="0.4" diameter="0.8" shape="round" alwaysstop="no"/>
+<wire layer="16" width="0.25" x1="-1.25" y1="-14.625" x2="-1.25" y2="-12.9003"/>
+<wire layer="16" width="0.25" x1="-1.25" y1="-12.9003" x2="-0.75" y2="-12.4003"/>
+<wire layer="16" width="0.25" x1="-0.75" y1="-12.4003" x2="-0.75" y2="-8.553867"/>
+<wire layer="16" width="0.25" x1="-0.75" y1="-8.553867" x2="-0.6392" y2="-8.443067"/>
+<wire layer="16" width="0.25" x1="-0.6392" y1="-8.443067" x2="-0.6392" y2="-7.262533"/>
+<wire layer="16" width="0.25" x1="-0.6392" y1="-7.262533" x2="-1.473933" y2="-6.4278"/>
+<wire layer="16" width="0.25" x1="-1.473933" y1="-6.4278" x2="-1.9472" y2="-6.4278"/>
+<wire layer="16" width="0.25" x1="-1.9472" y1="-6.4278" x2="-2.9024" y2="-5.4726"/>
+<wire layer="16" width="0.25" x1="-2.9024" y1="-5.4726" x2="-4.2574" y2="-5.4726"/>
+<wire layer="16" width="0.25" x1="-4.2574" y1="-5.4726" x2="-4.9164" y2="-4.8136"/>
+<wire layer="16" width="0.25" x1="-4.9164" y1="-4.8136" x2="-4.9164" y2="-2.2086"/>
+<wire layer="16" width="0.25" x1="-4.9164" y1="-2.2086" x2="-11.065" y2="3.94"/>
+<wire layer="16" width="0.25" x1="-11.065" y1="3.94" x2="-11.065" y2="13.8226"/>
+<wire layer="16" width="0.25" x1="-11.065" y1="13.8226" x2="-14.688" y2="17.4456"/>
+<wire layer="1" width="0.25" x1="-1.25" y1="-14.625" x2="0.0527" y2="-13.3223"/>
+<wire layer="1" width="0.25" x1="0.0527" y1="-13.3223" x2="0.0527" y2="-12.3223"/>
+<wire layer="1" width="0.25" x1="0.0527" y1="-12.3223" x2="0.8042" y2="-11.5708"/>
+<wire layer="1" width="0.25" x1="0.8042" y1="-11.5708" x2="3.1705" y2="-11.5708"/>
+<wire layer="1" width="0.25" x1="3.1705" y1="-11.5708" x2="5.7247" y2="-14.125"/>
+<wire layer="1" width="0.25" x1="5.7247" y1="-14.125" x2="7.25" y2="-14.125"/>
+</signal>
+<signal name="net-(u1-vlfi)" class="1">
+<contactref element="R11" pad="2"/>
+<contactref element="U1" pad="13"/>
+<contactref element="R13" pad="2"/>
+<contactref element="R12" pad="2"/>
+<wire layer="16" width="0.25" x1="-20.657" y1="15.9724" x2="-20.657" y2="12.9026"/>
+<wire layer="16" width="0.25" x1="-20.657" y1="12.9026" x2="-20.628" y2="12.8736"/>
+<wire layer="1" width="0.25" x1="-20.657" y1="15.9724" x2="-18.0588" y2="18.5706"/>
+<wire layer="1" width="0.25" x1="-18.0588" y1="18.5706" x2="-12.8864" y2="18.5706"/>
+<wire layer="1" width="0.25" x1="-12.8864" y1="18.5706" x2="-7.068" y2="24.389"/>
+<wire layer="1" width="0.25" x1="-7.068" y1="24.389" x2="-7.068" y2="25.0656"/>
+<wire layer="1" width="0.25" x1="-7.068" y1="25.0656" x2="-4.0454" y2="22.043"/>
+<wire layer="1" width="0.25" x1="-4.0454" y1="22.043" x2="-3.7152" y2="22.043"/>
+</signal>
+<signal name="net-(u1-vp)" class="1">
+<contactref element="U1" pad="4"/>
+<contactref element="R22" pad="1"/>
+<wire layer="1" width="0.25" x1="2.6094" y1="26.6476" x2="2.1524" y2="26.1906"/>
+<wire layer="1" width="0.25" x1="2.1524" y1="26.1906" x2="-13.563" y2="26.1906"/>
+<wire layer="1" width="0.25" x1="-13.563" y1="26.1906" x2="-14.688" y2="25.0656"/>
+</signal>
+<signal name="net-(u1-vpwm)" class="1">
+<contactref element="U1" pad="5"/>
+<contactref element="R19" pad="2"/>
+<contactref element="R20" pad="1"/>
+<wire layer="16" width="0.25" x1="-10.8018" y1="22.2462" x2="-10.8018" y2="18.6104"/>
+<wire layer="1" width="0.25" x1="-14.688" y1="22.5256" x2="-11.0812" y2="22.5256"/>
+<wire layer="1" width="0.25" x1="-11.0812" y1="22.5256" x2="-10.8018" y2="22.2462"/>
+</signal>
+<signal name="net-(u1-vs)" class="1">
+<contactref element="U1" pad="14"/>
+<contactref element="R3" pad="2"/>
+<wire layer="1" width="0.25" x1="-7.068" y1="27.6056" x2="-3.9474" y2="27.6056"/>
+<wire layer="1" width="0.25" x1="-3.9474" y1="27.6056" x2="-3.6898" y2="27.348"/>
+</signal>
+<signal name="net-(u1-vso)" class="1">
+<contactref element="R27" pad="1"/>
+<contactref element="U1" pad="8"/>
+<wire layer="1" width="0.25" x1="-14.688" y1="14.9056" x2="-13.563" y2="13.7806"/>
+<wire layer="1" width="0.25" x1="-13.563" y1="13.7806" x2="-4.4226" y2="13.7806"/>
+<wire layer="1" width="0.25" x1="-4.4226" y1="13.7806" x2="-3.8676" y2="13.2256"/>
+</signal>
+<signal name="net-(u1-vto)" class="1">
+<contactref element="U2" pad="12"/>
+<contactref element="U1" pad="10"/>
+<wire layer="1" width="0.25" x1="13.5568" y1="26.546" x2="12.425433" y2="26.546"/>
+<wire layer="1" width="0.25" x1="12.425433" y1="26.546" x2="8.470433" y2="22.591"/>
+<wire layer="1" width="0.25" x1="8.470433" y1="22.591" x2="1.5734" y2="22.591"/>
+<wire layer="1" width="0.25" x1="1.5734" y1="22.591" x2="-0.3896" y2="20.628"/>
+<wire layer="1" width="0.25" x1="-0.3896" y1="20.628" x2="-1.3372" y2="20.628"/>
+<wire layer="1" width="0.25" x1="-1.3372" y1="20.628" x2="-2.5902" y2="19.375"/>
+<wire layer="1" width="0.25" x1="-2.5902" y1="19.375" x2="-2.5902" y2="19.037"/>
+<wire layer="1" width="0.25" x1="-2.5902" y1="19.037" x2="-4.1816" y2="17.4456"/>
+<wire layer="1" width="0.25" x1="-4.1816" y1="17.4456" x2="-7.068" y2="17.4456"/>
+</signal>
+<signal name="net-(u2a-+)" class="1">
+<contactref element="U2" pad="3"/>
+<contactref element="R27" pad="2"/>
+<via x="4.25" y="17.875" extent="1-16" drill="0.4" diameter="0.8" shape="round" alwaysstop="no"/>
+<wire layer="16" width="0.25" x1="5.9368" y1="26.546" x2="4.8118" y2="25.421"/>
+<wire layer="16" width="0.25" x1="4.8118" y1="25.421" x2="4.8118" y2="21"/>
+<wire layer="16" width="0.25" x1="4.8118" y1="21" x2="5" y2="20.8118"/>
+<wire layer="16" width="0.25" x1="5" y1="20.8118" x2="5" y2="19.5802"/>
+<wire layer="16" width="0.25" x1="5" y1="19.5802" x2="4.25" y2="18.8302"/>
+<wire layer="16" width="0.25" x1="4.25" y1="18.8302" x2="4.25" y2="17.875"/>
+<wire layer="1" width="0.25" x1="4.25" y1="17.875" x2="3.9728" y2="17.5978"/>
+<wire layer="1" width="0.25" x1="3.9728" y1="17.5978" x2="1.5478" y2="17.5978"/>
+<wire layer="1" width="0.25" x1="1.5478" y1="17.5978" x2="-0.2844" y2="15.7656"/>
+<wire layer="1" width="0.25" x1="-0.2844" y1="15.7656" x2="-3.8676" y2="15.7656"/>
+</signal>
+<signal name="net-(u2a--)" class="1">
+<contactref element="U2" pad="2"/>
+<contactref element="R28" pad="1"/>
+<wire layer="16" width="0.25" x1="5.9368" y1="29.086" x2="3.9266" y2="31.0962"/>
+<wire layer="16" width="0.25" x1="3.9266" y1="31.0962" x2="3.9266" y2="34.9716"/>
+</signal>
+<signal name="net-(u2b-+)" class="1">
+<contactref element="U2" pad="5"/>
+<contactref element="ZD1" pad="1"/>
+<contactref element="R21" pad="1"/>
+<contactref element="R22" pad="2"/>
+<wire layer="16" width="0.25" x1="2.6094" y1="24.1076" x2="2.6094" y2="21.2882"/>
+<wire layer="16" width="0.25" x1="2.6094" y1="21.2882" x2="2.6348" y2="21.2628"/>
+<wire layer="1" width="0.25" x1="2.6348" y1="21.2628" x2="5.7336" y2="21.2628"/>
+<wire layer="1" width="0.25" x1="5.7336" y1="21.2628" x2="5.9368" y2="21.466"/>
+<wire layer="1" width="0.25" x1="16.75" y1="17.165" x2="16.29" y2="17.625"/>
+<wire layer="1" width="0.25" x1="16.29" y1="17.625" x2="11" y2="17.625"/>
+<wire layer="1" width="0.25" x1="11" y1="17.625" x2="7.159" y2="21.466"/>
+<wire layer="1" width="0.25" x1="7.159" y1="21.466" x2="5.9368" y2="21.466"/>
+</signal>
+<signal name="net-(u2b--)" class="1">
+<contactref element="U2" pad="6"/>
+<contactref element="U2" pad="7"/>
+<contactref element="R25" pad="1"/>
+<wire layer="16" width="0.25" x1="5.9368" y1="16.386" x2="5.9368" y2="18.926"/>
+<wire layer="1" width="0.25" x1="2.6348" y1="15.9978" x2="5.5486" y2="15.9978"/>
+<wire layer="1" width="0.25" x1="5.5486" y1="15.9978" x2="5.9368" y2="16.386"/>
+</signal>
+<signal name="net-(u2c--)" class="1">
+<contactref element="U2" pad="8"/>
+<contactref element="U2" pad="9"/>
+<contactref element="R19" pad="1"/>
+<wire layer="16" width="0.25" x1="13.5568" y1="16.386" x2="13.5568" y2="18.926"/>
+<wire layer="1" width="0.25" x1="13.5568" y1="16.386" x2="12.4318" y2="15.261"/>
+<wire layer="1" width="0.25" x1="12.4318" y1="15.261" x2="8.6528" y2="15.261"/>
+<wire layer="1" width="0.25" x1="8.6528" y1="15.261" x2="6.4028" y2="17.511"/>
+<wire layer="1" width="0.25" x1="6.4028" y1="17.511" x2="5.6393" y2="17.511"/>
+<wire layer="1" width="0.25" x1="5.6393" y1="17.511" x2="3.3025" y2="19.8478"/>
+<wire layer="1" width="0.25" x1="3.3025" y1="19.8478" x2="2.1688" y2="19.8478"/>
+<wire layer="1" width="0.25" x1="2.1688" y1="19.8478" x2="0.577833" y2="18.2568"/>
+<wire layer="1" width="0.25" x1="0.577833" y1="18.2568" x2="-2.0354" y2="18.2568"/>
+<wire layer="1" width="0.25" x1="-2.0354" y1="18.2568" x2="-3.4016" y2="16.8906"/>
+<wire layer="1" width="0.25" x1="-3.4016" y1="16.8906" x2="-6.032" y2="16.8906"/>
+<wire layer="1" width="0.25" x1="-6.032" y1="16.8906" x2="-6.8522" y2="16.0704"/>
+<wire layer="1" width="0.25" x1="-6.8522" y1="16.0704" x2="-10.8018" y2="16.0704"/>
+</signal>
+<signal name="net-(u2d--)" class="1">
+<contactref element="U2" pad="13"/>
+<contactref element="R14" pad="1"/>
+<contactref element="R15" pad="2"/>
+<wire layer="16" width="0.25" x1="16.7318" y1="30.65" x2="16.7318" y2="28.0628"/>
+<wire layer="16" width="0.25" x1="16.7318" y1="28.0628" x2="16.681" y2="28.012"/>
+<wire layer="1" width="0.25" x1="13.5568" y1="29.086" x2="15.607" y2="29.086"/>
+<wire layer="1" width="0.25" x1="15.607" y1="29.086" x2="16.681" y2="28.012"/>
+</signal>
+<signal name="pos_hard_sync_in" class="1">
+<contactref element="R24" pad="1"/>
+<contactref element="D1" pad="2"/>
+<contactref element="JP1" pad="1"/>
+<via x="14" y="-15.875" extent="1-16" drill="0.4" diameter="0.8" shape="round" alwaysstop="no"/>
+<wire layer="16" width="0.25" x1="10.25" y1="-7.625" x2="12.125" y2="-9.5"/>
+<wire layer="16" width="0.25" x1="12.125" y1="-9.5" x2="12.125" y2="-12.442133"/>
+<wire layer="16" width="0.25" x1="12.125" y1="-12.442133" x2="14" y2="-14.317133"/>
+<wire layer="16" width="0.25" x1="14" y1="-14.317133" x2="14" y2="-15.875"/>
+<wire layer="1" width="0.25" x1="7.2576" y1="-7.6958" x2="10.1792" y2="-7.6958"/>
+<wire layer="1" width="0.25" x1="10.1792" y1="-7.6958" x2="10.25" y2="-7.625"/>
+<wire layer="1" width="0.25" x1="14" y1="-15.875" x2="14" y2="-16.2393"/>
+<wire layer="1" width="0.25" x1="14" y1="-16.2393" x2="16.5" y2="-18.7393"/>
+</signal>
+<signal name="saw_out" class="1">
+<contactref element="R17" pad="2"/>
+<contactref element="J11" pad="T"/>
+<wire layer="16" width="0.25" x1="11.7788" y1="34.0826" x2="11.7788" y2="25.684"/>
+<wire layer="16" width="0.25" x1="11.7788" y1="25.684" x2="8.6726" y2="22.5778"/>
+<wire layer="16" width="0.25" x1="8.6726" y1="22.5778" x2="8.6726" y2="16.6458"/>
+<wire layer="16" width="0.25" x1="8.6726" y1="16.6458" x2="9.5" y2="15.8184"/>
+<wire layer="16" width="0.25" x1="9.5" y1="15.8184" x2="9.5" y2="7.625"/>
+<wire layer="16" width="0.25" x1="9.5" y1="7.625" x2="10.5" y2="6.625"/>
+<wire layer="16" width="0.25" x1="10.5" y1="6.625" x2="10.5" y2="1.1503"/>
+<wire layer="16" width="0.25" x1="10.5" y1="1.1503" x2="9.995" y2="0.6453"/>
+<wire layer="16" width="0.25" x1="9.995" y1="0.6453" x2="9.995" y2="-1.8324"/>
+<wire layer="16" width="0.25" x1="9.995" y1="-1.8324" x2="11.7876" y2="-3.625"/>
+<wire layer="16" width="0.25" x1="11.7876" y1="-3.625" x2="11.7876" y2="-3.8374"/>
+<wire layer="16" width="0.25" x1="11.7876" y1="-3.8374" x2="8.295" y2="-7.33"/>
+<wire layer="16" width="0.25" x1="8.295" y1="-7.33" x2="8.295" y2="-20.071867"/>
+<wire layer="16" width="0.25" x1="8.295" y1="-20.071867" x2="6.45" y2="-21.916867"/>
+<wire layer="16" width="0.25" x1="6.45" y1="-21.916867" x2="6.45" y2="-28.439"/>
+<wire layer="16" width="0.25" x1="6.45" y1="-28.439" x2="10.67" y2="-32.659"/>
+<wire layer="16" width="0.25" x1="10.67" y1="-32.659" x2="10.67" y2="-33.591"/>
+<wire layer="16" width="0.25" x1="10.67" y1="-33.591" x2="6.386" y2="-37.875"/>
+<wire layer="16" width="0.25" x1="6.386" y1="-37.875" x2="-15.1458" y2="-37.875"/>
+<wire layer="16" width="0.25" x1="-15.1458" y1="-37.875" x2="-16.7708" y2="-36.25"/>
+</signal>
+<signal name="soft_sync_in" class="1">
+<contactref element="U1" pad="9"/>
+<contactref element="SW2" pad="3"/>
+<wire layer="16" width="0.25" x1="-7.068" y1="14.9056" x2="-7.068" y2="10.8066"/>
+<wire layer="16" width="0.25" x1="-7.068" y1="10.8066" x2="-1" y2="4.7386"/>
+<wire layer="16" width="0.25" x1="-1" y1="4.7386" x2="-1" y2="-0.0726"/>
+<wire layer="16" width="0.25" x1="-1" y1="-0.0726" x2="-0.255" y2="-0.8176"/>
+<wire layer="16" width="0.25" x1="-0.255" y1="-0.8176" x2="-0.255" y2="-2.55"/>
+<wire layer="16" width="0.25" x1="-0.255" y1="-2.55" x2="0.425" y2="-2.55"/>
+<wire layer="16" width="0.25" x1="0.425" y1="-2.55" x2="1.25" y2="-3.375"/>
+<wire layer="16" width="0.25" x1="1.25" y1="-3.375" x2="1.25" y2="-8.2742"/>
+<wire layer="16" width="0.25" x1="1.25" y1="-8.2742" x2="1.8777" y2="-8.9019"/>
+</signal>
+<signal name="sq_out" class="1">
+<contactref element="R25" pad="2"/>
+<contactref element="J9" pad="T"/>
+<wire layer="16" width="0.25" x1="2.6348" y1="13.4578" x2="8.105" y2="7.9876"/>
+<wire layer="16" width="0.25" x1="8.105" y1="7.9876" x2="8.105" y2="0.976333"/>
+<wire layer="16" width="0.25" x1="8.105" y1="0.976333" x2="6.075" y2="-1.053667"/>
+<wire layer="16" width="0.25" x1="6.075" y1="-1.053667" x2="6.075" y2="-16.359"/>
+<wire layer="16" width="0.25" x1="6.075" y1="-16.359" x2="4.75" y2="-17.684"/>
+<wire layer="16" width="0.25" x1="4.75" y1="-17.684" x2="4.75" y2="-20.853233"/>
+<wire layer="16" width="0.25" x1="4.75" y1="-20.853233" x2="6" y2="-22.103233"/>
+<wire layer="16" width="0.25" x1="6" y1="-22.103233" x2="6" y2="-30.529"/>
+<wire layer="16" width="0.25" x1="6" y1="-30.529" x2="8.13" y2="-32.659"/>
+<wire layer="16" width="0.25" x1="8.13" y1="-32.659" x2="8.13" y2="-33.591"/>
+<wire layer="16" width="0.25" x1="8.13" y1="-33.591" x2="5.471" y2="-36.25"/>
+<wire layer="16" width="0.25" x1="5.471" y1="-36.25" x2="3.1428" y2="-36.25"/>
+</signal>
+<signal name="sync_in" class="1">
+<contactref element="C10" pad="1"/>
+<contactref element="J2" pad="T"/>
+<wire layer="1" width="0.25" x1="11.75" y1="-18.625" x2="12.881367" y2="-18.625"/>
+<wire layer="1" width="0.25" x1="12.881367" y1="-18.625" x2="14.5404" y2="-20.284033"/>
+<wire layer="1" width="0.25" x1="14.5404" y1="-20.284033" x2="14.5404" y2="-34.86"/>
+<wire layer="1" width="0.25" x1="14.5404" y1="-34.86" x2="13.1504" y2="-36.25"/>
+</signal>
+<signal name="tri_out" class="1">
+<contactref element="R16" pad="1"/>
+<contactref element="J10" pad="T"/>
+<via x="14.75" y="-38.375" extent="1-16" drill="0.4" diameter="0.8" shape="round" alwaysstop="no"/>
+<wire layer="16" width="0.25" x1="16.681" y1="20.236" x2="15.5" y2="19.055"/>
+<wire layer="16" width="0.25" x1="15.5" y1="19.055" x2="15.5" y2="8.297933"/>
+<wire layer="16" width="0.25" x1="15.5" y1="8.297933" x2="14.335" y2="7.132933"/>
+<wire layer="16" width="0.25" x1="14.335" y1="7.132933" x2="14.335" y2="1.1764"/>
+<wire layer="16" width="0.25" x1="14.335" y1="1.1764" x2="17.75" y2="-2.2386"/>
+<wire layer="16" width="0.25" x1="17.75" y1="-2.2386" x2="17.75" y2="-35.375"/>
+<wire layer="16" width="0.25" x1="17.75" y1="-35.375" x2="14.75" y2="-38.375"/>
+<wire layer="1" width="0.25" x1="14.75" y1="-38.375" x2="14.015" y2="-37.64"/>
+<wire layer="1" width="0.25" x1="14.015" y1="-37.64" x2="-5.3732" y2="-37.64"/>
+<wire layer="1" width="0.25" x1="-5.3732" y1="-37.64" x2="-6.7632" y2="-36.25"/>
+</signal>
+</signals>
+</board>
+</drawing>
+</eagle>
