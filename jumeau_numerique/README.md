@@ -97,3 +97,9 @@ Le test de contrat, exécuté avec les références archivées, passe (36 source
 pas pu démarrer : exécutable Chromium absent derrière le script système.
 L'audio temps réel du navigateur et l'USB-MIDI physique restent à valider sur
 le PC utilisateur. Aucun PCB n'est qualifié par ces tests.
+
+
+## Module Performance R01 (candidat)
+Le panneau **NicoSynth Performance** ajoute les modes Gamme, Arpège, Accord arpégé, Riff, Séquence et Random, tempo/swing/gate, transposition par une touche, HOLD, 4 presets locaux et export/import JSON. En Direct, le MIDI RC4.2 reste inchangé. Pour tester, charger un timbre clavier puis sélectionner Riff et appuyer sur JOUER DO; STOP/PANIC libère les notes. Les quatre contrôles CV sont des afficheurs virtuels 0–5 V non patchés dans RC4. La surface Launchpad Legacy est optionnelle et non testée sur matériel. Le navigateur doit rester visible pour le timing.
+
+Voir le [module matériel et firmware](../eurorack/R02/modules/NS_PERFORMANCE/README.md), les limites et [tests](../eurorack/R02/modules/NS_PERFORMANCE/VALIDATION.md). Le nouveau test browser `tests_host/smoke_performance.py` est à exécuter sur un poste avec Chromium/Playwright ; le navigateur n'était pas disponible sur le banc. Le DSP RC4 et les presets timbre d'origine ne sont pas modifiés.

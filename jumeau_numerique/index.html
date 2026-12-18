@@ -58,6 +58,35 @@
       </div>
       <div id="midiReadout" aria-live="off">Aucune note · — Hz</div>
       <p id="midiHint">Connectez votre clavier USB-MIDI puis choisissez Clavier. RUN permet de relancer le séquenceur en parallèle ; PARA affecte le VCO 2 au séquenceur. Le mode expressif est une extension à porter sur le firmware.</p>
+      <details id="performancePanel" class="performance-panel" open>
+        <summary>NicoSynth Performance · jouer sans solfège</summary>
+        <div class="midi-controls">
+          <label>Mode<select id="perfMode"><option value="direct">Direct (RC4)</option><option value="scale">Gamme</option><option value="arp">Arpège</option><option value="chord">Accord arpégé</option><option value="riff">Riff automatique</option><option value="sequence">Séquence</option><option value="random">Mélodie aléatoire</option></select></label>
+          <label>Gamme<select id="perfScale"><option value="0">Chromatique</option><option value="1">Majeure</option><option value="2" selected>Mineure naturelle</option><option value="3">Pentatonique mineure</option></select></label>
+          <label>Tonalité<select id="perfTonic"></select></label>
+          <label>Source USB<select id="perfSurface"><option value="notes">Notes MIDI</option><option value="legacy">Launchpad Legacy (grille)</option></select></label>
+          <label>Tempo<input id="perfBpm" type="number" min="30" max="300" value="120"></label>
+          <label>Gate %<input id="perfGate" type="number" min="5" max="95" value="55"></label>
+          <label>Swing %<input id="perfSwing" type="number" min="0" max="50" value="0"></label>
+          <label>Octaves<select id="perfOctaves"><option>1</option><option selected>2</option><option>3</option></select></label>
+          <label>Ordre<select id="perfOrder"><option value="0">Montant</option><option value="1">Descendant</option><option value="2">Aller-retour</option></select></label>
+          <label>Pas<input id="perfLength" type="number" min="1" max="16" value="16"></label>
+          <label class="pc-enable"><input id="perfHold" type="checkbox"> HOLD</label>
+          <button type="button" id="perfPlay" class="primary">JOUER DO</button>
+          <button type="button" id="perfStop" class="danger">STOP</button>
+        </div>
+        <p id="perfStatus" role="status">Mode direct : comportement d'origine.</p>
+        <div id="perfSteps" class="perf-steps" aria-label="Pas de séquence, intervalles en demi-tons"></div>
+        <p class="perf-help">En mode séquence, chaque pas est un intervalle par rapport à la touche jouée. — = silence. En mode arpège, une note suffit pour les octaves ; en mode accord arpégé, trois degrés de la gamme sont parcourus. HOLD maintient le motif, STOP/PANIC l'arrête. Le jumeau reste monophonique pour le jeu Performance.</p>
+        <div class="midi-controls">
+          <label>Preset<select id="perfPreset"><option value="0">1 · personnel</option><option value="1">2 · personnel</option><option value="2">3 · personnel</option><option value="3">4 · personnel</option></select></label>
+          <button type="button" id="perfSave">SAUVER</button><button type="button" id="perfLoad">RAPPELER</button>
+          <button type="button" id="perfExport">EXPORTER PERFORMANCE</button>
+          <label class="file-button">IMPORTER PERFORMANCE<input id="perfImport" type="file" accept=".json,application/json"></label>
+        </div>
+        <div id="perfCv" class="perf-cv" aria-label="Sorties CV simulées"></div>
+        <p class="perf-help">CV 1–4 : niveaux virtuels 0–5 V (CC correspondants). Ils sont affichés, mais pas patchés dans les 36 sources RC4 ; sur le module physique ils seront disponibles sur quatre jacks.</p>
+      </details>
       <details class="virtual-piano" open><summary>Clavier virtuel · souris, tactile ou clavier PC</summary>
         <div class="midi-controls"><label>Octave clavier PC<select id="pcOctave"><option value="36">Do2</option><option value="48">Do3</option><option value="60" selected>Do4</option><option value="72">Do5</option></select></label><label class="pc-enable"><input type="checkbox" id="pcKeys"> Activer touches PC (rangée A–J sur AZERTY)</label></div>
         <div class="piano-scroll"><div id="virtualKeys" class="piano-keys"></div></div>
@@ -146,6 +175,7 @@
   </template>
 
   <script src="midi-core.js"></script>
+  <script src="performance-core.js"></script>
   <script type="module" src="app.js"></script>
 </body>
 </html>

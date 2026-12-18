@@ -492,22 +492,93 @@ function setupKeyboard(){
   const {Keyboard}=globalThis.PatchcoreMidi;
   const names=['Do','Do♯','Ré','Ré♯','Mi','Fa','Fa♯','Sol','Sol♯','La','La♯','Si'];
   const noteName=n=>`${names[n%12]}${Math.floor(n/12)-1}`;
-  const keyboard=new Keyboard(v=>{
+  function showOutput(v){
     const sourceChanged=!!keyboardState?.active!==!!v.active;
     keyboardState=v;post({type:'keyboard',values:v});if(sourceChanged)drawCables();
     $('#midiReadout').textContent=`${v.gate?noteName(v.note)+' · '+v.freq.toFixed(2)+' Hz · vélocité '+Math.round(v.velocity*127):'Aucune note active'} · ${v.held.length} touche(s) · Pitch ${v.expressive?(v.bend*2).toFixed(2)+' demi-tons':'RC4'} · Mod ${Math.round(v.mod*127)}${v.sustain?' · Sustain':''}`;
-    for(const key of $$('.piano-key'))key.classList.toggle('playing',v.held.includes(+key.dataset.note));
+  }
+  const perf=globalThis.NicoPerformance;
+  const now=()=>Math.round(performance.now()*1000);
+  const player=new perf.Player(showOutput,(step,n)=>{
+    for(const el of $$('#perfSteps label'))el.classList.toggle('live',step>=0&&+el.dataset.step===step%(player.config.mode==='sequence'?player.config.length:16));
+    $('#perfStatus').textContent=step<0?'Arrêté':('Pas '+(step+1)+' · '+(n<0?'silence':noteName(n)));
   });
+  const keyboard=new Keyboard(v=>{
+    for(const key of $$('.piano-key'))key.classList.toggle('playing',v.held.includes(+key.dataset.note));
+    player.update(v,now());
+  });
+  const ids={mode:'perfMode',scale:'perfScale',tonic:'perfTonic',order:'perfOrder',octaves:'perfOctaves',length:'perfLength',gate:'perfGate',swing:'perfSwing',bpm:'perfBpm',hold:'perfHold'};
+  for(let i=0;i<12;i++)$('#perfTonic').add(new Option(names[i],String(i)));
+  function getPerfConfig(){
+    const v={pattern:$$('#perfSteps select').map(x=>+x.value)};
+    for(const [k,id] of Object.entries(ids))v[k]=k==='hold'?$('#'+id).checked:k==='mode'?$('#'+id).value:+$('#'+id).value;
+    return perf.normalize(v);
+  }
+  function stopPerf(){player.stop();keyboard.reset();player.stop();}
+  function applyPerf(v){
+    const c=perf.normalize(v);
+    for(const [k,id] of Object.entries(ids)){if(k==='hold')$('#'+id).checked=c[k];else $('#'+id).value=String(c[k]);}
+    for(const [i,el] of $$('#perfSteps select').entries()){el.value=String(c.pattern[i]);el.closest('label').classList.toggle('rest',c.pattern[i]===99);}
+    stopPerf();player.setConfig(c);
+    $('#perfStatus').textContent=c.mode==='direct'?'Mode direct : comportement d’origine.':'Prêt · jouez une note.';
+  }
+  for(let i=0;i<16;i++){
+    const l=document.createElement('label');l.dataset.step=String(i);l.textContent=String(i+1);
+    const sel=document.createElement('select');sel.setAttribute('aria-label','Intervalle du pas '+(i+1));
+    sel.add(new Option('—','99'));for(let n=-24;n<=24;n++)sel.add(new Option(n>0?'+'+n:String(n),String(n)));
+    sel.value=String(perf.RIFF[i]);sel.addEventListener('change',()=>applyPerf(getPerfConfig()));l.append(sel);$('#perfSteps').append(l);
+  }
+  function toggleHold(){player.config.hold=$('#perfHold').checked;if(!player.config.hold&&!keyboard.snapshot().held.length)stopPerf();}
+  for(const id of Object.values(ids))$('#'+id).addEventListener('change',()=>id==='perfHold'?toggleHold():applyPerf(getPerfConfig()));
+  $('#perfStop').addEventListener('click',stopPerf);
+  $('#perfPlay').addEventListener('click',()=>{
+    selectKeyboard();stopPerf();startAudioSafe();
+    // The test key remains active until STOP. Real keys obey HOLD normally.
+    keyboard.on(60+player.config.tonic,100,0,'demo');
+  });
+  function perfStorageKey(){return 'NicoSynth.Performance.v1.'+$('#perfPreset').value;}
+  $('#perfSave').addEventListener('click',()=>{try{localStorage.setItem(perfStorageKey(),JSON.stringify(getPerfConfig()));$('#perfStatus').textContent='Preset sauvegardé.';}catch(e){$('#perfStatus').textContent='Sauvegarde inaccessible.';}});
+  $('#perfLoad').addEventListener('click',()=>{try{const v=localStorage.getItem(perfStorageKey());if(v){applyPerf(JSON.parse(v));$('#perfStatus').textContent='Preset rappelé.';}else $('#perfStatus').textContent='Emplacement vide.';}catch(e){$('#perfStatus').textContent='Preset invalide.';}});
+  $('#perfExport').addEventListener('click',()=>{const a=document.createElement('a'),url=URL.createObjectURL(new Blob([JSON.stringify({version:1,...getPerfConfig()},null,2)],{type:'application/json'}));a.href=url;a.download='nicosynth-performance.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);});
+  $('#perfImport').addEventListener('change',async e=>{try{const f=e.target.files[0];if(!f)return;const v=JSON.parse(await f.text());if(v.version!==1)throw Error('version');applyPerf(v);}catch(err){$('#perfStatus').textContent='Fichier Performance invalide.';}finally{e.target.value='';}});
+  const cvCC=[1,74,71,11],cvValues=[0,0,0,0];
+  const cvInputs=cvCC.map((cc,i)=>{const label=document.createElement('label');label.textContent='CV '+(i+1)+' · CC'+cc;const r=document.createElement('input');r.type='range';r.min=0;r.max=127;r.value=0;r.setAttribute('aria-label','CV '+(i+1));const out=document.createElement('output');out.textContent='0.00 V';r.addEventListener('input',()=>{cvValues[i]=+r.value;out.textContent=(perf.cvCode(cvValues[i])*5/4095).toFixed(2)+' V';});label.append(r,out);$('#perfCv').append(label);return r;});
+  function updateCv(i,value){cvInputs[i].value=String(value);cvInputs[i].dispatchEvent(new Event('input'));}
+  function resetCv(){cvValues.forEach((v,i)=>updateCv(i,0));}
+  function receiveMidi(data){
+    const [status,a,b]=data;if(data.length<3)return;
+    const ch=status&15,kind=status&240;if(keyboard.channel!==-1&&keyboard.channel!==ch)return;
+    if(kind===176){const i=cvCC.indexOf(a);if(i>=0)updateCv(i,b);if(a===120||a===123){stopPerf();resetCv();return;}}
+    if($('#perfSurface').value==='legacy'&&(kind===144||kind===128)){
+      const row=a>>4,col=a&15,down=kind===144&&b>0;
+      if(row<8&&col<8){
+        if(row<2){if(down){const c=getPerfConfig(),i=row*8+col;c.pattern[i]=c.pattern[i]===99?0:99;applyPerf(c);}return;}
+        if(row<4){const n=48+(row-2)*8+col;if(down)keyboard.on(n,b,ch,'launchpad');else keyboard.off(n,ch,'launchpad');return;}
+        if(!down)return;
+        if(row===4&&col<7){const c=getPerfConfig();c.mode=perf.MODES[col];applyPerf(c);return;}
+        if(row===5&&col<4){$('#perfPreset').value=String(col);$('#perfLoad').click();return;}
+        if(row===6&&col===0){$('#perfHold').checked=!$('#perfHold').checked;toggleHold();return;}
+        if(row===6&&col===1){stopPerf();return;}
+        if(row===6&&col===2){$('#perfPlay').click();return;}
+        return;
+      }
+    }
+    keyboard.message(data);
+  }
+  $('#perfSurface').addEventListener('change',stopPerf);
+  applyPerf(perf.defaults());
+  setInterval(()=>player.tick(now()),4);
+
   let access=null,input=null,selectedId='',connecting=false;
   const channel=$('#midiChannel'),source=$('#keyboardSource'),profile=$('#keyboardProfile');
   for(let i=0;i<16;i++)channel.add(new Option(String(i+1),String(i)));
   function selectKeyboard(){if(source.value!=='keys'){source.value='keys';activate();}}
-  function activate(){const active=source.value==='keys';keyboard.setActive(active);$('#testGate').disabled=active;if(active){post({type:'manual',values:{active:false,gate:false}});transport('stop');if(state.para)transport('para');} }
+  function activate(){const active=source.value==='keys';stopPerf();keyboard.setActive(active);$('#testGate').disabled=active;if(active){post({type:'manual',values:{active:false,gate:false}});transport('stop');if(state.para)transport('para');} }
   source.addEventListener('change',()=>{activate();if(keyboard.active)startAudioSafe();});
-  profile.addEventListener('change',()=>{keyboard.setExpressive(profile.value==='expressive');$('#midiHint').textContent=keyboard.expressive?'Prototype expressif : vélocité, molette ±2 demi-tons, modulation LFO1 jusqu’à ±1 demi-ton, sustain. Extension logicielle non portée sur ESP32.':'RC4 : hauteur/gate selon le chemin manuel du firmware. Vélocité, pitch bend, modulation et sustain non utilisés. RUN : rythmes/séquenceur ; PARA : VCO 2 au séquenceur.';});
-  channel.addEventListener('change',()=>keyboard.setChannel(+channel.value));
-  $('#midiPanic').addEventListener('click',()=>keyboard.reset());
-  function selectInput(id){if(input)input.onmidimessage=null;input=null;keyboard.reset();selectedId=id;const candidate=access?.inputs.get(id);if(candidate?.state==='connected'){input=candidate;input.onmidimessage=e=>{if(input!==candidate)return;keyboard.message(e.data);};$('#midiStatus').textContent='Connecté : '+(candidate.name||candidate.id);}else $('#midiStatus').textContent='Aucun clavier sélectionné';}
+  profile.addEventListener('change',()=>{stopPerf();keyboard.setExpressive(profile.value==='expressive');$('#midiHint').textContent=keyboard.expressive?'Prototype expressif : vélocité, molette ±2 demi-tons, modulation LFO1 jusqu’à ±1 demi-ton, sustain. Extension logicielle non portée sur ESP32.':'RC4 : hauteur/gate selon le chemin manuel du firmware. Vélocité, pitch bend, modulation et sustain non utilisés. RUN : rythmes/séquenceur ; PARA : VCO 2 au séquenceur.';});
+  channel.addEventListener('change',()=>{stopPerf();keyboard.setChannel(+channel.value);});
+  $('#midiPanic').addEventListener('click',()=>{stopPerf();resetCv();});
+  function selectInput(id){if(input)input.onmidimessage=null;input=null;stopPerf();resetCv();selectedId=id;const candidate=access?.inputs.get(id);if(candidate?.state==='connected'){input=candidate;input.onmidimessage=e=>{if(input!==candidate)return;receiveMidi(e.data);};$('#midiStatus').textContent='Connecté : '+(candidate.name||candidate.id);}else $('#midiStatus').textContent='Aucun clavier sélectionné';}
   function refreshInputs(auto=false){if(!access)return;const list=[...access.inputs.values()].filter(p=>p.state==='connected');const sel=$('#midiInput');sel.replaceChildren(new Option('— Choisir un clavier —',''));for(const p of list)sel.add(new Option([p.manufacturer,p.name].filter(Boolean).join(' · ')||p.id,p.id));if(selectedId&&list.some(p=>p.id===selectedId)){sel.value=selectedId;if(!input||input.state!=='connected')selectInput(selectedId);}else{if(input)selectInput('');if(auto&&list.length===1){sel.value=list[0].id;selectInput(sel.value);}else{sel.value='';$('#midiStatus').textContent=list.length?'Choisir le clavier MIDI':'Aucun périphérique MIDI détecté';}}}
   $('#midiInput').addEventListener('change',e=>{selectInput(e.target.value);if(input){selectKeyboard();startAudioSafe();}});
   $('#midiConnect').addEventListener('click',async()=>{if(connecting)return;if(!navigator.requestMIDIAccess){$('#midiStatus').textContent='Web MIDI indisponible : ouvrir Chrome ou Edge sur localhost';return;}connecting=true;try{selectKeyboard();const audio=startAudioSafe();access=await navigator.requestMIDIAccess({sysex:false});access.onstatechange=()=>refreshInputs();refreshInputs(true);await audio;}catch(e){$('#midiStatus').textContent='MIDI refusé ou indisponible : '+e.message;}finally{connecting=false;}});
@@ -517,7 +588,7 @@ function setupKeyboard(){
   window.addEventListener('keydown',e=>{if(!$('#pcKeys').checked||e.repeat||e.ctrlKey||e.altKey||e.metaKey||e.shiftKey||e.target?.closest?.('input,select,textarea,button,[contenteditable=true],[role=slider]')||!(e.code in pcMap))return;e.preventDefault();const n=+$('#pcOctave').value+pcMap[e.code];selectKeyboard();pcHeld.set(e.code,n);keyboard.on(n,100,0,'pc');startAudioSafe();});
   window.addEventListener('keyup',e=>{if(pcHeld.has(e.code)){keyboard.off(pcHeld.get(e.code),0,'pc');pcHeld.delete(e.code);}});
   $('#pcKeys').addEventListener('change',()=>{pcHeld.clear();keyboard.releaseSource('pc');});
-  window.addEventListener('blur',()=>{pcHeld.clear();keyboard.reset();});document.addEventListener('visibilitychange',()=>{if(document.hidden){pcHeld.clear();keyboard.reset();}});
+  window.addEventListener('blur',()=>{pcHeld.clear();stopPerf();resetCv();});document.addEventListener('visibilitychange',()=>{if(document.hidden){pcHeld.clear();stopPerf();resetCv();}});
   keyboard.emit();
 }
 
