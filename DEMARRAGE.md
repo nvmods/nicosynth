@@ -12,6 +12,16 @@ New-Item -ItemType Directory -Force $work | Out-Null
 $stamp = Get-Date -Format "yyyyMMdd-HHmmss"
 ```
 
+## Jumeau numérique (essais sonores indépendants du matériel)
+
+Le jumeau RC4.2 permet de jouer au clavier USB-MIDI avant fabrication : Python 3, Chrome ou Edge, aucun MIDI-to-CV requis pour le logiciel.
+
+```powershell
+.\jumeau_numerique\LANCER_JUMEAU_WINDOWS.bat
+```
+
+Sous Linux/macOS : `sh jumeau_numerique/lancer_jumeau_linux.sh`. Ouvrir l'adresse locale affichée et cliquer **CONNECTER MIDI**. Sélectionner **Clavier · électro vintage — basse mono** pour le DSP RC4 ou **Clavier · électro vintage — chorus stéréo (exp.)** pour la variante logicielle à graves centrés. Le chargement de ces deux patches active la source Clavier et arrête le séquenceur. Voir [le guide du jumeau](jumeau_numerique/README.md) pour les limites et les tests. Le jumeau n'est pas une validation des modules Eurorack R02.
+
 ## 1. P00 : le panneau à utiliser en premier
 
 ```powershell
@@ -64,7 +74,7 @@ Pour ouvrir une copie de travail séparée sans modifier le dossier actuel, depu
 ```powershell
 git worktree add --detach G:\github_root\nicosynth_propre origin/main
 ```
-Pour retrouver l'ancien projet complet / jumeau (dossier séparé) :
+Pour retrouver l'ancien projet matériel complet et la version historique du jumeau (dossier séparé) :
 ```powershell
 git fetch origin
 git worktree add --detach G:\github_root\nicosynth_archive origin/archive/pre-nettoyage-2026-12-13
