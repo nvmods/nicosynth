@@ -13,6 +13,7 @@
 | Import DipTrace puis export EAGLE 7.7 | [eurorack/R02/CONVERSION_DIPTRACE.md](eurorack/R02/CONVERSION_DIPTRACE.md) |
 | Documentation et état de qualification | [eurorack/R02/README.md](eurorack/R02/README.md) |
 | Jumeau numérique : jeu USB-MIDI, presets et essais de timbre (RC4) | [jumeau_numerique/](jumeau_numerique/README.md) |
+| Module Performance R01 — assistant de jeu (candidat) | [NS_PERFORMANCE](eurorack/R02/modules/NS_PERFORMANCE/README.md) |
 | Archives et ressources tierces | [eurorack/references/](eurorack/references/) |
 
 Les résultats locaux (panneaux, schémas, audits, conversions) doivent aller dans `travail/`, ignoré par Git. Ce ne sont pas des sources de conception. Les fichiers `build_*` antérieurs ne sont pas automatiquement supprimés.

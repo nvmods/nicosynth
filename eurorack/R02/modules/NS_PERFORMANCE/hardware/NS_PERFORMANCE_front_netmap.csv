@@ -1,0 +1,83 @@
+Ref,Value,Footprint,Pin,Pin name,Net
+J101,MAIN 32P,Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical,1,MATE_1,GND
+J101,MAIN 32P,Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical,2,MATE_2,GND
+J101,MAIN 32P,Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical,3,MATE_3,USB_DM
+J101,MAIN 32P,Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical,4,MATE_4,USB_DP
+J101,MAIN 32P,Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical,5,MATE_5,GND
+J101,MAIN 32P,Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical,6,MATE_6,GND
+J101,MAIN 32P,Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical,7,MATE_7,VBUS_HOST
+J101,MAIN 32P,Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical,8,MATE_8,GND
+J101,MAIN 32P,Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical,9,MATE_9,MIDI_TIP
+J101,MAIN 32P,Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical,10,MATE_10,MIDI_RING
+J101,MAIN 32P,Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical,11,MATE_11,GND
+J101,MAIN 32P,Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical,12,MATE_12,GND
+J101,MAIN 32P,Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical,13,MATE_13,CV1
+J101,MAIN 32P,Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical,14,MATE_14,CV2
+J101,MAIN 32P,Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical,15,MATE_15,CV3
+J101,MAIN 32P,Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical,16,MATE_16,CV4
+J101,MAIN 32P,Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical,17,MATE_17,GND
+J101,MAIN 32P,Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical,18,MATE_18,GND
+J101,MAIN 32P,Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical,19,MATE_19,CLOCK
+J101,MAIN 32P,Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical,20,MATE_20,RESET
+J101,MAIN 32P,Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical,21,MATE_21,+3V3
+J101,MAIN 32P,Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical,22,MATE_22,GND
+J101,MAIN 32P,Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical,23,MATE_23,SDA
+J101,MAIN 32P,Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical,24,MATE_24,SCL
+J101,MAIN 32P,Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical,25,MATE_25,ENC_A
+J101,MAIN 32P,Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical,26,MATE_26,ENC_B
+J101,MAIN 32P,Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical,27,MATE_27,ENC_SW
+J101,MAIN 32P,Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical,28,MATE_28,MODE_SW
+J101,MAIN 32P,Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical,29,MATE_29,HOLD_SW
+J101,MAIN 32P,Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical,30,MATE_30,PLAY_SW
+J101,MAIN 32P,Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical,31,MATE_31,STOP_SW
+J101,MAIN 32P,Connector_PinSocket_2.54mm:PinSocket_2x16_P2.54mm_Vertical,32,MATE_32,GND
+J102,USB HOST,Connector_USB:USB_A_Molex_105057_Vertical,1,1,VBUS_HOST
+J102,USB HOST,Connector_USB:USB_A_Molex_105057_Vertical,2,2,USB_DM
+J102,USB HOST,Connector_USB:USB_A_Molex_105057_Vertical,3,3,USB_DP
+J102,USB HOST,Connector_USB:USB_A_Molex_105057_Vertical,4,4,GND
+J102,USB HOST,Connector_USB:USB_A_Molex_105057_Vertical,SH,SH,GND
+U101,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,1,1,USB_DM
+U101,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,2,2,GND
+U101,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,3,3,USB_DP
+U101,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,4,4,USB_DP
+U101,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,5,5,VBUS_HOST
+U101,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,6,6,USB_DM
+J103,MIDI DIN panel cable 5-4-2,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,1,1,MIDI_TIP
+J103,MIDI DIN panel cable 5-4-2,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,2,2,MIDI_RING
+J103,MIDI DIN panel cable 5-4-2,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,3,3,GND
+J104,SSD1306 I2C 3V3 128x64,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,1,1,GND
+J104,SSD1306 I2C 3V3 128x64,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,2,2,+3V3
+J104,SSD1306 I2C 3V3 128x64,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,3,3,SCL
+J104,SSD1306 I2C 3V3 128x64,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,4,4,SDA
+SW101,EC11 encoder + push,Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm_CircularMountingHoles,A,A,ENC_A
+SW101,EC11 encoder + push,Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm_CircularMountingHoles,B,B,ENC_B
+SW101,EC11 encoder + push,Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm_CircularMountingHoles,C,C,GND
+SW101,EC11 encoder + push,Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm_CircularMountingHoles,S1,S1,ENC_SW
+SW101,EC11 encoder + push,Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm_CircularMountingHoles,S2,S2,GND
+SW101,EC11 encoder + push,Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm_CircularMountingHoles,MP,MP,NC
+SW102,MODE,Button_Switch_THT:SW_PUSH_6mm,1,1,MODE_SW
+SW102,MODE,Button_Switch_THT:SW_PUSH_6mm,2,2,GND
+SW103,HOLD,Button_Switch_THT:SW_PUSH_6mm,1,1,HOLD_SW
+SW103,HOLD,Button_Switch_THT:SW_PUSH_6mm,2,2,GND
+SW104,PLAY,Button_Switch_THT:SW_PUSH_6mm,1,1,PLAY_SW
+SW104,PLAY,Button_Switch_THT:SW_PUSH_6mm,2,2,GND
+SW105,STOP,Button_Switch_THT:SW_PUSH_6mm,1,1,STOP_SW
+SW105,STOP,Button_Switch_THT:SW_PUSH_6mm,2,2,GND
+J105,CV1,Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,T,T,CV1
+J105,CV1,Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,TN,TN,NC
+J105,CV1,Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,S,S,GND
+J106,CV2,Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,T,T,CV2
+J106,CV2,Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,TN,TN,NC
+J106,CV2,Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,S,S,GND
+J107,CV3,Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,T,T,CV3
+J107,CV3,Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,TN,TN,NC
+J107,CV3,Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,S,S,GND
+J108,CV4,Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,T,T,CV4
+J108,CV4,Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,TN,TN,NC
+J108,CV4,Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,S,S,GND
+J109,CLOCK,Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,T,T,CLOCK
+J109,CLOCK,Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,TN,TN,NC
+J109,CLOCK,Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,S,S,GND
+J110,RESET,Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,T,T,RESET
+J110,RESET,Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,TN,TN,NC
+J110,RESET,Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,S,S,GND
