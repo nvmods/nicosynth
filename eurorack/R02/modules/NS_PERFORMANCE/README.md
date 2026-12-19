@@ -23,6 +23,10 @@ Dans [le jumeau RC4.2](../../../../jumeau_numerique/README.md), ouvrir la sectio
 - Presets browser = localStorage (4 slots + export/import JSON). Firmware = NVS (4 slots). Les formats ne sont pas interchangeables automatiquement.
 - Les quatre CV numériques sont affichées dans le navigateur, sans ajout de source au patch RC4. Le module physique les fournit sur jacks. Le preset timbre du jumeau est indépendant du preset Performance.
 
+## Variante économique sur protoboard (R02-PB PWM)
+
+Pour une construction à la main **sans MCP4728**, voir [le dossier protoboard R02-PB PWM](protoboard/README.md) et [le guide de câblage](protoboard/NicoSynth_Performance_Protoboard_R02_PWM.pdf). Quatre CV PWM filtrés (GPIO18/21/1/2), même affectation des CC et même moteur. Le CM1A reste responsable du pitch/gate. Compiler avec `-B build-pwm -D NS_PERFORMANCE_PWM_CV=ON` ; le firmware DAC d'origine reste le choix par défaut pour la PCB. Ne pas mélanger le câblage R01 et R02.
+
 ## Firmware autonome
 Cible ESP-IDF **5.4**, ESP32-S3, USB natif GPIO19/20, UART1 DIN, I2C pour MCP4728 adresse 0x60 + OLED SSD1306 128x64 adresse 0x3c.
 ```sh

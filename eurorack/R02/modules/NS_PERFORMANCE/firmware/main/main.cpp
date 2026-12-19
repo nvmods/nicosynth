@@ -4,6 +4,9 @@
 #include "driver/gpio.h"
 #include "driver/uart.h"
 #include "driver/i2c.h"
+#ifdef NS_PERFORMANCE_PWM_CV
+#include "pwm_cv.hpp"
+#endif
 #include "esp_timer.h"
 #include "esp_log.h"
 #include "nvs_flash.h"
@@ -25,17 +28,22 @@ bool i2cWrite(uint8_t addr,const uint8_t* b,size_t n){
  return i2c_master_write_to_device(I2C,addr,b,n,pdMS_TO_TICKS(5))==ESP_OK;
 }
 struct Hardware:Output {
- std::array<uint16_t,4> levels{};bool dacDirty=true;
+ std::array<uint16_t,4> levels{};bool cvDirty=true;
  void midi(uint8_t s,uint8_t a,uint8_t b)override{uint8_t msg[]={s,a,b};uart_write_bytes(MIDI,msg,3);}
  void realtime(uint8_t s)override{uart_write_bytes(MIDI,&s,1);}
  void clock(bool h)override{gpio_set_level(gpio_num_t(pins::CLOCK),h);}
  void reset(bool h)override{gpio_set_level(gpio_num_t(pins::RESET),h);}
- void cv(int i,uint16_t c)override{if(i>=0&&i<4){levels[i]=std::min<uint16_t>(c,4095);dacDirty=true;}}
- bool initDAC(){ // multi-write explicitly selects the VDD reference; no EEPROM write
+ void cv(int i,uint16_t c)override{if(i>=0&&i<4){levels[i]=std::min<uint16_t>(c,4095);cvDirty=true;}}
+#ifdef NS_PERFORMANCE_PWM_CV
+ bool initCV(){pwmcv::init();return true;}
+ void flush(){if(cvDirty)cvDirty=!pwmcv::apply(levels);}
+#else
+ bool initCV(){ // multi-write explicitly selects the VDD reference; no EEPROM write
   bool ok=true;for(int i=0;i<4;i++){uint8_t b[]={uint8_t(0x40|(i<<1)),0,0};ok=i2cWrite(pins::DAC_ADDR,b,3)&&ok;}return ok;
  }
- void flush(){if(!dacDirty)return;uint8_t b[8];for(int i=0;i<4;i++){b[2*i]=levels[i]>>8;b[2*i+1]=levels[i]&255;}
-  if(i2cWrite(pins::DAC_ADDR,b,8))dacDirty=false;}
+ void flush(){if(!cvDirty)return;uint8_t b[8];for(int i=0;i<4;i++){b[2*i]=levels[i]>>8;b[2*i+1]=levels[i]&255;}
+  if(i2cWrite(pins::DAC_ADDR,b,8))cvDirty=false;}
+#endif
 } hw;
 Runtime run(hw);
 void onRx(uint8_t s,uint8_t a,uint8_t b){Message m{s,a,b};if(xQueueSend(rx,&m,0)!=pdTRUE)panicRequested=true;}
@@ -138,16 +146,22 @@ extern "C" void app_main(){
  ESP_ERROR_CHECK(uart_param_config(MIDI,&u));ESP_ERROR_CHECK(uart_set_pin(MIDI,pins::MIDI_TX,UART_PIN_NO_CHANGE,UART_PIN_NO_CHANGE,UART_PIN_NO_CHANGE));ESP_ERROR_CHECK(uart_driver_install(MIDI,256,256,0,nullptr,0));
  i2c_config_t i{};i.mode=I2C_MODE_MASTER;i.sda_io_num=gpio_num_t(pins::SDA);i.scl_io_num=gpio_num_t(pins::SCL);i.master.clk_speed=400000;
  ESP_ERROR_CHECK(i2c_param_config(I2C,&i));ESP_ERROR_CHECK(i2c_driver_install(I2C,i.mode,0,0,0));
- if(!hw.initDAC())ESP_LOGW(TAG,"MCP4728 not found");oled=oledInit();
- rx=xQueueCreate(128,sizeof(Message));configASSERT(rx);preset(false);run.panic();
+ if(!hw.initCV())ESP_LOGW(TAG,"MCP4728 not found");
+#ifdef NS_PERFORMANCE_PWM_CV
+ ESP_LOGI(TAG,"CV backend: PWM 12-bit, 19 kHz; GPIO18/21/1/2");
+#else
+ ESP_LOGI(TAG,"CV backend: MCP4728 I2C");
+#endif
+ oled=oledInit();
+ rx=xQueueCreate(128,sizeof(Message));configASSERT(rx);preset(false);run.panic();hw.flush();
  if(!usbmidi::start(onRx,onLost))ESP_LOGE(TAG,"USB Host failed; VBUS off");
- bool connected=false;uint64_t lastDisplay=0,lastDac=0;
+ bool connected=false;uint64_t lastDisplay=0,lastCV=0;
  while(true){
   uint64_t now=esp_timer_get_time();
-  if(panicRequested.exchange(false)){xQueueReset(rx);run.panic();dirty=true;}
+  if(panicRequested.exchange(false)){xQueueReset(rx);run.panic();hw.flush();dirty=true;}
   Message m{};for(int n=0;n<32&&xQueueReceive(rx,&m,0)==pdTRUE;n++)message(m,now);
   buttonTick(now/1000,now);run.tick(now);
-  if(now-lastDac>=5000){hw.flush();lastDac=now;}
+  if(now-lastCV>=5000){hw.flush();lastCV=now;}
   if(connected!=usbmidi::connected()){connected=usbmidi::connected();dirty=true;}
   // Never update the slow OLED while a timed motif is running.
   if(dirty&&!run.playing&&now-lastDisplay>100000){render();dirty=false;lastDisplay=now;}
