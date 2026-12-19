@@ -22,3 +22,17 @@
 3. Revue des composants, brochages, protection ESD/surtensions, charge USB, alimentation, protection sorties, gain/offset CV, connecteurs, placement et façade.
 4. Router intégralement, définir stack-up et règles réelles fabricant, contrôler les voies USB, plans, antenne et dissipation; supprimer toutes erreurs DRC, comparer netlist finale.
 5. Intégrer au catalogue panel R03 seulement après validation mécanique et fonctionnelle. **Ne pas commander les PCB R01 actuels.**
+
+
+## Variante protoboard R02-PB PWM (19/12/2026)
+
+| Test | Résultat |
+|--|--|
+| Générateur : 63 éléments, 216 positions, 54 nets, 145 fils + 4 rails | PASS : connectivité logique, absence de collision de pastilles |
+| CSV : 4 filtres RC, rappels 100k, GPIO, entrées MCP6004 | PASS |
+| Modèle RC idéal 19 kHz | ~1,94 mV crête-à-crête après gain, ~5,87 ms à 1 % (non mesuré) |
+| Backend PWM C++ avec API GPIO/LEDC simulée | PASS : init zéro, mapping, saturation, erreur/retry, retour à zéro |
+| Tests moteur R01 et parité C++ / JS | PASS (96 768 pas) |
+| ESP-IDF cible / flash / PWM réel / mesure CV / USB réel | NON EXÉCUTÉS, SDK absent |
+
+Moteur et PCB R01 préservés, aucune modification au jumeau. Le build cible avec `-D NS_PERFORMANCE_PWM_CV=ON` reste à valider avant le premier essai. Voir `protoboard/README.md`.
