@@ -1,0 +1,26 @@
+﻿Type;Valeur;Format;Quantité;Références;En stock ?
+Jack mono 3,5 mm;AUDIO IN;TS;2;J1 J4;
+Jack mono 3,5 mm;CV IN;TS;2;J2 J5;
+Jack mono 3,5 mm;AUDIO OUT;TS;2;J3 J6;
+Potentiomètre linéaire;100k B;THT;2;RV1 RV3;
+Résistance 1 %;47k;Axial 1/4 W;2;R1 R10;
+Résistance 1 %;1k;Axial 1/4 W;4;R2 R9 R11 R18;
+Résistance 1 %;15k;Axial 1/4 W;2;R3 R12;
+Résistance 1 %;220k;Axial 1/4 W;4;R4 R8 R13 R17;
+Trimmer linéaire;1k;THT;2;RV2 RV4;
+Transistor PNP;2N3906;TO-92;2;Q1 Q2;
+Diode signal;1N4148;DO-35;2;D1 D2;
+Condensateur non polarisé;1nF;Radial;2;C1 C3;
+Résistance 1 %;100k;Axial 1/4 W;2;R5 R14;
+Résistance 1 %;220R;Axial 1/4 W;4;R6 R7 R15 R16;
+Condensateur C0G;22pF;Radial;2;C2 C4;
+Double OTA;LM13700N;DIP-16;1;U1;
+Quadruple AOP;TL074CN;DIP-14;1;U2;
+Alimentation Eurorack;IDC 2x5;Détrompé;1;J7;
+Schottky;1N5819;DO-41;2;D3 D4;
+Électrolytique polarisé;10uF / 25V;Radial;2;C5 C6;
+Condensateur non polarisé;100nF / 50V;Radial;4;C7 C8 C9 C10;
+Support DIP;DIP-16;THT;1;;
+Support DIP;DIP-14;THT;1;;
+Plaque à pastilles;Protoboard;2,54 mm;1;;
+Fil rigide isolé;Assortiment;;1;;
